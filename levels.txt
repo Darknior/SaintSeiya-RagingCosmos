@@ -4,7 +4,7 @@ loadingbg 2 0 0 0 1000 1000 0 50 # ecran de chargement, offset de la barre de lo
 # Boss defeat slow motion is disabled with noslow 1 in each level.
 completebg  1                       # Ecran de fin de niveau personnalisé data/bgs/complete.gif
 hiscorebg 1                         # Ecran de meilleurs scores apres le game over
-pauseoffset 0 1 0 60 3 0 56
+pauseoffset 10 11 0 50 12 0 42
 
 ## CAUTION!! THE COMMANDS BELOW WILL CHANGE THE LIFE BAR SCRIPT TOO
 

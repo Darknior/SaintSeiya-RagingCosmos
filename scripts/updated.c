@@ -39,7 +39,25 @@ void zoom()
 }
 
 
+// Decorative frame for the native pause menu. No input handling.
+void drawPauseFrame()
+{
+    if(!openborvariant("in_level") || openborvariant("game_paused")!=2)return;
+    int x=openborvariant("hresolution")/2-110;
+    int y=openborvariant("vresolution")/2-25;
+    int z=9000;
+    if(getglobalvar("pauseFrameSprite")==NULL())setglobalvar("pauseFrameSprite",loadsprite("data/sprites/pauseframe.png"));
+    if(getglobalvar("pauseBackSprite")==NULL())setglobalvar("pauseBackSprite",loadsprite("data/sprites/pauseback.png"));
+    setdrawmethod(NULL(),1,256,256,0,0,0,6);
+    drawsprite(getglobalvar("pauseBackSprite"),x,y,z-3);
+    drawsprite(getglobalvar("pauseBackSprite"),x,y,z-2);
+    drawsprite(getglobalvar("pauseBackSprite"),x,y,z-1);
+    setdrawmethod(NULL(),0,256,256,0,0,0,0);
+    drawsprite(getglobalvar("pauseFrameSprite"),x,y,z);
+}
+
 void main(){//MAIN START
+    drawPauseFrame();
     if(pauseLevelSelect())return;
     if(openborvariant("in_titlescreen") || openborvariant("in_menuscreen")){
         setglobalvar("versus_round_started",NULL());
@@ -133,7 +151,7 @@ if(openborvariant("in_menuscreen")) // Check if the game is in menu screen
 		}
 	}
 	
-	if(openborvariant("in_menuscreen") || openborvariant("in_halloffamescreen")){
+	if(openborvariant("in_menuscreen") && !openborvariant("in_halloffamescreen")){
 
 		//SET THE "CLEARALL" FLAG TO 1
 		if(getglobalvar("clearAll") == NULL()){setglobalvar("clearAll", 1);}
@@ -226,8 +244,21 @@ void hudBackground(void sprite, int x, int y, int z)
     setdrawmethod(NULL(),0,256,256,0,0,0,0);
 }
 
+void hudGradientBar(void sprite, int x, int y, int width, int fullWidth, int z)
+{
+    if(width <= 0 || fullWidth <= 0)return;
+    if(width > fullWidth)width = fullWidth;
+    int scale = (width*256+fullWidth-1)/fullWidth;
+    setdrawmethod(NULL(),1,scale,256,0,0,0,0);
+    drawsprite(sprite,x,y,z);
+    setdrawmethod(NULL(),0,256,256,0,0,0,0);
+}
+
 void drawOverlay()
 {//Draw image for overlay effect in lifebar
+            if(getglobalvar("hudCosmosFill") == NULL()){setglobalvar("hudCosmosFill", loadsprite("data/sprites/hudCosmosFill.png"));}
+            if(getglobalvar("hudEnemyFill") == NULL()){setglobalvar("hudEnemyFill", loadsprite("data/sprites/hudEnemyFill.png"));}
+            if(getglobalvar("hudEnergyFill") == NULL()){setglobalvar("hudEnergyFill", loadsprite("data/sprites/hudEnergyFill.png"));}
 			if(getglobalvar("hudBack1") == NULL()){setglobalvar("hudBack1", loadsprite("data/sprites/hudback1.png"));}
             if(getglobalvar("hudBack2") == NULL()){setglobalvar("hudBack2", loadsprite("data/sprites/hudback2.png"));}
             if(getglobalvar("charIcon1") == NULL()){setglobalvar("charIcon1", loadsprite("data/sprites/charicon1.png"));}
@@ -313,12 +344,12 @@ void overlayFunction(void player, int pIndex)
 				//LIFE BAR
 				pLife		= (pLife*xLSize)/(maxPLife); //CALCULATE REMAINING LIFE BAR SIZE
 				maxPLife	= (maxPLife*xLSize)/(maxPLife); //CALCULATE MAX LIFE BAR SIZE
-				drawbox(xPLife+xAdd, yPLife, pLife, ySize, layer3, rgbcolor(255,190,25), 0); // LIFE REMAINING
+				hudGradientBar(getglobalvar("hudEnergyFill"), xPLife+xAdd, yPLife, pLife, 70, layer3); // LIFE REMAINING
 				
 				//MP BAR
 				mp			= (mp*xMSize)/(maxMp); //CALCULATE REMAINING LIFE BAR SIZE
 				maxMp		= (maxMp*xMSize)/(maxMp); //CALCULATE MAX LIFE BAR SIZE
-				drawbox(xMp+xAdd, yMp, mp, ySize, layer3, rgbcolor(55,165,255), 0); // LIFE REMAINING
+				hudGradientBar(getglobalvar("hudCosmosFill"), xMp+xAdd, yMp, mp, 70, layer3); // LIFE REMAINING
 			}
 			
 			//OPPONENTS
@@ -336,7 +367,7 @@ void overlayFunction(void player, int pIndex)
 						if(pLife > 0){
 							eLife		= (eLife*xESize)/(maxELife); //CALCULATE REMAINING LIFE BAR SIZE
 							maxELife	= (maxELife*xESize)/(maxELife); //CALCULATE MAX LIFE BAR SIZE
-							drawbox(xELife+xAdd, yELife, eLife, ySize, layer3, rgbcolor(255,190,25), 0); // LIFE REMAINING
+							hudGradientBar(getglobalvar("hudEnemyFill"), xELife+xAdd, yELife, eLife, 96, layer3); // LIFE REMAINING
 						}
 					}
 				}
