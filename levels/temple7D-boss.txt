@@ -32,15 +32,15 @@ load libra_box  3
 #-------------------------------------
 
 spawn       horloge-segment
-coords      368 89
+coords      411 89
 at          0
 
 spawn       horloge-balance
-coords      368 89
+coords      411 89
 at          0
 
 spawn       horloge-flame
-coords      387 47
+coords      430 47
 at          0
 
 

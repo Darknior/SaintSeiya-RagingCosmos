@@ -27,15 +27,15 @@ wall	0 500 0 0 350 350 200 1000
 # -------------------------------------
 
 spawn       horloge-segment
-coords      368 89
+coords      411 89
 at          0
 
 spawn       horloge-verseau
-coords      368 89
+coords      411 89
 at          0
 
 spawn       horloge-flame
-coords      387 47
+coords      430 47
 at          0
 
 

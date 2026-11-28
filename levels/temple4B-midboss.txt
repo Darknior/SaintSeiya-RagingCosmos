@@ -57,15 +57,15 @@ at              0
 #-- LEVEL ANIMATIONS -----------------------
 
 spawn       horloge-segment
-coords      368 89
+coords      411 89
 at          0
 
 spawn       horloge-cancer
-coords      368 89
+coords      411 89
 at          0
 
 spawn       horloge-flame
-coords      387 47
+coords      430 47
 at          0
 
 spawn           temple4_columns
