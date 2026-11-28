@@ -145,6 +145,7 @@ if(openborvariant("in_menuscreen")) // Check if the game is in menu screen
 	if(openborvariant("in_level")){
 		drawOverlay();
 
+
 		drawRush();
 		timeOver();
 		quakeEffect();
@@ -215,9 +216,21 @@ void menuScreen()
 	clearspriteq();
 }
 
+// Draw the background twice with 50% blending: resulting opacity 75%.
+void hudBackground(void sprite, int x, int y, int z)
+{
+    setdrawmethod(NULL(),1,256,256,0,0,0,6);
+    drawsprite(sprite,x,y,z-3);
+    drawsprite(sprite,x,y,z-2);
+    drawsprite(sprite,x,y,z-1);
+    setdrawmethod(NULL(),0,256,256,0,0,0,0);
+}
+
 void drawOverlay()
 {//Draw image for overlay effect in lifebar
-			if(getglobalvar("charIcon1") == NULL()){setglobalvar("charIcon1", loadsprite("data/sprites/charicon1.png"));}
+			if(getglobalvar("hudBack1") == NULL()){setglobalvar("hudBack1", loadsprite("data/sprites/hudback1.png"));}
+            if(getglobalvar("hudBack2") == NULL()){setglobalvar("hudBack2", loadsprite("data/sprites/hudback2.png"));}
+            if(getglobalvar("charIcon1") == NULL()){setglobalvar("charIcon1", loadsprite("data/sprites/charicon1.png"));}
 			if(getglobalvar("charIcon2") == NULL()){setglobalvar("charIcon2", loadsprite("data/sprites/charicon2.png"));}
 			if(getglobalvar("lifebar1") == NULL()){setglobalvar("lifebar1", loadsprite("data/sprites/lifebar1.png"));}
 			if(getglobalvar("lifebar2") == NULL()){setglobalvar("lifebar2", loadsprite("data/sprites/lifebar2.png"));}
@@ -237,7 +250,7 @@ void drawOverlay()
 
 void overlayFunction(void player, int pIndex)
 {//Script used to reduce code size
-	int addTimer = 40;
+	int addTimer = 140;
 
 	//USED FOR PLAYERS ALREADY IN-GAME
 	if(player != NULL()){
@@ -248,16 +261,16 @@ void overlayFunction(void player, int pIndex)
 		if(exists){
 			void target	= getentityproperty(player, "opponent");
 			int noLife	= getentityproperty(target, "nolife");
-			int xPos	= 6;
-			int xDif	= 200;
+			int xPos	= 4;
+			int xDif	= 180;
 			int xAdd	= xDif*pIndex;
-			int yPos1	= 6;
-			int yPos2	= 114;
+			int yPos1	= 4;
+			int yPos2	= 122;
 			int yAdd1	= 63;
 			int yAdd2	= 78;
 			int yAdd3	= 27;
-			int yText1	= 54;
-			int yText2	= 79;
+			int yText1	= 80;
+			int yText2	= 97;
 			int layer1	= 10000;
 			int layer2	= 60000;
 			int layer3	= 50000;
@@ -269,12 +282,11 @@ void overlayFunction(void player, int pIndex)
 
 			//PLAYERS OVERLAY
 			setdrawmethod(NULL(),0,256,256,0,0,0,0);
+			hudBackground(getglobalvar("hudBack1"), xPos+xAdd, yPos1, layer1);
 			drawsprite(getglobalvar("charIcon1"), xPos+xAdd, yPos1, layer1); //PLAYER CHARACTER ICON OVERLAY
 			setdrawmethod(NULL(),1,256,256,0,0,0,2);
-			drawsprite(getglobalvar("lifebar1"), xPos+xAdd, yPos1+yAdd1, layer2); //PLAYER LIFEBAR OVERLAY
-			drawsprite(getglobalvar("mpbar"), xPos+xAdd, yPos1+yAdd2, layer2); //PLAYER MPBAR OVERLAY
-			drawstring(xPos+xAdd, 1+yText1, 0, nativeText("Energy"), layer1);
-			drawstring(xPos+xAdd, 1+yText2, 0, nativeText("Cosmos"), layer1);
+			drawstring(xPos+xAdd+18, 1+yText1, 0, nativeText("Energy"), layer1);
+			drawstring(xPos+xAdd+18, 1+yText2, 0, nativeText("Cosmos"), layer1);
 
 			//DRAW CUSTOM LIFE BARS
 			int pIndex		= getentityproperty(player, "playerindex");
@@ -284,16 +296,16 @@ void overlayFunction(void player, int pIndex)
 			int eLife		= getentityproperty(target, "health");
 			int maxMp		= getentityproperty(player, "maxmp");
 			int mp			= getentityproperty(player, "mp");
-			int xPLife		= 7;
-			int xELife		= 7;
-			int xMp			= 7;
-			int yPLife		= 69;
-			int yELife		= 143;
-			int yMp			= 94;
-			float xLSize	= 125; //BAR WIDTH INCREASE FACTOR, MORE VALUE IS MORE SIZE (PLAYER LIFE)
-			float xESize	= 100; //BAR WIDTH INCREASE FACTOR, MORE VALUE IS MORE SIZE (ENEMY LIFE)
-			float xMSize	= 100; //BAR WIDTH INCREASE FACTOR, MORE VALUE IS MORE SIZE (PLAYER MP)
-			float ySize		= 9; //BAR HEIGHT INCREASE FACTOR, MORE VALUE IS MORE SIZE
+			int xPLife		= 88;
+			int xELife		= 62;
+			int xMp			= 88;
+			int yPLife		= 83;
+			int yELife		= 158;
+			int yMp			= 100;
+			float xLSize	= 70; //BAR WIDTH INCREASE FACTOR, MORE VALUE IS MORE SIZE (PLAYER LIFE)
+			float xESize	= 96; //BAR WIDTH INCREASE FACTOR, MORE VALUE IS MORE SIZE (ENEMY LIFE)
+			float xMSize	= 70; //BAR WIDTH INCREASE FACTOR, MORE VALUE IS MORE SIZE (PLAYER MP)
+			float ySize		= 7; //BAR HEIGHT INCREASE FACTOR, MORE VALUE IS MORE SIZE
 
 			//PLAYERS
 			if(pLife > 0){
@@ -301,12 +313,12 @@ void overlayFunction(void player, int pIndex)
 				//LIFE BAR
 				pLife		= (pLife*xLSize)/(maxPLife); //CALCULATE REMAINING LIFE BAR SIZE
 				maxPLife	= (maxPLife*xLSize)/(maxPLife); //CALCULATE MAX LIFE BAR SIZE
-				drawbox(xPLife+xAdd, yPLife, pLife, ySize, layer3, rgbcolor(255,255,255), 0); //YELLOW BAR, LIFE REMAINING
+				drawbox(xPLife+xAdd, yPLife, pLife, ySize, layer3, rgbcolor(255,190,25), 0); // LIFE REMAINING
 				
 				//MP BAR
 				mp			= (mp*xMSize)/(maxMp); //CALCULATE REMAINING LIFE BAR SIZE
 				maxMp		= (maxMp*xMSize)/(maxMp); //CALCULATE MAX LIFE BAR SIZE
-				drawbox(xMp+xAdd, yMp, mp, ySize, layer3, rgbcolor(255,255,255), 0); //YELLOW BAR, LIFE REMAINING
+				drawbox(xMp+xAdd, yMp, mp, ySize, layer3, rgbcolor(55,165,255), 0); // LIFE REMAINING
 			}
 			
 			//OPPONENTS
@@ -316,15 +328,15 @@ void overlayFunction(void player, int pIndex)
 
 						//OPPONENTS OVERLAY
 						setdrawmethod(NULL(),0,256,256,0,0,0,0);
+						hudBackground(getglobalvar("hudBack2"), xPos+xAdd, yPos2, layer1);
 						drawsprite(getglobalvar("charIcon2"), xPos+xAdd, yPos2, layer1); //OPPONENT CHARACTER ICON OVERLAY
 						setdrawmethod(NULL(),1,256,256,0,0,0,2);
-						drawsprite(getglobalvar("lifebar2"), xPos+xAdd, yPos2+yAdd3, layer2); //OPPONENT LIFEBAR OVERLAY
 
 						//LIFE BAR
 						if(pLife > 0){
 							eLife		= (eLife*xESize)/(maxELife); //CALCULATE REMAINING LIFE BAR SIZE
 							maxELife	= (maxELife*xESize)/(maxELife); //CALCULATE MAX LIFE BAR SIZE
-							drawbox(xELife+xAdd, yELife, eLife, ySize, layer3, rgbcolor(255,255,255), 0); //YELLOW BAR, LIFE REMAINING
+							drawbox(xELife+xAdd, yELife, eLife, ySize, layer3, rgbcolor(255,190,25), 0); // LIFE REMAINING
 						}
 					}
 				}
@@ -333,19 +345,21 @@ void overlayFunction(void player, int pIndex)
 	}
 	else //USED FOR PLAYERS JOINING IN A GAME
 	if(getplayerproperty(pIndex, "joining")){
-		int xPos	= 6;
-		int xDif	= 200;
+		int xPos	= 4;
+		int xDif	= 180;
 		int xAdd	= xDif*pIndex;
-		int yPos1	= 6;
+		int yPos1	= 4;
 		int layer1	= 10000;
 
 		//ADDITIONAL SPACE FOR THE TIMER
 		if(pIndex >= 2){xAdd = xAdd+addTimer;}
 
 		setdrawmethod(NULL(),0,256,256,0,0,0,0);
+		hudBackground(getglobalvar("hudBack1"), xPos+xAdd, yPos1, layer1);
 		drawsprite(getglobalvar("charIcon1"), xPos+xAdd, yPos1, layer1); //PLAYER CHARACTER ICON OVERLAY
 	}
 }
+
 
 void timeOver()
 {//Draw time over message and reset the current branch
@@ -534,3 +548,4 @@ void quakeEffect()
 	}
 }
 void tintEntities(){int i;int count=openborvariant("ent_max");for(i=0;i<count;i++) effect_tint(getentity(i));}
+

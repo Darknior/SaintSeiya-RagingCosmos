@@ -14,7 +14,7 @@ anim	idle
 	delay	10
 	offset	69 84
 	drawmethod scale 1 1
-	drawmethod alpha 6
-        drawmethod channel 0.99
+
+
 	frame	data/chars/misc/timer/horloge-segment/horloge-segment.png
 	frame	data/chars/misc/timer/horloge-segment/horloge-segment.png	
