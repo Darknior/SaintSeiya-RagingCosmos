@@ -238,7 +238,6 @@ void menuScreen()
 void hudBackground(void sprite, int x, int y, int z)
 {
     setdrawmethod(NULL(),1,256,256,0,0,0,6);
-    drawsprite(sprite,x,y,z-3);
     drawsprite(sprite,x,y,z-2);
     drawsprite(sprite,x,y,z-1);
     setdrawmethod(NULL(),0,256,256,0,0,0,0);
