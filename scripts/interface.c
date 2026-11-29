@@ -18,7 +18,7 @@ void uiSave()
     int file=createfilestream();filestreamappend(file,getglobalvar("ui_lang"),2);
     savefilestream(file,"ragingcosmos-language.txt");closefilestream(file);localizationExport();
 }
-void uiRelease(){localizationRelease();}
+void uiRelease(){localizationRelease();if(getglobalvar("title_text_screen")!=NULL()){free(getglobalvar("title_text_screen"));setglobalvar("title_text_screen",NULL());}}
 void uiSprite(void path,int x,int y,int layer){localizationSprite(path,x,y,layer);}
 void uiText(void name,int x,int y,int layer){uiSprite("data/sprites/interface/"+locCode(getglobalvar("ui_lang"))+"/"+name+".png",x,y,layer);}
 void uiClearKeys()
@@ -72,6 +72,7 @@ void uiGuide()
 int interfaceDraw()
 {
     uiInit();
+    if(!openborvariant("in_titlescreen") && getglobalvar("title_text_screen")!=NULL()){free(getglobalvar("title_text_screen"));setglobalvar("title_text_screen",NULL());}
     if(getglobalvar("ui_main_guide")){uiGuide();return 1;}
     if(openborvariant("in_titlescreen") && !openborvariant("in_level")){
         int frame=0;int i;
@@ -84,12 +85,21 @@ int interfaceDraw()
         // changes language immediately, before native Tr reloads on menu entry.
         setdrawmethod(NULL(),0,256,256,0,0,0,0);
         uiSprite("data/bgs/title/title"+(frame+1)+".png",0,0,1000000200);
+        // Title-only text layer; 150% scale, centered at x=243.
+        if(getglobalvar("title_text_screen")==NULL())setglobalvar("title_text_screen",allocscreen(324,170));
+        void ts=getglobalvar("title_text_screen");
+        clearscreen(ts);
         if(openborvariant("elapsed_time")%200<100){
-            void prompt=nativeText("PRESS START");drawstring((openborvariant("hresolution")-strwidth(prompt,0))/2,openborvariant("vresolution")/2,0,prompt,1000000202);
+            void prompt=nativeText("PRESS START");drawstringtoscreen(ts,162-strwidth(prompt,0)/2,10,0,prompt);
         }
         void label=nativeLanguageName(getglobalvar("ui_lang"));
-        drawstring((openborvariant("hresolution")-strwidth(label,0))/2,openborvariant("vresolution")-26,0,label,1000000202);
-        void hint=nativeText("Left / Right: language");drawstring((openborvariant("hresolution")-strwidth(hint,0))/2,openborvariant("vresolution")-40,0,hint,1000000202);
+        drawstringtoscreen(ts,162-strwidth(label,0)/2,143,0,label);
+        void hint=nativeText("Left / Right: language");
+        drawstringtoscreen(ts,162-strwidth(hint,0)/2,126,0,hint);
+        changedrawmethod(NULL(),"reset",1);changedrawmethod(NULL(),"enabled",1);
+        changedrawmethod(NULL(),"scalex",384);changedrawmethod(NULL(),"scaley",384);changedrawmethod(NULL(),"transbg",1);
+        drawscreen(ts,0,228,1000000202);
+        changedrawmethod(NULL(),"reset",1);
     }
     return 0;
 }

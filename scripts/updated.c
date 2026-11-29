@@ -209,7 +209,7 @@ void menuScreen()
 		drawspriteq(getglobalvar("screen"), 0, openborconstant("MAX_INT")/2000000000, openborconstant("MAX_INT")/1000000000, xBar, yBar);
         // Scale the native root menu's own draw queue, retaining its entries,
         // selection colours and input. Settings, modes, HUD and pause stay native.
-        if(!openborvariant("in_options") && !openborvariant("in_new_game") && !openborvariant("in_load_game") && !openborvariant("in_start_game")){
+        if(!openborvariant("in_control_options") && !openborvariant("in_options") && !openborvariant("in_new_game") && !openborvariant("in_load_game") && !openborvariant("in_start_game")){
             if(getglobalvar("menu_text_screen")==NULL())setglobalvar("menu_text_screen",allocscreen(openborvariant("hresolution"),openborvariant("vresolution")));
             clearscreen(getglobalvar("menu_text_screen"));
             drawspriteq(getglobalvar("menu_text_screen"),0,openborconstant("MAX_INT")/10,openborconstant("MAX_INT"),0,0);
@@ -219,8 +219,30 @@ void menuScreen()
             // Native silver shading and alpha masks supply the soft outline.
             drawscreen(getglobalvar("menu_text_screen"),-451,-198,z+2);
             drawspriteq(getglobalvar("screen"),0,z+1,z+2,0,0);
-        }else{
-            drawspriteq(getglobalvar("screen"),0,openborconstant("MAX_INT")/10,openborconstant("MAX_INT"),xMenu,yMenu);
+        }else {
+            if(getglobalvar("menu_text_screen")==NULL())setglobalvar("menu_text_screen",allocscreen(openborvariant("hresolution"),openborvariant("vresolution")));
+            clearscreen(getglobalvar("menu_text_screen"));
+            drawspriteq(getglobalvar("menu_text_screen"),0,openborconstant("MAX_INT")/10,openborconstant("MAX_INT"),0,0);
+            changedrawmethod(NULL(),"reset",1);changedrawmethod(NULL(),"enabled",1);
+            changedrawmethod(NULL(),"scalex",384);changedrawmethod(NULL(),"scaley",384);changedrawmethod(NULL(),"transbg",1);
+            if(openborvariant("in_control_options")){
+                changedrawmethod(NULL(),"scalex",320);
+                changedrawmethod(NULL(),"scaley",320);
+                drawscreen(getglobalvar("menu_text_screen"),-297,7,z+2);
+            }else if(openborvariant("in_system_options")){
+                changedrawmethod(NULL(),"scalex",282);
+                changedrawmethod(NULL(),"scaley",320);
+                drawscreen(getglobalvar("menu_text_screen"),-226,-14,z+2);
+            }else if(openborvariant("in_options") && (openborvariant("in_video_options") || openborvariant("in_sound_options") || openborvariant("in_cheat_options"))){
+                changedrawmethod(NULL(),"scalex",282);
+                changedrawmethod(NULL(),"scaley",320);
+                drawscreen(getglobalvar("menu_text_screen"),-226,-44,z+2);
+            }else if(openborvariant("in_options")){
+                drawscreen(getglobalvar("menu_text_screen"),-405,-132,z+2);
+            }else{
+                drawscreen(getglobalvar("menu_text_screen"),-405,-129,z+2);
+            }
+            drawspriteq(getglobalvar("screen"),0,z+1,z+2,0,0);
         }
 	}
 
@@ -238,6 +260,7 @@ void menuScreen()
 void hudBackground(void sprite, int x, int y, int z)
 {
     setdrawmethod(NULL(),1,256,256,0,0,0,6);
+    drawsprite(sprite,x,y,z-3);
     drawsprite(sprite,x,y,z-2);
     drawsprite(sprite,x,y,z-1);
     setdrawmethod(NULL(),0,256,256,0,0,0,0);
