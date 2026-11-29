@@ -26,6 +26,10 @@ void uiClearKeys()
     setglobalvar("ui_key_moveleft",0);setglobalvar("ui_key_moveright",0);setglobalvar("ui_key_moveup",0);setglobalvar("ui_key_movedown",0);
     setglobalvar("ui_key_attack",0);setglobalvar("ui_key_start",0);setglobalvar("ui_key_jump",0);setglobalvar("ui_key_esc",0);
 }
+int uiLanguageOptions()
+{
+    return openborvariant("in_menuscreen") && openborvariant("in_options") && !openborvariant("in_control_options") && !openborvariant("in_system_options") && !openborvariant("in_video_options") && !openborvariant("in_sound_options") && !openborvariant("in_cheat_options");
+}
 void uiInput(int player)
 {
     uiInit();
@@ -37,6 +41,13 @@ void uiInput(int player)
         changeplayerproperty(player,"newkeys",0);return;
     }
     if(openborvariant("in_level"))return;
+    if(uiLanguageOptions()){
+        int lang=getglobalvar("ui_lang");
+        if(playerkeys(player,1,"moveleft"))lang=(lang+6)%7;
+        if(playerkeys(player,1,"moveright"))lang=(lang+1)%7;
+        if(lang!=getglobalvar("ui_lang")){uiRelease();setglobalvar("ui_lang",lang);uiSave();changeplayerproperty(player,"newkeys",0);}
+        return;
+    }
     if(openborvariant("in_titlescreen")){
         setglobalvar("ui_menu",-1);
         int lang=getglobalvar("ui_lang");
@@ -88,20 +99,10 @@ int interfaceDraw()
         // changes language immediately, before native Tr reloads on menu entry.
         setdrawmethod(NULL(),0,256,256,0,0,0,0);
         uiSprite("data/bgs/title/title"+(frame+1)+".png",0,0,1000000200);
-        // Title-only text layer; 150% scale, centered at x=243.
-        if(getglobalvar("title_text_screen")==NULL())setglobalvar("title_text_screen",allocscreen(324,170));
-        void ts=getglobalvar("title_text_screen");
-        clearscreen(ts);
-        if(openborvariant("elapsed_time")%200<100){
-            void prompt=nativeText("PRESS START");drawstringtoscreen(ts,162-strwidth(prompt,0)/2,10,0,prompt);
-        }
-        void label=nativeLanguageName(getglobalvar("ui_lang"));
-        drawstringtoscreen(ts,162-strwidth(label,0)/2,143,0,label);
-        void hint=nativeText("Left / Right: language");
-        drawstringtoscreen(ts,162-strwidth(hint,0)/2,126,0,hint);
-        changedrawmethod(NULL(),"reset",1);changedrawmethod(NULL(),"enabled",1);
-        changedrawmethod(NULL(),"scalex",384);changedrawmethod(NULL(),"scaley",384);changedrawmethod(NULL(),"transbg",1);
-        drawscreen(ts,0,228,1000000202);
+        // Localized bitmap text: full Unicode glyph coverage, native placement.
+        changedrawmethod(NULL(),"reset",1);
+        if(openborvariant("elapsed_time")%200<100)uiText("title-prompt-v2",0,228,1000000202);
+        uiText("title-language-flags",0,400,1000000202);
         changedrawmethod(NULL(),"reset",1);
     }
     return 0;

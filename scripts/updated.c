@@ -250,8 +250,13 @@ void menuScreen()
         }
 
 
-	changedrawmethod(NULL(),"reset",1);
-	clearspriteq();
+    changedrawmethod(NULL(),"reset",1);
+    clearspriteq();
+    if(uiLanguageOptions()){
+        uiText("title-language-flags",0,408,1000000300);
+        drawspriteq(vScreen,0,1000000300,1000000300,0,0);
+        clearspriteq();
+    }
 }
 
 // Draw the background twice with 50% blending: resulting opacity 75%.
