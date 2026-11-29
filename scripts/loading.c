@@ -40,12 +40,12 @@ void main()
     setglobalvar("ss_loading_frame", (frame + 1) % 12);
     if(value >= 0 && max > 0)
     {
-        largeur = (value * 480) / max;
-        if(largeur > 480) largeur = 480;
+        largeur = (value * 460) / max;
+        if(largeur > 460) largeur = 460;
     }
-    drawbox(208, 443, 480, 12, 1000000, rgbcolor(0, 0, 0));
+
     if(largeur > 0)
     {
-        drawbox(208, 443, largeur, 12, 1000001, rgbcolor(255, 255, 0));
+        drawbox(203, 433, largeur, 12, 1000001, rgbcolor(255, 255, 0));
     }
 }
