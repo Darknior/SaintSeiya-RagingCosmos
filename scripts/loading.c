@@ -18,8 +18,6 @@ void main()
         setglobalvar("ss_loading_sprite7", loadsprite("data/bgs/loading/frame07.png"));
         setglobalvar("ss_loading_sprite8", loadsprite("data/bgs/loading/frame08.png"));
         setglobalvar("ss_loading_sprite9", loadsprite("data/bgs/loading/frame09.png"));
-        setglobalvar("ss_loading_sprite10", loadsprite("data/bgs/loading/frame10.png"));
-        setglobalvar("ss_loading_sprite11", loadsprite("data/bgs/loading/frame11.png"));
         setglobalvar("ss_loading_frame", 0);
     }
     frame = getglobalvar("ss_loading_frame");
@@ -33,11 +31,9 @@ void main()
     if(frame == 7) sprite = getglobalvar("ss_loading_sprite7");
     if(frame == 8) sprite = getglobalvar("ss_loading_sprite8");
     if(frame == 9) sprite = getglobalvar("ss_loading_sprite9");
-    if(frame == 10) sprite = getglobalvar("ss_loading_sprite10");
-    if(frame == 11) sprite = getglobalvar("ss_loading_sprite11");
     drawbox(0, 0, 864, 484, 999998, rgbcolor(0, 0, 0));
     drawsprite(sprite, 0, 0, 999999, 0);
-    setglobalvar("ss_loading_frame", (frame + 1) % 12);
+    setglobalvar("ss_loading_frame", (frame + 1) % 10);
     if(value >= 0 && max > 0)
     {
         largeur = (value * 460) / max;
