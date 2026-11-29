@@ -10,7 +10,7 @@ void uiInit()
     if(file>=0){lang=getfilestreamargument(file,0,"int");closefilestream(file);}
     if(lang<0 || lang>6)lang=0;
     setglobalvar("ui_lang",lang);setglobalvar("ui_confirmed",1);setglobalvar("ui_selector",0);
-    setglobalvar("ui_menu",0);setglobalvar("ui_view",0);setglobalvar("ui_ready",1);
+    setglobalvar("ui_menu",-1);setglobalvar("ui_view",0);setglobalvar("ui_ready",1);
     localizationExport();
 }
 void uiSave()
@@ -38,6 +38,7 @@ void uiInput(int player)
     }
     if(openborvariant("in_level"))return;
     if(openborvariant("in_titlescreen")){
+        setglobalvar("ui_menu",-1);
         int lang=getglobalvar("ui_lang");
         if(playerkeys(player,1,"moveleft"))lang=(lang+6)%7;
         if(playerkeys(player,1,"moveright"))lang=(lang+1)%7;
@@ -46,10 +47,7 @@ void uiInput(int player)
     }
     if(openborvariant("in_menuscreen") && !openborvariant("in_options") && !openborvariant("in_new_game") && !openborvariant("in_load_game") && !openborvariant("in_start_game")){
         int row=getglobalvar("ui_menu");
-        if(playerkeys(player,1,"moveup"))row=(row+4)%5;
-        if(playerkeys(player,1,"movedown"))row=(row+1)%5;
-        setglobalvar("ui_menu",row);
-        if(row==2 && (playerkeys(player,1,"attack") || playerkeys(player,1,"start"))){
+        if(row==2 && !playerkeys(player,1,"moveup") && !playerkeys(player,1,"movedown") && (playerkeys(player,1,"attack") || playerkeys(player,1,"start"))){
             setglobalvar("ui_main_guide",1);setglobalvar("ui_view",2);setglobalvar("ui_page",0);setglobalvar("ui_clock",openborvariant("ticks"));uiClearKeys();changeplayerproperty(player,"newkeys",0);
         }
     }
@@ -73,7 +71,13 @@ int interfaceDraw()
 {
     uiInit();
     if(!openborvariant("in_titlescreen") && getglobalvar("title_text_screen")!=NULL()){free(getglobalvar("title_text_screen"));setglobalvar("title_text_screen",NULL());}
-    if(getglobalvar("ui_main_guide")){uiGuide();return 1;}
+    if(getglobalvar("ui_main_guide")){
+        uiGuide();
+        changedrawmethod(NULL(),"reset",1);
+        drawspriteq(openborvariant("vscreen"),0,openborconstant("MIN_INT"),openborconstant("MAX_INT"),0,0);
+        clearspriteq();
+        return 1;
+    }
     if(openborvariant("in_titlescreen") && !openborvariant("in_level")){
         int frame=0;int i;
         for(i=0;i<openborvariant("ent_max");i++){
@@ -111,15 +115,12 @@ void uiSyncRootSelection(void screen)
     int row;int x;int y;
     int rm=rgbcolor(255,0,0);int gm=rgbcolor(0,255,0);int bm=rgbcolor(0,0,255);
     int common=rm & gm & bm;rm=rm-common;gm=gm-common;bm=bm-common;
+    setglobalvar("ui_menu",-1);
+    // Native coordinates before the 410/256 scale and -451,-198 offset.
     for(row=0;row<5;row++){
-        void text="Start Game";
-        if(row==1)text="Options";if(row==2)text="How To Play";
-        if(row==3)text="Hall Of Fame";if(row==4)text="Quit";
-        text=nativeText(text);
-        int left=(openborvariant("hresolution")-strwidth(text,1))/2;
-        int top=openborvariant("vresolution")/2+(row+2)*15;
-        for(y=0;y<14;y++)for(x=0;x<13;x++){
-            int pixel=getgfxproperty(screen,"pixel",left+x,top+y);
+        int top=261+row*11;
+        for(y=top;y<top+11;y++)for(x=350;x<510;x++){
+            int pixel=getgfxproperty(screen,"pixel",x,y);
             if(pixel!=0 && rm!=0 && gm!=0 && bm!=0){
                 float red=(pixel & rm)*1.0/rm;float green=(pixel & gm)*1.0/gm;float blue=(pixel & bm)*1.0/bm;
                 if(red>0.30 && green>0.24 && blue<green*0.65){setglobalvar("ui_menu",row);return;}

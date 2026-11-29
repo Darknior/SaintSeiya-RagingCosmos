@@ -69,6 +69,22 @@ void main(){//MAIN START
     if(openborvariant("in_titlescreen") && !openborvariant("in_level") && getglobalvar("clearAll")!=NULL()){
         uiRelease();clearlocalvar();clearglobalvar();
     }
+    // Hall of Fame: retain native scores, replace only the background.
+    if(openborvariant("in_halloffamescreen")){
+        if(getglobalvar("screen")==NULL())setglobalvar("screen",allocscreen(openborvariant("hresolution"),openborvariant("vresolution")));
+        void hs=getglobalvar("screen");
+        clearscreen(hs);
+        changedrawmethod(NULL(),"reset",1);
+        drawsprite(loadsprite("data/bgs/hiscore.gif"),0,0,1000000001);
+        drawspriteq(hs,0,1000000001,1000000001,0,0);
+        drawspriteq(hs,0,openborconstant("MAX_INT")/10,1000000000,0,0);
+        drawspriteq(hs,0,1000000002,openborconstant("MAX_INT"),0,0);
+        changedrawmethod(NULL(),"reset",1);
+        drawscreen(hs,0,0,openborconstant("MAX_INT"));
+        drawspriteq(openborvariant("vscreen"),0,openborconstant("MAX_INT"),openborconstant("MAX_INT"),0,0);
+        clearspriteq();
+        return;
+    }
     if(interfaceDraw()) return;
     restoreClosedDialog();
     localizeSceneTitles();
@@ -185,28 +201,11 @@ void menuScreen()
 	float yBar		= 0;
 	int z			= 1000000001;
 
-	//START AND DEFINE VARIABLES
-	if(getglobalvar("screen") == NULL()){
-		setglobalvar("screen", allocscreen(openborvariant("hresolution"), openborvariant("vresolution")));
-	}
-	
-	//CLEAR SCREEN
-	clearscreen(getglobalvar("screen"));
-
-	if(openborvariant("in_halloffamescreen")){
-		xMenu = 0;
-
-		//drawbox(0, 0, openborvariant("hresolution"), openborvariant("vresolution"), z, rgbcolor(0, 0, 0), 0);
-		drawsprite(loadsprite("data/bgs/hiscore.gif"), 0, 0, z+1);
-		drawspriteq(getglobalvar("screen"), 0, openborconstant("MAX_INT")/10, openborconstant("MAX_INT"), xMenu, yMenu);
-	}
-	else
-	{
 		//DRAW BACKGROUND
-		drawspriteq(getglobalvar("screen"), 0, openborconstant("MIN_INT"), openborconstant("MAX_INT")/3000000000, 0, 0);
+		drawspriteq(vScreen, 0, openborconstant("MIN_INT"), openborconstant("MAX_INT")/3000000000, 0, 0);
 
 		//DRAW MENU
-		drawspriteq(getglobalvar("screen"), 0, openborconstant("MAX_INT")/2000000000, openborconstant("MAX_INT")/1000000000, xBar, yBar);
+		drawspriteq(vScreen, 0, openborconstant("MAX_INT")/2000000000, openborconstant("MAX_INT")/1000000000, xBar, yBar);
         // Scale the native root menu's own draw queue, retaining its entries,
         // selection colours and input. Settings, modes, HUD and pause stay native.
         if(!openborvariant("in_control_options") && !openborvariant("in_options") && !openborvariant("in_new_game") && !openborvariant("in_load_game") && !openborvariant("in_start_game")){
@@ -218,7 +217,7 @@ void menuScreen()
             changedrawmethod(NULL(),"scalex",410);changedrawmethod(NULL(),"scaley",410);changedrawmethod(NULL(),"transbg",1);
             // Native silver shading and alpha masks supply the soft outline.
             drawscreen(getglobalvar("menu_text_screen"),-451,-198,z+2);
-            drawspriteq(getglobalvar("screen"),0,z+1,z+2,0,0);
+            drawspriteq(vScreen,0,z+1,z+2,0,0);
         }else {
             if(getglobalvar("menu_text_screen")==NULL())setglobalvar("menu_text_screen",allocscreen(openborvariant("hresolution"),openborvariant("vresolution")));
             clearscreen(getglobalvar("menu_text_screen"));
@@ -242,17 +241,11 @@ void menuScreen()
             }else{
                 drawscreen(getglobalvar("menu_text_screen"),-405,-129,z+2);
             }
-            drawspriteq(getglobalvar("screen"),0,z+1,z+2,0,0);
+            drawspriteq(vScreen,0,z+1,z+2,0,0);
         }
-	}
 
-	//DRAW SCREEN
-	changedrawmethod(NULL(),"reset", 1);
-	changedrawmethod(NULL(),"enabled", 1);
-	changedrawmethod(NULL(),"scalex", scaleX);
-	changedrawmethod(NULL(),"scaley", scaleY);
-	drawscreen(getglobalvar("screen"), 0, 0, openborconstant("MAX_INT"));
-	drawspriteq(vScreen, 0, openborconstant("MIN_INT"), openborconstant("MAX_INT"), 0, 0);
+
+	changedrawmethod(NULL(),"reset",1);
 	clearspriteq();
 }
 
