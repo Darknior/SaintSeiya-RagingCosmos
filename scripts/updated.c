@@ -57,6 +57,11 @@ void drawPauseFrame()
 }
 
 void main(){//MAIN START
+    // Keep the custom guide alive even when the native menu times out.
+    if(getglobalvar("ui_main_guide")){
+        interfaceDraw();
+        return;
+    }
     drawPauseFrame();
     if(pauseLevelSelect())return;
     if(openborvariant("in_titlescreen") || openborvariant("in_menuscreen")){

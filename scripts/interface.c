@@ -62,10 +62,9 @@ void uiGuide()
     }
     if(page!=old)setglobalvar("ui_clock",openborvariant("ticks"));setglobalvar("ui_page",page);
     setdrawmethod(NULL(),0,256,256,0,0,0,0);
-    uiSprite("data/bgs/temple2D-boss/templeboss.png",x,y,z);
-    drawbox(x,y,800,480,z+1,rgbcolor(0,0,0),6);
-    uiSprite(guideFrame(page,openborvariant("ticks")-getglobalvar("ui_clock")),x+40,y+126,z+2);
-    uiText("guide-"+page,x,y,z+3);uiClearKeys();
+    uiSprite("data/bgs/howto_cosmos.png",0,0,z);
+    uiSprite(guideFrame(page,openborvariant("ticks")-getglobalvar("ui_clock")),35,125,z+2);
+    uiText("guide-cosmos-"+page,0,0,z+3);uiClearKeys();
 }
 int interfaceDraw()
 {
