@@ -1,0 +1,88 @@
+name papillon_taureau
+type none
+shadow 0
+setlayer 420
+antigravity 100
+subject_to_gravity 0
+subject_to_obstacle 0
+subject_to_platform 0
+offscreenkill 500
+anim idle
+ loop 1
+ delay 6
+ offset 8 8
+@script
+void self = getlocalvar("self");
+if(frame == 0) { changeentityproperty(self, "velocity", -0.380, 0, 0.180); }
+@end_script
+ frame data/chars/misc/taureau_ambient/papillon_taureau/00.png
+@script
+void self = getlocalvar("self");
+if(frame == 1) { changeentityproperty(self, "velocity", -0.291, 0, 0.164); }
+@end_script
+ frame data/chars/misc/taureau_ambient/papillon_taureau/01.png
+@script
+void self = getlocalvar("self");
+if(frame == 2) { changeentityproperty(self, "velocity", -0.217, 0, 0.120); }
+@end_script
+ frame data/chars/misc/taureau_ambient/papillon_taureau/02.png
+@script
+void self = getlocalvar("self");
+if(frame == 3) { changeentityproperty(self, "velocity", -0.171, 0, 0.056); }
+@end_script
+ frame data/chars/misc/taureau_ambient/papillon_taureau/03.png
+@script
+void self = getlocalvar("self");
+if(frame == 4) { changeentityproperty(self, "velocity", -0.161, 0, -0.019); }
+@end_script
+ frame data/chars/misc/taureau_ambient/papillon_taureau/04.png
+@script
+void self = getlocalvar("self");
+if(frame == 5) { changeentityproperty(self, "velocity", -0.189, 0, -0.090); }
+@end_script
+ frame data/chars/misc/taureau_ambient/papillon_taureau/05.png
+@script
+void self = getlocalvar("self");
+if(frame == 6) { changeentityproperty(self, "velocity", -0.251, 0, -0.146); }
+@end_script
+ frame data/chars/misc/taureau_ambient/papillon_taureau/06.png
+@script
+void self = getlocalvar("self");
+if(frame == 7) { changeentityproperty(self, "velocity", -0.334, 0, -0.176); }
+@end_script
+ frame data/chars/misc/taureau_ambient/papillon_taureau/07.png
+@script
+void self = getlocalvar("self");
+if(frame == 8) { changeentityproperty(self, "velocity", -0.426, 0, -0.176); }
+@end_script
+ frame data/chars/misc/taureau_ambient/papillon_taureau/08.png
+@script
+void self = getlocalvar("self");
+if(frame == 9) { changeentityproperty(self, "velocity", -0.509, 0, -0.146); }
+@end_script
+ frame data/chars/misc/taureau_ambient/papillon_taureau/09.png
+@script
+void self = getlocalvar("self");
+if(frame == 10) { changeentityproperty(self, "velocity", -0.571, 0, -0.090); }
+@end_script
+ frame data/chars/misc/taureau_ambient/papillon_taureau/10.png
+@script
+void self = getlocalvar("self");
+if(frame == 11) { changeentityproperty(self, "velocity", -0.599, 0, -0.019); }
+@end_script
+ frame data/chars/misc/taureau_ambient/papillon_taureau/11.png
+@script
+void self = getlocalvar("self");
+if(frame == 12) { changeentityproperty(self, "velocity", -0.589, 0, 0.056); }
+@end_script
+ frame data/chars/misc/taureau_ambient/papillon_taureau/12.png
+@script
+void self = getlocalvar("self");
+if(frame == 13) { changeentityproperty(self, "velocity", -0.543, 0, 0.120); }
+@end_script
+ frame data/chars/misc/taureau_ambient/papillon_taureau/13.png
+@script
+void self = getlocalvar("self");
+if(frame == 14) { changeentityproperty(self, "velocity", -0.469, 0, 0.164); }
+@end_script
+ frame data/chars/misc/taureau_ambient/papillon_taureau/14.png

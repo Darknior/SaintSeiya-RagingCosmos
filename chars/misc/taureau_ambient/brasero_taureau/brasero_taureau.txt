@@ -1,0 +1,30 @@
+name brasero_taureau
+type none
+shadow 0
+antigravity 100
+subject_to_gravity 0
+subject_to_obstacle 0
+subject_to_platform 0
+
+anim idle
+ loop 1
+ delay 6
+ offset 36 129
+ drawmethod alpha 6
+    drawmethod channel 0.8
+
+ frame data/chars/misc/taureau_ambient/brasero_taureau/00.png
+ frame data/chars/misc/taureau_ambient/brasero_taureau/01.png
+ frame data/chars/misc/taureau_ambient/brasero_taureau/02.png
+ frame data/chars/misc/taureau_ambient/brasero_taureau/03.png
+ frame data/chars/misc/taureau_ambient/brasero_taureau/04.png
+ frame data/chars/misc/taureau_ambient/brasero_taureau/05.png
+ frame data/chars/misc/taureau_ambient/brasero_taureau/06.png
+ frame data/chars/misc/taureau_ambient/brasero_taureau/07.png
+ frame data/chars/misc/taureau_ambient/brasero_taureau/08.png
+ frame data/chars/misc/taureau_ambient/brasero_taureau/09.png
+ frame data/chars/misc/taureau_ambient/brasero_taureau/10.png
+ frame data/chars/misc/taureau_ambient/brasero_taureau/11.png
+ frame data/chars/misc/taureau_ambient/brasero_taureau/12.png
+ frame data/chars/misc/taureau_ambient/brasero_taureau/13.png
+ frame data/chars/misc/taureau_ambient/brasero_taureau/14.png

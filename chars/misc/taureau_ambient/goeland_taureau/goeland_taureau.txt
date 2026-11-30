@@ -1,0 +1,29 @@
+name goeland_taureau
+type none
+shadow 0
+setlayer -100
+antigravity 100
+subject_to_gravity 0
+subject_to_obstacle 0
+subject_to_platform 0
+offscreenkill 500
+anim idle
+ loop 1
+ delay 10
+ offset 15 9
+@script
+void self = getlocalvar("self");
+if(frame == 0) { changeentityproperty(self, "velocity", -0.65, 0, 0); }
+@end_script
+ frame data/chars/misc/taureau_ambient/goeland_taureau/00.png
+ frame data/chars/misc/taureau_ambient/goeland_taureau/01.png
+ frame data/chars/misc/taureau_ambient/goeland_taureau/02.png
+ frame data/chars/misc/taureau_ambient/goeland_taureau/03.png
+ frame data/chars/misc/taureau_ambient/goeland_taureau/04.png
+ frame data/chars/misc/taureau_ambient/goeland_taureau/05.png
+ frame data/chars/misc/taureau_ambient/goeland_taureau/06.png
+ frame data/chars/misc/taureau_ambient/goeland_taureau/07.png
+ frame data/chars/misc/taureau_ambient/goeland_taureau/08.png
+ frame data/chars/misc/taureau_ambient/goeland_taureau/09.png
+ frame data/chars/misc/taureau_ambient/goeland_taureau/10.png
+ frame data/chars/misc/taureau_ambient/goeland_taureau/11.png

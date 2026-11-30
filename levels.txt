@@ -960,3 +960,12 @@ branch      versus_training
 z           412 416
 file        data/levels/versus-ring.txt
 end
+
+set 2A_Prototype
+maxplayers 4
+lives 3
+credits 10
+skipselect seiya
+z 350 430
+file data/levels/temple2A-prototype.txt
+end

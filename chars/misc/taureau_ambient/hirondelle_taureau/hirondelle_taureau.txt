@@ -1,0 +1,29 @@
+name hirondelle_taureau
+type none
+shadow 0
+setlayer -100
+antigravity 100
+subject_to_gravity 0
+subject_to_obstacle 0
+subject_to_platform 0
+offscreenkill 500
+anim idle
+ loop 1
+ delay 5
+ offset 8 5
+@script
+void self = getlocalvar("self");
+if(frame == 0) { changeentityproperty(self, "velocity", -1.15, 0, 0); }
+@end_script
+ frame data/chars/misc/taureau_ambient/hirondelle_taureau/00.png
+ frame data/chars/misc/taureau_ambient/hirondelle_taureau/01.png
+ frame data/chars/misc/taureau_ambient/hirondelle_taureau/02.png
+ frame data/chars/misc/taureau_ambient/hirondelle_taureau/03.png
+ frame data/chars/misc/taureau_ambient/hirondelle_taureau/04.png
+ frame data/chars/misc/taureau_ambient/hirondelle_taureau/05.png
+ frame data/chars/misc/taureau_ambient/hirondelle_taureau/06.png
+ frame data/chars/misc/taureau_ambient/hirondelle_taureau/07.png
+ frame data/chars/misc/taureau_ambient/hirondelle_taureau/08.png
+ frame data/chars/misc/taureau_ambient/hirondelle_taureau/09.png
+ frame data/chars/misc/taureau_ambient/hirondelle_taureau/10.png
+ frame data/chars/misc/taureau_ambient/hirondelle_taureau/11.png

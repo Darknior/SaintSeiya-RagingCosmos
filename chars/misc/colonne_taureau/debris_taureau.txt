@@ -1,0 +1,13 @@
+name debris_taureau
+type none
+gfxshadow 1
+remove 0
+subject_to_gravity 0
+subject_to_obstacle 0
+subject_to_platform 0
+
+anim idle
+ loop 1
+ delay 100
+ offset 90 230
+ frame data/chars/misc/colonne_taureau/frame15.png

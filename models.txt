@@ -695,3 +695,24 @@ know balance_dialog2 data/bgs/temple7D-boss/balance_dialog/balance_dialog2.txt
 know Batu data/chars/misc/rocks/rocks/batu.txt
 
 know versus_ring_anchor data/chars/misc/versus/ring-anchor.txt
+
+load colonne_taureau data/chars/misc/colonne_taureau/colonne_taureau.txt
+
+load brasero_taureau data/chars/misc/taureau_ambient/brasero_taureau/brasero_taureau.txt
+
+load goeland_taureau data/chars/misc/taureau_ambient/goeland_taureau/goeland_taureau.txt
+
+load hirondelle_taureau data/chars/misc/taureau_ambient/hirondelle_taureau/hirondelle_taureau.txt
+
+load rapace_taureau data/chars/misc/taureau_ambient/rapace_taureau/rapace_taureau.txt
+
+load debris_taureau data/chars/misc/colonne_taureau/debris_taureau.txt
+
+load socle_taureau data/chars/misc/taureau_ambient/brasero_taureau/socle_taureau.txt
+
+load petale_taureau data/chars/misc/taureau_ambient/petale_taureau/petale_taureau.txt
+
+load papillon_taureau data/chars/misc/taureau_ambient/papillon_taureau/papillon_taureau.txt
+
+load amphore_taureau data/chars/misc/amphore_taureau/amphore_taureau.txt
+load debris_amphore_taureau data/chars/misc/amphore_taureau/debris_amphore_taureau.txt

@@ -1,0 +1,172 @@
+# Prototype graphique - aucun remplacement du stage original
+noslow 1
+background data/bgs/temple2A-prototype/sky_base.png 0 0 0 0 0 0 -1 1 0 0
+bglayer data/bgs/temple2A-prototype/sky_loop.png 0.75 0 0 0 0 0 -1 -1 1 1 0 0 0 0 1
+bgspeed 1 0
+bglayer data/bgs/temple2A-prototype/mountains.png 0.45 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/waterfall_00.png -300 0.45 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/waterfall_01.png -300 0.45 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/waterfall_02.png -300 0.45 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/waterfall_03.png -300 0.45 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/waterfall_04.png -300 0.45 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/waterfall_05.png -300 0.45 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/waterfall_06.png -300 0.45 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/waterfall_07.png -300 0.45 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/waterfall_08.png -300 0.45 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/waterfall_09.png -300 0.45 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/waterfall_10.png -300 0.45 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/waterfall_11.png -300 0.45 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/waterfall_12.png -300 0.45 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/waterfall_13.png -300 0.45 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/waterfall_14.png -300 0.45 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/nuages_avant.png -250 0.6 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2
+updatescript data/levels/taureau_waterfall.c
+fglayer data/bgs/temple2A-prototype/ruins_wind_00.png -190 0 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/ruins_wind_01.png -190 0 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/ruins_wind_02.png -190 0 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/ruins_wind_03.png -190 0 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/ruins_wind_04.png -190 0 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/ruins_wind_05.png -190 0 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/ruins_wind_06.png -190 0 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/ruins_wind_07.png -190 0 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/ruins_wind_08.png -190 0 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/ruins_wind_09.png -190 0 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/ruins_wind_10.png -190 0 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/ruins_wind_11.png -190 0 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/ruins_wind_12.png -190 0 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/ruins_wind_13.png -190 0 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/ruins_wind_14.png -190 0 0 0 0 0 0 1 1 1 0
+panel data/bgs/temple2A-prototype/ground.png
+frontpanel data/bgs/temple2A-prototype/foreground.png
+order a
+music data/music/Pegasus_Fantasy_instrumental.ogg
+direction right
+light 128 -36
+at 0
+shadowalpha 2
+at 0
+shadowopacity 45
+at 0
+settime 99
+cameratype 1
+spawn1 50 25 0
+spawn2 80 40 0
+spawn3 110 55 0
+spawn4 140 70 0
+
+spawn horloge-segment
+coords 411 89
+at 0
+
+spawn horloge-taureau
+coords 411 89
+at 0
+
+spawn horloge-flame
+coords 430 47
+at 0
+
+# Final test enemy - camera must reach this point
+spawn petale_taureau
+coords 750 390 75
+at 0
+
+spawn petale_taureau
+coords 830 390 125
+at 0
+
+spawn papillon_taureau
+coords 790 410 28
+at 0
+
+spawn amphore_taureau
+coords 340 405 0
+at 0
+
+spawn colonne_taureau
+coords 450 390
+at 0
+
+spawn socle_taureau
+coords 260 350 0
+at 0
+
+spawn brasero_taureau
+coords 260 350 0
+at 0
+
+spawn hirondelle_taureau
+coords 790 350 255
+at 0
+
+spawn hirondelle_taureau
+coords 820 350 245
+at 0
+
+spawn hirondelle_taureau
+coords 850 350 260
+at 0
+
+spawn goeland_taureau
+coords 820 350 220
+at 450
+
+spawn petale_taureau
+coords 750 390 75
+at 650
+
+spawn petale_taureau
+coords 830 390 125
+at 650
+
+spawn papillon_taureau
+coords 790 410 28
+at 650
+
+spawn amphore_taureau
+coords 650 410 0
+at 650
+
+spawn socle_taureau
+coords 720 350 0
+at 650
+
+spawn brasero_taureau
+coords 720 350 0
+at 650
+
+spawn rapace_taureau
+coords 820 350 270
+at 1000
+
+spawn petale_taureau
+coords 750 390 75
+at 1400
+
+spawn petale_taureau
+coords 830 390 125
+at 1400
+
+spawn papillon_taureau
+coords 790 410 28
+at 1400
+
+spawn amphore_taureau
+coords 630 395 0
+at 1400
+
+spawn socle_taureau
+coords 700 350 0
+at 1400
+
+spawn brasero_taureau
+coords 700 350 0
+at 1400
+
+spawn soldier2
+alias Gardien
+coords 920 400 0
+at 1500
+
+wait
+at 1500

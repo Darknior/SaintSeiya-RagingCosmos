@@ -1,0 +1,44 @@
+name amphore_taureau
+type obstacle
+health 15
+score 50
+gfxshadow 1
+nodieblink 3
+falldie 1
+
+anim idle
+ loop 1
+ delay 10
+ offset 48 78
+ bbox 29 19 38 57
+ frame data/chars/misc/amphore_taureau/frame01.png
+
+anim pain
+ loop 0
+ delay 8
+ offset 48 78
+ bbox 29 19 38 57
+ frame data/chars/misc/amphore_taureau/frame01.png
+
+anim death
+ subentity debris_amphore_taureau
+ spawnframe 14 0 0 0
+ loop 0
+ delay 8
+ offset 48 78
+ bbox 0 0 0 0
+ frame data/chars/misc/amphore_taureau/frame01.png
+ frame data/chars/misc/amphore_taureau/frame02.png
+ frame data/chars/misc/amphore_taureau/frame03.png
+ frame data/chars/misc/amphore_taureau/frame04.png
+ frame data/chars/misc/amphore_taureau/frame05.png
+ frame data/chars/misc/amphore_taureau/frame06.png
+ frame data/chars/misc/amphore_taureau/frame07.png
+ frame data/chars/misc/amphore_taureau/frame08.png
+ frame data/chars/misc/amphore_taureau/frame09.png
+ frame data/chars/misc/amphore_taureau/frame10.png
+ frame data/chars/misc/amphore_taureau/frame11.png
+ frame data/chars/misc/amphore_taureau/frame12.png
+ frame data/chars/misc/amphore_taureau/frame13.png
+ frame data/chars/misc/amphore_taureau/frame14.png
+ frame data/chars/misc/amphore_taureau/frame15.png

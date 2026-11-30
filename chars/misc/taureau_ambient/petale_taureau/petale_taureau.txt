@@ -1,0 +1,88 @@
+name petale_taureau
+type none
+shadow 0
+setlayer 420
+antigravity 100
+subject_to_gravity 0
+subject_to_obstacle 0
+subject_to_platform 0
+offscreenkill 500
+anim idle
+ loop 1
+ delay 6
+ offset 8 8
+@script
+void self = getlocalvar("self");
+if(frame == 0) { changeentityproperty(self, "velocity", -0.650, 0, 0.060); }
+@end_script
+ frame data/chars/misc/taureau_ambient/petale_taureau/00.png
+@script
+void self = getlocalvar("self");
+if(frame == 1) { changeentityproperty(self, "velocity", -0.561, 0, 0.044); }
+@end_script
+ frame data/chars/misc/taureau_ambient/petale_taureau/01.png
+@script
+void self = getlocalvar("self");
+if(frame == 2) { changeentityproperty(self, "velocity", -0.487, 0, 0.000); }
+@end_script
+ frame data/chars/misc/taureau_ambient/petale_taureau/02.png
+@script
+void self = getlocalvar("self");
+if(frame == 3) { changeentityproperty(self, "velocity", -0.441, 0, -0.064); }
+@end_script
+ frame data/chars/misc/taureau_ambient/petale_taureau/03.png
+@script
+void self = getlocalvar("self");
+if(frame == 4) { changeentityproperty(self, "velocity", -0.431, 0, -0.139); }
+@end_script
+ frame data/chars/misc/taureau_ambient/petale_taureau/04.png
+@script
+void self = getlocalvar("self");
+if(frame == 5) { changeentityproperty(self, "velocity", -0.459, 0, -0.210); }
+@end_script
+ frame data/chars/misc/taureau_ambient/petale_taureau/05.png
+@script
+void self = getlocalvar("self");
+if(frame == 6) { changeentityproperty(self, "velocity", -0.521, 0, -0.266); }
+@end_script
+ frame data/chars/misc/taureau_ambient/petale_taureau/06.png
+@script
+void self = getlocalvar("self");
+if(frame == 7) { changeentityproperty(self, "velocity", -0.604, 0, -0.296); }
+@end_script
+ frame data/chars/misc/taureau_ambient/petale_taureau/07.png
+@script
+void self = getlocalvar("self");
+if(frame == 8) { changeentityproperty(self, "velocity", -0.696, 0, -0.296); }
+@end_script
+ frame data/chars/misc/taureau_ambient/petale_taureau/08.png
+@script
+void self = getlocalvar("self");
+if(frame == 9) { changeentityproperty(self, "velocity", -0.779, 0, -0.266); }
+@end_script
+ frame data/chars/misc/taureau_ambient/petale_taureau/09.png
+@script
+void self = getlocalvar("self");
+if(frame == 10) { changeentityproperty(self, "velocity", -0.841, 0, -0.210); }
+@end_script
+ frame data/chars/misc/taureau_ambient/petale_taureau/10.png
+@script
+void self = getlocalvar("self");
+if(frame == 11) { changeentityproperty(self, "velocity", -0.869, 0, -0.139); }
+@end_script
+ frame data/chars/misc/taureau_ambient/petale_taureau/11.png
+@script
+void self = getlocalvar("self");
+if(frame == 12) { changeentityproperty(self, "velocity", -0.859, 0, -0.064); }
+@end_script
+ frame data/chars/misc/taureau_ambient/petale_taureau/12.png
+@script
+void self = getlocalvar("self");
+if(frame == 13) { changeentityproperty(self, "velocity", -0.813, 0, 0.000); }
+@end_script
+ frame data/chars/misc/taureau_ambient/petale_taureau/13.png
+@script
+void self = getlocalvar("self");
+if(frame == 14) { changeentityproperty(self, "velocity", -0.739, 0, 0.044); }
+@end_script
+ frame data/chars/misc/taureau_ambient/petale_taureau/14.png
