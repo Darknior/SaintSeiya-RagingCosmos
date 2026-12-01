@@ -1,10 +1,12 @@
 name debris_taureau
 type none
-gfxshadow 1
+gfxshadow 0
 remove 0
 subject_to_gravity 0
 subject_to_obstacle 0
 subject_to_platform 0
+
+shadow 0
 
 anim idle
  loop 1

@@ -4,6 +4,21 @@ background data/bgs/temple2A-prototype/sky_base.png 0 0 0 0 0 0 -1 1 0 0
 bglayer data/bgs/temple2A-prototype/sky_loop.png 0.75 0 0 0 0 0 -1 -1 1 1 0 0 0 0 1
 bgspeed 1 0
 bglayer data/bgs/temple2A-prototype/mountains.png 0.45 0 0 0 0 0 1 1 1 0
+bglayer data/bgs/temple2A-prototype/ground_wind_00.png 0 0 0 0 0 0 1 1 1 0
+bglayer data/bgs/temple2A-prototype/ground_wind_01.png 0 0 0 0 0 0 1 1 1 0
+bglayer data/bgs/temple2A-prototype/ground_wind_02.png 0 0 0 0 0 0 1 1 1 0
+bglayer data/bgs/temple2A-prototype/ground_wind_03.png 0 0 0 0 0 0 1 1 1 0
+bglayer data/bgs/temple2A-prototype/ground_wind_04.png 0 0 0 0 0 0 1 1 1 0
+bglayer data/bgs/temple2A-prototype/ground_wind_05.png 0 0 0 0 0 0 1 1 1 0
+bglayer data/bgs/temple2A-prototype/ground_wind_06.png 0 0 0 0 0 0 1 1 1 0
+bglayer data/bgs/temple2A-prototype/ground_wind_07.png 0 0 0 0 0 0 1 1 1 0
+bglayer data/bgs/temple2A-prototype/ground_wind_08.png 0 0 0 0 0 0 1 1 1 0
+bglayer data/bgs/temple2A-prototype/ground_wind_09.png 0 0 0 0 0 0 1 1 1 0
+bglayer data/bgs/temple2A-prototype/ground_wind_10.png 0 0 0 0 0 0 1 1 1 0
+bglayer data/bgs/temple2A-prototype/ground_wind_11.png 0 0 0 0 0 0 1 1 1 0
+bglayer data/bgs/temple2A-prototype/ground_wind_12.png 0 0 0 0 0 0 1 1 1 0
+bglayer data/bgs/temple2A-prototype/ground_wind_13.png 0 0 0 0 0 0 1 1 1 0
+bglayer data/bgs/temple2A-prototype/ground_wind_14.png 0 0 0 0 0 0 1 1 1 0
 fglayer data/bgs/temple2A-prototype/waterfall_00.png -300 0.45 0 0 0 0 0 1 1 1 0
 fglayer data/bgs/temple2A-prototype/waterfall_01.png -300 0.45 0 0 0 0 0 1 1 1 0
 fglayer data/bgs/temple2A-prototype/waterfall_02.png -300 0.45 0 0 0 0 0 1 1 1 0
@@ -36,8 +51,22 @@ fglayer data/bgs/temple2A-prototype/ruins_wind_11.png -190 0 0 0 0 0 0 1 1 1 0
 fglayer data/bgs/temple2A-prototype/ruins_wind_12.png -190 0 0 0 0 0 0 1 1 1 0
 fglayer data/bgs/temple2A-prototype/ruins_wind_13.png -190 0 0 0 0 0 0 1 1 1 0
 fglayer data/bgs/temple2A-prototype/ruins_wind_14.png -190 0 0 0 0 0 0 1 1 1 0
-panel data/bgs/temple2A-prototype/ground.png
-frontpanel data/bgs/temple2A-prototype/foreground.png
+panel data/bgs/temple2A-prototype/ground_panel_empty.png
+fglayer data/bgs/temple2A-prototype/foreground_wind_00.png 1000 0 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/foreground_wind_01.png 1000 0 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/foreground_wind_02.png 1000 0 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/foreground_wind_03.png 1000 0 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/foreground_wind_04.png 1000 0 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/foreground_wind_05.png 1000 0 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/foreground_wind_06.png 1000 0 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/foreground_wind_07.png 1000 0 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/foreground_wind_08.png 1000 0 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/foreground_wind_09.png 1000 0 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/foreground_wind_10.png 1000 0 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/foreground_wind_11.png 1000 0 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/foreground_wind_12.png 1000 0 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/foreground_wind_13.png 1000 0 0 0 0 0 0 1 1 1 0
+fglayer data/bgs/temple2A-prototype/foreground_wind_14.png 1000 0 0 0 0 0 0 1 1 1 0
 order a
 music data/music/Pegasus_Fantasy_instrumental.ogg
 direction right
@@ -107,6 +136,34 @@ spawn hirondelle_taureau
 coords 850 350 260
 at 0
 
+spawn amphore_taureau
+coords 1300 410 0
+at 0
+
+spawn socle_taureau
+coords 1370 350 0
+at 0
+
+spawn brasero_taureau
+coords 1370 350 0
+at 0
+
+spawn statue_taureau
+coords 1550 390 0
+at 0
+
+spawn amphore_taureau
+coords 2030 395 0
+at 0
+
+spawn socle_taureau
+coords 2100 350 0
+at 0
+
+spawn brasero_taureau
+coords 2100 350 0
+at 0
+
 spawn goeland_taureau
 coords 820 350 220
 at 450
@@ -123,17 +180,9 @@ spawn papillon_taureau
 coords 790 410 28
 at 650
 
-spawn amphore_taureau
-coords 650 410 0
-at 650
 
-spawn socle_taureau
-coords 720 350 0
-at 650
 
-spawn brasero_taureau
-coords 720 350 0
-at 650
+
 
 spawn rapace_taureau
 coords 820 350 270
@@ -151,17 +200,8 @@ spawn papillon_taureau
 coords 790 410 28
 at 1400
 
-spawn amphore_taureau
-coords 630 395 0
-at 1400
 
-spawn socle_taureau
-coords 700 350 0
-at 1400
 
-spawn brasero_taureau
-coords 700 350 0
-at 1400
 
 spawn soldier2
 alias Gardien

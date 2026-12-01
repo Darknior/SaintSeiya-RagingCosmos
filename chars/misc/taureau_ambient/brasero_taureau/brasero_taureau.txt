@@ -10,7 +10,7 @@ anim idle
  loop 1
  delay 6
  offset 36 129
- drawmethod alpha 6
+ drawmethod alpha 1
     drawmethod channel 0.8
 
  frame data/chars/misc/taureau_ambient/brasero_taureau/00.png

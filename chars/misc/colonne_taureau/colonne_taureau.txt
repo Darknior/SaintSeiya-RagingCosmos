@@ -2,15 +2,18 @@ name colonne_taureau
 type obstacle
 health 30
 score 100
-gfxshadow 1
+gfxshadow 0
 animationscript data/scripts/player.c
 nodieblink 3
 falldie 1
+
+shadow 0
 
 anim idle
  loop 1
  delay 10
  offset 90 230
+ platform 90 230 -65 -65 65 65 24 220
  bbox 52 15 76 215
  frame data/chars/misc/colonne_taureau/frame01.png
 
@@ -18,6 +21,7 @@ anim pain
  loop 0
  delay 8
  offset 90 230
+ platform 90 230 -65 -65 65 65 24 220
  bbox 52 15 76 215
  frame data/chars/misc/colonne_taureau/frame05.png
 

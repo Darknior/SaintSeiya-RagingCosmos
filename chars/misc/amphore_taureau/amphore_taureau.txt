@@ -1,15 +1,19 @@
 name amphore_taureau
 type obstacle
+ondeathscript data/scripts/ondeath/taureau_item.c
 health 15
 score 50
-gfxshadow 1
+gfxshadow 0
 nodieblink 3
 falldie 1
+
+shadow 0
 
 anim idle
  loop 1
  delay 10
  offset 48 78
+ platform 48 78 -19 -19 19 19 16 57
  bbox 29 19 38 57
  frame data/chars/misc/amphore_taureau/frame01.png
 
@@ -17,6 +21,7 @@ anim pain
  loop 0
  delay 8
  offset 48 78
+ platform 48 78 -19 -19 19 19 16 57
  bbox 29 19 38 57
  frame data/chars/misc/amphore_taureau/frame01.png
 

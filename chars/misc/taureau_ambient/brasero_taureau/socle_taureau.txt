@@ -1,12 +1,15 @@
 name socle_taureau
 type none
-gfxshadow 1
+gfxshadow 0
 antigravity 100
 subject_to_gravity 0
 subject_to_obstacle 0
 subject_to_platform 0
+shadow 0
+
 anim idle
  loop 1
  delay 100
  offset 36 129
+ platform 36 129 -24 -24 24 24 18 80
  frame data/chars/misc/taureau_ambient/brasero_taureau/socle.png

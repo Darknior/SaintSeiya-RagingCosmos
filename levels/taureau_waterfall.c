@@ -11,4 +11,12 @@ void main()
     {
         changelayerproperty("fglayer", 16 + i, "enabled", i == windframe);
     }
+    for(i = 0; i < 15; i++)
+    {
+        changelayerproperty("bglayer", 2 + i, "enabled", i == windframe);
+    }
+    for(i = 0; i < 15; i++)
+    {
+        changelayerproperty("fglayer", 31 + i, "enabled", i == windframe);
+    }
 }

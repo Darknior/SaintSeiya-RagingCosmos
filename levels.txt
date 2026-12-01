@@ -966,6 +966,6 @@ maxplayers 4
 lives 3
 credits 10
 skipselect seiya
-z 350 430
+z 350 455
 file data/levels/temple2A-prototype.txt
 end

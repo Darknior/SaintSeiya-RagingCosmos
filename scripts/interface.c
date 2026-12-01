@@ -26,28 +26,17 @@ void uiClearKeys()
     setglobalvar("ui_key_moveleft",0);setglobalvar("ui_key_moveright",0);setglobalvar("ui_key_moveup",0);setglobalvar("ui_key_movedown",0);
     setglobalvar("ui_key_attack",0);setglobalvar("ui_key_start",0);setglobalvar("ui_key_jump",0);setglobalvar("ui_key_esc",0);
 }
-int uiLanguageOptions()
-{
-    return openborvariant("in_menuscreen") && openborvariant("in_options") && !openborvariant("in_control_options") && !openborvariant("in_system_options") && !openborvariant("in_video_options") && !openborvariant("in_sound_options") && !openborvariant("in_cheat_options");
-}
 void uiInput(int player)
 {
     uiInit();
     if(getglobalvar("ui_main_guide")){
-        setglobalvar("ui_key_moveleft",playerkeys(player,1,"moveleft"));setglobalvar("ui_key_moveright",playerkeys(player,1,"moveright"));
-        setglobalvar("ui_key_moveup",playerkeys(player,1,"moveup"));setglobalvar("ui_key_movedown",playerkeys(player,1,"movedown"));
-        setglobalvar("ui_key_attack",playerkeys(player,1,"attack"));setglobalvar("ui_key_start",playerkeys(player,1,"start"));
-        setglobalvar("ui_key_jump",playerkeys(player,1,"jump"));setglobalvar("ui_key_esc",playerkeys(player,1,"esc"));
+        if(playerkeys(player,1,"moveleft"))setglobalvar("ui_key_moveleft",getglobalvar("ui_key_moveleft")+1);if(playerkeys(player,1,"moveright"))setglobalvar("ui_key_moveright",getglobalvar("ui_key_moveright")+1);
+        if(playerkeys(player,1,"moveup"))setglobalvar("ui_key_moveup",getglobalvar("ui_key_moveup")+1);if(playerkeys(player,1,"movedown"))setglobalvar("ui_key_movedown",getglobalvar("ui_key_movedown")+1);
+        if(playerkeys(player,1,"attack"))setglobalvar("ui_key_attack",getglobalvar("ui_key_attack")+1);if(playerkeys(player,1,"start"))setglobalvar("ui_key_start",getglobalvar("ui_key_start")+1);
+        if(playerkeys(player,1,"jump"))setglobalvar("ui_key_jump",getglobalvar("ui_key_jump")+1);if(playerkeys(player,1,"esc"))setglobalvar("ui_key_esc",getglobalvar("ui_key_esc")+1);
         changeplayerproperty(player,"newkeys",0);return;
     }
     if(openborvariant("in_level"))return;
-    if(uiLanguageOptions()){
-        int lang=getglobalvar("ui_lang");
-        if(playerkeys(player,1,"moveleft"))lang=(lang+6)%7;
-        if(playerkeys(player,1,"moveright"))lang=(lang+1)%7;
-        if(lang!=getglobalvar("ui_lang")){uiRelease();setglobalvar("ui_lang",lang);uiSave();changeplayerproperty(player,"newkeys",0);}
-        return;
-    }
     if(openborvariant("in_titlescreen")){
         setglobalvar("ui_menu",-1);
         int lang=getglobalvar("ui_lang");
@@ -66,8 +55,10 @@ void uiInput(int player)
 void uiGuide()
 {
     int page=getglobalvar("ui_page");int old=page;int x=(openborvariant("hresolution")-800)/2;int y=(openborvariant("vresolution")-480)/2;int z=1000000300;
-    if(getglobalvar("ui_key_moveleft") || getglobalvar("ui_key_moveup"))page=(page+6)%7;
-    if(getglobalvar("ui_key_moveright") || getglobalvar("ui_key_movedown") || getglobalvar("ui_key_attack"))page=(page+1)%7;
+    int backward=getglobalvar("ui_key_moveleft")+getglobalvar("ui_key_moveup");
+    int forward=getglobalvar("ui_key_moveright")+getglobalvar("ui_key_movedown")+getglobalvar("ui_key_attack");
+    page=(page+forward-backward)%7;
+    if(page<0)page=page+7;
     if(getglobalvar("ui_key_jump") || getglobalvar("ui_key_esc") || getglobalvar("ui_key_start")){
         setglobalvar("ui_main_guide",NULL());setglobalvar("ui_view",0);uiClearKeys();int i;for(i=0;i<4;i++)changeplayerproperty(i,"newkeys",0);return;
     }
