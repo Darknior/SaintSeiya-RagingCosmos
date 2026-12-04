@@ -426,12 +426,12 @@ know saladaavp       data/chars/misc/items/food/saladaavp.txt
 know uvaff           data/chars/misc/items/food/uvaff.txt
 
 --Athena statues (gain 1up)--
-know 1up-bronze   data/chars/misc/items/1up/1up-bronze.txt
+load 1up-bronze   data/chars/misc/items/1up/1up-bronze.txt
 know 1up-silver   data/chars/misc/items/1up/1up-silver.txt
 know 1up-gold     data/chars/misc/items/1up/1up-gold.txt
 
 --Timers (gain time)--
-know time   data/chars/misc/items/time/time.txt
+load time   data/chars/misc/items/time/time.txt
 
 --cosmos (gain cosmos)--
 load cosmos-stars    data/chars/misc/items/cosmos/cosmos-stars.txt
@@ -719,3 +719,7 @@ load debris_amphore_taureau data/chars/misc/amphore_taureau/debris_amphore_taure
 
 load statue_taureau data/chars/misc/statue_taureau/statue_taureau.txt
 load debris_statue_taureau data/chars/misc/statue_taureau/debris_statue_taureau.txt
+
+load debris_brasero_taureau data/chars/misc/taureau_ambient/brasero_taureau/debris_brasero_taureau.txt
+load coffre_taureau data/chars/misc/coffre_taureau/coffre_taureau.txt
+load coffre_ouvert_taureau data/chars/misc/coffre_taureau/coffre_ouvert_taureau.txt

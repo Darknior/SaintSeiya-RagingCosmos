@@ -24,8 +24,8 @@ bounce 1                # rebondit au sol quand il est projetté
 mprate      1           # Nombre de MP gagné (Réglé dans "level.txt" si on frappe un ennemi "typemp 1")
 throwdamage 20          # Degats recus si on est projetés
 grabdistance 36         # Distance à partir de laquelle on peut chopper l ennemi
-offense all 10           # puissance d attaque du perso, 2 signifie 200% de degats en plus
-defense     all 1 0 1 0 0 0.25 0    # La valeur 0.25 correspond à 1/4 des dommages totaux (le 0 à la fin permet de réduire directement la vie sans drainer la magie)
+offense all 1.2           # puissance d attaque du perso, 2 signifie 200% de degats en plus
+defense     all 1 0 1 0 0 0 0    # La valeur 0.25 correspond à 1/4 des dommages totaux (le 0 à la fin permet de réduire directement la vie sans drainer la magie)
 holdblock   1           # Permet de pouvoir maintenir la parade
 nodieblink  1           # Ne clignote pas quand tu meurs
 weaploss    2           # On ne perd son arme qu' à notre mort
@@ -431,14 +431,14 @@ anim runattack  # Attaque en courant
     subentity    dash_dust
     sound    data/chars/seiya/sounds/forward_punch.wav
     frame    data/chars/seiya/runattack1.png
-	 attack13 5 13 90 55 10 0 0 0 0 10
+	 attack13 5 13 90 55 10 0 0 0 5 10
     dropv    3.0 2 0
 	 bbox 22 0 65 120
     frame    data/chars/seiya/runattack2.png
 	 attack2 0 0 0 0 0 0 0 0 0 0
     @cmd     spawnbind "seiya_dash_dust" "ANI_IDLE" 0 1 0 0 0
     frame    data/chars/seiya/runattack3.png
-	 attack30 5 13 90 55 10 1 0 0 0 15
+	 attack30 5 13 90 55 10 1 0 0 5 15
     dropv    3.0 2 0
     frame    data/chars/seiya/runattack4.png
     frame    data/chars/seiya/runattack5.png
@@ -469,7 +469,7 @@ anim attack1 # Attaque combo 1
     hitflash flash
     frame    data/chars/seiya/attack1.png
     frame    data/chars/seiya/attack2.png
-    attack1  62 21 67 26 10 0 0 0 12 20    ## (attack{#} {x} {y} {right} {down} {damage} {power} {block} {noflash} {pausetime} {z})#
+    attack1  62 21 67 26 10 0 0 0 2 20    ## (attack{#} {x} {y} {right} {down} {damage} {power} {block} {noflash} {pausetime} {z})#
     frame    data/chars/seiya/attack3.png
     frame    data/chars/seiya/attack2.png
 
@@ -484,7 +484,7 @@ anim attack2    # Attaque combo 2
     frame    data/chars/seiya/attack21.png
     frame    data/chars/seiya/attack22.png
     frame    data/chars/seiya/attack23.png
-    attack1  62 21 67 26 10 0 0 0 12 20
+    attack1  62 21 67 26 10 0 0 0 3 20
     frame    data/chars/seiya/attack24.png
     attack1  0
 
@@ -496,7 +496,7 @@ anim attack3    # Attaque combo 3
     hitflash flashmedium
     frame    data/chars/seiya/attack31.png
     frame    data/chars/seiya/attack32.png
-    attack1  62 21 67 26 10 0 0 0 12 20
+    attack1  62 21 67 26 10 0 0 0 4 20
     frame    data/chars/seiya/attack33.png
     attack1  0
 
@@ -507,7 +507,7 @@ anim attack4    # Attaque combo 4
     hitflash flashmedium
     frame    data/chars/seiya/attack41.png
     frame    data/chars/seiya/attack42.png
-    attack2  62 21 67 26 10 0 1 0 12 20
+    attack2  62 21 67 26 10 0 1 0 5 20
     frame    data/chars/seiya/attack43.png
 
 anim attack5    # Attaque combo 5
@@ -520,7 +520,7 @@ anim attack5    # Attaque combo 5
     sound    data/chars/seiya/sounds/punch3.wav
     frame    data/chars/seiya/attack53.png
     sound    data/chars/seiya/sounds/kick.wav
-    attack20  64 37 67 26 10 1 1 0 50 20
+    attack20  64 37 67 26 10 1 1 0 6 20
     dropv    4.0 1.0 0.0
     frame    data/chars/seiya/attack54.png
     @cmd     spawnbind "kick_dust" 0 1 0 0 0
@@ -562,7 +562,7 @@ anim grabattack # Saisie Coup de genou X2
     hitflash flashmedium
     frame    data/chars/seiya/attack51.png
     frame    data/chars/seiya/attack52.png
-    attack20   53 38 40 30 5 0 0 0 12 20
+    attack20   53 38 40 30 5 0 0 0 3 20
     frame    data/chars/seiya/attack53.png
     frame    data/chars/seiya/attack51.png
 
@@ -574,7 +574,7 @@ anim grabattack2 # Saisie Coup finisher
     frame    data/chars/seiya/grabattack21.png
     frame    data/chars/seiya/grabattack22.png
     frame    data/chars/seiya/grabattack23.png
-    attack20  62 21 90 26 10 1 0 0 0 20
+    attack20  62 21 90 26 10 1 0 0 6 20
     frame    data/chars/seiya/grabattack24.png
     frame    data/chars/seiya/grabattack25.png
     frame    data/chars/seiya/grabattack26.png
@@ -724,7 +724,7 @@ anim jumpattack # Attaque sautée statique
     frame    data/chars/seiya/jumpattack1.png
     frame    data/chars/seiya/jumpattack2.png
     jumpframe  2 0 0
-    attack4  77 68 67 26 10 1 0 0 10 12
+    attack4  77 68 67 26 10 1 0 0 3 12
     dropv    4.0 1.0 0.0
     frame    data/chars/seiya/jumpattack3.png
     frame    data/chars/seiya/jumpattack3.png
@@ -738,7 +738,7 @@ anim jumpforward # Attaque sautée vers l avant
     frame    data/chars/seiya/jumpattack1.png
     frame    data/chars/seiya/jumpattack2.png
     jumpframe  2 -1 2.5
-    attack4  77 68 67 26 10 1 0 0 10 12
+    attack4  77 68 67 26 10 1 0 0 3 12
     dropv    4.0 1.0 0.0
     frame    data/chars/seiya/jumpattack3.png
     frame    data/chars/seiya/jumpattack3.png
@@ -751,7 +751,7 @@ anim runjumpattack # Attaque sautée en courant
     sound    data/chars/seiya/sounds/punch2.wav
     frame    data/chars/seiya/jumpforward1.png
     jumpframe  2 -1.5 3.5
-    attack4  75 42 67 26 10 1 0 0 10 12
+    attack4  75 42 67 26 10 1 0 0 3 12
     dropv    5.0 2.0 0.0
     frame    data/chars/seiya/jumpforward2.png
     frame    data/chars/seiya/jumpforward2.png
@@ -769,16 +769,16 @@ anim jumpattack2 # Attaque sautée vers le bas (Bas + attaque)
     frame    data/chars/seiya/jumpattack23.png
     delay    3
     jumpframe  2 -2 0
-    attack4  62 21 67 100 10 0 0 0 0 20
+    attack4  62 21 67 100 10 0 0 0 2 20
     dropv    4.0 1.0 0.0
     frame    data/chars/seiya/jumpattack24.png
     attack4  0
     frame    data/chars/seiya/jumpattack24.png
-    attack4  62 21 67 100 10 1 0 0 0 20
+    attack4  62 21 67 100 10 1 0 0 2 20
     frame    data/chars/seiya/jumpattack24.png
     attack4  0
     frame    data/chars/seiya/jumpattack24.png
-    attack4  62 21 67 100 10 1 0 0 0 20
+    attack4  62 21 67 100 10 1 0 0 2 20
 
 anim jumpattack3 # Attaque sautée vers le haut (Haut + attaque)
     delay    5
@@ -788,7 +788,7 @@ anim jumpattack3 # Attaque sautée vers le haut (Haut + attaque)
     jumpframe  1 2 0
     sound    data/sounds/punch.wav
     frame    data/chars/seiya/jumpattack31.png
-    attack4  73 21 67 35 10 1 0 0 10 12
+    attack4  73 21 67 35 10 1 0 0 3 12
     dropv    7.0 1.0 0.0
     frame    data/chars/seiya/jumpattack32.png
     frame    data/chars/seiya/jumpattack32.png
@@ -1193,7 +1193,7 @@ anim attackbackward  # Attaque arrière native (arriere + a1)
     delay    10
     frame    data/chars/seiya/attackbackward21.png
     delay    15
-    attack20   20 36 60 50 10 12 0 0 0 30
+    attack20   20 36 60 50 10 12 0 0 5 30
     dropv    3.5 1 0
     frame    data/chars/seiya/attackbackward22.png
     delay    8
@@ -1364,7 +1364,7 @@ anim freespecial4 # Attaque arrière (a3)
     delay    10
     frame    data/chars/seiya/attackbackward21.png
     delay    15
-    attack20   20 36 60 50 10 12 0 0 0 30
+    attack20   20 36 60 50 10 12 0 0 5 30
     dropv    3.5 1 0
     frame    data/chars/seiya/attackbackward22.png
     delay    8
@@ -1406,38 +1406,38 @@ anim freespecial6 # Ultra meteores de Pégase ( Bas + bouton special a2)
     @cmd     spawnScreen "seiya_lights" 0 0 0 0
     delay    10
     offset   31 116
-    attack5  -8 -64 100 180 10 1 0 0 5 30
+    attack5  -8 -64 100 180 10 1 0 0 2 30
     dropv    3 5
     sound    data/chars/seiya/sounds/pegasus_ryuseiken.wav
     @cmd     spawnbind "seiya_aura" "ANI_IDLE" 0 1 0 0 0
     @cmd     spawnbind "seiya_aura_ryuseikenB" "ANI_IDLE" 0 0 0 0 0
     frame    data/chars/seiya/special21.png
     frame    data/chars/seiya/special22.png
-    attack5  -8 -64 100 180 10 1 0 0 5 30
+    attack5  -8 -64 100 180 10 1 0 0 2 30
     dropv    3 5
     frame    data/chars/seiya/special23.png
     frame    data/chars/seiya/special24.png
-    attack5  -8 -64 100 180 10 1 0 0 5 30
+    attack5  -8 -64 100 180 10 1 0 0 2 30
     dropv    3 5
     frame    data/chars/seiya/special25.png
     frame    data/chars/seiya/special26.png
-    attack5  -8 -64 100 180 10 1 0 0 5 30
+    attack5  -8 -64 100 180 10 1 0 0 2 30
     dropv    3 5
     frame    data/chars/seiya/special27.png
     frame    data/chars/seiya/special28.png
-    attack5  -8 -64 100 180 10 1 0 0 5 30
+    attack5  -8 -64 100 180 10 1 0 0 2 30
     dropv    3 5
     frame    data/chars/seiya/special29.png
     frame    data/chars/seiya/special30.png
-    attack5  -8 -64 100 180 10 1 0 0 5 30
+    attack5  -8 -64 100 180 10 1 0 0 2 30
     dropv    3 5
     frame    data/chars/seiya/special31.png
     frame    data/chars/seiya/special32.png
-    attack5  -8 -64 100 180 10 1 0 0 5 30
+    attack5  -8 -64 100 180 10 1 0 0 2 30
     dropv    3 5
     frame    data/chars/seiya/special33.png
     frame    data/chars/seiya/special34.png
-    attack5  -8 -64 100 180 10 1 0 0 5 30
+    attack5  -8 -64 100 180 10 1 0 0 2 30
     dropv    3 5
     offset   31 123
     frame    data/chars/seiya/special35.png
@@ -1518,30 +1518,30 @@ anim freespecial6 # Ultra meteores de Pégase ( Bas + bouton special a2)
     frame    data/chars/seiya/special41.png
     attack5  0
     @cmd     dasher 8 0 0 1
-    attack30  90 40 55 83 20 1 1 0 100 30
+    attack30  90 40 55 83 20 1 1 0 10 30
     dropv    3 4
     frame    data/chars/seiya/special42.png
     offset   100 147
     frame    data/chars/seiya/special44.png
-    attack30  90 40 55 83 20 1 1 0 100 30
+    attack30  90 40 55 83 20 1 1 0 10 30
     dropv    3 4
     offset   31 116
     frame    data/chars/seiya/special42.png
     offset   100 147
     frame    data/chars/seiya/special44.png
-    attack30  90 40 55 83 20 1 1 0 100 30
+    attack30  90 40 55 83 20 1 1 0 10 30
     dropv    3 4
     offset   31 116
     frame    data/chars/seiya/special43.png
     offset   100 147
     frame    data/chars/seiya/special44.png
-    attack30  90 40 55 83 20 1 1 0 100 30
+    attack30  90 40 55 83 20 1 1 0 10 30
     dropv    3 4
     offset   31 116
     frame    data/chars/seiya/special43.png
     offset   100 147
     frame    data/chars/seiya/special44.png
-    attack30  90 40 55 83 20 1 1 0 100 30
+    attack30  90 40 55 83 20 1 1 0 10 30
     dropv    3 4
     attack30  0
     @cmd     dasher 0 0 0 1
@@ -1557,7 +1557,7 @@ anim freespecial7 # Coup de pied haut (haut+a1)
     sound    data/sounds/punch.wav
     frame    data/chars/seiya/attack41.png
     frame    data/chars/seiya/attack42.png
-    attack7  62 21 67 26 10 1 0 0 12 20
+    attack7  62 21 67 26 10 1 0 0 5 20
     dropv    5.0 0.5
     frame    data/chars/seiya/attack43.png
     frame    data/chars/seiya/attack42.png
@@ -1572,7 +1572,7 @@ anim freespecial8 # Balayette (bas+a1)
     frame    data/chars/seiya/brush1.png
     sound    data/sounds/punch.wav
     frame    data/chars/seiya/brush2.png
-    attack8  23 100 100 26 10 0 0 0 12 20
+    attack8  23 100 100 26 10 0 0 0 4 20
     dropv    5.0 0.5
     frame    data/chars/seiya/brush3.png
     frame    data/chars/seiya/brush4.png
@@ -1593,7 +1593,7 @@ anim freespecial9 # Attaque au sol
     sound    data/sounds/punch.wav
     frame    data/chars/seiya/downattack-1.png
     frame    data/chars/seiya/downattack-2.png
-	 attack16 122 63 30 50 10 1 0 0 12 30
+	 attack16 122 63 30 50 10 1 0 0 4 30
     dropv    3 4
     frame    data/chars/seiya/downattack-3.png
     frame    data/chars/seiya/downattack-4.png

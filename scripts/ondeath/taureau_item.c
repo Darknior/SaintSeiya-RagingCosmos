@@ -19,7 +19,7 @@ void main()
         setspawnentry("name", item);
         reward = spawn();
         if(reward != NULL()) {
-            changeentityproperty(reward, "position", getentityproperty(self,"x"), getentityproperty(self,"z"), 30);
+            changeentityproperty(reward, "position", getentityproperty(self,"x"), getentityproperty(self,"z") + 12, 30);
             changeentityproperty(reward, "direction", getentityproperty(self,"direction"));
             tossentity(reward, 1, 0, 0);
         }

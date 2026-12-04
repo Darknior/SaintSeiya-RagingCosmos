@@ -218,10 +218,18 @@ void menuScreen()
             clearscreen(getglobalvar("menu_text_screen"));
             drawspriteq(getglobalvar("menu_text_screen"),0,openborconstant("MAX_INT")/10,openborconstant("MAX_INT"),0,0);
             uiSyncRootSelection(getglobalvar("menu_text_screen"));
+            int rootRow=getglobalvar("ui_menu");
+            int rootLang=getglobalvar("ui_lang");
+            if(rootRow>=0 && rootRow<5 && rootLang>=0 && rootLang<7){
+                changedrawmethod(NULL(),"reset",1);
+                setdrawmethod(NULL(),0,256,256,0,0,0,0);
+                localizationSprite("data/sprites/menu_hd/"+locCode(rootLang)+"/"+rootRow+".png",47,204,z+2);
+            }else{
             changedrawmethod(NULL(),"reset",1);changedrawmethod(NULL(),"enabled",1);
-            changedrawmethod(NULL(),"scalex",410);changedrawmethod(NULL(),"scaley",410);changedrawmethod(NULL(),"transbg",1);
+            changedrawmethod(NULL(),"scalex",600);changedrawmethod(NULL(),"scaley",600);changedrawmethod(NULL(),"transbg",1);
             // Native silver shading and alpha masks supply the soft outline.
-            drawscreen(getglobalvar("menu_text_screen"),-451,-198,z+2);
+            drawscreen(getglobalvar("menu_text_screen"),-767,-412,z+2);
+            }
             drawspriteq(vScreen,0,z+1,z+2,0,0);
         }else {
             if(getglobalvar("menu_text_screen")==NULL())setglobalvar("menu_text_screen",allocscreen(openborvariant("hresolution"),openborvariant("vresolution")));

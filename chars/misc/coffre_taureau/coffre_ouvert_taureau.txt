@@ -1,0 +1,13 @@
+name coffre_ouvert_taureau
+type none
+gfxshadow 0
+shadow 0
+remove 0
+subject_to_gravity 0
+subject_to_obstacle 0
+subject_to_platform 0
+anim idle
+ loop 1
+ delay 100
+ offset 50 80
+ frame data/chars/misc/coffre_taureau/frame14.png

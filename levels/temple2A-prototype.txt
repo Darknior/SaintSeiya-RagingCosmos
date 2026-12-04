@@ -124,6 +124,7 @@ spawn brasero_taureau
 coords 260 350 0
 at 0
 
+
 spawn hirondelle_taureau
 coords 790 350 255
 at 0
@@ -148,6 +149,7 @@ spawn brasero_taureau
 coords 1370 350 0
 at 0
 
+
 spawn statue_taureau
 coords 1550 390 0
 at 0
@@ -162,6 +164,15 @@ at 0
 
 spawn brasero_taureau
 coords 2100 350 0
+at 0
+
+
+spawn coffre_taureau
+coords 950 405 0
+at 0
+
+spawn coffre_taureau
+coords 1800 410 0
 at 0
 
 spawn goeland_taureau

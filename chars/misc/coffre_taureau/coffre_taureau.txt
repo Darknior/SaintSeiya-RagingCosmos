@@ -1,0 +1,50 @@
+name coffre_taureau
+type obstacle
+health 25
+score 100
+gfxshadow 0
+shadow 0
+nodieblink 3
+falldie 1
+ondeathscript data/scripts/ondeath/taureau_coffre.c
+
+
+anim idle
+ loop 1
+ delay 100
+ offset 50 80
+ platform 50 80 -40 -40 40 40 22 40
+ bbox 8 29 83 51
+ frame data/chars/misc/coffre_taureau/frame00.png
+
+anim pain
+ loop 0
+ delay 8
+ offset 50 80
+ platform 50 80 -40 -40 40 40 22 40
+ bbox 8 29 83 51
+ frame data/chars/misc/coffre_taureau/frame00.png
+
+anim death
+ subentity coffre_ouvert_taureau
+ spawnframe 14 0 0 0
+ loop 0
+ delay 8
+ offset 50 80
+ bbox 0 0 0 0
+ sound data/chars/misc/statue_taureau/stone_break.wav
+ frame data/chars/misc/coffre_taureau/frame00.png
+ frame data/chars/misc/coffre_taureau/frame01.png
+ frame data/chars/misc/coffre_taureau/frame02.png
+ frame data/chars/misc/coffre_taureau/frame03.png
+ frame data/chars/misc/coffre_taureau/frame04.png
+ frame data/chars/misc/coffre_taureau/frame05.png
+ frame data/chars/misc/coffre_taureau/frame06.png
+ frame data/chars/misc/coffre_taureau/frame07.png
+ frame data/chars/misc/coffre_taureau/frame08.png
+ frame data/chars/misc/coffre_taureau/frame09.png
+ frame data/chars/misc/coffre_taureau/frame10.png
+ frame data/chars/misc/coffre_taureau/frame11.png
+ frame data/chars/misc/coffre_taureau/frame12.png
+ frame data/chars/misc/coffre_taureau/frame13.png
+ frame data/chars/misc/coffre_taureau/frame14.png

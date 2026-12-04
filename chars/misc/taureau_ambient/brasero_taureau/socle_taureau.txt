@@ -1,15 +1,50 @@
 name socle_taureau
-type none
+type obstacle
+health 30
+score 100
 gfxshadow 0
-antigravity 100
-subject_to_gravity 0
-subject_to_obstacle 0
-subject_to_platform 0
 shadow 0
+nodieblink 3
+falldie 1
+ondeathscript data/scripts/ondeath/taureau_brasero.c
+
 
 anim idle
  loop 1
- delay 100
+ delay 6
  offset 36 129
  platform 36 129 -24 -24 24 24 18 80
+ bbox 9 62 55 68
  frame data/chars/misc/taureau_ambient/brasero_taureau/socle.png
+
+anim pain
+ loop 0
+ delay 8
+ offset 36 129
+ platform 36 129 -24 -24 24 24 18 80
+ bbox 9 62 55 68
+ frame data/chars/misc/taureau_ambient/brasero_taureau/socle.png
+
+anim death
+ subentity debris_brasero_taureau
+ spawnframe 14 0 0 0
+ loop 0
+ delay 8
+ offset 56 149
+ bbox 0 0 0 0
+ sound data/chars/misc/statue_taureau/stone_break.wav
+ frame data/chars/misc/taureau_ambient/brasero_taureau/break00.png
+ frame data/chars/misc/taureau_ambient/brasero_taureau/break01.png
+ frame data/chars/misc/taureau_ambient/brasero_taureau/break02.png
+ frame data/chars/misc/taureau_ambient/brasero_taureau/break03.png
+ frame data/chars/misc/taureau_ambient/brasero_taureau/break04.png
+ frame data/chars/misc/taureau_ambient/brasero_taureau/break05.png
+ frame data/chars/misc/taureau_ambient/brasero_taureau/break06.png
+ frame data/chars/misc/taureau_ambient/brasero_taureau/break07.png
+ frame data/chars/misc/taureau_ambient/brasero_taureau/break08.png
+ frame data/chars/misc/taureau_ambient/brasero_taureau/break09.png
+ frame data/chars/misc/taureau_ambient/brasero_taureau/break10.png
+ frame data/chars/misc/taureau_ambient/brasero_taureau/break11.png
+ frame data/chars/misc/taureau_ambient/brasero_taureau/break12.png
+ frame data/chars/misc/taureau_ambient/brasero_taureau/break13.png
+ frame data/chars/misc/taureau_ambient/brasero_taureau/break14.png
