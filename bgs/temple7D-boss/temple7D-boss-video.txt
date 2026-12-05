@@ -1,0 +1,2 @@
+video data\bgs\temple7D-boss\temple07-cutscene-intro.webm 0 1
+video data\bgs\temple7D-boss\temple07-cutscene-suite.webm 1 0

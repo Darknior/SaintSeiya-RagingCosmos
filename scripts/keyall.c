@@ -7,8 +7,6 @@ void main()
 	if(player==NULL() || player<0 || player>=openborvariant("maxplayers"))return;
     if(openborvariant("in_selectscreen")){
         if(openborvariant("current_set")<=2)menuSelect(player);
-    }else if(openborvariant("in_level") && playerkeys(player,1,"attack")){
-        dialogs();
     }
 }
 
@@ -102,15 +100,4 @@ void changeModel(int player, void preview)
 			}
 		}
 	}
-}
-
-void dialogs()
-{
-    if(getglobalvar("lockButton")!=0 || !getglobalvar("line1"))return;
-    void entity=liveEntity(getglobalvar("dialog_entity"));
-    if(entity==NULL())return;
-    if(getentityvar(entity,"dialog_input")!=1)return;
-    if(getentityproperty(entity,"animation_handle")==NULL())return;
-    int frame=getentityproperty(entity,"animpos");
-    if(frame>=0)updateframe(entity,frame+1);
 }

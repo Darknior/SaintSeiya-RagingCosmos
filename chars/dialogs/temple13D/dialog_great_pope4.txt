@@ -25,6 +25,7 @@ anim idle
 	@cmd setVar "line4" "Athena..."
 	@cmd setVar "portraitName" "seiya7"
 	@cmd setVar "portraitSide" "left"
+	delay 500
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" NULL()
@@ -37,4 +38,5 @@ anim idle
 	@cmd setVar "lockButton" 0
 	@cmd finishlevel
 	@cmd suicide
+	delay 50
 	frame	data/chars/dialogs/textbox.png

@@ -25,6 +25,7 @@ anim idle
 	@cmd setVar "line4" "heart's blood and kill you!"
 	@cmd setVar "portraitName" "aphrodite1"
 	@cmd setVar "portraitSide" "right"
+	delay 500
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "I don't want to kill you,"

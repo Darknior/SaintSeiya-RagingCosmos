@@ -20,6 +20,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "seiya1"
 	@cmd setVar "portraitSide" "left"
+	delay 500
 	frame	data/chars/dialogs/textbox.png
 
 	delay	600
@@ -30,6 +31,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "hyoga1"
 	@cmd setVar "portraitSide" "left"
+	delay 500
 	frame	data/chars/dialogs/textbox.png
 
 	delay	600
@@ -40,6 +42,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "shun1"
 	@cmd setVar "portraitSide" "left"
+	delay 500
 	frame	data/chars/dialogs/textbox.png
 
 	delay	600
@@ -50,6 +53,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "shiryu1"
 	@cmd setVar "portraitSide" "left"
+	delay 500
 	frame	data/chars/dialogs/textbox.png
 
 	delay	600
@@ -60,6 +64,7 @@ anim idle
 	@cmd setVar "line4" "Let's go!"
 	@cmd setVar "portraitName" "seiya1"
 	@cmd setVar "portraitSide" "left"
+	delay 500
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" NULL()
@@ -69,6 +74,7 @@ anim idle
 	@cmd setVar "portraitName" "empty"
 	@cmd setVar "portraitSide" "right"
 	@cmd setVar "dialog_entity" NULL()
+	delay 600
 	frame	data/chars/dialogs/empty.png
 
 	@cmd suicide

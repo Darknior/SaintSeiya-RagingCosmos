@@ -417,6 +417,21 @@ anim get # quand on ramasse un objet
 
 #// Basic Attacks animations /////////////////////////////////////////////////
 
+anim follow2 # Libra sword slash
+    loop     0
+    delay    8
+    offset   39 130
+    bbox     31 15 30 115
+    frame    data/chars/shiryu/attack1.png
+    frame    data/chars/shiryu/attack2.png
+    sound    data/chars/shiryu/sounds/attack5.wav
+    attack1  56 26 104 54 25 0 0 0 5 30
+    frame    data/chars/shiryu/attack3.png
+    attack1  0
+    frame    data/chars/shiryu/attack4.png
+    delay    12
+    frame    data/chars/shiryu/attack7.png
+
 anim attack1 # Attaque combo 1
     jugglecost  1
     delay    5

@@ -19,16 +19,12 @@ void drawCube()
 	float Px	= getentityproperty(self, "x");
 	float Py	= getentityproperty(self, "y");
 	float Pz	= getentityproperty(self, "z");
-	float difY	= 240;
 	float sprX	= Px-xPos-offsetX;
 	float sprY	= Pz-yPos-Py-offsetY;
-	float textX	= Px-xPos;
-	float textY	= Pz-yPos-Py-difY;
 	int dead	= getentityproperty(self, "dead");
 	int maxHp	= getentityproperty(self, "maxhealth");
 	int damageR = getentityvar(self, "damageRight");
 	int damageL = getentityvar(self, "damageLeft");
-	int layer	= 1001;
 	int percent	= maxHp/10;
 
 	//LOAD ALL SPRITES
@@ -78,14 +74,5 @@ void drawCube()
 		changedrawmethod(NULL(), "enabled", 0);
 		drawsprite(rightSprite, sprX, sprY, Pz+zFix);
 		drawsprite(leftSprite, sprX, sprY, Pz+zFix);
-
-		//USED TO DEBUG ONLY, CAN BE REMOVED OR DISABLED AFTER ALL TESTS ARE FINISHED
-		void txt1;
-		void txt2;
-
-		if(damageL == NULL()){txt1 = 0;}else{txt1 = damageL;}
-		if(damageR == NULL()){txt2 = 0;}else{txt2 = damageR;}
-		drawstring(textX-100, textY, 0, txt1, layer);
-		drawstring(textX+100, textY, 0, txt2, layer);
 	}
 }

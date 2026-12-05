@@ -20,6 +20,7 @@ anim idle
 	@cmd setVar "line4" "temperature in the universe,"
 	@cmd setVar "portraitName" "camus1"
 	@cmd setVar "portraitSide" "right"
+	delay 500
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "absolute zero! Execution aurora!!"

@@ -5,6 +5,7 @@ subtype  weapon
 weapnum  1
 nolife   1
 typeshot 0
+setlayer 1
 
 
 anim    idle

@@ -20,6 +20,7 @@ anim idle
 	@cmd setVar "line4" "one! the needle of Antares!!"
 	@cmd setVar "portraitName" "milo1"
 	@cmd setVar "portraitSide" "right"
+	delay 500
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "I'm not going to stand idly by!"
@@ -46,5 +47,6 @@ anim idle
 	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "dialog_entity" NULL()
+	@cmd spawnDialog "dialog_milo4" 200 100
 	@cmd suicide
 	frame	data/chars/dialogs/textbox.png

@@ -1,16 +1,149 @@
-name	 balance_dialog
-type	 text
+name balance_dialog
+type text
+subtype noskip
 setlayer 210
-
-load dialogbox
+ondrawscript data/scripts/dialogs/dialog.c
 
 anim idle
-	delay 	2
-	offset    100 15
-	summonframe 0 0 0 0 0
-	custentity dialogbox
-	delay	  500	
-	frame data/bgs/temple7D-boss/balance_dialog/01.png
-	frame data/bgs/temple7D-boss/balance_dialog/02.png
-	frame data/bgs/temple7D-boss/balance_dialog/03.png	
-	frame data/bgs/temple7D-boss/balance_dialog/04.png
+    loop 0
+    @script
+    void self = getlocalvar("self");
+    if(frame == 0){
+        setentityvar(self, "keep_dialog_combatants", 1);
+        setglobalvar("lockButton", 0);
+        setglobalvar("portraitName", "shiryu1");
+        setglobalvar("portraitSide", "left");
+    }
+    if(frame == 0){
+        if(getglobalvar("ui_lang") == 1){
+            setglobalvar("line1", "Nous voici dans la maison de la");
+            setglobalvar("line2", "balance, le temple de mon");
+            setglobalvar("line3", "vieux ma€‘tre Dohko; mais");
+            setglobalvar("line4", "que?");
+        }else{
+            setglobalvar("line1", "Here we are in the house of");
+            setglobalvar("line2", "the balance, the temple of my");
+            setglobalvar("line3", "old master Dohko; what is");
+            setglobalvar("line4", "that?");
+        }
+    }
+    if(frame == 1){
+        if(getglobalvar("ui_lang") == 1){
+            setglobalvar("line1", "C'est un cerceuil de glace!");
+            setglobalvar("line2", "Regardez, Hyoga est €ˆ");
+            setglobalvar("line3", "l'int€Žrieur; il est vivant je");
+            setglobalvar("line4", "");
+        }else{
+            setglobalvar("line1", "It's a coffin of ice! Look,");
+            setglobalvar("line2", "Hyoga is inside; he is alive I");
+            setglobalvar("line3", "");
+            setglobalvar("line4", "");
+        }
+    }
+    if(frame == 2){
+        if(getglobalvar("ui_lang") == 1){
+            setglobalvar("line1", "per€Œois encore faiblement son");
+            setglobalvar("line2", "cosmos!!");
+            setglobalvar("line3", "");
+            setglobalvar("line4", "");
+        }else{
+            setglobalvar("line1", "still barely perceive his");
+            setglobalvar("line2", "cosmos!!");
+            setglobalvar("line3", "");
+            setglobalvar("line4", "");
+        }
+    }
+    if(frame == 3){
+        if(getglobalvar("ui_lang") == 1){
+            setglobalvar("line1", "Je comprends, Hyoga a perdu");
+            setglobalvar("line2", "son combat, contre son");
+            setglobalvar("line3", "ma€‘tre Camus, le chevalier");
+            setglobalvar("line4", "");
+        }else{
+            setglobalvar("line1", "I understand, Hyoga lost his");
+            setglobalvar("line2", "fight, against his master");
+            setglobalvar("line3", "Camus, the golden knight of");
+            setglobalvar("line4", "");
+        }
+    }
+    if(frame == 4){
+        if(getglobalvar("ui_lang") == 1){
+            setglobalvar("line1", "d'or du verseau qui l'a");
+            setglobalvar("line2", "enferm€Ž €ˆ l'int€Žrieur");
+            setglobalvar("line3", "");
+            setglobalvar("line4", "");
+        }else{
+            setglobalvar("line1", "Aquarius who locked him");
+            setglobalvar("line2", "inside");
+            setglobalvar("line3", "");
+            setglobalvar("line4", "");
+        }
+    }
+    if(frame == 5){
+        if(getglobalvar("ui_lang") == 1){
+            setglobalvar("line1", "Nous devons r€Žussir €ˆ briser");
+            setglobalvar("line2", "cette glace en moins de 60");
+            setglobalvar("line3", "secondes si nous voulons");
+            setglobalvar("line4", "");
+        }else{
+            setglobalvar("line1", "We must successfully break");
+            setglobalvar("line2", "this ice in less than 60");
+            setglobalvar("line3", "");
+            setglobalvar("line4", "");
+        }
+    }
+    if(frame == 6){
+        if(getglobalvar("ui_lang") == 1){
+            setglobalvar("line1", "sauver Hyoga avant qu'il ne");
+            setglobalvar("line2", "meure!");
+            setglobalvar("line3", "");
+            setglobalvar("line4", "");
+        }else{
+            setglobalvar("line1", "seconds if we want to save");
+            setglobalvar("line2", "Hyoga before he dies!");
+            setglobalvar("line3", "");
+            setglobalvar("line4", "");
+        }
+    }
+    if(frame == 7){
+        if(getglobalvar("ui_lang") == 1){
+            setglobalvar("line1", "Fissure la glace des deux c€”t€Žs.");
+            setglobalvar("line2", "Quand il reste un seul coup,");
+            setglobalvar("line3", "ramasse l'€Žp€Že de la Balance");
+            setglobalvar("line4", "et frappe le cercueil.");
+        }else{
+            setglobalvar("line1", "Crack both sides of the ice.");
+            setglobalvar("line2", "When one hit remains,");
+            setglobalvar("line3", "pick up the Libra sword");
+            setglobalvar("line4", "and strike the coffin.");
+        }
+    }
+    if(frame == 8){
+        setglobalvar("line1", NULL());
+        setglobalvar("line2", NULL());
+        setglobalvar("line3", NULL());
+        setglobalvar("line4", NULL());
+        setglobalvar("portraitName", NULL());
+        setglobalvar("portraitSide", NULL());
+        setglobalvar("dialog_entity", NULL());
+        changeentityproperty(self, "lifespancountdown", -1);
+    }
+    @end_script
+    delay 500
+    frame data/chars/dialogs/empty.png
+    delay 500
+    frame data/chars/dialogs/empty.png
+    delay 500
+    frame data/chars/dialogs/empty.png
+    delay 500
+    frame data/chars/dialogs/empty.png
+    delay 500
+    frame data/chars/dialogs/empty.png
+    delay 500
+    frame data/chars/dialogs/empty.png
+    delay 500
+    frame data/chars/dialogs/empty.png
+    delay 500
+    frame data/chars/dialogs/empty.png
+    delay 1
+    frame data/chars/dialogs/empty.png

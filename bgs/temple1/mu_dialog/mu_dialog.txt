@@ -5,7 +5,7 @@ type	 panel
 speed	 5
 scroll -0.5
 setlayer 1000
-lifespan 12
+lifespan 5
 noquake     1 1
 
 

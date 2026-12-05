@@ -25,6 +25,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "seiya6"
 	@cmd setVar "portraitSide" "left"
+	delay 500
 	frame	data/chars/dialogs/textbox.png
 
 		delay	600
@@ -34,6 +35,7 @@ anim idle
 	@cmd setVar "line4" "to beat anyone, even the gods!"
 	@cmd setVar "portraitName" "saga0"
 	@cmd setVar "portraitSide" "right"
+	delay 500
 	frame	data/chars/dialogs/textbox.png
 
 
@@ -46,4 +48,5 @@ anim idle
 	@cmd setVar "dialog_entity" NULL()
 	@cmd spawnDialog "dialog_great_pope3" 200 100
 	@cmd suicide
+	delay 600
 	frame	data/chars/dialogs/textbox.png

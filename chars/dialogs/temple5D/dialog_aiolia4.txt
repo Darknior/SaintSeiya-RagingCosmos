@@ -20,6 +20,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "aiolia3"
 	@cmd setVar "portraitSide" "right"
+	delay 500
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "You were under the influence"
@@ -47,4 +48,5 @@ anim idle
 	@cmd setVar "dialog_entity" NULL()
 	@cmd finishlevel
 	@cmd suicide
+	delay 50
 	frame	data/chars/dialogs/empty.png

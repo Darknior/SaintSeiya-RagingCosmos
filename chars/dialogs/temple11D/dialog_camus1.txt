@@ -22,6 +22,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "hyoga1"
 	@cmd setVar "portraitSide" "left"
+	delay 500
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "Poor fool, you should have stayed"
@@ -63,6 +64,7 @@ anim idle
 	@cmd setVar "portraitName" "empty"
 	@cmd setVar "portraitSide" "right"
 	@cmd setVar "dialog_entity" NULL()
+	delay 300
 	frame	data/chars/dialogs/empty.png
 
 	delay	250

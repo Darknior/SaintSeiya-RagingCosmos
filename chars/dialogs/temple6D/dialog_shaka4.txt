@@ -25,6 +25,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "shun1"
 	@cmd setVar "portraitSide" "left"
+	delay 500
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "rest assured that we will continue"
@@ -45,4 +46,5 @@ anim idle
 	@cmd setVar "lockButton" 0
 	@cmd finishlevel
 	@cmd suicide
+	delay 50
 	frame	data/chars/dialogs/textbox.png

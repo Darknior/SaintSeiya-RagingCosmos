@@ -67,7 +67,7 @@ anim    idle
     @cmd     spawn01 "libra4" 0 0 50
     @cmd     spawn01 "libra5" 100 0 50
     @cmd     spawn01 "libra6" 200 0 50
-    @cmd     spawn01 "libra7" 300 0 50
+    @cmd     spawn01 "libra7" 100 0 18
     frame    data/chars/misc/libra/box_011.png
     delay    40
     frame    data/chars/misc/libra/box_012.png

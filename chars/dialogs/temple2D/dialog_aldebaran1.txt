@@ -22,6 +22,7 @@ anim idle
 	@cmd setVar "line4" "orders!"
 	@cmd setVar "portraitName" "aldebaran1"
 	@cmd setVar "portraitSide" "right"
+	delay 500
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "Let us pass, we must cross the 12"
@@ -55,6 +56,7 @@ anim idle
 	@cmd setVar "portraitName" "empty"
 	@cmd setVar "portraitSide" "right"
 	@cmd setVar "dialog_entity" NULL()
+	delay 300
 	frame	data/chars/dialogs/empty.png
 
 		delay	250

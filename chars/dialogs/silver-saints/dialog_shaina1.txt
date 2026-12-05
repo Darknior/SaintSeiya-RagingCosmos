@@ -20,6 +20,7 @@ anim idle
 	@cmd setVar "line4" "who deserved the pegasus armor!"
 	@cmd setVar "portraitName" "shaina1"
 	@cmd setVar "portraitSide" "right"
+	delay 500
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "Saina of Ophiuchus! interesting to"
@@ -38,4 +39,5 @@ anim idle
 	@cmd setVar "portraitSide" "right"
 	@cmd setVar "dialog_entity" NULL()
 	@cmd suicide
+	delay 50
 	frame	data/chars/dialogs/textbox.png

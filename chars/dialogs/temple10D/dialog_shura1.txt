@@ -22,6 +22,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "shiryu5"
 	@cmd setVar "portraitSide" "left"
+	delay 500
 	frame	data/chars/dialogs/textbox.png
    sound data/chars/shura/sounds/spawn2.wav
 
@@ -65,6 +66,7 @@ anim idle
 	@cmd setVar "portraitName" "empty"
 	@cmd setVar "portraitSide" "right"
 	@cmd setVar "dialog_entity" NULL()
+	delay 300
 	frame	data/chars/dialogs/empty.png
 
 		delay	250

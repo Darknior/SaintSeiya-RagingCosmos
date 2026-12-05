@@ -1,14 +1,45 @@
-name	 balance_dialog2
-type	 text
+name balance_dialog2
+type text
+subtype noskip
 setlayer 210
-
-load dialogbox
+ondrawscript data/scripts/dialogs/dialog.c
 
 anim idle
-	delay 	2
-	offset    100 15
-	summonframe 0 0 0 0 0
-	custentity dialogbox
-	delay	  500	
-	frame data/bgs/temple7D-boss/balance_dialog/05.png
-
+    loop 0
+    @script
+    void self = getlocalvar("self");
+    if(frame == 0){
+        setentityvar(self, "keep_dialog_combatants", 1);
+        setglobalvar("lockButton", 0);
+        setglobalvar("portraitName", "hyoga1");
+        setglobalvar("portraitSide", "right");
+    }
+    if(frame == 0){
+        if(getglobalvar("ui_lang") == 1){
+            setglobalvar("line1", "Ghhh... Vous m'avez sauv€Ž...");
+            setglobalvar("line2", "Merci...");
+            setglobalvar("line3", "");
+            setglobalvar("line4", "");
+        }else{
+            setglobalvar("line1", "Ghhh... You saved me... Thank");
+            setglobalvar("line2", "you...");
+            setglobalvar("line3", "");
+            setglobalvar("line4", "");
+        }
+    }
+    if(frame == 1){
+        setglobalvar("line1", NULL());
+        setglobalvar("line2", NULL());
+        setglobalvar("line3", NULL());
+        setglobalvar("line4", NULL());
+        setglobalvar("portraitName", NULL());
+        setglobalvar("portraitSide", NULL());
+        setglobalvar("dialog_entity", NULL());
+        finishlevel();
+        changeentityproperty(self, "lifespancountdown", -1);
+    }
+    @end_script
+    delay 500
+    frame data/chars/dialogs/empty.png
+    delay 1
+    frame data/chars/dialogs/empty.png

@@ -690,6 +690,7 @@ typemp      1
 custfade	100
 skipselect  shiryu
 branch      temple7BOSS
+scene       data/bgs/temple7D-boss/temple7D-boss-video.txt
 z           355 470
 file        data/levels/temple7D-boss.txt
 branch      gameover

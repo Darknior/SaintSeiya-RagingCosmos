@@ -20,6 +20,7 @@ anim idle
 	@cmd setVar "line4" "dead..."
 	@cmd setVar "portraitName" "milo1"
 	@cmd setVar "portraitSide" "right"
+	delay 500
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "Very well, you have proven your"
@@ -39,4 +40,5 @@ anim idle
 	@cmd setVar "dialog_entity" NULL()
 	@cmd finishlevel
 	@cmd suicide
+	delay 50
 	frame	data/chars/dialogs/textbox.png

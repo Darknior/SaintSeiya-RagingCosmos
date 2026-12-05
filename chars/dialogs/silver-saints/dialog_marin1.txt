@@ -20,6 +20,7 @@ anim idle
 	@cmd setVar "line4" "will get the better of you quickly..."
 	@cmd setVar "portraitName" "marin1"
 	@cmd setVar "portraitSide" "right"
+	delay 500
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "Marin... eagle knight... You"
@@ -46,4 +47,5 @@ anim idle
 	@cmd setVar "portraitSide" "right"
 	@cmd setVar "dialog_entity" NULL()
 	@cmd suicide
+	delay 50
 	frame	data/chars/dialogs/textbox.png

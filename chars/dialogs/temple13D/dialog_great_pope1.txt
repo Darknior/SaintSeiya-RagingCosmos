@@ -25,6 +25,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "great_pope1"
 	@cmd setVar "portraitSide" "right"
+	delay 500
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "I didn't come here to hear your"
@@ -92,4 +93,5 @@ anim idle
 	@cmd setVar "dialog_entity" NULL()
 	@cmd setVar "lockButton" 0
 	@cmd suicide
+	delay 50
 	frame	data/chars/dialogs/textbox.png

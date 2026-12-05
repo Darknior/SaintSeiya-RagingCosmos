@@ -427,7 +427,6 @@ anim death
     frame    data/chars/milo/rise5.png
     @cmd spawnDialog "dialog_milo2" 200 100
     frame    data/chars/milo/rise5.png
-    @cmd spawnDialog "dialog_milo3" 200 100
     frame    data/chars/milo/rise5.png
     offset    47 127
     frame    data/chars/milo/death1.png
@@ -439,7 +438,6 @@ anim death
     frame    data/chars/milo/death7.png
     frame    data/chars/milo/death8.png
     frame    data/chars/milo/death9.png
-    @cmd spawnDialog "dialog_milo4" 200 100
     frame    data/chars/milo/death8.png
     frame    data/chars/milo/death9.png
     frame    data/chars/milo/death8.png

@@ -25,6 +25,7 @@ anim idle
 	@cmd setVar "line4" "of Hades!"
 	@cmd setVar "portraitName" "deathmask2"
 	@cmd setVar "portraitSide" "right"
+	delay 500
 	frame	data/chars/dialogs/textbox.png
 
 		delay	250

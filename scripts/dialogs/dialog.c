@@ -28,7 +28,6 @@ void main()
     void owner = getglobalvar("dialog_entity");
     if(owner != self){
         if(liveEntity(owner) != NULL())return;
-        setentityvar(self, "dialog_input", 1);
         setglobalvar("dialog_entity", self);
     }
 

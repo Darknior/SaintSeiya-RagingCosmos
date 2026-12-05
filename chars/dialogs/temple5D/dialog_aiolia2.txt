@@ -20,6 +20,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "aiolia2"
 	@cmd setVar "portraitSide" "right"
+	delay 500
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "Hold on! I've been waiting for"
