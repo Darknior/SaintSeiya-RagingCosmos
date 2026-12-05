@@ -296,6 +296,7 @@ z           378 484
 scene       data/bgs/temple13D-boss/temple13D-boss-intro.txt
 z           378 430
 file        data/levels/temple13D-boss.txt
+scene       data/bgs/temple13D-boss/temple13D-boss-video.txt
 
 #-- ENDING --
 
@@ -917,6 +918,7 @@ skipselect  seiya
 branch      temple13BOSS
 z           378 430
 file        data/levels/temple13D-boss.txt
+scene       data/bgs/temple13D-boss/temple13D-boss-video.txt
 branch      gameover
 scene       data/scenes/gameover.txt
 end
