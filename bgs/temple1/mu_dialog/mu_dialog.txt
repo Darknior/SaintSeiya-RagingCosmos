@@ -1,10 +1,10 @@
 ondrawscript data/scripts/localization_mu.c
+onspawnscript data/scripts/onspawn/mu_dialog.c
 name	 mu_dialog
 type	 panel
 speed	 5
 scroll -0.5
 setlayer 1000
-load dialogbox0
 lifespan 12
 noquake     1 1
 
@@ -13,108 +13,86 @@ anim idle
    loop 1
 	delay     2
 	offset  0 -102
-	summonframe 1 0 0 0 0
-	custentity dialogbox0
-	frame data/sprites/localization/mu-base/mu_dialog_combo.png
+	frame data/chars/dialogs/empty.png
    delay     400
-	frame data/sprites/localization/mu-base/mu_dialog_combo.png
+	frame data/chars/dialogs/empty.png
 
 anim follow1
     loop 1
 	delay     2
 	offset  0 -102
-	summonframe 1 0 0 0 0
-	custentity dialogbox0
-	frame data/sprites/localization/mu-base/mu_dialog_down.png
+	frame data/chars/dialogs/empty.png
    delay     400
-	frame data/sprites/localization/mu-base/mu_dialog_down.png
+	frame data/chars/dialogs/empty.png
 
 anim follow2
     loop 1
 	delay     2
 	offset  0 -102
-	summonframe 1 0 0 0 0
-	custentity dialogbox0
-	frame data/sprites/localization/mu-base/mu_dialog_up.png
+	frame data/chars/dialogs/empty.png
    delay     400
-	frame data/sprites/localization/mu-base/mu_dialog_up.png
+	frame data/chars/dialogs/empty.png
 
 anim follow3
     loop 1
 	delay     2
 	offset  0 -102
-	summonframe 1 0 0 0 0
-	custentity dialogbox0
-	frame data/sprites/localization/mu-base/mu_dialog_special.png
+	frame data/chars/dialogs/empty.png
    delay     400
-	frame data/sprites/localization/mu-base/mu_dialog_special.png
+	frame data/chars/dialogs/empty.png
 
 anim follow4
     loop 1
 	delay     2
 	offset  0 -102
-	summonframe 1 0 0 0 0
-	custentity dialogbox0
-	frame data/sprites/localization/mu-base/mu_dialog_dash.png
+	frame data/chars/dialogs/empty.png
    delay     400
-	frame data/sprites/localization/mu-base/mu_dialog_dash.png
+	frame data/chars/dialogs/empty.png
 
 anim follow5
     loop 1
 	delay     2
 	offset  0 -102
-	summonframe 1 0 0 0 0
-	custentity dialogbox0
-	frame data/sprites/localization/mu-base/mu_dialog_charge.png
+	frame data/chars/dialogs/empty.png
    delay     400
-	frame data/sprites/localization/mu-base/mu_dialog_charge.png
+	frame data/chars/dialogs/empty.png
 
 anim follow6
     loop 1
 	delay     2
 	offset  0 -102
-	summonframe 1 0 0 0 0
-	custentity dialogbox0
-	frame data/sprites/localization/mu-base/mu_dialog_throw.png
+	frame data/chars/dialogs/empty.png
    delay     400
-	frame data/sprites/localization/mu-base/mu_dialog_throw.png
+	frame data/chars/dialogs/empty.png
 
 anim follow7
     loop 1
 	delay     2
 	offset  0 -102
-	summonframe 1 0 0 0 0
-	custentity dialogbox0
-	frame data/sprites/localization/mu-base/mu_dialog_uppercut.png
+	frame data/chars/dialogs/empty.png
    delay     400
-	frame data/sprites/localization/mu-base/mu_dialog_uppercut.png
+	frame data/chars/dialogs/empty.png
 
 anim follow8
     loop 1
 	delay     2
 	offset  0 -102
-	summonframe 1 0 0 0 0
-	custentity dialogbox0
-	frame data/sprites/localization/mu-base/mu_dialog_ultra.png
+	frame data/chars/dialogs/empty.png
    delay     400
-	frame data/sprites/localization/mu-base/mu_dialog_ultra.png
+	frame data/chars/dialogs/empty.png
 
 anim follow9
     loop 1
 	delay     2
 	offset  0 -102
-	summonframe 1 0 0 0 0
-	custentity dialogbox0
-	frame data/sprites/localization/mu-base/mu_dialog_end.png
+	frame data/chars/dialogs/empty.png
    delay     400
-	frame data/sprites/localization/mu-base/mu_dialog_end.png
+	frame data/chars/dialogs/empty.png
 
 anim follow10
     loop 1
 	delay     2
 	offset  0 -102
-	summonframe 1 0 0 0 0
-	custentity dialogbox0
-	frame data/sprites/localization/mu-base/mu_dialog_jump.png
+	frame data/chars/dialogs/empty.png
    delay     400
-	frame data/sprites/localization/mu-base/mu_dialog_jump.png
+	frame data/chars/dialogs/empty.png
