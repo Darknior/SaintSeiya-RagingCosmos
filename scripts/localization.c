@@ -42,6 +42,11 @@ void localizationExport()
 void localizedTextFrame(int x,int y,int width,int height,int layer)
 {
     drawbox(x,y,width,height,layer,rgbcolor(0,0,0),6);
+    localizedTextBorder(x,y,width,height,layer);
+}
+
+void localizedTextBorder(int x,int y,int width,int height,int layer)
+{
     int edge=rgbcolor(255,255,255);
     drawbox(x-1,y-1,width+2,1,layer,edge,0);
     drawbox(x-1,y+height,width+2,1,layer,edge,0);

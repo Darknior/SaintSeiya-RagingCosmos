@@ -846,7 +846,7 @@ anim freespecial4 #Attaque spéciale Punch combo
 
 anim freespecial6 #ULTRA Lightning Plasma
     fastattack 1
-    delay    10
+    delay    25
     offset    29 128
     attack.damage.lethal.disable 1
     hitflash aldebaran_swing
@@ -859,6 +859,7 @@ anim freespecial6 #ULTRA Lightning Plasma
     @cmd     spawnbind "aldebaran_aura" "ANI_IDLE" 0 10 0 1 0
 	 bbox 0 9 50 120
     frame    data/chars/aiolia/special1.png
+    delay    10
     sound data/chars/aiolia/sounds/02-plasma1.wav
     frame    data/chars/aiolia/special2.png
     frame    data/chars/aiolia/special3.png

@@ -7,6 +7,11 @@ ondrawscript	data/scripts/dialogs/dialog.c
 animationscript	data/scripts/dialogs/animation.c
 
 anim idle
+    @script
+    if(frame == 0){
+        setentityvar(getlocalvar("self"), "keep_dialog_combatants", 1);
+    }
+    @end_script
 	loop	0
 	delay	2
 	offset	0 -15
@@ -39,5 +44,6 @@ anim idle
 	@cmd setVar "portraitName" "empty"
 	@cmd setVar "portraitSide" "right"
 	@cmd setVar "dialog_entity" NULL()
+	@cmd spawnDialog "dialog_great_pope3" 200 100
 	@cmd suicide
 	frame	data/chars/dialogs/textbox.png

@@ -468,6 +468,7 @@ anim death
     offset    118 164
     frame    data/chars/aldebaran/rise1.png
     frame    data/chars/aldebaran/rise2.png
+    @cmd spawnDialog "dialog_aldebaran2" 200 100
     frame    data/chars/aldebaran/rise3.png
 
 
@@ -873,7 +874,7 @@ anim freespecial4 # Punch combo
     frame    data/chars/aldebaran/special30.png
 
 anim freespecial6 # Ultra Great Horn ( haut + bouton special)
-    delay    10
+    delay    25
     offset    45 160
     fastattack 1
     energycost  50 1 0
@@ -881,6 +882,7 @@ anim freespecial6 # Ultra Great Horn ( haut + bouton special)
     @cmd     spawnScreen "camus_lights" 0 0 0 0
     sound data/chars/aldebaran/sounds/78-cosmos.wav
     frame    data/chars/aldebaran/special40.png
+    delay    10
     spawnframe 0 0 0 0 1
     subentity aldebaran_ultraGH_back
     frame    data/chars/aldebaran/special41.png

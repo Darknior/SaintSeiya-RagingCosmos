@@ -394,17 +394,17 @@ anim runattack # Attaque en courant
     sound    data/chars/shun/sounds/attack5.wav
     frame    data/chars/shun/attack6.png
     frame    data/chars/shun/attack7.png
-    attack13 104 115 65 20 10 5 0 0 12 20
+    attack13 104 115 65 20 10 5 0 0 5 20
     dropv    3.0 2 0
     frame    data/chars/shun/attack8.png
     attack1 0
     frame    data/chars/shun/attack9.png
-    attack30 104 115 65 20 10 5 0 0 12 20
+    attack30 104 115 65 20 10 5 0 0 5 20
     dropv    3.0 2 0
     frame    data/chars/shun/attack10.png
     attack1 0
     frame    data/chars/shun/attack11.png
-    attack30 104 115 65 20 10 5 0 0 12 20
+    attack30 104 115 65 20 10 5 0 0 5 20
     dropv    3.0 2 0
     frame    data/chars/shun/attack12.png
     attack1 0
@@ -432,7 +432,7 @@ anim attack1 # Attaque combo 1
     frame    data/chars/shun/attack6.png
     frame    data/chars/shun/attack7.png
     delay 10
-	 attack1 104 115 50 20 10 0 0 0 12 20
+	 attack1 104 115 50 20 10 0 0 0 2 20
     frame    data/chars/shun/attack8.png
 	 delay 3
     frame    data/chars/shun/attack9.png
@@ -451,7 +451,7 @@ anim attack2 # Attaque combo 2
     frame    data/chars/shun/attack1.png
     frame    data/chars/shun/attack2.png
     delay 12
-    attack1 80 100 100 26 10 0 0 0 5 20
+    attack1 80 100 100 26 10 0 0 0 3 20
     frame    data/chars/shun/attack3.png
     delay 3
     frame    data/chars/shun/attack4.png
@@ -468,7 +468,7 @@ anim attack3 # Attaque combo 3
     frame    data/chars/shun/attack17.png
     frame    data/chars/shun/attack18.png
     delay 12
-	 attack1 108 100 50 50 10 0 0 0 15 20
+	 attack1 108 100 50 50 10 0 0 0 4 20
     frame    data/chars/shun/attack19.png
     delay 3
     frame    data/chars/shun/attack20.png
@@ -485,7 +485,7 @@ anim attack4 # Attaque combo 4
     frame    data/chars/shun/attack22.png
     frame    data/chars/shun/attack23.png
     delay 12
-	 attack2 93 100 65 50 10 0 1 0 15 20
+	 attack2 93 100 65 50 10 0 1 0 5 20
     frame    data/chars/shun/attack24.png
     delay 3
     frame    data/chars/shun/attack25.png
@@ -493,6 +493,7 @@ anim attack4 # Attaque combo 4
     frame    data/chars/shun/attack27.png
 
 anim attack5 # Attaque combo 5
+    quakeframe 3 1 2
     jugglecost  1
     delay 8
     offset    39 196
@@ -503,7 +504,7 @@ anim attack5 # Attaque combo 5
     frame    data/chars/shun/attack28.png
     frame    data/chars/shun/attack29.png
     frame    data/chars/shun/attack30.png
-    attack20 55 100 120 50 10 1 1 0 0 20
+    attack20 55 100 120 50 10 1 1 0 6 20
     dropv     5.0 0.5
     frame    data/chars/shun/attack31.png
     delay 16
@@ -523,35 +524,35 @@ anim attack10 # charge attack (laisser punch appuyé 2 sec pour executer)
     frame    data/chars/shun/attack65.png
     frame    data/chars/shun/attack66.png
     frame    data/chars/shun/attack67.png
-	attack 60 50 300 40 8 0 0 0 0 20
+	attack 60 50 300 40 8 0 0 0 2 20
     frame    data/chars/shun/attack68.png
 	attack 0
     frame    data/chars/shun/attack70.png
-	attack 60 50 300 40 8 0 0 0 0 20
+	attack 60 50 300 40 8 0 0 0 2 20
     frame    data/chars/shun/attack71.png
 	attack 0
     frame    data/chars/shun/attack72.png
-	attack 60 50 300 40 8 0 0 0 0 20
+	attack 60 50 300 40 8 0 0 0 2 20
     frame    data/chars/shun/attack73.png
 	attack 0
     frame    data/chars/shun/attack74.png
-	attack 60 50 300 40 8 0 0 0 0 20
+	attack 60 50 300 40 8 0 0 0 2 20
     frame    data/chars/shun/attack71.png
 	attack 0
     frame    data/chars/shun/attack72.png
-	attack 60 50 300 40 8 0 0 0 0 20
+	attack 60 50 300 40 8 0 0 0 2 20
     frame    data/chars/shun/attack73.png
 	attack 0
     frame    data/chars/shun/attack74.png
-	attack 60 50 300 40 8 0 0 0 0 20
+	attack 60 50 300 40 8 0 0 0 2 20
     frame    data/chars/shun/attack71.png
 	attack 0
     frame    data/chars/shun/attack72.png
-	attack 60 50 300 40 8 0 0 0 0 20
+	attack 60 50 300 40 8 0 0 0 2 20
     frame    data/chars/shun/attack73.png
 	attack 0
     frame    data/chars/shun/attack74.png
-	attack 60 50 300 40 8 0 0 0 0 20
+	attack 60 50 300 40 8 0 0 0 2 20
     frame    data/chars/shun/attack75.png
 	attack 0
     frame    data/chars/shun/attack76.png
@@ -578,7 +579,7 @@ anim grabattack #Saisie Coup de genou X2
     frame    data/chars/shun/attackbackward3.png
     frame    data/chars/shun/attackbackward4.png
     frame    data/chars/shun/attackbackward5.png
-	 attack1 69 42 50 29 5 0 0 0 15 20
+	 attack1 69 42 50 29 5 0 0 0 3 20
     frame    data/chars/shun/attackbackward6.png
 	 attack1 0
     frame    data/chars/shun/attackbackward7.png
@@ -586,13 +587,14 @@ anim grabattack #Saisie Coup de genou X2
     frame    data/chars/shun/attackbackward1.png
 
 anim grabattack2 #Saisie Coup finisher
+    quakeframe 1 1 2
     delay 12
     offset    69 138
     bbox 31 26 51 112
     hitflash flashbig
     frame    data/chars/shun/grabattack1.png
     delay 20
-	 attack3 93 40 50 26 10 1 0 0 15 20
+	 attack3 93 40 50 26 10 1 0 0 6 20
     frame    data/chars/shun/grabattack2.png
     delay 12
     frame    data/chars/shun/grabattack1.png
@@ -719,7 +721,7 @@ anim jumpattack #Attaque sautée statique
     frame    data/chars/shun/jumpspecial4.png
     delay 10
     jumpframe  2 0 0
-    attack4 86 99 100 90 10 1 0 0 12 30
+    attack4 86 99 100 90 10 1 0 0 3 30
 	 dropv    4.0 1.0 0.0
     frame    data/chars/shun/jumpspecial5.png
     frame    data/chars/shun/jumpspecial6.png
@@ -734,7 +736,7 @@ anim jumpforward #Attaque sautée vers l'avant
     frame    data/chars/shun/jumpspecial4.png
     delay 10
     jumpframe  2 -1 2.5
-    attack4 86 99 100 90 10 1 0 0 12 30
+    attack4 86 99 100 90 10 1 0 0 3 30
 	 dropv    6.0 2.0 0.0
     frame    data/chars/shun/jumpspecial5.png
     frame    data/chars/shun/jumpspecial6.png
@@ -750,7 +752,7 @@ anim runjumpattack # Attaque sautée en courant
     frame    data/chars/shun/jumpspecial4.png
     delay 10
     jumpframe  2 -1.5 3.5
-    attack4 86 99 100 90 10 1 0 0 12 30
+    attack4 86 99 100 90 10 1 0 0 4 30
 	 dropv    6.0 2.0 0.0
     frame    data/chars/shun/jumpspecial5.png
     frame    data/chars/shun/jumpspecial6.png
@@ -765,7 +767,7 @@ anim jumpattack2 #Attaque sautée vers le bas (Bas + attaque)
     frame    data/chars/shun/downattack1.png
     frame    data/chars/shun/downattack2.png
     jumpframe  2 -2 0
-	 attack4 73 164 100 50 10 10 0 0 13 30
+	 attack4 73 164 100 50 10 10 0 0 3 30
     dropv    2 5
     delay 12
     frame    data/chars/shun/downattack3.png
@@ -1137,7 +1139,7 @@ anim    attackbackward  # Attaque arrière native (b + a1)
     delay 10
     frame    data/chars/shun/backattack1.png
     delay 15
-    attack20   6 36 60 50 10 12 0 0 0 30
+    attack20   6 36 60 50 10 12 0 0 5 30
     dropv    3.5 1 0
     frame    data/chars/shun/backattack3.png
     delay 8
@@ -1161,11 +1163,11 @@ anim    attackboth  # Attaque de mêlée native (j + a1)
     offset    70 184
     frame    data/chars/shun/uppercut1.png
     frame    data/chars/shun/uppercut2.png
-	 attack30 82 87 100 100 10 5 0 0 12 30
+	 attack30 82 87 100 100 10 5 0 0 4 30
     dropv    5 1.5
     frame    data/chars/shun/uppercut3.png
     frame    data/chars/shun/uppercut4.png
-    attack30 82 87 100 100 10 5 0 0 12 30
+    attack30 82 87 100 100 10 5 0 0 4 30
     dropv    5 1.5
     frame    data/chars/shun/uppercut5.png
     frame    data/chars/shun/uppercut4.png
@@ -1191,35 +1193,35 @@ anim    freespecial2    # Thunder Wave (Avant + Bouton Special)
     frame    data/chars/shun/special2.png
     sound data/chars/shun/sounds/forward_punch.wav
     frame    data/chars/shun/special3.png
- 	 attack5 150 290 300 30 10 0 0 0 5 30
+ 	 attack5 150 290 300 30 10 0 0 0 2 30
     frame    data/chars/shun/special4.png
  	 attack1 0
     frame    data/chars/shun/special5.png
-	 attack5 150 290 300 30 10 0 0 0 5 30
+	 attack5 150 290 300 30 10 0 0 0 2 30
     frame    data/chars/shun/special6.png
 	 attack1 0
     frame    data/chars/shun/special7.png
-	 attack5 150 290 300 30 10 0 0 0 5 30
+	 attack5 150 290 300 30 10 0 0 0 2 30
     frame    data/chars/shun/special8.png
 	 attack1 0
     frame    data/chars/shun/special9.png
-	 attack5 150 290 300 30 10 0 0 0 5 30
+	 attack5 150 290 300 30 10 0 0 0 2 30
     frame    data/chars/shun/special10.png
     attack1 0
     frame    data/chars/shun/special11.png
-    attack5 150 290 300 30 10 0 0 0 5 30
+    attack5 150 290 300 30 10 0 0 0 2 30
     frame    data/chars/shun/special12.png
     attack1 0
     frame    data/chars/shun/special13.png
-    attack5 150 290 300 30 10 0 0 0 5 30
+    attack5 150 290 300 30 10 0 0 0 2 30
     frame    data/chars/shun/attack41.png
     attack1 0
     frame    data/chars/shun/attack42.png
-    attack5 150 290 300 30 10 0 0 0 5 30
+    attack5 150 290 300 30 10 0 0 0 2 30
     frame    data/chars/shun/attack43.png
     attack1 0
     frame    data/chars/shun/attack44.png
-    attack5 150 290 300 30 10 0 0 0 5 30
+    attack5 150 290 300 30 10 0 0 0 2 30
     frame    data/chars/shun/attack45.png
     attack1 0
     frame    data/chars/shun/attack46.png
@@ -1274,7 +1276,7 @@ anim    freespecial4   # Attaque arrière (a3)
     delay 10
     frame    data/chars/shun/backattack1.png
     frame    data/chars/shun/backattack3.png
-	 attack20 15 76 60 50 10 12 0 0 0 30
+	 attack20 15 76 60 50 10 12 0 0 5 30
     dropv    3.5 1 0
     frame    data/chars/shun/backattack4.png
     frame    data/chars/shun/backattack5.png
@@ -1301,29 +1303,29 @@ anim freespecial5 # Uppercut (Haut + Bouton Special)
     frame    data/chars/shun/uppercut3.png
     frame    data/chars/shun/uppercut4.png
     frame    data/chars/shun/uppercut5.png
-	 attack 100 300 100 100 5 1 0 0 0 15
+	 attack 100 300 100 100 5 1 0 0 2 15
     dropv     4 0
     frame    data/chars/shun/uppercut6.png
     frame    data/chars/shun/uppercut7.png
     frame    data/chars/shun/uppercut8.png
     attack 0
     frame    data/chars/shun/uppercut9.png
-    attack 100 300 100 100 5 1 1 0 0 15
+    attack 100 300 100 100 5 1 1 0 2 15
     dropv     3 0
     frame    data/chars/shun/uppercut10.png
     attack 0
     frame    data/chars/shun/uppercut11.png
-    attack 100 300 100 100 5 1 1 0 0 15
+    attack 100 300 100 100 5 1 1 0 2 15
     dropv     3 0
     frame    data/chars/shun/uppercut12.png
     attack 0
     frame    data/chars/shun/uppercut13.png
-    attack 100 300 100 100 5 1 1 0 0 15
+    attack 100 300 100 100 5 1 1 0 2 15
     dropv     3 0
     frame    data/chars/shun/uppercut14.png
     attack 0
     frame    data/chars/shun/uppercut15.png
-    attack 100 300 100 100 5 1 1 0 0 15
+    attack 100 300 100 100 5 1 1 0 2 15
     dropv     3 0
     frame    data/chars/shun/uppercut16.png
     offset    203 310
@@ -1332,6 +1334,7 @@ anim freespecial5 # Uppercut (Haut + Bouton Special)
     frame    data/chars/shun/special1.png
 	
 anim freespecial6 # Nebular Chain! ( Bas + bouton special)
+    quakeframe 47 1 3
     jugglecost  3
     delay 10
     otg 1
@@ -1380,70 +1383,70 @@ anim freespecial6 # Nebular Chain! ( Bas + bouton special)
     frame    data/chars/shun/special19.png
     @cmd     spawnScreen "shun_chain" 0 0 0 0
     frame    data/chars/shun/special20.png
-    attack 50 200 1000 35 10 0 0 0 0 30
+    attack 50 200 1000 35 10 0 0 0 2 30
     frame    data/chars/shun/special21.png
     attack 0
     frame    data/chars/shun/special22.png
-    attack 50 235 1000 35 10 0 0 0 0 30
+    attack 50 235 1000 35 10 0 0 0 2 30
     @cmd     spawnScreen "shun_lights" 0 0 0 0
     frame    data/chars/shun/special23.png
     attack 0
     frame    data/chars/shun/special24.png
-    attack 50 276 1000 35 10 0 0 0 0 30
+    attack 50 276 1000 35 10 0 0 0 2 30
     @cmd     spawnScreen "shun_chainB" 0 0 0 0
     frame    data/chars/shun/special25.png
     attack 0
     frame    data/chars/shun/special26.png
-    attack30 50 200 1000 35 10 0 0 0 0 30
+    attack30 50 200 1000 35 10 0 0 0 2 30
     frame    data/chars/shun/special19.png
     attack 0
     frame    data/chars/shun/special19.png
-    attack 50 235 1000 35 10 0 0 0 0 30
+    attack 50 235 1000 35 10 0 0 0 2 30
     frame    data/chars/shun/special19.png
     @cmd     spawnScreen "shun_chainC" 0 0 0 0
     attack 0
     frame    data/chars/shun/special19.png
-    attack30 50 276 1000 35 10 0 0 0 0 30
+    attack30 50 276 1000 35 10 0 0 0 2 30
     frame    data/chars/shun/special19.png
     attack 0
     frame    data/chars/shun/special19.png
-    attack 50 200 1000 35 10 0 0 0 0 30
+    attack 50 200 1000 35 10 0 0 0 2 30
     frame    data/chars/shun/special19.png
     attack 0
     frame    data/chars/shun/special19.png
-    attack30 50 235 1000 35 10 0 0 0 0 30
+    attack30 50 235 1000 35 10 0 0 0 2 30
     frame    data/chars/shun/special19.png
     attack 0
     frame    data/chars/shun/special19.png
-    attack 50 276 1000 35 10 0 0 0 0 30
+    attack 50 276 1000 35 10 0 0 0 2 30
     frame    data/chars/shun/special19.png
     attack 0
     frame    data/chars/shun/special19.png
-    attack 50 200 1000 35 10 0 0 0 0 30
+    attack 50 200 1000 35 10 0 0 0 2 30
     frame    data/chars/shun/special19.png
     @cmd     spawnScreen "shun_chain" 0 0 0 0
     attack 0
     frame    data/chars/shun/special19.png
-    attack 50 235 1000 35 10 0 0 0 0 30
+    attack 50 235 1000 35 10 0 0 0 2 30
     frame    data/chars/shun/special19.png
     attack 0
     frame    data/chars/shun/special19.png
-    attack30 50 276 1000 35 10 0 0 0 0 30
+    attack30 50 276 1000 35 10 0 0 0 2 30
     frame    data/chars/shun/special19.png
     attack 0
     frame    data/chars/shun/special19.png
     @cmd     spawnScreen "shun_chainB" 0 0 0 0
-    attack30 50 200 1000 35 10 5 0 0 0 30
+    attack30 50 200 1000 35 10 5 0 0 2 30
     dropv    2 5
     frame    data/chars/shun/special19.png
     attack 0
     frame    data/chars/shun/special19.png
-    attack30 50 235 1000 35 10 5 0 0 0 30
+    attack30 50 235 1000 35 10 5 0 0 2 30
     dropv    2 5
     frame    data/chars/shun/special19.png
     attack 0
     frame    data/chars/shun/special19.png
-    attack30 50 276 1000 35 10 5 0 0 0 30
+    attack30 50 276 1000 35 10 5 0 0 2 30
     dropv    2 5
     delay 10
     frame    data/chars/shun/special13.png
@@ -1471,7 +1474,7 @@ anim freespecial7   # Coup de pied haut
     frame    data/chars/shun/attack22.png
     frame    data/chars/shun/attack23.png
     delay 12
-	 attack7 79 100 90 50 10 1 0 0 15 25
+	 attack7 79 100 90 50 10 1 0 0 5 25
     dropv    5.0 0.5
     frame    data/chars/shun/attack24.png
     delay 6
@@ -1489,7 +1492,7 @@ anim freespecial8   # Balayette
     sound    data/sounds/punch.wav
     frame    data/chars/shun/slide1.png
     delay 14
-	 attack8 63 62 80 65 10 0 0 0 12 25
+	 attack8 63 62 80 65 10 0 0 0 4 25
     dropv    5.0 0.5
     frame    data/chars/shun/slide2.png
     delay 9
@@ -1498,13 +1501,14 @@ anim freespecial8   # Balayette
     frame    data/chars/shun/slide0.png
 
 anim freespecial9
+    quakeframe 1 1 2
     otg 1
     delay 10
     offset    87 171
     sound data/sounds/punch.wav
     frame    data/chars/shun/jumpattack21.png
     jumpframe 2 -2 0
-    attack4 62 21 67 26 10 0 0 0 5 12
+    attack4 62 21 67 26 10 0 0 0 6 12
 	 dropv    4.0 1.0 0.0
     frame    data/chars/shun/jumpattack22.png
     frame    data/chars/shun/jumpattack23.png

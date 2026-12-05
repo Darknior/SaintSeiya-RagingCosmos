@@ -401,6 +401,7 @@ anim death
     frame    data/chars/gemini/rise2.png
     frame    data/chars/gemini/rise3.png
     frame    data/chars/gemini/rise4.png
+    @cmd spawnDialog "dialog_gemini2" 200 100
     frame    data/chars/gemini/rise5.png
 
 #// BLOOD / FIRE / ICE / SHOCK animations /////////////////////////////////////////////////
@@ -879,7 +880,7 @@ anim freespecial5    #Teleportation
     frame    data/chars/gemini/riseattack1.png
 
 anim freespecial6 # Another dimension
-    delay    10
+    delay    25
     offset    66 144
     energycost  50 1 0
     fastattack 1
@@ -892,6 +893,7 @@ anim freespecial6 # Another dimension
     subentity gemini_dimension_back
     hitflash flashbig
     frame    data/chars/gemini/special1.png
+    delay    10
     sound data/chars/gemini/sounds/01-dimension.wav
     @cmd     spawnbind "gemini_ultra" "ANI_IDLE" 0 10 0 1 0
     frame    data/chars/gemini/special2.png

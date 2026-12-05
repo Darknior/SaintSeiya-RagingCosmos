@@ -465,7 +465,6 @@ anim death
     frame    data/chars/shaka/death1.png
     frame    data/chars/shaka/death2.png
     frame    data/chars/shaka/death3.png
-    @cmd spawnDialog "dialog_shaka3" 200 100
     frame    data/chars/shaka/death4.png
     frame    data/chars/shaka/death5.png
     frame    data/chars/shaka/death6.png
@@ -477,7 +476,6 @@ anim death
     frame    data/chars/shaka/death12.png
     frame    data/chars/shaka/death13.png
     frame    data/chars/shaka/death14.png
-    @cmd spawnDialog "dialog_shaka4" 200 100
     frame    data/chars/shaka/death14.png
 
     
@@ -1026,7 +1024,7 @@ anim freespecial5 # Blood Sea
 
 anim freespecial6 # Ten Bu Ho Rin
     range 0 300
-    delay    20
+    delay    35
     offset    66 149
     energycost  50 1
     hitflash shaka_flame
@@ -1040,6 +1038,7 @@ anim freespecial6 # Ten Bu Ho Rin
     @cmd     spawnbind "shaka_circlesB" "ANI_IDLE" 0 10 0 0 0
     @cmd     spawnbind "shaka_cosmos" "ANI_IDLE" 0 0 0 0 0
     frame    data/chars/shaka/special22.png
+    delay    20
     @cmd     spawnbind "shaka_budda" "ANI_IDLE" 0 10 0 0 0
     frame    data/chars/shaka/special23.png
     frame    data/chars/shaka/special21.png

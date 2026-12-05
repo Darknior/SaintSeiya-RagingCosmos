@@ -87,6 +87,9 @@ load camus_lights
 load shaka_lotus_petals
 load aldebaran_block
 load aldebaran_aura
+load dialog_aphrodite1
+load dialog_aphrodite2
+load aphrodite_idle
 
 
 #-- PALETTES --------------------------------------------------------
@@ -779,7 +782,7 @@ anim freespecial4 # Rosefield
 
 anim freespecial6 # Ultra Bloody rose
     range 300 900
-    delay    10
+    delay    25
     offset    58 144
     fastattack 1
     @cmd     spawnScreen "aphrodite_ultra" 0 0 0 0
@@ -791,6 +794,7 @@ anim freespecial6 # Ultra Bloody rose
     @cmd     spawnbind "aphrodite_big_roses_white" "ANI_IDLE" 0 10 0 0 0
 	 bbox 42 16 45 130
     frame    data/chars/aphrodite/special15.png
+    delay    10
     sound data/chars/aphrodite/sounds/03.wav
     frame    data/chars/aphrodite/special14.png
     frame    data/chars/aphrodite/special13.png

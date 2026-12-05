@@ -62,5 +62,6 @@ anim idle
 	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "dialog_entity" NULL()
+	@cmd spawnDialog "dialog_shura4" 200 100
 	@cmd suicide
 	frame	data/chars/dialogs/textbox.png

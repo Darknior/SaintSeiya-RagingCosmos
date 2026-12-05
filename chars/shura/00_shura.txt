@@ -421,6 +421,17 @@ anim fall7 # chutte apres etre Grab
     frame    data/chars/shura/fall3.png
     frame    data/chars/shura/fall3.png
 
+anim death
+    delay    15
+    offset    75 157
+    frame    data/chars/shura/fall1.png
+    offset    71 160
+    frame    data/chars/shura/fall2.png
+    offset    71 151
+    frame    data/chars/shura/fall3.png
+    @cmd spawnDialog "dialog_shura2" 200 100
+    frame    data/chars/shura/fall3.png
+
 anim rise # Se releve avec compteur de chuttes
     offset    79 154
     delay    25
@@ -760,6 +771,8 @@ anim freespecial4 # Slash simple lame
 	 attack20 590 76 62 131 30 1 0 0 50 20
     frame    data/chars/shura/fsp24.png
     frame    data/chars/shura/fsp25.png
+    attack20 0
+    delay    20
     frame    data/chars/shura/fsp4.png
 
 anim freespecial5 # Slash double lame

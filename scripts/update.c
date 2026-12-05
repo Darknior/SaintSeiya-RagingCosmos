@@ -1,3 +1,5 @@
+#import "data/scripts/gold_boss_test_damage.c"
+
 void main()
 {//
     if(openborvariant("in_menuscreen")==1 || openborvariant("in_titlescreen")){
@@ -13,6 +15,7 @@ void main()
       setglobalvar("C1", 0);
 
     } else if(openborvariant("in_level")==1){
+      boostGoldBossTestDamage();
       int K1 = getglobalvar("Kalah1");
       int K2 = getglobalvar("Kalah2");
       int K3 = getglobalvar("Kalah3");

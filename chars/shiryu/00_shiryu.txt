@@ -424,7 +424,7 @@ anim attack1 # Attaque combo 1
     bbox     31 15 30 115
     frame    data/chars/shiryu/attack1.png
     frame    data/chars/shiryu/attack2.png
-    attack1   70 34 60 20 10 0 0 0 12 20
+    attack1   70 34 60 20 10 0 0 0 2 20
     frame    data/chars/shiryu/attack3.png
     frame    data/chars/shiryu/attack4.png
     frame    data/chars/shiryu/attack5.png
@@ -439,7 +439,7 @@ anim attack2 # Attaque combo 2
     frame    data/chars/shiryu/attack21.png
     frame    data/chars/shiryu/attack22.png
     frame    data/chars/shiryu/attack23.png
-    attack1  62 21 67 26 10 0 0 0 12 20
+    attack1  62 21 67 26 10 0 0 0 3 20
     frame    data/chars/shiryu/attack24.png
     frame    data/chars/shiryu/attack25.png
 
@@ -450,7 +450,7 @@ anim attack3 # Attaque combo 3
     bbox     34 29 35 100
     frame    data/chars/shiryu/attack31.png
     frame    data/chars/shiryu/attack32.png
-    attack1   78 52 60 20 10 0 0 0 12 20
+    attack1   78 52 60 20 10 0 0 0 4 20
     bbox     68 30 35 100
     frame    data/chars/shiryu/attack33.png
 
@@ -461,12 +461,13 @@ anim attack4 # Attaque combo 4
     hitflash flashmedium
     frame    data/chars/shiryu/attack41.png
     frame    data/chars/shiryu/attack42.png
-    attack2  62 21 67 26 10 0 1 0 10 20
+    attack2  62 21 67 26 10 0 1 0 5 20
     frame    data/chars/shiryu/attack43.png
     frame    data/chars/shiryu/attack44.png
     frame    data/chars/shiryu/attack45.png
 
 anim attack5 # Attaque combo 5
+    quakeframe 3 1 2
     jugglecost  1
     delay    10
     offset   39 130
@@ -475,7 +476,7 @@ anim attack5 # Attaque combo 5
     frame    data/chars/shiryu/attack52.png
     sound    data/chars/shiryu/sounds/attack7.wav
     frame    data/chars/shiryu/attack53.png
-    attack20  62 21 67 26 10 1 1 0 50 20
+    attack20  62 21 67 26 10 1 1 0 6 20
     frame    data/chars/shiryu/attack54.png
     frame    data/chars/shiryu/attack55.png
     delay 12
@@ -493,7 +494,7 @@ anim attack10 # charge attack (laisser punch appuyé 2 sec pour executer)
     @cmd     spawnbind "shiryu_dragon_punch" "ANI_IDLE" 0 1 0 1 0
     frame    data/chars/shiryu/attack1.png
     frame    data/chars/shiryu/attack2.png
-    attack30   70 34 60 20 10 1 0 0 50 20
+    attack30   70 34 60 20 10 1 0 0 6 20
     frame    data/chars/shiryu/attack3.png
     frame    data/chars/shiryu/attack4.png
     frame    data/chars/shiryu/attack5.png
@@ -520,17 +521,18 @@ anim grabattack # Choppe, Coup de genou X2
     bbox     34 29 35 100
     frame    data/chars/shiryu/attack31.png
     frame    data/chars/shiryu/attack32.png
-	attack 98 52 40 20 6 0 0 0 12 20
+	attack 98 52 40 20 6 0 0 0 3 20
     bbox     68 30 35 100
     frame    data/chars/shiryu/attack33.png
 
 anim grabattack2 # Choppe, Coup finisher
+    quakeframe 2 1 2
     delay    7
     offset   77 127
     hitflash flashbig
     frame    data/chars/shiryu/attack41.png
     frame    data/chars/shiryu/attack42.png
-	attack 120 4 40 40 10 1 0 0 20 25
+	attack 120 4 40 40 10 1 0 0 6 25
     frame    data/chars/shiryu/attack43.png
     frame    data/chars/shiryu/attack44.png
     frame    data/chars/shiryu/attack45.png
@@ -674,7 +676,7 @@ anim jumpattack  # Attaque sautée statique
     frame    data/chars/shiryu/jumpattack1.png
     frame    data/chars/shiryu/jumpattack2.png
     jumpframe  2 0 0
-    attack4  62 21 67 26 10 1 0 0 5 12
+    attack4  62 21 67 26 10 1 0 0 3 12
     dropv    4.0 1.0 0.0
     frame    data/chars/shiryu/jumpattack3.png
     frame    data/chars/shiryu/jumpattack3.png
@@ -686,7 +688,7 @@ anim jumpforward  # Attaque sautée vers l avant
     frame    data/chars/shiryu/jumpattack1.png
     frame    data/chars/shiryu/jumpattack2.png
     jumpframe  2 -1 2.5
-    attack4  62 21 67 26 10 1 0 0 5 12
+    attack4  62 21 67 26 10 1 0 0 3 12
     dropv    4.0 1.0 0.0
     frame    data/chars/shiryu/jumpattack3.png
     frame    data/chars/shiryu/jumpattack3.png
@@ -698,7 +700,7 @@ anim runjumpattack # Attaque sautée en courant
     frame    data/chars/shiryu/jumpforward1.png
     frame    data/chars/shiryu/jumpforward2.png
     jumpframe  2 -1.5 3.5
-    attack4  62 21 67 26 10 1 0 0 5 12
+    attack4  62 21 67 26 10 1 0 0 4 12
     dropv    6.0 2.0 0.0
     frame    data/chars/shiryu/jumpforward3.png
 
@@ -711,7 +713,7 @@ anim jumpattack2 # Attaque sautée vers le bas (Bas + attaque)
     frame    data/chars/shiryu/jumpattack22.png
     frame    data/chars/shiryu/jumpattack23.png
     jumpframe  2 -2 0
-    attack4  62 21 67 26 10 0 0 0 5 12
+    attack4  62 21 67 26 10 0 0 0 3 12
     dropv    4.0 1.0 0.0
     frame    data/chars/shiryu/jumpattack24.png
     frame    data/chars/shiryu/jumpattack23.png
@@ -1063,7 +1065,7 @@ anim attackbackward  # Attaque arrière native (b + a1)
     unsummonframe  12
     frame    data/chars/shiryu/attack62.png
     frame    data/chars/shiryu/attack63.png
-    attack20   0 16 70 50 10 1 0 0 0 25
+    attack20   0 16 70 50 10 1 0 0 5 25
     frame    data/chars/shiryu/attack64.png
     frame    data/chars/shiryu/attack65.png
     frame    data/chars/shiryu/attack66.png
@@ -1081,12 +1083,12 @@ anim attackboth  # Attaque de mêlée native (j + a1)
     frame    data/chars/shiryu/attackbackward1.png
     frame    data/chars/shiryu/attackbackward2.png
     bbox     43 31 50 100
-    attack1  7 28 120 35 10 0 0 0 0 30
+    attack1  7 28 120 35 10 0 0 0 4 30
     frame    data/chars/shiryu/attackbackward3.png
     attack1  0
     @cmd     spawnbind "shiryu_whirl" "ANI_IDLE" 0 1 0 1 0
     frame    data/chars/shiryu/attackbackward4.png
-    attack1  55 35 84 29 10 1 0 0 0 30
+    attack1  55 35 84 29 10 1 0 0 4 30
     dropv    3.5 1 0
     frame    data/chars/shiryu/attackbackward5.png
     bbox     0 0 0 0
@@ -1112,12 +1114,12 @@ anim freespecial  # Attaque de mêlée (Bouton special, a2)
     frame    data/chars/shiryu/attackbackward1.png
     frame    data/chars/shiryu/attackbackward2.png
     bbox     43 31 50 100
-    attack1  7 28 120 35 10 0 0 0 0 30
+    attack1  7 28 120 35 10 0 0 0 4 30
     frame    data/chars/shiryu/attackbackward3.png
     attack1  0
     @cmd     spawnbind "shiryu_whirl" "ANI_IDLE" 0 1 0 1 0
     frame    data/chars/shiryu/attackbackward4.png
-    attack1  55 35 84 29 10 1 0 0 0 30
+    attack1  55 35 84 29 10 1 0 0 4 30
     dropv    3.5 1 0
     frame    data/chars/shiryu/attackbackward5.png
     bbox     0 0 0 0
@@ -1209,7 +1211,7 @@ anim freespecial4    # Attaque arrière (a3)
     delay    10
     frame    data/chars/shiryu/attackbackward21.png
     delay    15
-    attack20   20 36 60 50 10 12 0 0 0 30
+    attack20   20 36 60 50 10 12 0 0 5 30
     dropv    3.5 1 0
     frame    data/chars/shiryu/attackbackward22.png
     delay    8
@@ -1227,28 +1229,28 @@ anim freespecial5 # Uppercut (Bas, Avant, a1)
     delay    5
     sound    data/chars/shiryu/sounds/uppercut.wav
     frame    data/chars/shiryu/uppercut1.png
-    attack2  59 63 50 84 10 0 0 0 0 20
+    attack2  59 63 50 84 10 0 0 0 2 20
     frame    data/chars/shiryu/uppercut2.png
     delay    5
     attack1  0
     frame    data/chars/shiryu/uppercut3.png
     sound    data/chars/shiryu/sounds/uppercut2.wav
-    attack2  59 63 50 84 10 0 0 0 0 20
+    attack2  59 63 50 84 10 0 0 0 2 20
     frame    data/chars/shiryu/uppercut4.png
     @cmd     spawnbind "shiryu_uppercut" "ANI_IDLE" 0 1 0 1 0
     attack1  0
     delay    10
     frame    data/chars/shiryu/uppercut5.png
-    attack20  59 63 50 84 10 12 0 0 0 20
+    attack20  59 63 50 84 10 12 0 0 2 20
     dropv    6.0 2 0
     frame    data/chars/shiryu/uppercut6.png
     attack1  0
     frame    data/chars/shiryu/uppercut7.png
-    attack2  59 63 50 84 10 0 0 0 0 20
+    attack2  59 63 50 84 10 0 0 0 2 20
     frame    data/chars/shiryu/uppercut8.png
     attack1  0
     frame    data/chars/shiryu/uppercut9.png
-    attack20  59 63 50 84 10 12 0 0 0 20
+    attack20  59 63 50 84 10 12 0 0 2 20
     dropv    6.0 2 0
     frame    data/chars/shiryu/uppercut10.png
     attack1  0
@@ -1256,6 +1258,7 @@ anim freespecial5 # Uppercut (Bas, Avant, a1)
     frame    data/chars/shiryu/uppercut11.png
 
 anim freespecial6 # Rozan Shoryuha ( ULTRA, haut + bouton special a2)
+    quakeframe 8 1 3
     jugglecost  3
     fastattack  1
     delay    13
@@ -1308,7 +1311,7 @@ anim freespecial7    # Coup de pied haut (haut+a1)
     hitflash flashmedium
     frame    data/chars/shiryu/attack41.png
     frame    data/chars/shiryu/attack42.png
-    attack7  62 21 67 26 10 1 0 0 10 12
+    attack7  62 21 67 26 10 1 0 0 5 12
     dropv    5.0 0.5
     frame    data/chars/shiryu/attack43.png
     frame    data/chars/shiryu/attack44.png
@@ -1323,12 +1326,13 @@ anim freespecial8    # Balayette (bas+a1)
     frame    data/chars/shiryu/slide0.png
     sound    data/sounds/punch.wav
     frame    data/chars/shiryu/slide1.png
-    attack8  23 100 100 26 10 0 0 0 12 20
+    attack8  23 100 100 26 10 0 0 0 4 20
     dropv    5.0 0.5
     frame    data/chars/shiryu/slide2.png
     frame    data/chars/shiryu/slide3.png
 
 anim freespecial9    # Attaque au sol
+    quakeframe 2 1 2
     range 0 100
     rangea 0 5
     rangez -20 20
@@ -1342,7 +1346,7 @@ anim freespecial9    # Attaque au sol
     frame    data/chars/shiryu/downattack-0.png
     sound    data/sounds/punch.wav
     frame    data/chars/shiryu/downattack-1.png
-	 attack20 78 100 50 50 10 1 0 0 15 30
+	 attack20 78 100 50 50 10 1 0 0 6 30
     dropv    3 4
     frame    data/chars/shiryu/downattack-2.png
     frame    data/chars/shiryu/downattack-3.png

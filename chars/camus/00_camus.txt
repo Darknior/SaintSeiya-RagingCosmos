@@ -387,7 +387,6 @@ anim death
     frame    data/chars/camus/special24.png
     @cmd spawnDialog "dialog_camus2" 200 100
     frame    data/chars/camus/death7.png
-    @cmd spawnDialog "dialog_camus3" 200 100
     frame    data/chars/camus/death7.png
 
 #// BLOOD / FIRE / ICE / SHOCK animations /////////////////////////////////////////////////
@@ -672,7 +671,7 @@ anim freespecial3 #Camus ice star
 
 anim freespecial6 # Aurora execution ( haut + bouton special)
     range 300 900
-    delay    10
+    delay    25
     bbox 46 26 50 120
     offset    81 150
     hitflash hyoga_swing
@@ -680,6 +679,7 @@ anim freespecial6 # Aurora execution ( haut + bouton special)
     @cmd     spawnScreen "camus_lights" 0 0 0 0
     sound data/chars/camus/sounds/05-constellation.wav
     frame    data/chars/camus/special29.png
+    delay    10
     spawnframe 0 0 0 0 1
     subentity camus_constellation
     energycost  50 1 0

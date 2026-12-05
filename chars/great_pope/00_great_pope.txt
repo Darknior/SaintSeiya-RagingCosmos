@@ -503,6 +503,7 @@ anim freespecial2 #Attaque spéciale Punch combo
     frame    data/chars/great_pope/special30.png
     frame    data/chars/great_pope/special31.png
     attack1 0
+    delay    20
     frame    data/chars/great_pope/special24.png
     frame    data/chars/great_pope/special23.png
 

@@ -45,5 +45,6 @@ anim idle
 	@cmd setVar "portraitName" "empty"
 	@cmd setVar "portraitSide" "right"
 	@cmd setVar "dialog_entity" NULL()
+	@cmd finishlevel
 	@cmd suicide
 	frame	data/chars/dialogs/empty.png

@@ -87,7 +87,7 @@ load aldebaran_aura
 #---------- # Dialogs #-----------------------------------------------
 
 load dialog_deathmask1
-load dialog_aiolia2
+load dialog_deathmask2
 load deathmask_idle
 
 #-- PALETTES ---------------------------------------------------------
@@ -452,7 +452,7 @@ anim death
     offset    77 130
     frame    data/chars/deathmask/rise1.png
     frame    data/chars/deathmask/rise2.png
-    @cmd spawnDialog "dialog_aiolia2" 200 100
+    @cmd spawnDialog "dialog_deathmask2" 200 100
     frame    data/chars/deathmask/rise3.png
     offset    39 127
     frame    data/chars/deathmask/get1.png
@@ -712,7 +712,7 @@ anim freespecial3 # Spirit hands
     frame    data/chars/deathmask/attack1.png
 
 anim freespecial6 # Meikai ha
-    delay    50
+    delay    65
     offset    36 173
     energycost  50 1 0
     fastattack 1
@@ -723,6 +723,7 @@ anim freespecial6 # Meikai ha
     @cmd     spawnScreen "aldebaran_super_lights" 0 0 0 0
     @cmd     spawnbind "aldebaran_aura" "ANI_IDLE" 0 10 0 1 0
     frame    data/chars/deathmask/special1.png
+    delay    50
     frame    data/chars/deathmask/special2.png
     delay    10
     frame    data/chars/deathmask/special2.png

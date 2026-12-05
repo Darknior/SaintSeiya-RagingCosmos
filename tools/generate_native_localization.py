@@ -218,7 +218,7 @@ def main():
   if code in ('zh','ja'):
    assert all(line[0] not in closing for line in lines[1:]),(code,text,'CJK line starts with closing punctuation')
   return lines
- layouts={code+':'+key:{'font':5,'line_height':18,'lines':text_lines(value,code),'text':value} for code,d in catalogues.items() for key,value in d.items() if key.startswith(('dialog:','mu:'))}
+ layouts={code+':'+key:{'font':5,'line_height':18,'lines':text_lines(value,code,246 if key.startswith("dialog:") else 258),'text':value} for code,d in catalogues.items() for key,value in d.items() if key.startswith(('dialog:','mu:'))}
  # Script strings use the exact same glyph encoding as stock engine labels.
  c=b'// Generated native localization; do not edit by hand.\n#ifndef NATIVE_LOCALIZATION_CATALOG\n#define NATIVE_LOCALIZATION_CATALOG 1\n'
  c+=b'void locCode(int n){\n'+b''.join(b' if(n=='+str(i).encode()+b')return "'+code.encode()+b'";\n' for i,code in enumerate(CODES))+b' return "en";}\n'

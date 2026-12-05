@@ -653,12 +653,13 @@ anim riseattack # Defense Scorpion (attaque en se relevant)
 
 anim freespecial # Defense Scorpion
     range 0 100
-    delay    10
+    delay    25
     offset    103 140
     sound data/chars/milo/sounds/06-scarlet2.wav
     hitflash flashbig
     @cmd     spawnbind "milo_scorpion" "ANI_IDLE" 0 10 0 0 0
     frame    data/chars/milo/uppercut1.png
+    delay    10
     sound data/chars/milo/sounds/06-scarlet2.wav
     frame    data/chars/milo/uppercut2.png
     @cmd     spawnbind "milo_flash" "ANI_IDLE" 0 10 0 0 0
@@ -725,11 +726,13 @@ anim freespecial2 # Run attack Aiguille écarlate
     dropv 4.0 2.0 0.0
     frame    data/chars/milo/special38.png
     attack5 0
+    bbox 32 16 38 114
+    delay    20
     frame    data/chars/milo/special39.png
 
 anim freespecial5 # Ultra Antares
     range     250 900
-    delay    10
+    delay    30
     offset    41 166
     energycost  50 1 0
     hitflash milo_blood
@@ -739,6 +742,7 @@ anim freespecial5 # Ultra Antares
     @cmd     spawnbind "aldebaran_aura" "ANI_IDLE" 0 10 0 1 0
     sound data/chars/aldebaran/sounds/78-cosmos.wav
     frame    data/chars/milo/jump1.png
+    delay    10
     sound data/chars/milo/sounds/08-antares.wav
     spawnframe 0 0 0 0 1
     subentity milo_constellation

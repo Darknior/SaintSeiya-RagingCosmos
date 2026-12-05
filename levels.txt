@@ -138,7 +138,6 @@ z           378 484
 scene       data/bgs/temple2D-boss/temple2D-boss-intro.txt
 z           378 484
 file        data/levels/temple2D-boss.txt
-scene       data/bgs/temple2D-boss/temple2D-boss-video.txt
 
 #-- Temple 3 Gemini (l'Illusion de Saga le Gemeaux) --
 
@@ -155,7 +154,6 @@ z           378 484
 scene       data/bgs/temple3D-boss/temple3D-boss-intro.txt
 z           378 484
 file        data/levels/temple3D-boss.txt
-scene       data/bgs/temple3D-boss/temple3D-boss-video.txt
 
 #-- Temple 4 Cancer (Deathmask du Cancer) --
 
@@ -172,7 +170,6 @@ z           378 484
 scene       data/bgs/temple4D-boss/temple4D-boss-intro.txt
 z           378 484
 file        data/levels/temple4D-boss.txt
-scene       data/bgs/temple4D-boss/temple4D-boss-video.txt
 
 #-- Temple 5 Leo (Aiolia du Lion) --
 
@@ -189,7 +186,6 @@ z           378 484
 scene       data/bgs/temple5D-boss/temple5D-boss-intro.txt
 z           378 484
 file        data/levels/temple5D-boss.txt
-scene       data/bgs/temple5D-boss/temple5D-boss-video.txt
 
 #-- Temple 6 Virgo (Shaka de la Vierge) --
 
@@ -232,8 +228,6 @@ z           378 484
 scene       data/bgs/temple8D-boss/temple8D-boss-intro.txt
 z           378 484
 file        data/levels/temple8D-boss.txt
-scene       data/bgs/temple8D-boss/temple8D-boss-video.txt
-scene       data/bgs/temple8D-boss/temple8D-boss-video2.txt
 
 #-- Temple 9 Sagitarius (Les épreuves du Sagittaire) --
 
@@ -254,8 +248,6 @@ z           378 484
 scene       data/bgs/temple10D-boss/temple10D-boss-intro.txt
 z           378 484
 file        data/levels/temple10D-boss.txt
-scene       data/bgs/temple10D-boss/temple10D-boss-video.txt
-scene       data/bgs/temple10D-boss/temple10D-boss-video2.txt
 
 #-- Temple 11 Aquarius (Camus du Verseau) --
 
@@ -272,7 +264,6 @@ z           378 484
 scene       data/bgs/temple11D-boss/temple11D-boss-intro.txt
 z           378 484
 file        data/levels/temple11D-boss.txt
-scene       data/bgs/temple11D-boss/temple11D-boss-video.txt
 
 #-- Temple 12 Pisces (Aphrodite des poissons) --
 
@@ -289,7 +280,6 @@ z           378 484
 scene       data/bgs/temple12D-boss/temple12D-boss-intro.txt
 z           395 484
 file        data/levels/temple12D-boss.txt
-scene       data/bgs/temple12D-boss/temple12D-boss-video.txt
 
 #-- Temple final: Gand Pope Gemini (Gemeaux) --
 
@@ -309,7 +299,6 @@ file        data/levels/temple13D-boss.txt
 
 #-- ENDING --
 
-scene       data/bgs/temple13D-boss/temple13D-boss-video.txt
 
 #-- GAME OVER --
 
@@ -668,6 +657,8 @@ skipselect  ikki
 branch      temple6boss
 z           390 484
 file        data/levels/temple6D-boss.txt
+scene       data/bgs/temple6D-boss/temple6D-boss-video.txt
+scene       data/bgs/temple6D-boss/temple6D-boss-video2.txt
 branch      gameover
 scene       data/scenes/gameover.txt
 end

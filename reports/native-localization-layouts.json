@@ -21,33 +21,33 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Agh... But how?? You are going",
-      "to d..."
+      "Agh... But how?? You are",
+      "going to d..."
     ],
     "text": "Agh... But how?? You are going to d...",
-    "pixel_width": 248
+    "pixel_width": 201
   },
   "en:dialog:3": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Aiolia! I'm happy to see you! We",
-      "can count on you to help us,",
-      "right?"
+      "Aiolia! I'm happy to see you!",
+      "We can count on you to help",
+      "us, right?"
     ],
     "text": "Aiolia! I'm happy to see you! We can count on you to help us, right?",
-    "pixel_width": 255
+    "pixel_width": 228
   },
   "en:dialog:4": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Alright, between us Hyoga! This",
-      "time I will fight with all my",
-      "might!!"
+      "Alright, between us Hyoga!",
+      "This time I will fight with all",
+      "my might!!"
     ],
     "text": "Alright, between us Hyoga! This time I will fight with all my might!!",
-    "pixel_width": 257
+    "pixel_width": 223
   },
   "en:dialog:5": {
     "font": 5,
@@ -84,13 +84,13 @@
     "line_height": 18,
     "lines": [
       "Congratulations Hyoga, you",
-      "managed to use absolute zero, I",
-      "have nothing more to teach",
+      "managed to use absolute zero,",
+      "I have nothing more to teach",
       "you, you have exceeded your",
       "master..."
     ],
     "text": "Congratulations Hyoga, you managed to use absolute zero, I have nothing more to teach you, you have exceeded your master...",
-    "pixel_width": 256
+    "pixel_width": 246
   },
   "en:dialog:9": {
     "font": 5,
@@ -116,13 +116,13 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Do you really think I would have",
-      "taken the risk of dirtying the",
-      "statue of Athena inside my",
-      "temple?"
+      "Do you really think I would",
+      "have taken the risk of",
+      "dirtying the statue of Athena",
+      "inside my temple?"
     ],
     "text": "Do you really think I would have taken the risk of dirtying the statue of Athena inside my temple?",
-    "pixel_width": 258
+    "pixel_width": 238
   },
   "en:dialog:12": {
     "font": 5,
@@ -141,21 +141,22 @@
       "Even though I can't see you, I",
       "sense your evil energy, your",
       "dark soul puts the reputation",
-      "of the Golden Knights to shame!"
+      "of the Golden Knights to",
+      "shame!"
     ],
     "text": "Even though I can't see you, I sense your evil energy, your dark soul puts the reputation of the Golden Knights to shame!",
-    "pixel_width": 258
+    "pixel_width": 238
   },
   "en:dialog:14": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Every tortured face around you",
-      "belongs to a man I killed with",
-      "my own hands!"
+      "Every tortured face around",
+      "you belongs to a man I killed",
+      "with my own hands!"
     ],
     "text": "Every tortured face around you belongs to a man I killed with my own hands!",
-    "pixel_width": 254
+    "pixel_width": 227
   },
   "en:dialog:15": {
     "font": 5,
@@ -194,11 +195,11 @@
     "lines": [
       "Here are the golden knight of",
       "Gemini! This temple semble to",
-      "float in another dimension and",
-      "has no exit!"
+      "float in another dimension",
+      "and has no exit!"
     ],
     "text": "Here are the golden knight of Gemini! This temple semble to float in another dimension and has no exit!",
-    "pixel_width": 247
+    "pixel_width": 241
   },
   "en:dialog:19": {
     "font": 5,
@@ -218,24 +219,24 @@
       "How can you say such",
       "nonsense! Saori Kido is the",
       "reincarnation of Athena! You",
-      "have the wrong enemy, we are",
-      "trying to save her!"
+      "have the wrong enemy, we",
+      "are trying to save her!"
     ],
     "text": "How can you say such nonsense! Saori Kido is the reincarnation of Athena! You have the wrong enemy, we are trying to save her!",
-    "pixel_width": 248
+    "pixel_width": 236
   },
   "en:dialog:21": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "How dare you come here to the",
-      "sanctuary! We both have a",
-      "revenge to take; it's my",
+      "How dare you come here to",
+      "the sanctuary! We both have",
+      "a revenge to take; it's my",
       "student cassios who deserved",
       "the pegasus armor!"
     ],
     "text": "How dare you come here to the sanctuary! We both have a revenge to take;  it's my student cassios who deserved the pegasus armor!",
-    "pixel_width": 249
+    "pixel_width": 243
   },
   "en:dialog:22": {
     "font": 5,
@@ -291,26 +292,27 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "I can't do anything to help you.",
-      "There's a room behind my",
+      "I can't do anything to help",
+      "you. There's a room behind my",
       "throne which leads to the big",
       "statue of Athena! Direct the",
       "light from"
     ],
     "text": "I can't do anything to help you. There's a room behind my throne which leads to the big statue of Athena! Direct the light from",
-    "pixel_width": 250
+    "pixel_width": 245
   },
   "en:dialog:28": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "I didn't come here to hear your",
-      "compliments! There's no time",
-      "to lose, help us remove the",
-      "arrow from Athena's heart!"
+      "I didn't come here to hear",
+      "your compliments! There's no",
+      "time to lose, help us remove",
+      "the arrow from Athena's",
+      "heart!"
     ],
     "text": "I didn't come here to hear your compliments! There's no time to lose, help us remove the arrow from Athena's heart!",
-    "pixel_width": 248
+    "pixel_width": 238
   },
   "en:dialog:29": {
     "font": 5,
@@ -318,11 +320,12 @@
     "lines": [
       "I don't want to kill you, don't",
       "you realize the power of of",
-      "andromeda is limitless? In that",
-      "case, you leave me no choices!"
+      "andromeda is limitless? In",
+      "that case, you leave me no",
+      "choices!"
     ],
     "text": "I don't want to kill you, don't you realize the power of of andromeda is limitless? In that case, you leave me no choices!",
-    "pixel_width": 249
+    "pixel_width": 233
   },
   "en:dialog:30": {
     "font": 5,
@@ -339,12 +342,12 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "I must succeed in defeating him",
-      "in order to get ou of this",
+      "I must succeed in defeating",
+      "him in order to get ou of this",
       "illusion!"
     ],
     "text": "I must succeed in defeating him in order to get ou of this illusion!",
-    "pixel_width": 249
+    "pixel_width": 229
   },
   "en:dialog:32": {
     "font": 5,
@@ -352,22 +355,23 @@
     "lines": [
       "I really underestimated you",
       "bronze knights! By way of",
-      "gratitude, I agree to let you go",
-      "on your way."
+      "gratitude, I agree to let you",
+      "go on your way."
     ],
     "text": "I really underestimated you bronze knights! By way of gratitude, I agree to let you go on your way.",
-    "pixel_width": 248
+    "pixel_width": 225
   },
   "en:dialog:33": {
     "font": 5,
     "line_height": 18,
     "lines": [
       "I see an evil look in your eyes!",
-      "You are possessed! Your mind is",
-      "being controlled by someone!"
+      "You are possessed! Your mind",
+      "is being controlled by",
+      "someone!"
     ],
     "text": "I see an evil look in your eyes! You are possessed! Your mind is being controlled by someone!",
-    "pixel_width": 258
+    "pixel_width": 245
   },
   "en:dialog:34": {
     "font": 5,
@@ -386,10 +390,11 @@
     "line_height": 18,
     "lines": [
       "I'm not going to stand idly by!",
-      "My diamond dust will block you!"
+      "My diamond dust will block",
+      "you!"
     ],
     "text": "I'm not going to stand idly by! My diamond dust will block you!",
-    "pixel_width": 249
+    "pixel_width": 238
   },
   "en:dialog:36": {
     "font": 5,
@@ -406,14 +411,14 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "If you believe that I will let you",
-      "cross and you have the",
-      "slightest chance of beating me,",
-      "you are dreaming Hyoga of the",
-      "swan!"
+      "If you believe that I will let",
+      "you cross and you have the",
+      "slightest chance of beating",
+      "me, you are dreaming Hyoga",
+      "of the swan!"
     ],
     "text": "If you believe that I will let you cross and you have the slightest chance of beating me, you are dreaming Hyoga of the swan!",
-    "pixel_width": 253
+    "pixel_width": 226
   },
   "en:dialog:38": {
     "font": 5,
@@ -445,12 +450,12 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "It doesn't bother me, quite the",
-      "contrary! Hell is a place i visit",
-      "often!"
+      "It doesn't bother me, quite",
+      "the contrary! Hell is a place i",
+      "visit often!"
     ],
     "text": "It doesn't bother me, quite the contrary! Hell is a place i visit often!",
-    "pixel_width": 249
+    "pixel_width": 233
   },
   "en:dialog:41": {
     "font": 5,
@@ -468,35 +473,36 @@
     "line_height": 18,
     "lines": [
       "It's too late for athena! She is",
-      "already dead, with her scepter",
-      "and her shield I will soon be",
-      "able to beat anyone, even the",
-      "gods!"
+      "already dead, with her",
+      "scepter and her shield I will",
+      "soon be able to beat anyone,",
+      "even the gods!"
     ],
     "text": "It's too late for athena! She is already dead, with her scepter and her shield I will soon be able to beat anyone, even the gods!",
-    "pixel_width": 249
+    "pixel_width": 246
   },
   "en:dialog:43": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Let us pass, we must cross the",
-      "12 temples to reason with the",
-      "great pope and save Saori, the",
-      "reincarnation of Athena!"
+      "Let us pass, we must cross",
+      "the 12 temples to reason with",
+      "the great pope and save",
+      "Saori, the reincarnation of",
+      "Athena!"
     ],
     "text": "Let us pass, we must cross the 12 temples to reason with the great pope and save Saori, the reincarnation of Athena!",
-    "pixel_width": 250
+    "pixel_width": 242
   },
   "en:dialog:44": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Look. My chain isn't reacting at",
-      "all, either."
+      "Look. My chain isn't reacting",
+      "at all, either."
     ],
     "text": "Look. My chain isn't reacting at all, either.",
-    "pixel_width": 254
+    "pixel_width": 232
   },
   "en:dialog:45": {
     "font": 5,
@@ -514,36 +520,37 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Mwahaha!! You blew me away!!",
-      "You managed to break one of",
-      "my horns!"
+      "Mwahaha!! You blew me",
+      "away!! You managed to break",
+      "one of my horns!"
     ],
     "text": "Mwahaha!! You blew me away!! You managed to break one of my horns!",
-    "pixel_width": 249
+    "pixel_width": 238
   },
   "en:dialog:47": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "My chain is not responding! It's",
-      "as if this man had no cosmos",
-      "and did not exist!"
+      "My chain is not responding!",
+      "It's as if this man had no",
+      "cosmos and did not exist!"
     ],
     "text": "My chain is not responding! It's as if this man had no cosmos and did not exist!",
-    "pixel_width": 251
+    "pixel_width": 219
   },
   "en:dialog:48": {
     "font": 5,
     "line_height": 18,
     "lines": [
       "No one has to tell me that I",
-      "shouldn't believe in my dreams",
-      "if that's the case! Only a loser",
-      "without convictions can believe",
-      "such a thing!"
+      "shouldn't believe in my",
+      "dreams if that's the case!",
+      "Only a loser without",
+      "convictions can believe such a",
+      "thing!"
     ],
     "text": "No one has to tell me that I shouldn't believe in my dreams if that's the case! Only a loser without convictions can believe such a thing!",
-    "pixel_width": 256
+    "pixel_width": 243
   },
   "en:dialog:49": {
     "font": 5,
@@ -560,13 +567,13 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Of course! Albior was a traitor",
-      "who did not obey the orders of",
-      "the great pope! He got what he",
-      "deserved!!"
+      "Of course! Albior was a",
+      "traitor who did not obey the",
+      "orders of the great pope! He",
+      "got what he deserved!!"
     ],
     "text": "Of course! Albior was a traitor who did not obey the orders of the great pope! He got what he deserved!!",
-    "pixel_width": 252
+    "pixel_width": 231
   },
   "en:dialog:51": {
     "font": 5,
@@ -593,23 +600,24 @@
     "lines": [
       "Right, and you're Ikki the",
       "phoenix knight, right? I will",
-      "punish your arrogance and send",
-      "you to hell!"
+      "punish your arrogance and",
+      "send you to hell!"
     ],
     "text": "Right, and you're Ikki the phoenix knight, right? I will punish your arrogance and send you to hell!",
-    "pixel_width": 256
+    "pixel_width": 222
   },
   "en:dialog:54": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Saina of Ophiuchus! interesting",
-      "to see some silver knights",
-      "around Here! I see that your",
-      "resentment is tenacious!"
+      "Saina of Ophiuchus!",
+      "interesting to see some silver",
+      "knights around Here! I see",
+      "that your resentment is",
+      "tenacious!"
     ],
     "text": "Saina of Ophiuchus! interesting to see some silver knights around Here! I see that your resentment is tenacious!",
-    "pixel_width": 254
+    "pixel_width": 244
   },
   "en:dialog:55": {
     "font": 5,
@@ -617,10 +625,11 @@
     "lines": [
       "Seiya, the one who stole the",
       "pegasus armor from my",
-      "brother! I'll crush your bones!!"
+      "brother! I'll crush your",
+      "bones!!"
     ],
     "text": "Seiya, the one who stole the pegasus armor from my brother! I'll crush your bones!!",
-    "pixel_width": 249
+    "pixel_width": 232
   },
   "en:dialog:56": {
     "font": 5,
@@ -648,13 +657,13 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Thanks to my friends, that's no",
-      "longer the case. Know that I",
-      "want to thank you for the",
+      "Thanks to my friends, that's",
+      "no longer the case. Know that",
+      "I want to thank you for the",
       "techniques that you taught me"
     ],
     "text": "Thanks to my friends, that's no longer the case. Know that I want to thank you for the techniques that you taught me",
-    "pixel_width": 254
+    "pixel_width": 246
   },
   "en:dialog:59": {
     "font": 5,
@@ -680,32 +689,34 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "That's what we're going to see!",
-      "On guard golden knight!"
+      "That's what we're going to",
+      "see! On guard golden knight!"
     ],
     "text": "That's what we're going to see! On guard golden knight!",
-    "pixel_width": 255
+    "pixel_width": 229
   },
   "en:dialog:62": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "The fun is over! You will receive",
-      "my ultimate technique!"
+      "The fun is over! You will",
+      "receive my ultimate",
+      "technique!"
     ],
     "text": "The fun is over! You will receive my ultimate technique!",
-    "pixel_width": 257
+    "pixel_width": 192
   },
   "en:dialog:63": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "The illusion is finally gone! This",
-      "armor was controlled by a",
-      "distant cosmos, but by whom?"
+      "The illusion is finally gone!",
+      "This armor was controlled by",
+      "a distant cosmos, but by",
+      "whom?"
     ],
     "text": "The illusion is finally gone! This armor was controlled by a distant cosmos, but by whom?",
-    "pixel_width": 253
+    "pixel_width": 234
   },
   "en:dialog:64": {
     "font": 5,
@@ -735,13 +746,13 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "The ultimate dragon technique?",
-      "This is ridiculous, are you going",
-      "to sacrifice yourself to beat",
-      "me?"
+      "The ultimate dragon",
+      "technique? This is ridiculous,",
+      "are you going to sacrifice",
+      "yourself to beat me?"
     ],
     "text": "The ultimate dragon technique? This is ridiculous, are you going to sacrifice yourself to beat me?",
-    "pixel_width": 254
+    "pixel_width": 231
   },
   "en:dialog:67": {
     "font": 5,
@@ -770,14 +781,14 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "This time it's the end, I'm going",
-      "to use my ultimate ice",
+      "This time it's the end, I'm",
+      "going to use my ultimate ice",
       "technique, the one that",
       "reaches the coldest",
       "temperature in the universe,"
     ],
     "text": "This time it's the end, I'm going to use my ultimate ice technique, the one that reaches the coldest temperature in the universe,",
-    "pixel_width": 251
+    "pixel_width": 236
   },
   "en:dialog:70": {
     "font": 5,
@@ -797,46 +808,47 @@
     "line_height": 18,
     "lines": [
       "Very well, you have proven",
-      "your bravery and your honor as",
-      "a knight, I agree to let you pass",
-      "Hyoga, go join your friends..."
+      "your bravery and your honor",
+      "as a knight, I agree to let you",
+      "pass Hyoga, go join your",
+      "friends..."
     ],
     "text": "Very well, you have proven your bravery and your honor as a knight, I agree to let you pass Hyoga, go join your friends...",
-    "pixel_width": 257
+    "pixel_width": 238
   },
   "en:dialog:72": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "We don't have time to think For",
-      "now, just focus on getting.",
-      "through! Let's go!"
+      "We don't have time to think",
+      "For now, just focus on",
+      "getting. through! Let's go!"
     ],
     "text": "We don't have time to think For now, just focus on getting. through! Let's go!",
-    "pixel_width": 254
+    "pixel_width": 222
   },
   "en:dialog:73": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "We don't have time to think For",
-      "now, just focus on getting.",
-      "through! Let's go!"
+      "We don't have time to think",
+      "For now, just focus on",
+      "getting. through! Let's go!"
     ],
     "text": "We don't have time to think For now, just focus on getting. through! Let's go!",
-    "pixel_width": 254
+    "pixel_width": 222
   },
   "en:dialog:74": {
     "font": 5,
     "line_height": 18,
     "lines": [
       "We have to meet the Great",
-      "Pope! I want to reason with him",
-      "before it's too late and a war",
-      "breaks out!"
+      "Pope! I want to reason with",
+      "him before it's too late and a",
+      "war breaks out!"
     ],
     "text": "We have to meet the Great Pope! I want to reason with him before it's too late and a war breaks out!",
-    "pixel_width": 257
+    "pixel_width": 234
   },
   "en:dialog:75": {
     "font": 5,
@@ -861,11 +873,12 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Welcome to the sanctuary Miss",
-      "Kido. We were waiting for you..."
+      "Welcome to the sanctuary",
+      "Miss Kido. We were waiting for",
+      "you..."
     ],
     "text": "Welcome to the sanctuary Miss Kido. We were waiting for you...",
-    "pixel_width": 257
+    "pixel_width": 245
   },
   "en:dialog:78": {
     "font": 5,
@@ -930,13 +943,13 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "What? He managed to hit all my",
-      "vital points! Without the",
-      "specific resistance of my armor",
-      "I would be dead..."
+      "What? He managed to hit all",
+      "my vital points! Without the",
+      "specific resistance of my",
+      "armor I would be dead..."
     ],
     "text": "What? He managed to hit all my vital points! Without the specific resistance of my armor I would be dead...",
-    "pixel_width": 254
+    "pixel_width": 226
   },
   "en:dialog:85": {
     "font": 5,
@@ -975,13 +988,14 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "You are Milo, the Golden Knight",
-      "of the Scorpion aren't you? Let",
-      "us pass we must reach the room",
-      "of the great Pope!"
+      "You are Milo, the Golden",
+      "Knight of the Scorpion aren't",
+      "you? Let us pass we must",
+      "reach the room of the great",
+      "Pope!"
     ],
     "text": "You are Milo, the Golden Knight of the Scorpion aren't you? Let us pass we must reach the room of the great Pope!",
-    "pixel_width": 257
+    "pixel_width": 236
   },
   "en:dialog:89": {
     "font": 5,
@@ -998,24 +1012,25 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "You are quite resistant; but, do",
-      "you think you can resist the",
-      "bloody corpion stings Hyoga?"
+      "You are quite resistant; but,",
+      "do you think you can resist",
+      "the bloody corpion stings",
+      "Hyoga?"
     ],
     "text": "You are quite resistant; but, do you think you can resist the bloody corpion stings Hyoga?",
-    "pixel_width": 254
+    "pixel_width": 231
   },
   "en:dialog:91": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "You are the Gemini Knight!! It's",
-      "you who usurped the place of",
-      "the true great pope all this",
+      "You are the Gemini Knight!!",
+      "It's you who usurped the place",
+      "of the true great pope all this",
       "time!!"
     ],
     "text": "You are the Gemini Knight!! It's you who usurped the place of the true great pope all this time!!",
-    "pixel_width": 253
+    "pixel_width": 245
   },
   "en:dialog:92": {
     "font": 5,
@@ -1058,25 +1073,25 @@
     "line_height": 18,
     "lines": [
       "You leave me no choice, the",
-      "only way to defeat you is to use",
-      "the Forbidden Ultimate Dragon",
-      "Technique!"
+      "only way to defeat you is to",
+      "use the Forbidden Ultimate",
+      "Dragon Technique!"
     ],
     "text": "You leave me no choice, the only way to defeat you  is to use the Forbidden Ultimate Dragon Technique!",
-    "pixel_width": 257
+    "pixel_width": 225
   },
   "en:dialog:96": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "You were under the influence of",
-      "the great pope who controlled",
-      "your mind... You came to your",
-      "senses after killing someone...",
-      "Cassios..."
+      "You were under the influence",
+      "of the great pope who",
+      "controlled your mind... You",
+      "came to your senses after",
+      "killing someone... Cassios..."
     ],
     "text": "You were under the influence of the great pope who controlled your mind... You came to your senses after killing someone... Cassios...",
-    "pixel_width": 256
+    "pixel_width": 235
   },
   "en:dialog:97": {
     "font": 5,
@@ -1084,12 +1099,12 @@
     "lines": [
       "You will die Hyoga! No one has",
       "been able to survive multiple",
-      "scorpion stings so far; receive",
-      "the last one! the needle of",
-      "Antares!!"
+      "scorpion stings so far;",
+      "receive the last one! the",
+      "needle of Antares!!"
     ],
     "text": "You will die Hyoga! No one has been able to survive multiple scorpion stings so far; receive the last one! the needle of Antares!!",
-    "pixel_width": 247
+    "pixel_width": 242
   },
   "en:dialog:98": {
     "font": 5,
@@ -1121,11 +1136,11 @@
       "You'll never get there, I lined",
       "the road leading to the grand",
       "pope with thousands of",
-      "poisonous roses, their scent is",
-      "deadly!!"
+      "poisonous roses, their scent",
+      "is deadly!!"
     ],
     "text": "You'll never get there, I lined the road leading to the grand pope with thousands of poisonous roses, their scent is deadly!!",
-    "pixel_width": 250
+    "pixel_width": 237
   },
   "en:dialog:101": {
     "font": 5,
@@ -1181,11 +1196,11 @@
     "line_height": 18,
     "lines": [
       "rest assured that we will",
-      "continue the battle for you, and",
-      "for Athena!"
+      "continue the battle for you,",
+      "and for Athena!"
     ],
     "text": "rest assured that we will continue the battle for you, and for Athena!",
-    "pixel_width": 258
+    "pixel_width": 225
   },
   "en:mu:combo": {
     "font": 5,
@@ -1352,22 +1367,23 @@
     "line_height": 18,
     "lines": [
       "Aiolia ! Je suis heureux de te",
-      "revoir ! Nous pouvons compter",
-      "sur ton aide, n’est-ce pas ?"
+      "revoir ! Nous pouvons",
+      "compter sur ton aide, n’est-ce",
+      "pas ?"
     ],
     "text": "Aiolia ! Je suis heureux de te revoir ! Nous pouvons compter sur ton aide, n’est-ce pas ?",
-    "pixel_width": 247
+    "pixel_width": 245
   },
   "fr:dialog:4": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Très bien, Hyoga ! Cette fois, je",
-      "combattrai de toutes mes",
+      "Très bien, Hyoga ! Cette fois,",
+      "je combattrai de toutes mes",
       "forces !"
     ],
     "text": "Très bien, Hyoga ! Cette fois, je combattrai de toutes mes forces !",
-    "pixel_width": 258
+    "pixel_width": 238
   },
   "fr:dialog:5": {
     "font": 5,
@@ -1458,35 +1474,37 @@
     "line_height": 18,
     "lines": [
       "Même sans te voir, je ressens",
-      "ton énergie maléfique. Ton âme",
-      "sombre déshonore les",
+      "ton énergie maléfique. Ton",
+      "âme sombre déshonore les",
       "Chevaliers d’Or !"
     ],
     "text": "Même sans te voir, je ressens ton énergie maléfique. Ton âme sombre déshonore les Chevaliers d’Or !",
-    "pixel_width": 253
+    "pixel_width": 241
   },
   "fr:dialog:14": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Chacun de ces visages torturés",
-      "appartient à un homme que j’ai",
-      "tué de mes propres mains !"
+      "Chacun de ces visages",
+      "torturés appartient à un",
+      "homme que j’ai tué de mes",
+      "propres mains !"
     ],
     "text": "Chacun de ces visages torturés appartient à un homme que j’ai tué de mes propres mains !",
-    "pixel_width": 252
+    "pixel_width": 209
   },
   "fr:dialog:15": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Adieu, Shun ! Subis mon attaque",
-      "la plus redoutable : la rose",
-      "blanche ! Elle absorbera le sang",
-      "de ton cœur jusqu’à te tuer !"
+      "Adieu, Shun ! Subis mon",
+      "attaque la plus redoutable : la",
+      "rose blanche ! Elle absorbera",
+      "le sang de ton cœur jusqu’à te",
+      "tuer !"
     ],
     "text": "Adieu, Shun ! Subis mon attaque la plus redoutable : la rose blanche ! Elle absorbera le sang de ton cœur jusqu’à te tuer !",
-    "pixel_width": 257
+    "pixel_width": 241
   },
   "fr:dialog:16": {
     "font": 5,
@@ -1523,24 +1541,24 @@
     "line_height": 18,
     "lines": [
       "Attends ! J’attends ce moment",
-      "depuis trop longtemps. C’est à",
-      "moi de tuer Seiya !"
+      "depuis trop longtemps. C’est",
+      "à moi de tuer Seiya !"
     ],
     "text": "Attends ! J’attends ce moment depuis trop longtemps. C’est à moi de tuer Seiya !",
-    "pixel_width": 248
+    "pixel_width": 246
   },
   "fr:dialog:20": {
     "font": 5,
     "line_height": 18,
     "lines": [
       "Comment peux-tu dire cela ?",
-      "Saori Kido est la réincarnation",
-      "d’Athéna ! Tu te trompes",
-      "d’ennemis : nous essayons de la",
-      "sauver !"
+      "Saori Kido est la",
+      "réincarnation d’Athéna ! Tu te",
+      "trompes d’ennemis : nous",
+      "essayons de la sauver !"
     ],
     "text": "Comment peux-tu dire cela ? Saori Kido est la réincarnation d’Athéna ! Tu te trompes d’ennemis : nous essayons de la sauver !",
-    "pixel_width": 256
+    "pixel_width": 245
   },
   "fr:dialog:21": {
     "font": 5,
@@ -1578,12 +1596,12 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Je suis Shura, Chevalier d’Or du",
-      "Capricorne ! Je suis le plus",
+      "Je suis Shura, Chevalier d’Or",
+      "du Capricorne ! Je suis le plus",
       "fidèle serviteur d’Athéna !"
     ],
     "text": "Je suis Shura, Chevalier d’Or du Capricorne ! Je suis le plus fidèle serviteur d’Athéna !",
-    "pixel_width": 254
+    "pixel_width": 235
   },
   "fr:dialog:25": {
     "font": 5,
@@ -1621,13 +1639,13 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Je ne suis pas venu écouter vos",
-      "compliments ! Le temps presse :",
-      "aidez-nous à retirer la flèche du",
-      "cœur d’Athéna !"
+      "Je ne suis pas venu écouter",
+      "vos compliments ! Le temps",
+      "presse : aidez-nous à retirer",
+      "la flèche du cœur d’Athéna !"
     ],
     "text": "Je ne suis pas venu écouter vos compliments ! Le temps presse : aidez-nous à retirer la flèche du cœur d’Athéna !",
-    "pixel_width": 258
+    "pixel_width": 231
   },
   "fr:dialog:29": {
     "font": 5,
@@ -1636,32 +1654,32 @@
       "Je ne veux pas te tuer. Ne",
       "comprends-tu pas que le",
       "pouvoir d’Andromède est sans",
-      "limites ? Tu ne me laisses pas le",
-      "choix !"
+      "limites ? Tu ne me laisses pas",
+      "le choix !"
     ],
     "text": "Je ne veux pas te tuer. Ne comprends-tu pas que le pouvoir d’Andromède est sans limites ? Tu ne me laisses pas le choix !",
-    "pixel_width": 255
+    "pixel_width": 244
   },
   "fr:dialog:30": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Je me suis bien amusé avec toi,",
-      "Shiryu… mais ce n’est que le",
-      "début !"
+      "Je me suis bien amusé avec",
+      "toi, Shiryu… mais ce n’est que",
+      "le début !"
     ],
     "text": "Je me suis bien amusé avec toi, Shiryu… mais ce n’est que le début !",
-    "pixel_width": 249
+    "pixel_width": 240
   },
   "fr:dialog:31": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Je dois le vaincre pour sortir de",
-      "cette illusion !"
+      "Je dois le vaincre pour sortir",
+      "de cette illusion !"
     ],
     "text": "Je dois le vaincre pour sortir de cette illusion !",
-    "pixel_width": 254
+    "pixel_width": 231
   },
   "fr:dialog:32": {
     "font": 5,
@@ -1671,10 +1689,11 @@
       "Chevaliers de Bronze ! En",
       "reconnaissance de votre",
       "courage, j’accepte de vous",
-      "laisser poursuivre votre route."
+      "laisser poursuivre votre",
+      "route."
     ],
     "text": "Je vous ai sous-estimés, Chevaliers de Bronze ! En reconnaissance de votre courage, j’accepte de vous laisser poursuivre votre route.",
-    "pixel_width": 253
+    "pixel_width": 215
   },
   "fr:dialog:33": {
     "font": 5,
@@ -1682,10 +1701,11 @@
     "lines": [
       "Tes yeux ont un éclat",
       "maléfique ! Tu es possédé…",
-      "Quelqu’un contrôle ton esprit !"
+      "Quelqu’un contrôle ton",
+      "esprit !"
     ],
     "text": "Tes yeux ont un éclat maléfique ! Tu es possédé… Quelqu’un contrôle ton esprit !",
-    "pixel_width": 248
+    "pixel_width": 218
   },
   "fr:dialog:34": {
     "font": 5,
@@ -1704,71 +1724,71 @@
     "line_height": 18,
     "lines": [
       "Je ne resterai pas sans rien",
-      "faire ! Ma Poussière de diamant",
-      "va t’arrêter !"
+      "faire ! Ma Poussière de",
+      "diamant va t’arrêter !"
     ],
     "text": "Je ne resterai pas sans rien faire ! Ma Poussière de diamant va t’arrêter !",
-    "pixel_width": 253
+    "pixel_width": 225
   },
   "fr:dialog:36": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Moi, Aldébaran, Chevalier d’Or",
-      "du Taureau, je ne laisserai",
-      "personne traverser mon",
-      "temple !"
+      "Moi, Aldébaran, Chevalier",
+      "d’Or du Taureau, je ne",
+      "laisserai personne traverser",
+      "mon temple !"
     ],
     "text": "Moi, Aldébaran, Chevalier d’Or du Taureau, je ne laisserai personne traverser mon temple !",
-    "pixel_width": 248
+    "pixel_width": 237
   },
   "fr:dialog:37": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Tu rêves, Hyoga du Cygne, si tu",
-      "crois que je vais te laisser",
+      "Tu rêves, Hyoga du Cygne, si",
+      "tu crois que je vais te laisser",
       "passer ou que tu peux me",
       "vaincre !"
     ],
     "text": "Tu rêves, Hyoga du Cygne, si tu crois que je vais te laisser passer ou que tu peux me vaincre !",
-    "pixel_width": 251
+    "pixel_width": 233
   },
   "fr:dialog:38": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Alors ne fais pas l’idiot… Seul le",
-      "masque des femmes Chevaliers",
-      "protège de ce parfum",
-      "démoniaque. Mais pour",
+      "Alors ne fais pas l’idiot… Seul",
+      "le masque des femmes",
+      "Chevaliers protège de ce",
+      "parfum démoniaque. Mais pour",
       "l’obtenir… il faudra me tuer…"
     ],
     "text": "Alors ne fais pas l’idiot… Seul le masque des femmes Chevaliers protège de ce parfum démoniaque. Mais pour l’obtenir… il faudra me tuer…",
-    "pixel_width": 257
+    "pixel_width": 243
   },
   "fr:dialog:39": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Tu ne me laisses pas le choix. Je",
-      "déteste me battre, mais je dois",
-      "te vaincre pour atteindre la",
-      "chambre du Grand Pope !"
+      "Tu ne me laisses pas le choix.",
+      "Je déteste me battre, mais je",
+      "dois te vaincre pour atteindre",
+      "la chambre du Grand Pope !"
     ],
     "text": "Tu ne me laisses pas le choix. Je déteste me battre, mais je dois te vaincre pour atteindre la chambre du Grand Pope !",
-    "pixel_width": 257
+    "pixel_width": 243
   },
   "fr:dialog:40": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Cela ne me dérange pas, bien au",
-      "contraire ! L’enfer est un lieu",
-      "que je visite souvent !"
+      "Cela ne me dérange pas, bien",
+      "au contraire ! L’enfer est un",
+      "lieu que je visite souvent !"
     ],
     "text": "Cela ne me dérange pas, bien au contraire ! L’enfer est un lieu que je visite souvent !",
-    "pixel_width": 258
+    "pixel_width": 235
   },
   "fr:dialog:41": {
     "font": 5,
@@ -1801,11 +1821,11 @@
       "Laisse-nous passer ! Nous",
       "devons traverser les douze",
       "temples pour raisonner le",
-      "Grand Pope et sauver Saori, la",
-      "réincarnation d’Athéna !"
+      "Grand Pope et sauver Saori,",
+      "la réincarnation d’Athéna !"
     ],
     "text": "Laisse-nous passer ! Nous devons traverser les douze temples pour raisonner le Grand Pope et sauver Saori, la réincarnation d’Athéna !",
-    "pixel_width": 247
+    "pixel_width": 228
   },
   "fr:dialog:44": {
     "font": 5,
@@ -1821,12 +1841,12 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Marin, Chevalier de l’Aigle… Tu",
-      "sais bien que j’avancerai, même",
-      "au prix de ma vie !"
+      "Marin, Chevalier de l’Aigle…",
+      "Tu sais bien que j’avancerai,",
+      "même au prix de ma vie !"
     ],
     "text": "Marin, Chevalier de l’Aigle… Tu sais bien que j’avancerai, même au prix de ma vie !",
-    "pixel_width": 257
+    "pixel_width": 230
   },
   "fr:dialog:46": {
     "font": 5,
@@ -1843,13 +1863,13 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Ma chaîne ne réagit pas ! C’est",
-      "comme si cet homme n’avait",
-      "aucun Cosmos… comme s’il",
-      "n’existait pas !"
+      "Ma chaîne ne réagit pas !",
+      "C’est comme si cet homme",
+      "n’avait aucun Cosmos… comme",
+      "s’il n’existait pas !"
     ],
     "text": "Ma chaîne ne réagit pas ! C’est comme si cet homme n’avait aucun Cosmos… comme s’il n’existait pas !",
-    "pixel_width": 250
+    "pixel_width": 246
   },
   "fr:dialog:48": {
     "font": 5,
@@ -1857,22 +1877,23 @@
     "lines": [
       "Je ne renoncerai pas à mes",
       "rêves parce qu’on me le",
-      "demande ! Seul un perdant sans",
-      "conviction peut croire le",
+      "demande ! Seul un perdant",
+      "sans conviction peut croire le",
       "contraire !"
     ],
     "text": "Je ne renoncerai pas à mes rêves parce qu’on me le demande ! Seul un perdant sans conviction peut croire le contraire !",
-    "pixel_width": 253
+    "pixel_width": 239
   },
   "fr:dialog:49": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Non, j’ai une meilleure idée : je",
-      "vais vous tuer tous les deux !"
+      "Non, j’ai une meilleure idée :",
+      "je vais vous tuer tous les",
+      "deux !"
     ],
     "text": "Non, j’ai une meilleure idée : je vais vous tuer tous les deux !",
-    "pixel_width": 247
+    "pixel_width": 227
   },
   "fr:dialog:50": {
     "font": 5,
@@ -1890,11 +1911,12 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Pauvre fou ! Tu aurais dû rester",
-      "dans ton cercueil de glace !"
+      "Pauvre fou ! Tu aurais dû",
+      "rester dans ton cercueil de",
+      "glace !"
     ],
     "text": "Pauvre fou ! Tu aurais dû rester dans ton cercueil de glace !",
-    "pixel_width": 255
+    "pixel_width": 217
   },
   "fr:dialog:52": {
     "font": 5,
@@ -1922,11 +1944,11 @@
     "line_height": 18,
     "lines": [
       "Shaina d’Ophiuchus ! Voilà un",
-      "Chevalier d’Argent… Je vois que",
-      "ta rancune est tenace !"
+      "Chevalier d’Argent… Je vois",
+      "que ta rancune est tenace !"
     ],
     "text": "Shaina d’Ophiuchus ! Voilà un Chevalier d’Argent… Je vois que ta rancune est tenace !",
-    "pixel_width": 258
+    "pixel_width": 234
   },
   "fr:dialog:55": {
     "font": 5,
@@ -1955,23 +1977,23 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Merci, maître… pour tout ce que",
-      "vous avez fait pour moi…"
+      "Merci, maître… pour tout ce",
+      "que vous avez fait pour moi…"
     ],
     "text": "Merci, maître… pour tout ce que vous avez fait pour moi…",
-    "pixel_width": 256
+    "pixel_width": 232
   },
   "fr:dialog:58": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Grâce à mes amis, ce n’est plus",
-      "le cas. Je tiens à te remercier",
-      "pour les techniques que tu m’as",
-      "enseignées"
+      "Grâce à mes amis, ce n’est",
+      "plus le cas. Je tiens à te",
+      "remercier pour les techniques",
+      "que tu m’as enseignées"
     ],
     "text": "Grâce à mes amis, ce n’est plus le cas. Je tiens à te remercier pour les techniques que tu m’as enseignées",
-    "pixel_width": 252
+    "pixel_width": 241
   },
   "fr:dialog:59": {
     "font": 5,
@@ -2007,23 +2029,23 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Assez joué ! Subis ma technique",
-      "ultime !"
+      "Assez joué ! Subis ma",
+      "technique ultime !"
     ],
     "text": "Assez joué ! Subis ma technique ultime !",
-    "pixel_width": 253
+    "pixel_width": 170
   },
   "fr:dialog:63": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "L’illusion s’est enfin dissipée !",
-      "Cette armure était manipulée",
-      "par un Cosmos lointain… mais",
-      "par qui ?"
+      "L’illusion s’est enfin",
+      "dissipée ! Cette armure était",
+      "manipulée par un Cosmos",
+      "lointain… mais par qui ?"
     ],
     "text": "L’illusion s’est enfin dissipée ! Cette armure était manipulée par un Cosmos lointain… mais par qui ?",
-    "pixel_width": 247
+    "pixel_width": 235
   },
   "fr:dialog:64": {
     "font": 5,
@@ -2053,12 +2075,12 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "L’ultime technique du Dragon ?",
-      "Ridicule ! Tu vas te sacrifier",
-      "pour me vaincre ?"
+      "L’ultime technique du",
+      "Dragon ? Ridicule ! Tu vas te",
+      "sacrifier pour me vaincre ?"
     ],
     "text": "L’ultime technique du Dragon ? Ridicule ! Tu vas te sacrifier pour me vaincre ?",
-    "pixel_width": 247
+    "pixel_width": 226
   },
   "fr:dialog:67": {
     "font": 5,
@@ -2087,38 +2109,38 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Cette fois, c’est la fin ! Je vais",
-      "utiliser mon ultime technique de",
-      "glace, celle qui atteint la",
-      "température la plus basse de",
-      "l’univers :"
+      "Cette fois, c’est la fin ! Je",
+      "vais utiliser mon ultime",
+      "technique de glace, celle qui",
+      "atteint la température la plus",
+      "basse de l’univers :"
     ],
     "text": "Cette fois, c’est la fin ! Je vais utiliser mon ultime technique de glace, celle qui atteint la température la plus basse de l’univers :",
-    "pixel_width": 256
+    "pixel_width": 242
   },
   "fr:dialog:70": {
     "font": 5,
     "line_height": 18,
     "lines": [
       "Ces roses… C’est donc toi qui",
-      "as assassiné mon maître Albior",
-      "sur l’île d’Andromède, il y a des",
-      "années ?"
+      "as assassiné mon maître",
+      "Albior sur l’île d’Andromède, il",
+      "y a des années ?"
     ],
     "text": "Ces roses… C’est donc toi qui as assassiné mon maître Albior sur l’île d’Andromède, il y a des années ?",
-    "pixel_width": 254
+    "pixel_width": 245
   },
   "fr:dialog:71": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Tu as prouvé ta bravoure et ton",
-      "honneur, Hyoga. J’accepte de",
-      "te laisser passer. Va rejoindre",
-      "tes amis…"
+      "Tu as prouvé ta bravoure et",
+      "ton honneur, Hyoga. J’accepte",
+      "de te laisser passer. Va",
+      "rejoindre tes amis…"
     ],
     "text": "Tu as prouvé ta bravoure et ton honneur, Hyoga. J’accepte de te laisser passer. Va rejoindre tes amis…",
-    "pixel_width": 258
+    "pixel_width": 246
   },
   "fr:dialog:72": {
     "font": 5,
@@ -2126,11 +2148,11 @@
     "lines": [
       "Nous n’avons pas le temps de",
       "réfléchir. Concentrons-nous",
-      "sur notre traversée du temple !",
-      "Allons-y !"
+      "sur notre traversée du",
+      "temple ! Allons-y !"
     ],
     "text": "Nous n’avons pas le temps de réfléchir. Concentrons-nous sur notre traversée du temple ! Allons-y !",
-    "pixel_width": 255
+    "pixel_width": 237
   },
   "fr:dialog:73": {
     "font": 5,
@@ -2138,11 +2160,11 @@
     "lines": [
       "Nous n’avons pas le temps de",
       "réfléchir. Concentrons-nous",
-      "sur notre traversée du temple !",
-      "Allons-y !"
+      "sur notre traversée du",
+      "temple ! Allons-y !"
     ],
     "text": "Nous n’avons pas le temps de réfléchir. Concentrons-nous sur notre traversée du temple ! Allons-y !",
-    "pixel_width": 255
+    "pixel_width": 237
   },
   "fr:dialog:74": {
     "font": 5,
@@ -2223,10 +2245,11 @@
     "lines": [
       "Que se passe-t-il ? Tu ne",
       "réponds pas… Tes yeux !",
-      "Quelque chose a changé en toi !"
+      "Quelque chose a changé en",
+      "toi !"
     ],
     "text": "Que se passe-t-il ? Tu ne réponds pas… Tes yeux ! Quelque chose a changé en toi !",
-    "pixel_width": 251
+    "pixel_width": 214
   },
   "fr:dialog:82": {
     "font": 5,
@@ -2276,11 +2299,11 @@
     "line_height": 18,
     "lines": [
       "Privé de tes cinq sens, ton",
-      "corps n’est plus qu’un morceau",
-      "de chair…"
+      "corps n’est plus qu’un",
+      "morceau de chair…"
     ],
     "text": "Privé de tes cinq sens, ton corps n’est plus qu’un morceau de chair…",
-    "pixel_width": 248
+    "pixel_width": 214
   },
   "fr:dialog:87": {
     "font": 5,
@@ -2288,24 +2311,24 @@
     "lines": [
       "Oui, je te l’avais dit… Je peux",
       "mourir dans ce combat, mais",
-      "sache une chose : un dragon ne",
-      "meurt jamais seul !"
+      "sache une chose : un dragon",
+      "ne meurt jamais seul !"
     ],
     "text": "Oui, je te l’avais dit… Je peux mourir dans ce combat, mais sache une chose : un dragon ne meurt jamais seul !",
-    "pixel_width": 247
+    "pixel_width": 236
   },
   "fr:dialog:88": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Tu es Milo, le Chevalier d’Or du",
-      "Scorpion, n’est-ce pas ?",
+      "Tu es Milo, le Chevalier d’Or",
+      "du Scorpion, n’est-ce pas ?",
       "Laisse-nous passer : nous",
-      "devons atteindre la chambre du",
-      "Grand Pope !"
+      "devons atteindre la chambre",
+      "du Grand Pope !"
     ],
     "text": "Tu es Milo, le Chevalier d’Or du Scorpion, n’est-ce pas ? Laisse-nous passer : nous devons atteindre la chambre du Grand Pope !",
-    "pixel_width": 254
+    "pixel_width": 232
   },
   "fr:dialog:89": {
     "font": 5,
@@ -2356,13 +2379,13 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Vous êtes des usurpateurs avec",
-      "votre fausse Athéna ! Vous",
-      "méritez la mort pour de tels",
-      "blasphèmes !"
+      "Vous êtes des usurpateurs",
+      "avec votre fausse Athéna !",
+      "Vous méritez la mort pour de",
+      "tels blasphèmes !"
     ],
     "text": "Vous êtes des usurpateurs avec votre fausse Athéna ! Vous méritez la mort pour de tels blasphèmes !",
-    "pixel_width": 257
+    "pixel_width": 231
   },
   "fr:dialog:94": {
     "font": 5,
@@ -2370,47 +2393,48 @@
     "lines": [
       "Vous êtes plus coriaces que",
       "prévu ! Poursuivons ce combat",
-      "au royaume des morts… Par les",
-      "Vagues d’Hadès !"
+      "au royaume des morts… Par",
+      "les Vagues d’Hadès !"
     ],
     "text": "Vous êtes plus coriaces que prévu ! Poursuivons ce combat au royaume des morts… Par les Vagues d’Hadès !",
-    "pixel_width": 251
+    "pixel_width": 246
   },
   "fr:dialog:95": {
     "font": 5,
     "line_height": 18,
     "lines": [
       "Tu ne me laisses pas le choix.",
-      "Pour te vaincre, je dois utiliser",
-      "la technique interdite de",
-      "l’Ultime Dragon !"
+      "Pour te vaincre, je dois",
+      "utiliser la technique interdite",
+      "de l’Ultime Dragon !"
     ],
     "text": "Tu ne me laisses pas le choix. Pour te vaincre, je dois utiliser la technique interdite de l’Ultime Dragon !",
-    "pixel_width": 251
+    "pixel_width": 238
   },
   "fr:dialog:96": {
     "font": 5,
     "line_height": 18,
     "lines": [
       "Le Grand Pope contrôlait ton",
-      "esprit… Tu as repris tes esprits",
-      "après avoir tué quelqu’un…",
-      "Cassios…"
+      "esprit… Tu as repris tes",
+      "esprits après avoir tué",
+      "quelqu’un… Cassios…"
     ],
     "text": "Le Grand Pope contrôlait ton esprit… Tu as repris tes esprits après avoir tué quelqu’un… Cassios…",
-    "pixel_width": 257
+    "pixel_width": 235
   },
   "fr:dialog:97": {
     "font": 5,
     "line_height": 18,
     "lines": [
       "Tu vas mourir, Hyoga !",
-      "Personne n’a survécu à tant de",
-      "piqûres du Scorpion. Reçois la",
-      "dernière : l’aiguille Antarès !"
+      "Personne n’a survécu à tant",
+      "de piqûres du Scorpion. Reçois",
+      "la dernière : l’aiguille",
+      "Antarès !"
     ],
     "text": "Tu vas mourir, Hyoga ! Personne n’a survécu à tant de piqûres du Scorpion. Reçois la dernière : l’aiguille Antarès !",
-    "pixel_width": 252
+    "pixel_width": 243
   },
   "fr:dialog:98": {
     "font": 5,
@@ -2440,13 +2464,13 @@
     "line_height": 18,
     "lines": [
       "Tu n’y arriveras pas ! J’ai",
-      "couvert la route du Grand Pope",
-      "de milliers de roses",
-      "empoisonnées. Leur parfum est",
-      "mortel !"
+      "couvert la route du Grand",
+      "Pope de milliers de roses",
+      "empoisonnées. Leur parfum",
+      "est mortel !"
     ],
     "text": "Tu n’y arriveras pas ! J’ai couvert la route du Grand Pope de milliers de roses empoisonnées. Leur parfum est mortel !",
-    "pixel_width": 255
+    "pixel_width": 224
   },
   "fr:dialog:101": {
     "font": 5,
@@ -2462,11 +2486,11 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Le zéro absolu ! Par l’Exécution",
-      "de l’Aurore !"
+      "Le zéro absolu ! Par",
+      "l’Exécution de l’Aurore !"
     ],
     "text": "Le zéro absolu ! Par l’Exécution de l’Aurore !",
-    "pixel_width": 255
+    "pixel_width": 195
   },
   "fr:dialog:103": {
     "font": 5,
@@ -2492,22 +2516,22 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Mon frère… tu t’es sacrifié pour",
-      "nous…"
+      "Mon frère… tu t’es sacrifié",
+      "pour nous…"
     ],
     "text": "Mon frère… tu t’es sacrifié pour nous…",
-    "pixel_width": 257
+    "pixel_width": 216
   },
   "fr:dialog:106": {
     "font": 5,
     "line_height": 18,
     "lines": [
       "Sois certain que nous",
-      "poursuivrons le combat pour toi",
-      "et pour Athéna !"
+      "poursuivrons le combat pour",
+      "toi et pour Athéna !"
     ],
     "text": "Sois certain que nous poursuivrons le combat pour toi et pour Athéna !",
-    "pixel_width": 257
+    "pixel_width": 230
   },
   "fr:mu:combo": {
     "font": 5,
@@ -2702,11 +2726,11 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Pero... ¿qué es este cosmos en",
-      "llamas que siento?"
+      "Pero... ¿qué es este cosmos",
+      "en llamas que siento?"
     ],
     "text": "Pero... ¿qué es este cosmos en llamas que siento?",
-    "pixel_width": 249
+    "pixel_width": 225
   },
   "es:dialog:6": {
     "font": 5,
@@ -2732,23 +2756,24 @@
     "line_height": 18,
     "lines": [
       "Felicidades Hyoga, lograste",
-      "usar el cero absoluto, no tengo",
-      "nada más que enseñarte, has",
-      "superado a tu maestro..."
+      "usar el cero absoluto, no",
+      "tengo nada más que",
+      "enseñarte, has superado a tu",
+      "maestro..."
     ],
     "text": "Felicidades Hyoga, lograste usar el cero absoluto, no tengo nada más que enseñarte, has superado a tu maestro...",
-    "pixel_width": 251
+    "pixel_width": 238
   },
   "es:dialog:9": {
     "font": 5,
     "line_height": 18,
     "lines": [
       "Ánimo... Ya casi no tengo",
-      "fuerzas pero tengo que llegar a",
-      "la estatua de Atenea..."
+      "fuerzas pero tengo que llegar",
+      "a la estatua de Atenea..."
     ],
     "text": "Ánimo... Ya casi no tengo fuerzas pero tengo que llegar a la estatua de Atenea...",
-    "pixel_width": 251
+    "pixel_width": 237
   },
   "es:dialog:10": {
     "font": 5,
@@ -2764,13 +2789,13 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "¿De verdad crees que me habría",
-      "arriesgado a ensuciar la",
-      "estatua de Atenea dentro de mi",
-      "templo?"
+      "¿De verdad crees que me",
+      "habría arriesgado a ensuciar",
+      "la estatua de Atenea dentro",
+      "de mi templo?"
     ],
     "text": "¿De verdad crees que me habría arriesgado a ensuciar la estatua de Atenea dentro de mi templo?",
-    "pixel_width": 258
+    "pixel_width": 234
   },
   "es:dialog:12": {
     "font": 5,
@@ -2812,13 +2837,13 @@
     "line_height": 18,
     "lines": [
       "¡Adiós Shun! ¡Sufrirás mi",
-      "ataque más temible, la malvada",
-      "rosa blanca! ¡Esta rosa",
-      "absorberá la sangre de tu",
-      "corazón y te matará!"
+      "ataque más temible, la",
+      "malvada rosa blanca! ¡Esta",
+      "rosa absorberá la sangre de",
+      "tu corazón y te matará!"
     ],
     "text": "¡Adiós Shun! ¡Sufrirás mi ataque más temible, la malvada rosa blanca! ¡Esta rosa absorberá la sangre de tu corazón y te matará!",
-    "pixel_width": 253
+    "pixel_width": 228
   },
   "es:dialog:16": {
     "font": 5,
@@ -2844,11 +2869,11 @@
     "lines": [
       "¡Aquí está el caballero dorado",
       "de Géminis! ¡Este templo",
-      "parece flotar en otra dimensión",
-      "y no tiene salida!"
+      "parece flotar en otra",
+      "dimensión y no tiene salida!"
     ],
     "text": "¡Aquí está el caballero dorado de Géminis! ¡Este templo parece flotar en otra dimensión y no tiene salida!",
-    "pixel_width": 257
+    "pixel_width": 243
   },
   "es:dialog:19": {
     "font": 5,
@@ -2857,23 +2882,25 @@
       "¡Esperar! ¡He estado",
       "esperando este momento",
       "durante demasiado tiempo!",
-      "¡Depende de mí matar a Seiya!"
+      "¡Depende de mí matar a",
+      "Seiya!"
     ],
     "text": "¡Esperar! ¡He estado esperando este momento durante demasiado tiempo! ¡Depende de mí matar a Seiya!",
-    "pixel_width": 247
+    "pixel_width": 219
   },
   "es:dialog:20": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "¡Cómo puedes decir semejantes",
-      "tonterías! ¡Saori Kido es la",
-      "reencarnación de Atenea!",
-      "¡Tienes el enemigo equivocado,",
-      "estamos tratando de salvarla!"
+      "¡Cómo puedes decir",
+      "semejantes tonterías! ¡Saori",
+      "Kido es la reencarnación de",
+      "Atenea! ¡Tienes el enemigo",
+      "equivocado, estamos tratando",
+      "de salvarla!"
     ],
     "text": "¡Cómo puedes decir semejantes tonterías! ¡Saori Kido es la reencarnación de Atenea! ¡Tienes el enemigo equivocado, estamos tratando de salvarla!",
-    "pixel_width": 255
+    "pixel_width": 246
   },
   "es:dialog:21": {
     "font": 5,
@@ -2881,12 +2908,13 @@
     "lines": [
       "¿Cómo te atreves a venir aquí",
       "al santuario? Ambos tenemos",
-      "una venganza que tomar; ¡Es mi",
-      "alumno Cassios quien merecía",
-      "la armadura de Pegaso!"
+      "una venganza que tomar; ¡Es",
+      "mi alumno Cassios quien",
+      "merecía la armadura de",
+      "Pegaso!"
     ],
     "text": "¿Cómo te atreves a venir aquí al santuario? Ambos tenemos una venganza que tomar;  ¡Es mi alumno Cassios quien merecía la armadura de Pegaso!",
-    "pixel_width": 253
+    "pixel_width": 244
   },
   "es:dialog:22": {
     "font": 5,
@@ -2945,24 +2973,25 @@
     "lines": [
       "No puedo hacer nada para",
       "ayudarte. ¡Hay una habitación",
-      "detrás de mi trono que conduce",
-      "a la gran estatua de Atenea!",
-      "Dirigir la luz desde"
+      "detrás de mi trono que",
+      "conduce a la gran estatua de",
+      "Atenea! Dirigir la luz desde"
     ],
     "text": "No puedo hacer nada para ayudarte. ¡Hay una habitación detrás de mi trono que conduce a la gran estatua de Atenea! Dirigir la luz desde",
-    "pixel_width": 249
+    "pixel_width": 245
   },
   "es:dialog:28": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "¡No vine aquí para escuchar tus",
-      "elogios! ¡No hay tiempo que",
-      "perder, ayúdanos a quitar la",
-      "flecha del corazón de Atenea!"
+      "¡No vine aquí para escuchar",
+      "tus elogios! ¡No hay tiempo",
+      "que perder, ayúdanos a quitar",
+      "la flecha del corazón de",
+      "Atenea!"
     ],
     "text": "¡No vine aquí para escuchar tus elogios! ¡No hay tiempo que perder, ayúdanos a quitar la flecha del corazón de Atenea!",
-    "pixel_width": 254
+    "pixel_width": 241
   },
   "es:dialog:29": {
     "font": 5,
@@ -2971,10 +3000,11 @@
       "No quiero matarte, ¿no te das",
       "cuenta de que el poder de",
       "Andrómeda es ilimitado? ¡En",
-      "ese caso, no me dejas opciones!"
+      "ese caso, no me dejas",
+      "opciones!"
     ],
     "text": "No quiero matarte, ¿no te das cuenta de que el poder de Andrómeda es ilimitado? ¡En ese caso, no me dejas opciones!",
-    "pixel_width": 257
+    "pixel_width": 240
   },
   "es:dialog:30": {
     "font": 5,
@@ -3002,46 +3032,47 @@
     "line_height": 18,
     "lines": [
       "¡Realmente los subestimé,",
-      "caballeros de bronce! A modo de",
-      "agradecimiento, acepto dejarte",
-      "seguir tu camino."
+      "caballeros de bronce! A modo",
+      "de agradecimiento, acepto",
+      "dejarte seguir tu camino."
     ],
     "text": "¡Realmente los subestimé, caballeros de bronce! A modo de agradecimiento, acepto dejarte seguir tu camino.",
-    "pixel_width": 258
+    "pixel_width": 235
   },
   "es:dialog:33": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "¡Veo una mirada malvada en tus",
-      "ojos! ¡Estás poseído! ¡Alguien",
-      "está controlando tu mente!"
+      "¡Veo una mirada malvada en",
+      "tus ojos! ¡Estás poseído!",
+      "¡Alguien está controlando tu",
+      "mente!"
     ],
     "text": "¡Veo una mirada malvada en tus ojos! ¡Estás poseído! ¡Alguien está controlando tu mente!",
-    "pixel_width": 255
+    "pixel_width": 230
   },
   "es:dialog:34": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Soy Afrodita, el caballero de los",
-      "peces, ¡¡es un verdadero",
+      "Soy Afrodita, el caballero de",
+      "los peces, ¡¡es un verdadero",
       "milagro que hayas llegado a la",
       "duodécima casa!!"
     ],
     "text": "Soy Afrodita, el caballero de los peces, ¡¡es un verdadero milagro que hayas llegado a la duodécima casa!!",
-    "pixel_width": 258
+    "pixel_width": 240
   },
   "es:dialog:35": {
     "font": 5,
     "line_height": 18,
     "lines": [
       "¡No me voy a quedar de brazos",
-      "cruzados! ¡Mi polvo de diamante",
-      "te bloqueará!"
+      "cruzados! ¡Mi polvo de",
+      "diamante te bloqueará!"
     ],
     "text": "¡No me voy a quedar de brazos cruzados! ¡Mi polvo de diamante te bloqueará!",
-    "pixel_width": 256
+    "pixel_width": 244
   },
   "es:dialog:36": {
     "font": 5,
@@ -3060,38 +3091,39 @@
     "lines": [
       "Si crees que te dejaré cruzar y",
       "tienes la más mínima",
-      "posibilidad de vencerme, ¡estás",
-      "soñando con Hyoga del cisne!"
+      "posibilidad de vencerme,",
+      "¡estás soñando con Hyoga del",
+      "cisne!"
     ],
     "text": "Si crees que te dejaré cruzar y tienes la más mínima posibilidad de vencerme, ¡estás soñando con Hyoga del cisne!",
-    "pixel_width": 256
+    "pixel_width": 244
   },
   "es:dialog:38": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "En ese caso no seas estúpido...",
-      "Sólo la máscara de las",
-      "caballeros protege del olor",
-      "demoníaco... Pero para",
+      "En ese caso no seas",
+      "estúpido... Sólo la máscara de",
+      "las caballeros protege del",
+      "olor demoníaco... Pero para",
       "conseguirlo... tienes que",
       "matarme..."
     ],
     "text": "En ese caso no seas estúpido... Sólo la máscara de las caballeros protege del olor demoníaco... Pero para conseguirlo... tienes que matarme...",
-    "pixel_width": 252
+    "pixel_width": 241
   },
   "es:dialog:39": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "En este caso, no me dejas otra",
-      "opción, odio luchar, ¡pero tengo",
-      "que derrotarte para finalmente",
-      "llegar a la habitación del gran",
-      "Papa!"
+      "En este caso, no me dejas",
+      "otra opción, odio luchar, ¡pero",
+      "tengo que derrotarte para",
+      "finalmente llegar a la",
+      "habitación del gran Papa!"
     ],
     "text": "En este caso, no me dejas otra opción, odio luchar, ¡pero tengo que derrotarte para finalmente llegar a la habitación del gran Papa!",
-    "pixel_width": 257
+    "pixel_width": 246
   },
   "es:dialog:40": {
     "font": 5,
@@ -3109,11 +3141,11 @@
     "line_height": 18,
     "lines": [
       "¡Es hora de poner fin a esta",
-      "lucha fénix! Recibirás el tesoro",
-      "del cielo."
+      "lucha fénix! Recibirás el",
+      "tesoro del cielo."
     ],
     "text": "¡Es hora de poner fin a esta lucha fénix! Recibirás el tesoro del cielo.",
-    "pixel_width": 252
+    "pixel_width": 224
   },
   "es:dialog:42": {
     "font": 5,
@@ -3121,24 +3153,25 @@
     "lines": [
       "¡Es demasiado tarde para",
       "Atenea! ¡Ella ya está muerta,",
-      "con su cetro y su escudo pronto",
-      "podré vencer a cualquiera,",
-      "incluso a los dioses!"
+      "con su cetro y su escudo",
+      "pronto podré vencer a",
+      "cualquiera, incluso a los",
+      "dioses!"
     ],
     "text": "¡Es demasiado tarde para Atenea! ¡Ella ya está muerta, con su cetro y su escudo pronto podré vencer a cualquiera, incluso a los dioses!",
-    "pixel_width": 253
+    "pixel_width": 239
   },
   "es:dialog:43": {
     "font": 5,
     "line_height": 18,
     "lines": [
       "¡Pasemos, debemos cruzar los",
-      "12 templos para razonar con el",
-      "gran papa y salvar a Saori, la",
-      "reencarnación de Atenea!"
+      "12 templos para razonar con",
+      "el gran papa y salvar a Saori,",
+      "la reencarnación de Atenea!"
     ],
     "text": "¡Pasemos, debemos cruzar los 12 templos para razonar con el gran papa y salvar a Saori, la reencarnación de Atenea!",
-    "pixel_width": 248
+    "pixel_width": 243
   },
   "es:dialog:44": {
     "font": 5,
@@ -3178,24 +3211,24 @@
     "line_height": 18,
     "lines": [
       "¡Mi cadena no responde! ¡Es",
-      "como si este hombre no tuviera",
-      "cosmos y no existiera!"
+      "como si este hombre no",
+      "tuviera cosmos y no existiera!"
     ],
     "text": "¡Mi cadena no responde! ¡Es como si este hombre no tuviera cosmos y no existiera!",
-    "pixel_width": 253
+    "pixel_width": 246
   },
   "es:dialog:48": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "¡Nadie tiene que decirme que no",
-      "debería creer en mis sueños si",
-      "ese es el caso! ¡Sólo un",
-      "perdedor sin convicciones",
+      "¡Nadie tiene que decirme que",
+      "no debería creer en mis",
+      "sueños si ese es el caso! ¡Sólo",
+      "un perdedor sin convicciones",
       "puede creer semejante cosa!"
     ],
     "text": "¡Nadie tiene que decirme que no debería creer en mis sueños si ese es el caso! ¡Sólo un perdedor sin convicciones puede creer semejante cosa!",
-    "pixel_width": 254
+    "pixel_width": 243
   },
   "es:dialog:49": {
     "font": 5,
@@ -3258,11 +3291,12 @@
     "lines": [
       "¡Saina de Ofiuco! ¡Es",
       "interesante ver algunos",
-      "caballeros plateados por aquí!",
-      "¡Veo que tu rencor es tenaz!"
+      "caballeros plateados por",
+      "aquí! ¡Veo que tu rencor es",
+      "tenaz!"
     ],
     "text": "¡Saina de Ofiuco! ¡Es interesante ver algunos caballeros plateados por aquí! ¡Veo que tu rencor es tenaz!",
-    "pixel_width": 247
+    "pixel_width": 217
   },
   "es:dialog:55": {
     "font": 5,
@@ -3281,13 +3315,13 @@
     "line_height": 18,
     "lines": [
       "¡Así que aquí están los",
-      "rebeldes Caballeros de Bronce",
-      "que se atreven a desafiar el",
-      "Santuario y las órdenes del",
-      "Gran Papa!"
+      "rebeldes Caballeros de",
+      "Bronce que se atreven a",
+      "desafiar el Santuario y las",
+      "órdenes del Gran Papa!"
     ],
     "text": "¡Así que aquí están los rebeldes Caballeros de Bronce que se atreven a desafiar el Santuario y las órdenes del Gran Papa!",
-    "pixel_width": 247
+    "pixel_width": 213
   },
   "es:dialog:57": {
     "font": 5,
@@ -3303,13 +3337,13 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Gracias a mis amigos, ese ya no",
-      "es el caso. Sepa que quiero",
+      "Gracias a mis amigos, ese ya",
+      "no es el caso. Sepa que quiero",
       "agradecerle por las técnicas",
       "que me enseñó."
     ],
     "text": "Gracias a mis amigos, ese ya no es el caso. Sepa que quiero agradecerle por las técnicas que me enseñó.",
-    "pixel_width": 253
+    "pixel_width": 240
   },
   "es:dialog:59": {
     "font": 5,
@@ -3335,45 +3369,46 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "¡Eso es lo que vamos a ver! ¡En",
-      "guardia caballero dorado!"
+      "¡Eso es lo que vamos a ver!",
+      "¡En guardia caballero dorado!"
     ],
     "text": "¡Eso es lo que vamos a ver! ¡En guardia caballero dorado!",
-    "pixel_width": 249
+    "pixel_width": 237
   },
   "es:dialog:62": {
     "font": 5,
     "line_height": 18,
     "lines": [
       "¡Se acabó la diversión!",
-      "¡Recibirás mi técnica definitiva!"
+      "¡Recibirás mi técnica",
+      "definitiva!"
     ],
     "text": "¡Se acabó la diversión! ¡Recibirás mi técnica definitiva!",
-    "pixel_width": 257
+    "pixel_width": 184
   },
   "es:dialog:63": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "¡La ilusión finalmente se ha ido!",
-      "Esta armadura estaba",
+      "¡La ilusión finalmente se ha",
+      "ido! Esta armadura estaba",
       "controlada por un cosmos",
       "distante, pero ¿quién?"
     ],
     "text": "¡La ilusión finalmente se ha ido! Esta armadura estaba controlada por un cosmos distante, pero ¿quién?",
-    "pixel_width": 257
+    "pixel_width": 223
   },
   "es:dialog:64": {
     "font": 5,
     "line_height": 18,
     "lines": [
       "La única forma de llegar a la",
-      "cámara del Papa es tomar estas",
-      "escaleras y cruzar las 12 casas",
-      "del zodíaco..."
+      "cámara del Papa es tomar",
+      "estas escaleras y cruzar las",
+      "12 casas del zodíaco..."
     ],
     "text": "La única forma de llegar a la cámara del Papa es tomar estas escaleras y cruzar las 12 casas del zodíaco...",
-    "pixel_width": 258
+    "pixel_width": 226
   },
   "es:dialog:65": {
     "font": 5,
@@ -3381,22 +3416,22 @@
     "lines": [
       "¡El tesoro del cielo es una",
       "técnica destructiva que utilizo",
-      "para privar a mi víctima de sus",
-      "5 sentidos, uno tras otro!"
+      "para privar a mi víctima de",
+      "sus 5 sentidos, uno tras otro!"
     ],
     "text": "¡El tesoro del cielo es una técnica destructiva que utilizo para privar a mi víctima de sus 5 sentidos, uno tras otro!",
-    "pixel_width": 248
+    "pixel_width": 243
   },
   "es:dialog:66": {
     "font": 5,
     "line_height": 18,
     "lines": [
       "¿La técnica definitiva del",
-      "dragón? Esto es ridículo, ¿vas a",
-      "sacrificarte para vencerme?"
+      "dragón? Esto es ridículo, ¿vas",
+      "a sacrificarte para vencerme?"
     ],
     "text": "¿La técnica definitiva del dragón? Esto es ridículo, ¿vas a sacrificarte para vencerme?",
-    "pixel_width": 256
+    "pixel_width": 244
   },
   "es:dialog:67": {
     "font": 5,
@@ -3414,36 +3449,37 @@
     "line_height": 18,
     "lines": [
       "Ahí estás, Seiya. Mostraste",
-      "coraje y una fuerza excepcional",
-      "para haberme alcanzado."
+      "coraje y una fuerza",
+      "excepcional para haberme",
+      "alcanzado."
     ],
     "text": "Ahí estás, Seiya. Mostraste coraje y una fuerza excepcional para haberme alcanzado.",
-    "pixel_width": 255
+    "pixel_width": 227
   },
   "es:dialog:69": {
     "font": 5,
     "line_height": 18,
     "lines": [
       "Esta vez es el final, voy a usar",
-      "mi técnica de hielo definitiva, la",
-      "que alcanza la temperatura más",
-      "fría del universo,"
+      "mi técnica de hielo definitiva,",
+      "la que alcanza la temperatura",
+      "más fría del universo,"
     ],
     "text": "Esta vez es el final, voy a usar mi técnica de hielo definitiva, la que alcanza la temperatura más fría del universo,",
-    "pixel_width": 256
+    "pixel_width": 246
   },
   "es:dialog:70": {
     "font": 5,
     "line_height": 18,
     "lines": [
       "¡Esas rosas que tienes en la",
-      "mano! Fuiste tú quien asesinó a",
-      "mi maestro Albior en la isla de",
-      "Andrómeda hace muchos años,",
-      "¿verdad?"
+      "mano! Fuiste tú quien asesinó",
+      "a mi maestro Albior en la isla",
+      "de Andrómeda hace muchos",
+      "años, ¿verdad?"
     ],
     "text": "¡Esas rosas que tienes en la mano! Fuiste tú quien asesinó a mi maestro Albior en la isla de Andrómeda hace muchos años, ¿verdad?",
-    "pixel_width": 253
+    "pixel_width": 239
   },
   "es:dialog:71": {
     "font": 5,
@@ -3451,12 +3487,12 @@
     "lines": [
       "Muy bien, has demostrado tu",
       "valentía y tu honor como",
-      "caballero, acepto dejarte pasar",
-      "Hyoga, ve y únete a tus",
+      "caballero, acepto dejarte",
+      "pasar Hyoga, ve y únete a tus",
       "amigos..."
     ],
     "text": "Muy bien, has demostrado tu valentía y tu honor como caballero, acepto dejarte pasar Hyoga, ve y únete a tus amigos...",
-    "pixel_width": 258
+    "pixel_width": 240
   },
   "es:dialog:72": {
     "font": 5,
@@ -3486,14 +3522,14 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "¡Tenemos que encontrarnos con",
-      "el Gran Papa! ¡Quiero razonar",
-      "con él antes de que sea",
-      "demasiado tarde y estalle una",
-      "guerra!"
+      "¡Tenemos que encontrarnos",
+      "con el Gran Papa! ¡Quiero",
+      "razonar con él antes de que",
+      "sea demasiado tarde y estalle",
+      "una guerra!"
     ],
     "text": "¡Tenemos que encontrarnos con el Gran Papa! ¡Quiero razonar con él antes de que sea demasiado tarde y estalle una guerra!",
-    "pixel_width": 258
+    "pixel_width": 242
   },
   "es:dialog:75": {
     "font": 5,
@@ -3571,10 +3607,11 @@
     "lines": [
       "¿Qué es esto? ¡El suelo y las",
       "paredes de este templo están",
-      "cubiertos de rostros humanos!"
+      "cubiertos de rostros",
+      "humanos!"
     ],
     "text": "¿Qué es esto? ¡El suelo y las paredes de este templo están cubiertos de rostros humanos!",
-    "pixel_width": 247
+    "pixel_width": 241
   },
   "es:dialog:83": {
     "font": 5,
@@ -3624,12 +3661,12 @@
     "line_height": 18,
     "lines": [
       "Sí, te lo dije... Puedo morir en",
-      "esta pelea... pero debes saber",
-      "una cosa... ¡¡un dragón nunca",
-      "muere solo!!"
+      "esta pelea... pero debes",
+      "saber una cosa... ¡¡un dragón",
+      "nunca muere solo!!"
     ],
     "text": "Sí, te lo dije... Puedo morir en esta pelea... pero debes saber una cosa... ¡¡un dragón nunca muere solo!!",
-    "pixel_width": 249
+    "pixel_width": 241
   },
   "es:dialog:88": {
     "font": 5,
@@ -3661,33 +3698,35 @@
       "Eres bastante resistente;",
       "pero, ¿crees que podrás",
       "resistir las sangrientas",
-      "picaduras del corpión de Hyoga?"
+      "picaduras del corpión de",
+      "Hyoga?"
     ],
     "text": "Eres bastante resistente; pero, ¿crees que podrás resistir las sangrientas picaduras del corpión de Hyoga?",
-    "pixel_width": 257
+    "pixel_width": 213
   },
   "es:dialog:91": {
     "font": 5,
     "line_height": 18,
     "lines": [
       "¡¡Eres el Caballero Géminis!!",
-      "¡¡Fuiste tú quien usurpó el lugar",
-      "del verdadero gran Papa todo",
-      "este tiempo!!"
+      "¡¡Fuiste tú quien usurpó el",
+      "lugar del verdadero gran Papa",
+      "todo este tiempo!!"
     ],
     "text": "¡¡Eres el Caballero Géminis!! ¡¡Fuiste tú quien usurpó el lugar del verdadero gran Papa todo este tiempo!!",
-    "pixel_width": 256
+    "pixel_width": 243
   },
   "es:dialog:92": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "¿Eres el caballero dorado de la",
-      "virgen Shaka, el que dice ser el",
-      "más cercano a los dioses?"
+      "¿Eres el caballero dorado de",
+      "la virgen Shaka, el que dice",
+      "ser el más cercano a los",
+      "dioses?"
     ],
     "text": "¿Eres el caballero dorado de la virgen Shaka, el que dice ser el más cercano a los dioses?",
-    "pixel_width": 249
+    "pixel_width": 228
   },
   "es:dialog:93": {
     "font": 5,
@@ -3732,11 +3771,12 @@
     "lines": [
       "Estabas bajo la influencia del",
       "gran Papa que controlaba tu",
-      "mente... Volviste en sí después",
-      "de matar a alguien... Casios..."
+      "mente... Volviste en sí",
+      "después de matar a alguien...",
+      "Casios..."
     ],
     "text": "Estabas bajo la influencia del gran Papa que controlaba tu mente... Volviste en sí después de matar a alguien... Casios...",
-    "pixel_width": 255
+    "pixel_width": 236
   },
   "es:dialog:97": {
     "font": 5,
@@ -3745,24 +3785,24 @@
       "¡Morirás Hyoga! Hasta ahora",
       "nadie ha podido sobrevivir a",
       "múltiples picaduras de",
-      "escorpión; ¡Recibe el último! la",
-      "aguja de Antares!!"
+      "escorpión; ¡Recibe el último!",
+      "la aguja de Antares!!"
     ],
     "text": "¡Morirás Hyoga! Hasta ahora nadie ha podido sobrevivir a múltiples picaduras de escorpión; ¡Recibe el último! la aguja de Antares!!",
-    "pixel_width": 249
+    "pixel_width": 233
   },
   "es:dialog:98": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "¡Nunca llegarás a la habitación",
-      "del Papa! El camino está",
-      "cubierto de rosas venenosas...",
-      "Su perfume te dominará",
-      "rápidamente..."
+      "¡Nunca llegarás a la",
+      "habitación del Papa! El camino",
+      "está cubierto de rosas",
+      "venenosas... Su perfume te",
+      "dominará rápidamente..."
     ],
     "text": "¡Nunca llegarás a la habitación del Papa! El camino está cubierto de rosas venenosas... Su perfume te dominará rápidamente...",
-    "pixel_width": 251
+    "pixel_width": 244
   },
   "es:dialog:99": {
     "font": 5,
@@ -3779,23 +3819,23 @@
     "line_height": 18,
     "lines": [
       "Nunca llegarás allí, he",
-      "bordeado el camino que conduce",
-      "al gran Papa con miles de rosas",
-      "venenosas, ¡¡su aroma es",
-      "mortal!!"
+      "bordeado el camino que",
+      "conduce al gran Papa con",
+      "miles de rosas venenosas,",
+      "¡¡su aroma es mortal!!"
     ],
     "text": "Nunca llegarás allí, he bordeado el camino que conduce al gran Papa con miles de rosas venenosas, ¡¡su aroma es mortal!!",
-    "pixel_width": 255
+    "pixel_width": 213
   },
   "es:dialog:101": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "¡Tus dulces caras pronto serán",
-      "parte de mis paredes!"
+      "¡Tus dulces caras pronto",
+      "serán parte de mis paredes!"
     ],
     "text": "¡Tus dulces caras pronto serán parte de mis paredes!",
-    "pixel_width": 249
+    "pixel_width": 227
   },
   "es:dialog:102": {
     "font": 5,
@@ -3821,11 +3861,11 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "su escudo hacia el corazón de su",
-      "princesa para salvarla."
+      "su escudo hacia el corazón de",
+      "su princesa para salvarla."
     ],
     "text": "su escudo hacia el corazón de su princesa para salvarla.",
-    "pixel_width": 256
+    "pixel_width": 234
   },
   "es:dialog:105": {
     "font": 5,
@@ -4017,12 +4057,12 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Aiolia! Estou feliz em ver você!",
-      "Podemos contar com você para",
-      "nos ajudar, certo?"
+      "Aiolia! Estou feliz em ver",
+      "você! Podemos contar com",
+      "você para nos ajudar, certo?"
     ],
     "text": "Aiolia! Estou feliz em ver você! Podemos contar com você para nos ajudar, certo?",
-    "pixel_width": 249
+    "pixel_width": 232
   },
   "pt:dialog:4": {
     "font": 5,
@@ -4049,10 +4089,11 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Cássio! Como você é miserável!"
+      "Cássio! Como você é",
+      "miserável!"
     ],
     "text": "Cássio! Como você é miserável!",
-    "pixel_width": 254
+    "pixel_width": 164
   },
   "pt:dialog:7": {
     "font": 5,
@@ -4069,13 +4110,13 @@
     "line_height": 18,
     "lines": [
       "Parabéns Hyoga, você",
-      "conseguiu usar o zero absoluto,",
-      "não tenho mais nada para te",
-      "ensinar, você superou seu",
-      "mestre..."
+      "conseguiu usar o zero",
+      "absoluto, não tenho mais",
+      "nada para te ensinar, você",
+      "superou seu mestre..."
     ],
     "text": "Parabéns Hyoga, você conseguiu usar o zero absoluto, não tenho mais nada para te ensinar, você superou seu mestre...",
-    "pixel_width": 254
+    "pixel_width": 217
   },
   "pt:dialog:9": {
     "font": 5,
@@ -4105,21 +4146,21 @@
     "lines": [
       "Você realmente acha que eu",
       "teria corrido o risco de sujar a",
-      "estátua de Atena dentro do meu",
-      "templo?"
+      "estátua de Atena dentro do",
+      "meu templo?"
     ],
     "text": "Você realmente acha que eu teria corrido o risco de sujar a estátua de Atena dentro do meu templo?",
-    "pixel_width": 258
+    "pixel_width": 244
   },
   "pt:dialog:12": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Isso significa que o templo está",
-      "vazio?"
+      "Isso significa que o templo",
+      "está vazio?"
     ],
     "text": "Isso significa que o templo está vazio?",
-    "pixel_width": 253
+    "pixel_width": 212
   },
   "pt:dialog:13": {
     "font": 5,
@@ -4139,25 +4180,25 @@
     "line_height": 18,
     "lines": [
       "Cada rosto torturado ao seu",
-      "redor pertence a um homem que",
-      "matei com minhas próprias",
-      "mãos!"
+      "redor pertence a um homem",
+      "que matei com minhas",
+      "próprias mãos!"
     ],
     "text": "Cada rosto torturado ao seu redor pertence a um homem que matei com minhas próprias mãos!",
-    "pixel_width": 255
+    "pixel_width": 229
   },
   "pt:dialog:15": {
     "font": 5,
     "line_height": 18,
     "lines": [
       "Adeus Shun! Você sofrerá meu",
-      "ataque mais temível, a malvada",
-      "rosa branca! Esta rosa vai",
-      "absorver o sangue do seu",
-      "coração e te matar!"
+      "ataque mais temível, a",
+      "malvada rosa branca! Esta",
+      "rosa vai absorver o sangue do",
+      "seu coração e te matar!"
     ],
     "text": "Adeus Shun! Você sofrerá meu ataque mais temível, a malvada rosa branca! Esta rosa vai absorver o sangue do seu coração e te matar!",
-    "pixel_width": 255
+    "pixel_width": 243
   },
   "pt:dialog:16": {
     "font": 5,
@@ -4181,24 +4222,25 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Aqui está o cavaleiro de ouro de",
-      "Gêmeos! Este templo parece",
-      "flutuar em outra dimensão e",
-      "não tem saída!"
+      "Aqui está o cavaleiro de ouro",
+      "de Gêmeos! Este templo",
+      "parece flutuar em outra",
+      "dimensão e não tem saída!"
     ],
     "text": "Aqui está o cavaleiro de ouro de Gêmeos! Este templo parece flutuar em outra dimensão e não tem saída!",
-    "pixel_width": 256
+    "pixel_width": 233
   },
   "pt:dialog:19": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Aguentar! Estou esperando por",
-      "esse momento há muito tempo!",
-      "Cabe a mim matar Seiya!"
+      "Aguentar! Estou esperando",
+      "por esse momento há muito",
+      "tempo! Cabe a mim matar",
+      "Seiya!"
     ],
     "text": "Aguentar! Estou esperando por esse momento há muito tempo! Cabe a mim matar Seiya!",
-    "pixel_width": 253
+    "pixel_width": 221
   },
   "pt:dialog:20": {
     "font": 5,
@@ -4217,14 +4259,14 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Como você ousa vir aqui para o",
-      "santuário! Ambos temos uma",
-      "vingança a realizar; é meu aluno",
-      "Cassios que mereceu a",
+      "Como você ousa vir aqui para",
+      "o santuário! Ambos temos uma",
+      "vingança a realizar; é meu",
+      "aluno Cassios que mereceu a",
       "armadura de Pégaso!"
     ],
     "text": "Como você ousa vir aqui para o santuário! Ambos temos uma vingança a realizar;  é meu aluno Cassios que mereceu a armadura de Pégaso!",
-    "pixel_width": 258
+    "pixel_width": 246
   },
   "pt:dialog:22": {
     "font": 5,
@@ -4250,23 +4292,23 @@
     "line_height": 18,
     "lines": [
       "Eu sou Shura, Cavaleiro",
-      "Dourado de Capricórnio! Eu sou",
-      "o servo de maior confiança de",
-      "Atena!"
+      "Dourado de Capricórnio! Eu",
+      "sou o servo de maior",
+      "confiança de Atena!"
     ],
     "text": "Eu sou Shura, Cavaleiro Dourado de Capricórnio! Eu sou o servo de maior confiança de Atena!",
-    "pixel_width": 251
+    "pixel_width": 219
   },
   "pt:dialog:25": {
     "font": 5,
     "line_height": 18,
     "lines": [
       "Tenho a honra de vê-lo",
-      "novamente meu mestre, Camus,",
-      "cavaleiro de Aquário!"
+      "novamente meu mestre,",
+      "Camus, cavaleiro de Aquário!"
     ],
     "text": "Tenho a honra de vê-lo novamente meu mestre, Camus, cavaleiro de Aquário!",
-    "pixel_width": 257
+    "pixel_width": 233
   },
   "pt:dialog:26": {
     "font": 5,
@@ -4295,12 +4337,12 @@
     "line_height": 18,
     "lines": [
       "Não vim aqui para ouvir seus",
-      "elogios! Não há tempo a perder,",
-      "ajude-nos a retirar a flecha do",
-      "coração de Atena!"
+      "elogios! Não há tempo a",
+      "perder, ajude-nos a retirar a",
+      "flecha do coração de Atena!"
     ],
     "text": "Não vim aqui para ouvir seus elogios! Não há tempo a perder, ajude-nos a retirar a flecha do coração de Atena!",
-    "pixel_width": 257
+    "pixel_width": 234
   },
   "pt:dialog:29": {
     "font": 5,
@@ -4319,58 +4361,59 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Me diverti com você, pra falar a",
-      "verdade, mas é só o começo",
+      "Me diverti com você, pra falar",
+      "a verdade, mas é só o começo",
       "Shiryu!"
     ],
     "text": "Me diverti com você, pra falar a verdade, mas é só o começo Shiryu!",
-    "pixel_width": 254
+    "pixel_width": 240
   },
   "pt:dialog:31": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Devo conseguir derrotá-lo para",
-      "sair dessa ilusão!"
+      "Devo conseguir derrotá-lo",
+      "para sair dessa ilusão!"
     ],
     "text": "Devo conseguir derrotá-lo para sair dessa ilusão!",
-    "pixel_width": 255
+    "pixel_width": 213
   },
   "pt:dialog:32": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Eu realmente subestimei vocês,",
-      "cavaleiros de bronze! A título",
-      "de gratidão, concordo em",
-      "deixá-lo seguir seu caminho."
+      "Eu realmente subestimei",
+      "vocês, cavaleiros de bronze! A",
+      "título de gratidão, concordo",
+      "em deixá-lo seguir seu",
+      "caminho."
     ],
     "text": "Eu realmente subestimei vocês, cavaleiros de bronze! A título de gratidão, concordo em deixá-lo seguir seu caminho.",
-    "pixel_width": 256
+    "pixel_width": 246
   },
   "pt:dialog:33": {
     "font": 5,
     "line_height": 18,
     "lines": [
       "Eu vejo um olhar maligno em",
-      "seus olhos! Você está possuído!",
-      "Sua mente está sendo",
-      "controlada por alguém!"
+      "seus olhos! Você está",
+      "possuído! Sua mente está",
+      "sendo controlada por alguém!"
     ],
     "text": "Eu vejo um olhar maligno em seus olhos! Você está possuído! Sua mente está sendo controlada por alguém!",
-    "pixel_width": 258
+    "pixel_width": 238
   },
   "pt:dialog:34": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Eu sou Afrodite, o cavaleiro dos",
-      "peixes, é um verdadeiro milagre",
-      "você ter chegado à décima",
-      "segunda casa!!"
+      "Eu sou Afrodite, o cavaleiro",
+      "dos peixes, é um verdadeiro",
+      "milagre você ter chegado à",
+      "décima segunda casa!!"
     ],
     "text": "Eu sou Afrodite, o cavaleiro dos peixes, é um verdadeiro milagre você ter chegado à décima segunda casa!!",
-    "pixel_width": 257
+    "pixel_width": 225
   },
   "pt:dialog:35": {
     "font": 5,
@@ -4388,50 +4431,52 @@
     "line_height": 18,
     "lines": [
       "Eu, Aldebaran, cavaleiro",
-      "dourado do touro, não deixarei",
-      "ninguém cruzar meu templo!!"
+      "dourado do touro, não",
+      "deixarei ninguém cruzar meu",
+      "templo!!"
     ],
     "text": "Eu, Aldebaran, cavaleiro dourado do touro, não deixarei ninguém cruzar meu templo!!",
-    "pixel_width": 248
+    "pixel_width": 228
   },
   "pt:dialog:37": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Se você acredita que vou deixar",
-      "você atravessar e tem a menor",
-      "chance de me vencer, você está",
-      "sonhando Hyoga com o cisne!"
+      "Se você acredita que vou",
+      "deixar você atravessar e tem",
+      "a menor chance de me vencer,",
+      "você está sonhando Hyoga",
+      "com o cisne!"
     ],
     "text": "Se você acredita que vou deixar você atravessar e tem a menor chance de me vencer, você está sonhando Hyoga com o cisne!",
-    "pixel_width": 255
+    "pixel_width": 241
   },
   "pt:dialog:38": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Nesse caso não seja estúpido...",
-      "Apenas a máscara das",
-      "cavaleiras protege do cheiro",
-      "demoníaco... Mas para",
+      "Nesse caso não seja",
+      "estúpido... Apenas a máscara",
+      "das cavaleiras protege do",
+      "cheiro demoníaco... Mas para",
       "consegui-la... você tem que me",
       "matar..."
     ],
     "text": "Nesse caso não seja estúpido... Apenas a máscara das cavaleiras protege do cheiro demoníaco... Mas para consegui-la... você tem que me matar...",
-    "pixel_width": 255
+    "pixel_width": 246
   },
   "pt:dialog:39": {
     "font": 5,
     "line_height": 18,
     "lines": [
       "Neste caso, você não me deixa",
-      "escolha, odeio lutar, mas tenho",
-      "que derrotá-lo para finalmente",
-      "chegar ao quarto do grande",
-      "Papa!"
+      "escolha, odeio lutar, mas",
+      "tenho que derrotá-lo para",
+      "finalmente chegar ao quarto",
+      "do grande Papa!"
     ],
     "text": "Neste caso, você não me deixa escolha, odeio lutar, mas tenho que derrotá-lo para finalmente chegar ao quarto do grande Papa!",
-    "pixel_width": 254
+    "pixel_width": 246
   },
   "pt:dialog:40": {
     "font": 5,
@@ -4439,47 +4484,48 @@
     "lines": [
       "Isso não me incomoda, muito",
       "pelo contrário! O inferno é um",
-      "lugar que visito com frequência!"
+      "lugar que visito com",
+      "frequência!"
     ],
     "text": "Isso não me incomoda, muito pelo contrário! O inferno é um lugar que visito com frequência!",
-    "pixel_width": 255
+    "pixel_width": 242
   },
   "pt:dialog:41": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "É hora de acabar com essa luta",
-      "fênix! Você receberá o tesouro",
-      "do céu."
+      "É hora de acabar com essa",
+      "luta fênix! Você receberá o",
+      "tesouro do céu."
     ],
     "text": "É hora de acabar com essa luta fênix! Você receberá o tesouro do céu.",
-    "pixel_width": 251
+    "pixel_width": 219
   },
   "pt:dialog:42": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "É tarde demais para Atenas! Ela",
-      "já está morta, com seu cetro e",
-      "seu escudo em breve poderei",
-      "vencer qualquer um, até mesmo",
-      "os deuses!"
+      "É tarde demais para Atenas!",
+      "Ela já está morta, com seu",
+      "cetro e seu escudo em breve",
+      "poderei vencer qualquer um,",
+      "até mesmo os deuses!"
     ],
     "text": "É tarde demais para Atenas! Ela já está morta, com seu cetro e seu escudo em breve poderei vencer qualquer um, até mesmo os deuses!",
-    "pixel_width": 258
+    "pixel_width": 229
   },
   "pt:dialog:43": {
     "font": 5,
     "line_height": 18,
     "lines": [
       "Vamos passar, devemos",
-      "atravessar os 12 templos para",
-      "argumentar com o grande papa",
-      "e salvar Saori, a reencarnação",
-      "de Atena!"
+      "atravessar os 12 templos",
+      "para argumentar com o grande",
+      "papa e salvar Saori, a",
+      "reencarnação de Atena!"
     ],
     "text": "Vamos passar, devemos atravessar os 12 templos para argumentar com o grande papa e salvar Saori, a reencarnação de Atena!",
-    "pixel_width": 249
+    "pixel_width": 246
   },
   "pt:dialog:44": {
     "font": 5,
@@ -4495,13 +4541,14 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Marin... cavaleiro águia... Você",
-      "sabe muito bem que mesmo que",
-      "eu tenha que desistir da minha",
-      "vida, seguirei em frente!"
+      "Marin... cavaleiro águia...",
+      "Você sabe muito bem que",
+      "mesmo que eu tenha que",
+      "desistir da minha vida,",
+      "seguirei em frente!"
     ],
     "text": "Marin... cavaleiro águia... Você sabe muito bem que mesmo que eu tenha que desistir da minha vida, seguirei em frente!",
-    "pixel_width": 251
+    "pixel_width": 208
   },
   "pt:dialog:46": {
     "font": 5,
@@ -4530,37 +4577,38 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Ninguém precisa me dizer que eu",
-      "não deveria acreditar nos meus",
-      "sonhos, se for esse o caso! Só",
-      "um perdedor sem convicções",
-      "pode acreditar em tal coisa!"
+      "Ninguém precisa me dizer que",
+      "eu não deveria acreditar nos",
+      "meus sonhos, se for esse o",
+      "caso! Só um perdedor sem",
+      "convicções pode acreditar em",
+      "tal coisa!"
     ],
     "text": "Ninguém precisa me dizer que eu não deveria acreditar nos meus sonhos, se for esse o caso! Só um perdedor sem convicções pode acreditar em tal coisa!",
-    "pixel_width": 257
+    "pixel_width": 238
   },
   "pt:dialog:49": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Não, tenho uma ideia melhor! Eu",
-      "vou matar vocês dois ao mesmo",
-      "tempo!!"
+      "Não, tenho uma ideia melhor!",
+      "Eu vou matar vocês dois ao",
+      "mesmo tempo!!"
     ],
     "text": "Não, tenho uma ideia melhor! Eu vou matar vocês dois ao mesmo tempo!!",
-    "pixel_width": 257
+    "pixel_width": 234
   },
   "pt:dialog:50": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Claro! Albior foi um traidor que",
-      "não obedeceu às ordens do",
-      "grande papa! Ele teve o que",
+      "Claro! Albior foi um traidor",
+      "que não obedeceu às ordens",
+      "do grande papa! Ele teve o que",
       "merecia!!"
     ],
     "text": "Claro! Albior foi um traidor que não obedeceu às ordens do grande papa! Ele teve o que merecia!!",
-    "pixel_width": 249
+    "pixel_width": 246
   },
   "pt:dialog:51": {
     "font": 5,
@@ -4577,22 +4625,23 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Prepare-se para morrer Seiya!"
+      "Prepare-se para morrer",
+      "Seiya!"
     ],
     "text": "Prepare-se para morrer Seiya!",
-    "pixel_width": 251
+    "pixel_width": 196
   },
   "pt:dialog:53": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Certo, e você é Ikki, o cavaleiro",
-      "fênix, certo? Vou punir sua",
-      "arrogância e mandar você para",
-      "o inferno!"
+      "Certo, e você é Ikki, o",
+      "cavaleiro fênix, certo? Vou",
+      "punir sua arrogância e mandar",
+      "você para o inferno!"
     ],
     "text": "Certo, e você é Ikki, o cavaleiro fênix, certo? Vou punir sua arrogância e mandar você para o inferno!",
-    "pixel_width": 258
+    "pixel_width": 244
   },
   "pt:dialog:54": {
     "font": 5,
@@ -4625,11 +4674,11 @@
     "lines": [
       "Então, aqui estão os rebeldes",
       "Cavaleiros de Bronze que",
-      "ousam desafiar o Santuário e as",
-      "ordens do Grande Papa!"
+      "ousam desafiar o Santuário e",
+      "as ordens do Grande Papa!"
     ],
     "text": "Então, aqui estão os rebeldes Cavaleiros de Bronze que ousam desafiar o Santuário e as ordens do Grande Papa!",
-    "pixel_width": 258
+    "pixel_width": 240
   },
   "pt:dialog:57": {
     "font": 5,
@@ -4647,11 +4696,11 @@
     "lines": [
       "Graças aos meus amigos, esse",
       "não é mais o caso. Saiba que",
-      "quero agradecer pelas técnicas",
-      "que você me ensinou"
+      "quero agradecer pelas",
+      "técnicas que você me ensinou"
     ],
     "text": "Graças aos meus amigos, esse não é mais o caso. Saiba que quero agradecer pelas técnicas que você me ensinou",
-    "pixel_width": 252
+    "pixel_width": 242
   },
   "pt:dialog:59": {
     "font": 5,
@@ -4722,35 +4771,37 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "O tesouro do céu é uma técnica",
-      "destrutiva que utilizo para",
-      "privar minha vítima de seus 5",
-      "sentidos, um após o outro!"
+      "O tesouro do céu é uma",
+      "técnica destrutiva que utilizo",
+      "para privar minha vítima de",
+      "seus 5 sentidos, um após o",
+      "outro!"
     ],
     "text": "O tesouro do céu é uma técnica destrutiva que utilizo para privar minha vítima de seus 5 sentidos, um após o outro!",
-    "pixel_width": 247
+    "pixel_width": 235
   },
   "pt:dialog:66": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "A técnica definitiva do dragão?",
-      "Isso é ridículo, você vai se",
-      "sacrificar para me vencer?"
+      "A técnica definitiva do",
+      "dragão? Isso é ridículo, você",
+      "vai se sacrificar para me",
+      "vencer?"
     ],
     "text": "A técnica definitiva do dragão? Isso é ridículo, você vai se sacrificar para me vencer?",
-    "pixel_width": 249
+    "pixel_width": 230
   },
   "pt:dialog:67": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Aí está você, cavaleiro! Por que",
-      "você não lutou contra nós",
+      "Aí está você, cavaleiro! Por",
+      "que você não lutou contra nós",
       "dentro do seu templo?"
     ],
     "text": "Aí está você, cavaleiro! Por que você não lutou contra nós dentro do seu templo?",
-    "pixel_width": 258
+    "pixel_width": 240
   },
   "pt:dialog:68": {
     "font": 5,
@@ -4784,11 +4835,11 @@
       "Essas rosas que você está",
       "segurando! Foi você quem",
       "assassinou meu mestre Albior",
-      "na ilha de Andrômeda há muitos",
-      "anos, certo?"
+      "na ilha de Andrômeda há",
+      "muitos anos, certo?"
     ],
     "text": "Essas rosas que você está segurando! Foi você quem assassinou meu mestre Albior na ilha de Andrômeda há muitos anos, certo?",
-    "pixel_width": 253
+    "pixel_width": 241
   },
   "pt:dialog:71": {
     "font": 5,
@@ -4807,25 +4858,25 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Não temos tempo para pensar.",
-      "Por enquanto, concentre-se",
-      "apenas em conseguir. através!",
-      "Vamos!"
+      "Não temos tempo para",
+      "pensar. Por enquanto,",
+      "concentre-se apenas em",
+      "conseguir. através! Vamos!"
     ],
     "text": "Não temos tempo para pensar. Por enquanto, concentre-se apenas em conseguir. através! Vamos!",
-    "pixel_width": 249
+    "pixel_width": 222
   },
   "pt:dialog:73": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Não temos tempo para pensar.",
-      "Por enquanto, concentre-se",
-      "apenas em conseguir. através!",
-      "Vamos!"
+      "Não temos tempo para",
+      "pensar. Por enquanto,",
+      "concentre-se apenas em",
+      "conseguir. através! Vamos!"
     ],
     "text": "Não temos tempo para pensar. Por enquanto, concentre-se apenas em conseguir. através! Vamos!",
-    "pixel_width": 249
+    "pixel_width": 222
   },
   "pt:dialog:74": {
     "font": 5,
@@ -4833,20 +4884,21 @@
     "lines": [
       "Temos que conhecer o Grande",
       "Papa! Quero argumentar com",
-      "ele antes que seja tarde demais",
-      "e comece uma guerra!"
+      "ele antes que seja tarde",
+      "demais e comece uma guerra!"
     ],
     "text": "Temos que conhecer o Grande Papa! Quero argumentar com ele antes que seja tarde demais e comece uma guerra!",
-    "pixel_width": 256
+    "pixel_width": 238
   },
   "pt:dialog:75": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Bem vindo Cavaleiro de Bronze!"
+      "Bem vindo Cavaleiro de",
+      "Bronze!"
     ],
     "text": "Bem vindo Cavaleiro de Bronze!",
-    "pixel_width": 255
+    "pixel_width": 188
   },
   "pt:dialog:76": {
     "font": 5,
@@ -4903,11 +4955,12 @@
     "line_height": 18,
     "lines": [
       "O que está acontecendo? Você",
-      "não responde? Seus olhos! Você",
-      "tem algo mudado em você!"
+      "não responde? Seus olhos!",
+      "Você tem algo mudado em",
+      "você!"
     ],
     "text": "O que está acontecendo? Você não responde? Seus olhos! Você tem algo mudado em você!",
-    "pixel_width": 258
+    "pixel_width": 244
   },
   "pt:dialog:82": {
     "font": 5,
@@ -4924,11 +4977,12 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "O que está acontecendo? O que",
-      "está acontecendo com você??"
+      "O que está acontecendo? O",
+      "que está acontecendo com",
+      "você??"
     ],
     "text": "O que está acontecendo? O que está acontecendo com você??",
-    "pixel_width": 249
+    "pixel_width": 217
   },
   "pt:dialog:84": {
     "font": 5,
@@ -4936,12 +4990,12 @@
     "lines": [
       "O que? Ele conseguiu acertar",
       "todos os meus pontos vitais!",
-      "Sem a resistência específica da",
-      "minha armadura eu estaria",
+      "Sem a resistência específica",
+      "da minha armadura eu estaria",
       "morto..."
     ],
     "text": "O que? Ele conseguiu acertar todos os meus pontos vitais! Sem a resistência específica da minha armadura eu estaria morto...",
-    "pixel_width": 254
+    "pixel_width": 239
   },
   "pt:dialog:85": {
     "font": 5,
@@ -4969,24 +5023,24 @@
     "line_height": 18,
     "lines": [
       "Sim, eu te avisei... posso",
-      "morrer nessa luta... mas saiba",
-      "de uma coisa... um dragão nunca",
-      "morre sozinho!!"
+      "morrer nessa luta... mas",
+      "saiba de uma coisa... um",
+      "dragão nunca morre sozinho!!"
     ],
     "text": "Sim, eu te avisei... posso morrer nessa luta... mas saiba de uma coisa... um dragão nunca morre sozinho!!",
-    "pixel_width": 256
+    "pixel_width": 238
   },
   "pt:dialog:88": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Você é Milo, o Cavaleiro de Ouro",
-      "do Escorpião, não é? Passemos,",
-      "devemos chegar à sala do",
-      "grande Papa!"
+      "Você é Milo, o Cavaleiro de",
+      "Ouro do Escorpião, não é?",
+      "Passemos, devemos chegar à",
+      "sala do grande Papa!"
     ],
     "text": "Você é Milo, o Cavaleiro de Ouro do Escorpião, não é? Passemos, devemos chegar à sala do grande Papa!",
-    "pixel_width": 258
+    "pixel_width": 235
   },
   "pt:dialog:89": {
     "font": 5,
@@ -5005,23 +5059,25 @@
     "lines": [
       "Você é bastante resistente;",
       "mas, você acha que pode",
-      "resistir às picadas sangrentas",
-      "do corpião de Hyoga?"
+      "resistir às picadas",
+      "sangrentas do corpião de",
+      "Hyoga?"
     ],
     "text": "Você é bastante resistente; mas, você acha que pode resistir às picadas sangrentas do corpião de Hyoga?",
-    "pixel_width": 247
+    "pixel_width": 229
   },
   "pt:dialog:91": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Você é o Cavaleiro de Gêmeos!!",
-      "Foi você quem usurpou o lugar",
-      "do verdadeiro grande papa todo",
-      "esse tempo!!"
+      "Você é o Cavaleiro de",
+      "Gêmeos!! Foi você quem",
+      "usurpou o lugar do verdadeiro",
+      "grande papa todo esse",
+      "tempo!!"
     ],
     "text": "Você é o Cavaleiro de Gêmeos!! Foi você quem usurpou o lugar do verdadeiro grande papa todo esse tempo!!",
-    "pixel_width": 257
+    "pixel_width": 239
   },
   "pt:dialog:92": {
     "font": 5,
@@ -5039,13 +5095,13 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Vocês são usurpadores com sua",
-      "falsa Atenas! Você merece a",
-      "morte por falar tais",
+      "Vocês são usurpadores com",
+      "sua falsa Atenas! Você",
+      "merece a morte por falar tais",
       "blasfêmias!"
     ],
     "text": "Vocês são usurpadores com sua falsa Atenas! Você merece a morte por falar tais blasfêmias!",
-    "pixel_width": 253
+    "pixel_width": 238
   },
   "pt:dialog:94": {
     "font": 5,
@@ -5075,27 +5131,27 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Você estava sob a influência do",
-      "grande papa que controlava sua",
-      "mente... Você recuperou o juízo",
-      "depois de matar alguém...",
-      "Cássios..."
+      "Você estava sob a influência",
+      "do grande papa que",
+      "controlava sua mente... Você",
+      "recuperou o juízo depois de",
+      "matar alguém... Cássios..."
     ],
     "text": "Você estava sob a influência do grande papa que controlava sua mente... Você recuperou o juízo depois de matar alguém... Cássios...",
-    "pixel_width": 257
+    "pixel_width": 237
   },
   "pt:dialog:97": {
     "font": 5,
     "line_height": 18,
     "lines": [
       "Você vai morrer Hyoga!",
-      "Ninguém conseguiu sobreviver a",
-      "múltiplas picadas de escorpião",
-      "até agora; receba o último! a",
-      "agulha de Antares!!"
+      "Ninguém conseguiu sobreviver",
+      "a múltiplas picadas de",
+      "escorpião até agora; receba o",
+      "último! a agulha de Antares!!"
     ],
     "text": "Você vai morrer Hyoga! Ninguém conseguiu sobreviver a múltiplas picadas de escorpião até agora; receba o último! a agulha de Antares!!",
-    "pixel_width": 258
+    "pixel_width": 244
   },
   "pt:dialog:98": {
     "font": 5,
@@ -5127,11 +5183,11 @@
       "Você nunca chegará lá, eu",
       "forrei a estrada que leva ao",
       "grande papa com milhares de",
-      "rosas venenosas, seu perfume",
-      "é mortal!!"
+      "rosas venenosas, seu",
+      "perfume é mortal!!"
     ],
     "text": "Você nunca chegará lá, eu forrei a estrada que leva ao grande papa com milhares de rosas venenosas, seu perfume é mortal!!",
-    "pixel_width": 247
+    "pixel_width": 232
   },
   "pt:dialog:101": {
     "font": 5,
@@ -5364,11 +5420,11 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "艾欧利亚！我很高兴见到你！我们可以指望你",
-      "来帮助我们，对吗？"
+      "艾欧利亚！我很高兴见到你！我们可以指望",
+      "你来帮助我们，对吗？"
     ],
     "text": "艾欧利亚！我很高兴见到你！我们可以指望你来帮助我们，对吗？",
-    "pixel_width": 247
+    "pixel_width": 234
   },
   "zh:dialog:4": {
     "font": 5,
@@ -5383,10 +5439,11 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "但是……我感觉到的这个燃烧的宇宙是什么？"
+      "但是……我感觉到的这个燃烧的宇宙是什",
+      "么？"
     ],
     "text": "但是……我感觉到的这个燃烧的宇宙是什么？",
-    "pixel_width": 255
+    "pixel_width": 234
   },
   "zh:dialog:6": {
     "font": 5,
@@ -5401,31 +5458,31 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "卡西奥斯！！坚持，稍等！！艾欧利亚，停止战斗",
-      "吧！"
+      "卡西奥斯！！坚持，稍等！！艾欧利亚，停止战",
+      "斗吧！"
     ],
     "text": "卡西奥斯！！坚持，稍等！！艾欧利亚，停止战斗吧！",
-    "pixel_width": 248
+    "pixel_width": 235
   },
   "zh:dialog:8": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "恭喜冰河，你成功使用了绝对零，我没什么可教",
-      "你的了，你已经超越了你的主人……"
+      "恭喜冰河，你成功使用了绝对零，我没什么可",
+      "教你的了，你已经超越了你的主人……"
     ],
     "text": "恭喜冰河，你成功使用了绝对零，我没什么可教你的了，你已经超越了你的主人……",
-    "pixel_width": 258
+    "pixel_width": 245
   },
   "zh:dialog:9": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "勇气……我几乎没有力气了，但我必须到达雅",
-      "典娜雕像……"
+      "勇气……我几乎没有力气了，但我必须到达",
+      "雅典娜雕像……"
     ],
     "text": "勇气……我几乎没有力气了，但我必须到达雅典娜雕像……",
-    "pixel_width": 252
+    "pixel_width": 239
   },
   "zh:dialog:10": {
     "font": 5,
@@ -5459,21 +5516,22 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "虽然看不到你，但我感受到了你的邪恶能量，你",
-      "的黑暗灵魂让黄金圣斗士的名声黯然失色！"
+      "虽然看不到你，但我感受到了你的邪恶能量，",
+      "你的黑暗灵魂让黄金圣斗士的名声黯然失",
+      "色！"
     ],
     "text": "虽然看不到你，但我感受到了你的邪恶能量，你的黑暗灵魂让黄金圣斗士的名声黯然失色！",
-    "pixel_width": 258
+    "pixel_width": 245
   },
   "zh:dialog:14": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "你周围每张饱受折磨的脸都属于我亲手杀死",
-      "的人！"
+      "你周围每张饱受折磨的脸都属于我亲手杀",
+      "死的人！"
     ],
     "text": "你周围每张饱受折磨的脸都属于我亲手杀死的人！",
-    "pixel_width": 247
+    "pixel_width": 234
   },
   "zh:dialog:15": {
     "font": 5,
@@ -5507,41 +5565,42 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "这里是双子座的黄金骑士！这座寺庙就像漂浮",
-      "在另一个维度，没有出口！"
+      "这里是双子座的黄金骑士！这座寺庙就像漂",
+      "浮在另一个维度，没有出口！"
     ],
     "text": "这里是双子座的黄金骑士！这座寺庙就像漂浮在另一个维度，没有出口！",
-    "pixel_width": 254
+    "pixel_width": 241
   },
   "zh:dialog:19": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "坚持，稍等！我等这一刻已经太久了！杀死圣哉",
-      "是我的事！"
+      "坚持，稍等！我等这一刻已经太久了！杀死圣",
+      "哉是我的事！"
     ],
     "text": "坚持，稍等！我等这一刻已经太久了！杀死圣哉是我的事！",
-    "pixel_width": 252
+    "pixel_width": 239
   },
   "zh:dialog:20": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "你怎么能说出这样的废话！城户沙织是雅典娜",
-      "的转世！你找错了敌人，我们正在努力拯救她！"
+      "你怎么能说出这样的废话！城户沙织是雅典",
+      "娜的转世！你找错了敌人，我们正在努力拯救",
+      "她！"
     ],
     "text": "你怎么能说出这样的废话！城户沙织是雅典娜的转世！你找错了敌人，我们正在努力拯救她！",
-    "pixel_width": 253
+    "pixel_width": 246
   },
   "zh:dialog:21": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "你居然敢来圣域！我们都有复仇的机会；  值得",
-      "拥有天马铠的是我的学生卡西奥斯！"
+      "你居然敢来圣域！我们都有复仇的机会；  值",
+      "得拥有天马铠的是我的学生卡西奥斯！"
     ],
     "text": "你居然敢来圣域！我们都有复仇的机会；  值得拥有天马铠的是我的学生卡西奥斯！",
-    "pixel_width": 255
+    "pixel_width": 242
   },
   "zh:dialog:22": {
     "font": 5,
@@ -5565,11 +5624,11 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "我是摩羯座黄金骑士修罗！我是雅典娜最信任",
-      "的仆人！"
+      "我是摩羯座黄金骑士修罗！我是雅典娜最信",
+      "任的仆人！"
     ],
     "text": "我是摩羯座黄金骑士修罗！我是雅典娜最信任的仆人！",
-    "pixel_width": 254
+    "pixel_width": 241
   },
   "zh:dialog:25": {
     "font": 5,
@@ -5614,21 +5673,21 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "我不想杀你，你难道不知道仙女座的力量是无",
-      "限的吗？既然如此，你就让我别无选择！"
+      "我不想杀你，你难道不知道仙女座的力量是",
+      "无限的吗？既然如此，你就让我别无选择！"
     ],
     "text": "我不想杀你，你难道不知道仙女座的力量是无限的吗？既然如此，你就让我别无选择！",
-    "pixel_width": 253
+    "pixel_width": 240
   },
   "zh:dialog:30": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "说实话，我和你玩得很开心，但这只是开始，S",
-      "hiryu！"
+      "说实话，我和你玩得很开心，但这只是开始，",
+      "Shiryu！"
     ],
     "text": "说实话，我和你玩得很开心，但这只是开始，Shiryu！",
-    "pixel_width": 249
+    "pixel_width": 239
   },
   "zh:dialog:31": {
     "font": 5,
@@ -5643,11 +5702,11 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "我真是低估你们青铜圣斗士了！出于感激之情，",
-      "我同意让你继续前行。"
+      "我真是低估你们青铜圣斗士了！出于感激之",
+      "情，我同意让你继续前行。"
     ],
     "text": "我真是低估你们青铜圣斗士了！出于感激之情，我同意让你继续前行。",
-    "pixel_width": 258
+    "pixel_width": 239
   },
   "zh:dialog:33": {
     "font": 5,
@@ -5663,11 +5722,11 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "我是双鱼座黄金圣斗士阿布罗狄。你能抵达第",
-      "十二宫，真是个奇迹！"
+      "我是双鱼座黄金圣斗士阿布罗狄。你能抵达",
+      "第十二宫，真是个奇迹！"
     ],
     "text": "我是双鱼座黄金圣斗士阿布罗狄。你能抵达第十二宫，真是个奇迹！",
-    "pixel_width": 254
+    "pixel_width": 241
   },
   "zh:dialog:35": {
     "font": 5,
@@ -5682,83 +5741,84 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "我，毕宿五，公牛的黄金骑士，我不会让任何人",
-      "跨越我的太阳穴！！"
+      "我，毕宿五，公牛的黄金骑士，我不会让任何",
+      "人跨越我的太阳穴！！"
     ],
     "text": "我，毕宿五，公牛的黄金骑士，我不会让任何人跨越我的太阳穴！！",
-    "pixel_width": 252
+    "pixel_width": 239
   },
   "zh:dialog:37": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "如果你相信我会让你穿越，而你有一丝一毫的",
-      "机会打败我，那你就是在做天鹅的冰河！"
+      "如果你相信我会让你穿越，而你有一丝一毫",
+      "的机会打败我，那你就是在做天鹅的冰河！"
     ],
     "text": "如果你相信我会让你穿越，而你有一丝一毫的机会打败我，那你就是在做天鹅的冰河！",
-    "pixel_width": 253
+    "pixel_width": 240
   },
   "zh:dialog:38": {
     "font": 5,
     "line_height": 18,
     "lines": [
       "那样的话就别犯傻了……只有女骑士的面具",
-      "才能抵御恶魔的气味……但是要得到它……",
-      "你必须杀了我……"
+      "才能抵御恶魔的气味……但是要得到",
+      "它……你必须杀了我……"
     ],
     "text": "那样的话就别犯傻了……只有女骑士的面具才能抵御恶魔的气味……但是要得到它……你必须杀了我……",
-    "pixel_width": 247
+    "pixel_width": 246
   },
   "zh:dialog:39": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "既然如此，你让我别无选择，我讨厌战斗，但我",
-      "必须打败你，才能最终到达伟大教皇的房间！"
+      "既然如此，你让我别无选择，我讨厌战斗，但",
+      "我必须打败你，才能最终到达伟大教皇的房",
+      "间！"
     ],
     "text": "既然如此，你让我别无选择，我讨厌战斗，但我必须打败你，才能最终到达伟大教皇的房间！",
-    "pixel_width": 252
+    "pixel_width": 240
   },
   "zh:dialog:40": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "这并不困扰我，恰恰相反！地狱是我经常去的",
-      "地方！"
+      "这并不困扰我，恰恰相反！地狱是我经常去",
+      "的地方！"
     ],
     "text": "这并不困扰我，恰恰相反！地狱是我经常去的地方！",
-    "pixel_width": 247
+    "pixel_width": 234
   },
   "zh:dialog:41": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "是时候结束这场凤凰之战了！你将得到天国的",
-      "宝藏。"
+      "是时候结束这场凤凰之战了！你将得到天国",
+      "的宝藏。"
     ],
     "text": "是时候结束这场凤凰之战了！你将得到天国的宝藏。",
-    "pixel_width": 253
+    "pixel_width": 240
   },
   "zh:dialog:42": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "对于雅典娜来说已经太晚了！她已经死了，凭借",
-      "她的权杖和盾牌，我很快就能击败任何人，甚",
-      "至是诸神！"
+      "对于雅典娜来说已经太晚了！她已经死了，凭",
+      "借她的权杖和盾牌，我很快就能击败任何人，",
+      "甚至是诸神！"
     ],
     "text": "对于雅典娜来说已经太晚了！她已经死了，凭借她的权杖和盾牌，我很快就能击败任何人，甚至是诸神！",
-    "pixel_width": 256
+    "pixel_width": 246
   },
   "zh:dialog:43": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "我们走吧，我们必须穿越十二神殿与伟大的教",
-      "皇讲理，拯救雅典娜转世沙织！"
+      "我们走吧，我们必须穿越十二神殿与伟大的",
+      "教皇讲理，拯救雅典娜转世沙织！"
     ],
     "text": "我们走吧，我们必须穿越十二神殿与伟大的教皇讲理，拯救雅典娜转世沙织！",
-    "pixel_width": 253
+    "pixel_width": 240
   },
   "zh:dialog:44": {
     "font": 5,
@@ -5773,42 +5833,42 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "马林……鹰骑士……你很清楚，就算要放弃生",
-      "命，我也会勇往直前！"
+      "马林……鹰骑士……你很清楚，就算要放弃",
+      "生命，我也会勇往直前！"
     ],
     "text": "马林……鹰骑士……你很清楚，就算要放弃生命，我也会勇往直前！",
-    "pixel_width": 253
+    "pixel_width": 240
   },
   "zh:dialog:46": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "哇哈哈哈！！你让我大吃一惊！！你成功折断了",
-      "我的一只角！"
+      "哇哈哈哈！！你让我大吃一惊！！你成功折断",
+      "了我的一只角！"
     ],
     "text": "哇哈哈哈！！你让我大吃一惊！！你成功折断了我的一只角！",
-    "pixel_width": 248
+    "pixel_width": 236
   },
   "zh:dialog:47": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "我的链条没有反应！就好像这个人没有宇宙，",
-      "不存在一样！"
+      "我的链条没有反应！就好像这个人没有宇",
+      "宙，不存在一样！"
     ],
     "text": "我的链条没有反应！就好像这个人没有宇宙，不存在一样！",
-    "pixel_width": 247
+    "pixel_width": 228
   },
   "zh:dialog:48": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "如果是这样的话，没有人会告诉我我不应该相",
-      "信我的梦想！只有没有信念的失败者才会相信",
-      "这种事！"
+      "如果是这样的话，没有人会告诉我我不应该",
+      "相信我的梦想！只有没有信念的失败者才会",
+      "相信这种事！"
     ],
     "text": "如果是这样的话，没有人会告诉我我不应该相信我的梦想！只有没有信念的失败者才会相信这种事！",
-    "pixel_width": 254
+    "pixel_width": 241
   },
   "zh:dialog:49": {
     "font": 5,
@@ -5824,11 +5884,11 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "当然！阿尔比奥尔是一个不服从伟大教皇命令",
-      "的叛徒！他得到了他应得的！！"
+      "当然！阿尔比奥尔是一个不服从伟大教皇命",
+      "令的叛徒！他得到了他应得的！！"
     ],
     "text": "当然！阿尔比奥尔是一个不服从伟大教皇命令的叛徒！他得到了他应得的！！",
-    "pixel_width": 253
+    "pixel_width": 240
   },
   "zh:dialog:51": {
     "font": 5,
@@ -5852,11 +5912,11 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "对了，你就是凤凰骑士一辉，对吧？我要惩罚你",
-      "的狂妄，送你下地狱！"
+      "对了，你就是凤凰骑士一辉，对吧？我要惩罚",
+      "你的狂妄，送你下地狱！"
     ],
     "text": "对了，你就是凤凰骑士一辉，对吧？我要惩罚你的狂妄，送你下地狱！",
-    "pixel_width": 253
+    "pixel_width": 240
   },
   "zh:dialog:54": {
     "font": 5,
@@ -5872,21 +5932,21 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "圣哉，偷走了我哥哥的天马铠甲的人！我要打碎",
-      "你的骨头！！"
+      "圣哉，偷走了我哥哥的天马铠甲的人！我要打",
+      "碎你的骨头！！"
     ],
     "text": "圣哉，偷走了我哥哥的天马铠甲的人！我要打碎你的骨头！！",
-    "pixel_width": 258
+    "pixel_width": 245
   },
   "zh:dialog:56": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "所以，这就是敢于违抗圣域和大教皇命令的叛",
-      "逆青铜圣斗士！"
+      "所以，这就是敢于违抗圣域和大教皇命令的",
+      "叛逆青铜圣斗士！"
     ],
     "text": "所以，这就是敢于违抗圣域和大教皇命令的叛逆青铜圣斗士！",
-    "pixel_width": 252
+    "pixel_width": 239
   },
   "zh:dialog:57": {
     "font": 5,
@@ -5948,112 +6008,112 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "幻想终于破灭了！这铠甲是由遥远的宇宙控制",
-      "的，但又是谁控制的呢？"
+      "幻想终于破灭了！这铠甲是由遥远的宇宙控",
+      "制的，但又是谁控制的呢？"
     ],
     "text": "幻想终于破灭了！这铠甲是由遥远的宇宙控制的，但又是谁控制的呢？",
-    "pixel_width": 251
+    "pixel_width": 238
   },
   "zh:dialog:64": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "到达教皇房间的唯一方法是走这些楼梯并穿",
-      "过黄道十二宫......"
+      "到达教皇房间的唯一方法是走这些楼梯并",
+      "穿过黄道十二宫......"
     ],
     "text": "到达教皇房间的唯一方法是走这些楼梯并穿过黄道十二宫......",
-    "pixel_width": 247
+    "pixel_width": 234
   },
   "zh:dialog:65": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "天国之宝是一种毁灭性的技术，我用它来依次",
-      "剥夺受害者的五种感官！"
+      "天国之宝是一种毁灭性的技术，我用它来依",
+      "次剥夺受害者的五种感官！"
     ],
     "text": "天国之宝是一种毁灭性的技术，我用它来依次剥夺受害者的五种感官！",
-    "pixel_width": 253
+    "pixel_width": 240
   },
   "zh:dialog:66": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "终极龙技？这太可笑了，你要牺牲自己来打败我",
-      "吗？"
+      "终极龙技？这太可笑了，你要牺牲自己来打败",
+      "我吗？"
     ],
     "text": "终极龙技？这太可笑了，你要牺牲自己来打败我吗？",
-    "pixel_width": 258
+    "pixel_width": 245
   },
   "zh:dialog:67": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "你就是骑士！你为什么不在你的神庙里和我们",
-      "战斗？"
+      "你就是骑士！你为什么不在你的神庙里和我",
+      "们战斗？"
     ],
     "text": "你就是骑士！你为什么不在你的神庙里和我们战斗？",
-    "pixel_width": 254
+    "pixel_width": 241
   },
   "zh:dialog:68": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "原来你是这样啊，圣哉。你表现出了勇气和非凡",
-      "的力量来找到我。"
+      "原来你是这样啊，圣哉。你表现出了勇气和非",
+      "凡的力量来找到我。"
     ],
     "text": "原来你是这样啊，圣哉。你表现出了勇气和非凡的力量来找到我。",
-    "pixel_width": 258
+    "pixel_width": 245
   },
   "zh:dialog:69": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "这次终于到了，我要用我的终极冰术，达到宇宙",
-      "最冷的温度，"
+      "这次终于到了，我要用我的终极冰术，达到宇",
+      "宙最冷的温度，"
     ],
     "text": "这次终于到了，我要用我的终极冰术，达到宇宙最冷的温度，",
-    "pixel_width": 258
+    "pixel_width": 245
   },
   "zh:dialog:70": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "你手里拿着的玫瑰花！多年前，就是你在仙女",
-      "座岛上谋杀了我的主人阿尔比奥吧？"
+      "你手里拿着的玫瑰花！多年前，就是你在仙",
+      "女座岛上谋杀了我的主人阿尔比奥吧？"
     ],
     "text": "你手里拿着的玫瑰花！多年前，就是你在仙女座岛上谋杀了我的主人阿尔比奥吧？",
-    "pixel_width": 247
+    "pixel_width": 234
   },
   "zh:dialog:71": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "好吧，你已经证明了你的勇敢和作为骑士的荣",
-      "誉，我同意让你通过冰河，去和你的朋友们会",
-      "合吧……"
+      "好吧，你已经证明了你的勇敢和作为骑士的",
+      "荣誉，我同意让你通过冰河，去和你的朋友们",
+      "会合吧……"
     ],
     "text": "好吧，你已经证明了你的勇敢和作为骑士的荣誉，我同意让你通过冰河，去和你的朋友们会合吧……",
-    "pixel_width": 251
+    "pixel_width": 246
   },
   "zh:dialog:72": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "我们现在没有时间思考，只专注于获取。通过！",
-      "我们走吧！"
+      "我们现在没有时间思考，只专注于获取。通",
+      "过！我们走吧！"
     ],
     "text": "我们现在没有时间思考，只专注于获取。通过！我们走吧！",
-    "pixel_width": 254
+    "pixel_width": 234
   },
   "zh:dialog:73": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "我们现在没有时间思考，只专注于获取。通过！",
-      "我们走吧！"
+      "我们现在没有时间思考，只专注于获取。通",
+      "过！我们走吧！"
     ],
     "text": "我们现在没有时间思考，只专注于获取。通过！我们走吧！",
-    "pixel_width": 254
+    "pixel_width": 234
   },
   "zh:dialog:74": {
     "font": 5,
@@ -6124,21 +6184,21 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "到底是怎么回事？你不回答吗？你的眼睛！你身",
-      "上有些东西变了！"
+      "到底是怎么回事？你不回答吗？你的眼睛！你",
+      "身上有些东西变了！"
     ],
     "text": "到底是怎么回事？你不回答吗？你的眼睛！你身上有些东西变了！",
-    "pixel_width": 257
+    "pixel_width": 244
   },
   "zh:dialog:82": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "这是什么？这座寺庙的地板和墙壁上都布满了",
-      "人脸！"
+      "这是什么？这座寺庙的地板和墙壁上都布满",
+      "了人脸！"
     ],
     "text": "这是什么？这座寺庙的地板和墙壁上都布满了人脸！",
-    "pixel_width": 254
+    "pixel_width": 242
   },
   "zh:dialog:83": {
     "font": 5,
@@ -6153,11 +6213,11 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "什么？他成功击中了我所有的要害！如果没有",
-      "我的铠甲的特定抵抗力我就会死掉......"
+      "什么？他成功击中了我所有的要害！如果没",
+      "有我的铠甲的特定抵抗力我就会死掉......"
     ],
     "text": "什么？他成功击中了我所有的要害！如果没有我的铠甲的特定抵抗力我就会死掉......",
-    "pixel_width": 247
+    "pixel_width": 243
   },
   "zh:dialog:85": {
     "font": 5,
@@ -6182,42 +6242,42 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "是的，我告诉过你了...我可以在这场战斗中死",
-      "去...但要知道一件事...龙永远不会独自死",
-      "去！"
+      "是的，我告诉过你了...我可以在这场战斗中",
+      "死去...但要知道一件事...龙永远不会独自",
+      "死去！"
     ],
     "text": "是的，我告诉过你了...我可以在这场战斗中死去...但要知道一件事...龙永远不会独自死去！",
-    "pixel_width": 255
+    "pixel_width": 243
   },
   "zh:dialog:88": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "你是蝎子黄金骑士米洛吧？让我们过去吧，我",
-      "们必须到达伟大教皇的房间！"
+      "你是蝎子黄金骑士米洛吧？让我们过去吧，",
+      "我们必须到达伟大教皇的房间！"
     ],
     "text": "你是蝎子黄金骑士米洛吧？让我们过去吧，我们必须到达伟大教皇的房间！",
-    "pixel_width": 248
+    "pixel_width": 235
   },
   "zh:dialog:89": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "你就是个白痴贾基！我会像以前打败你哥哥卡",
-      "西奥斯一样打败你！！"
+      "你就是个白痴贾基！我会像以前打败你哥哥",
+      "卡西奥斯一样打败你！！"
     ],
     "text": "你就是个白痴贾基！我会像以前打败你哥哥卡西奥斯一样打败你！！",
-    "pixel_width": 252
+    "pixel_width": 239
   },
   "zh:dialog:90": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "冰河，你还真顽强！不过，你能承受我的猩红毒",
-      "针吗？"
+      "冰河，你还真顽强！不过，你能承受我的猩红",
+      "毒针吗？"
     ],
     "text": "冰河，你还真顽强！不过，你能承受我的猩红毒针吗？",
-    "pixel_width": 253
+    "pixel_width": 240
   },
   "zh:dialog:91": {
     "font": 5,
@@ -6233,41 +6293,41 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "你就是处女座黄金圣斗士沙加，那个被称为最",
-      "接近神的男人吗？"
+      "你就是处女座黄金圣斗士沙加，那个被称为",
+      "最接近神的男人吗？"
     ],
     "text": "你就是处女座黄金圣斗士沙加，那个被称为最接近神的男人吗？",
-    "pixel_width": 253
+    "pixel_width": 240
   },
   "zh:dialog:93": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "你们是你们的假雅典娜的篡位者！你竟说出如",
-      "此亵渎的话，该死！"
+      "你们是你们的假雅典娜的篡位者！你竟说出",
+      "如此亵渎的话，该死！"
     ],
     "text": "你们是你们的假雅典娜的篡位者！你竟说出如此亵渎的话，该死！",
-    "pixel_width": 253
+    "pixel_width": 240
   },
   "zh:dialog:94": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "你们比我想象的还要坚强！让我们在死者领域",
-      "继续这场战斗吧！借着哈迪斯的波涛！"
+      "你们比我想象的还要坚强！让我们在死者领",
+      "域继续这场战斗吧！借着哈迪斯的波涛！"
     ],
     "text": "你们比我想象的还要坚强！让我们在死者领域继续这场战斗吧！借着哈迪斯的波涛！",
-    "pixel_width": 253
+    "pixel_width": 240
   },
   "zh:dialog:95": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "你让我别无选择，打败你的唯一办法就是使用",
-      "禁极龙功！"
+      "你让我别无选择，打败你的唯一办法就是使",
+      "用禁极龙功！"
     ],
     "text": "你让我别无选择，打败你的唯一办法就是使用禁极龙功！",
-    "pixel_width": 253
+    "pixel_width": 240
   },
   "zh:dialog:96": {
     "font": 5,
@@ -6284,22 +6344,22 @@
     "line_height": 18,
     "lines": [
       "你会死的！到目前为止，还没有人能够在多次",
-      "被蝎子蜇伤后幸存下来。收到最后一张！安塔",
-      "瑞斯之针！！"
+      "被蝎子蜇伤后幸存下来。收到最后一张！安",
+      "塔瑞斯之针！！"
     ],
     "text": "你会死的！到目前为止，还没有人能够在多次被蝎子蜇伤后幸存下来。收到最后一张！安塔瑞斯之针！！",
-    "pixel_width": 248
+    "pixel_width": 246
   },
   "zh:dialog:98": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "你永远不会到达教皇的房间！路上布满了有毒",
-      "的玫瑰……它们的香水味很快就会让你受不",
-      "了……"
+      "你永远不会到达教皇的房间！路上布满了有",
+      "毒的玫瑰……它们的香水味很快就会让你",
+      "受不了……"
     ],
     "text": "你永远不会到达教皇的房间！路上布满了有毒的玫瑰……它们的香水味很快就会让你受不了……",
-    "pixel_width": 253
+    "pixel_width": 240
   },
   "zh:dialog:99": {
     "font": 5,
@@ -6314,11 +6374,12 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "你永远到不了那里，我在通往大教皇的路上种",
-      "了数千朵有毒的玫瑰，它们的气味是致命的！"
+      "你永远到不了那里，我在通往大教皇的路上",
+      "种了数千朵有毒的玫瑰，它们的气味是致命",
+      "的！"
     ],
     "text": "你永远到不了那里，我在通往大教皇的路上种了数千朵有毒的玫瑰，它们的气味是致命的！",
-    "pixel_width": 252
+    "pixel_width": 239
   },
   "zh:dialog:101": {
     "font": 5,
@@ -6511,33 +6572,33 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Эх... Но как?? Ты собираешься",
-      "д..."
+      "Эх... Но как?? Ты",
+      "собираешься д..."
     ],
     "text": "Эх... Но как?? Ты собираешься д...",
-    "pixel_width": 252
+    "pixel_width": 141
   },
   "ru:dialog:3": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Айолия! Я рад тебя видеть! Мы",
-      "можем рассчитывать на вашу",
-      "помощь, верно?"
+      "Айолия! Я рад тебя видеть!",
+      "Мы можем рассчитывать на",
+      "вашу помощь, верно?"
     ],
     "text": "Айолия! Я рад тебя видеть! Мы можем рассчитывать на вашу помощь, верно?",
-    "pixel_width": 251
+    "pixel_width": 224
   },
   "ru:dialog:4": {
     "font": 5,
     "line_height": 18,
     "lines": [
       "Ладно, между нами, Хёга! На",
-      "этот раз я буду сражаться изо",
-      "всех сил!!"
+      "этот раз я буду сражаться",
+      "изо всех сил!!"
     ],
     "text": "Ладно, между нами, Хёга! На этот раз я буду сражаться изо всех сил!!",
-    "pixel_width": 251
+    "pixel_width": 241
   },
   "ru:dialog:5": {
     "font": 5,
@@ -6562,11 +6623,12 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Кассиос!! Подожди!! Останови",
-      "бой сейчас же, Айолия!"
+      "Кассиос!! Подожди!!",
+      "Останови бой сейчас же,",
+      "Айолия!"
     ],
     "text": "Кассиос!! Подожди!! Останови бой сейчас же, Айолия!",
-    "pixel_width": 250
+    "pixel_width": 202
   },
   "ru:dialog:8": {
     "font": 5,
@@ -6574,12 +6636,13 @@
     "lines": [
       "Поздравляю, Хёга, тебе",
       "удалось использовать",
-      "абсолютный ноль, мне больше",
-      "нечему тебя учить, ты",
-      "превзошел своего мастера..."
+      "абсолютный ноль, мне",
+      "больше нечему тебя учить,",
+      "ты превзошел своего",
+      "мастера..."
     ],
     "text": "Поздравляю, Хёга, тебе удалось использовать абсолютный ноль, мне больше нечему тебя учить, ты превзошел своего мастера...",
-    "pixel_width": 252
+    "pixel_width": 226
   },
   "ru:dialog:9": {
     "font": 5,
@@ -6606,12 +6669,12 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Неужели ты думаешь, что я бы",
-      "рискнул испачкать статую",
+      "Неужели ты думаешь, что я",
+      "бы рискнул испачкать статую",
       "Афины внутри моего храма?"
     ],
     "text": "Неужели ты думаешь, что я бы рискнул испачкать статую Афины внутри моего храма?",
-    "pixel_width": 252
+    "pixel_width": 244
   },
   "ru:dialog:12": {
     "font": 5,
@@ -6628,12 +6691,13 @@
     "line_height": 18,
     "lines": [
       "Хоть я и не вижу тебя, я",
-      "чувствую твою злую энергию,",
-      "твоя темная душа посрамляет",
-      "репутацию Золотых Рыцарей!"
+      "чувствую твою злую",
+      "энергию, твоя темная душа",
+      "посрамляет репутацию",
+      "Золотых Рыцарей!"
     ],
     "text": "Хоть я и не вижу тебя, я чувствую твою злую энергию, твоя темная душа посрамляет репутацию Золотых Рыцарей!",
-    "pixel_width": 250
+    "pixel_width": 228
   },
   "ru:dialog:14": {
     "font": 5,
@@ -6651,14 +6715,15 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Прощай, Шун! Ты пострадаешь",
-      "от моей самой страшной атаки",
-      "— злой белой розы! Эта роза",
-      "поглотит кровь твоего сердца",
-      "и убьет тебя!"
+      "Прощай, Шун! Ты",
+      "пострадаешь от моей самой",
+      "страшной атаки — злой белой",
+      "розы! Эта роза поглотит",
+      "кровь твоего сердца и убьет",
+      "тебя!"
     ],
     "text": "Прощай, Шун! Ты пострадаешь от моей самой страшной атаки — злой белой розы! Эта роза поглотит кровь твоего сердца и убьет тебя!",
-    "pixel_width": 254
+    "pixel_width": 243
   },
   "ru:dialog:16": {
     "font": 5,
@@ -6684,22 +6749,22 @@
     "lines": [
       "Вот золотой рыцарь",
       "Близнецов! Этот храм словно",
-      "парит в другом измерении и не",
-      "имеет выхода!"
+      "парит в другом измерении и",
+      "не имеет выхода!"
     ],
     "text": "Вот золотой рыцарь Близнецов! Этот храм словно парит в другом измерении и не имеет выхода!",
-    "pixel_width": 254
+    "pixel_width": 246
   },
   "ru:dialog:19": {
     "font": 5,
     "line_height": 18,
     "lines": [
       "Подожди! Я слишком долго",
-      "ждал этого момента! Я должен",
-      "убить Сейю!"
+      "ждал этого момента! Я",
+      "должен убить Сейю!"
     ],
     "text": "Подожди! Я слишком долго ждал этого момента! Я должен убить Сейю!",
-    "pixel_width": 257
+    "pixel_width": 223
   },
   "ru:dialog:20": {
     "font": 5,
@@ -6707,12 +6772,12 @@
     "lines": [
       "Как можно говорить такую",
       "​​чушь! Саори Кидо —",
-      "реинкарнация Афины! У вас не",
-      "тот враг, мы пытаемся ее",
+      "реинкарнация Афины! У вас",
+      "не тот враг, мы пытаемся ее",
       "спасти!"
     ],
     "text": "Как можно говорить такую ​​чушь! Саори Кидо — реинкарнация Афины! У вас не тот враг, мы пытаемся ее спасти!",
-    "pixel_width": 253
+    "pixel_width": 232
   },
   "ru:dialog:21": {
     "font": 5,
@@ -6751,22 +6816,23 @@
     "line_height": 18,
     "lines": [
       "Я Шура, Золотой Рыцарь",
-      "Козерога! Я самый доверенный",
-      "слуга Афины!"
+      "Козерога! Я самый",
+      "доверенный слуга Афины!"
     ],
     "text": "Я Шура, Золотой Рыцарь Козерога! Я самый доверенный слуга Афины!",
-    "pixel_width": 257
+    "pixel_width": 215
   },
   "ru:dialog:25": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Для меня большая честь снова",
-      "видеть вас, мой господин,",
-      "Камю, рыцарь Водолея!"
+      "Для меня большая честь",
+      "снова видеть вас, мой",
+      "господин, Камю, рыцарь",
+      "Водолея!"
     ],
     "text": "Для меня большая честь снова видеть вас, мой господин, Камю, рыцарь Водолея!",
-    "pixel_width": 253
+    "pixel_width": 204
   },
   "ru:dialog:26": {
     "font": 5,
@@ -6782,12 +6848,13 @@
     "line_height": 18,
     "lines": [
       "Я ничем не могу вам помочь.",
-      "За моим троном есть комната,",
-      "ведущая к большой статуе",
-      "Афины! Направьте свет от"
+      "За моим троном есть",
+      "комната, ведущая к большой",
+      "статуе Афины! Направьте",
+      "свет от"
     ],
     "text": "Я ничем не могу вам помочь. За моим троном есть комната, ведущая к большой статуе Афины! Направьте свет от",
-    "pixel_width": 250
+    "pixel_width": 243
   },
   "ru:dialog:28": {
     "font": 5,
@@ -6831,34 +6898,37 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Я должен победить его, чтобы",
-      "избавиться от этой иллюзии!"
+      "Я должен победить его,",
+      "чтобы избавиться от этой",
+      "иллюзии!"
     ],
     "text": "Я должен победить его, чтобы избавиться от этой иллюзии!",
-    "pixel_width": 252
+    "pixel_width": 210
   },
   "ru:dialog:32": {
     "font": 5,
     "line_height": 18,
     "lines": [
       "Я действительно недооценил",
-      "вас, бронзовые рыцари! В знак",
-      "благодарности я согласен",
-      "отпустить вас своей дорогой."
+      "вас, бронзовые рыцари! В",
+      "знак благодарности я",
+      "согласен отпустить вас своей",
+      "дорогой."
     ],
     "text": "Я действительно недооценил вас, бронзовые рыцари! В знак благодарности я согласен отпустить вас своей дорогой.",
-    "pixel_width": 257
+    "pixel_width": 245
   },
   "ru:dialog:33": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Я вижу злобный взгляд в твоих",
-      "глазах! Вы одержимы! Вашим",
-      "разумом кто-то управляет!"
+      "Я вижу злобный взгляд в",
+      "твоих глазах! Вы одержимы!",
+      "Вашим разумом кто-то",
+      "управляет!"
     ],
     "text": "Я вижу злобный взгляд в твоих глазах! Вы одержимы! Вашим разумом кто-то управляет!",
-    "pixel_width": 256
+    "pixel_width": 236
   },
   "ru:dialog:34": {
     "font": 5,
@@ -6898,14 +6968,15 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Если ты веришь, что я позволю",
-      "тебе пересечь дорогу и у тебя",
-      "есть хоть малейший шанс",
-      "победить меня, тебе снится",
+      "Если ты веришь, что я",
+      "позволю тебе пересечь",
+      "дорогу и у тебя есть хоть",
+      "малейший шанс победить",
+      "меня, тебе снится",
       "Хёга-лебедь!"
     ],
     "text": "Если ты веришь, что я позволю тебе пересечь дорогу и у тебя есть хоть малейший шанс победить меня, тебе снится Хёга-лебедь!",
-    "pixel_width": 254
+    "pixel_width": 212
   },
   "ru:dialog:38": {
     "font": 5,
@@ -6950,12 +7021,13 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Пришло время положить конец",
-      "этой борьбе с фениксом! Вы",
-      "получите сокровище небес."
+      "Пришло время положить",
+      "конец этой борьбе с",
+      "фениксом! Вы получите",
+      "сокровище небес."
     ],
     "text": "Пришло время положить конец этой борьбе с фениксом! Вы получите сокровище небес.",
-    "pixel_width": 257
+    "pixel_width": 202
   },
   "ru:dialog:42": {
     "font": 5,
@@ -6974,13 +7046,14 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Пройдем, мы должны пересечь",
-      "12 храмов, чтобы образумить",
-      "великого папу и спасти Саори,",
-      "реинкарнацию Афины!"
+      "Пройдем, мы должны",
+      "пересечь 12 храмов, чтобы",
+      "образумить великого папу и",
+      "спасти Саори, реинкарнацию",
+      "Афины!"
     ],
     "text": "Пройдем, мы должны пересечь 12 храмов, чтобы образумить великого папу и спасти Саори, реинкарнацию Афины!",
-    "pixel_width": 254
+    "pixel_width": 240
   },
   "ru:dialog:44": {
     "font": 5,
@@ -7009,22 +7082,23 @@
     "line_height": 18,
     "lines": [
       "Мвахаха!! Ты меня поразил!!",
-      "Тебе удалось сломать один из",
-      "моих рогов!"
+      "Тебе удалось сломать один",
+      "из моих рогов!"
     ],
     "text": "Мвахаха!! Ты меня поразил!! Тебе удалось сломать один из моих рогов!",
-    "pixel_width": 251
+    "pixel_width": 237
   },
   "ru:dialog:47": {
     "font": 5,
     "line_height": 18,
     "lines": [
       "Моя цепь не отвечает! Как",
-      "будто бы этот человек не имел",
-      "космоса и не существовал!"
+      "будто бы этот человек не",
+      "имел космоса и не",
+      "существовал!"
     ],
     "text": "Моя цепь не отвечает! Как будто бы этот человек не имел космоса и не существовал!",
-    "pixel_width": 257
+    "pixel_width": 223
   },
   "ru:dialog:48": {
     "font": 5,
@@ -7058,22 +7132,22 @@
       "Конечно! Альбиор был",
       "предателем, не",
       "подчинившимся приказам",
-      "великого папы! Он получил то,",
-      "что заслужил!!"
+      "великого папы! Он получил",
+      "то, что заслужил!!"
     ],
     "text": "Конечно! Альбиор был предателем, не подчинившимся приказам великого папы! Он получил то, что заслужил!!",
-    "pixel_width": 255
+    "pixel_width": 226
   },
   "ru:dialog:51": {
     "font": 5,
     "line_height": 18,
     "lines": [
       "Бедный дурак, тебе",
-      "следовало остаться в ледяном",
-      "гробу!"
+      "следовало остаться в",
+      "ледяном гробу!"
     ],
     "text": "Бедный дурак, тебе следовало остаться в ледяном гробу!",
-    "pixel_width": 255
+    "pixel_width": 180
   },
   "ru:dialog:52": {
     "font": 5,
@@ -7136,11 +7210,12 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Спасибо тебе, мой хозяин... за",
-      "все, что ты сделал для меня..."
+      "Спасибо тебе, мой хозяин...",
+      "за все, что ты сделал для",
+      "меня..."
     ],
     "text": "Спасибо тебе, мой хозяин... за все, что ты сделал для меня...",
-    "pixel_width": 253
+    "pixel_width": 230
   },
   "ru:dialog:58": {
     "font": 5,
@@ -7170,11 +7245,11 @@
     "line_height": 18,
     "lines": [
       "Это странно. Я не чувствую",
-      "никакого космоса, исходящего",
-      "от него."
+      "никакого космоса,",
+      "исходящего от него."
     ],
     "text": "Это странно. Я не чувствую никакого космоса, исходящего от него.",
-    "pixel_width": 256
+    "pixel_width": 228
   },
   "ru:dialog:61": {
     "font": 5,
@@ -7202,24 +7277,25 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Иллюзия наконец-то исчезла!",
-      "Этими доспехами управлял",
-      "далекий космос, но кто?"
+      "Иллюзия наконец-то",
+      "исчезла! Этими доспехами",
+      "управлял далекий космос, но",
+      "кто?"
     ],
     "text": "Иллюзия наконец-то исчезла! Этими доспехами управлял далекий космос, но кто?",
-    "pixel_width": 247
+    "pixel_width": 243
   },
   "ru:dialog:64": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Единственный способ попасть",
-      "в покои Папы — подняться по",
-      "этой лестнице и пересечь 12",
-      "домов зодиака..."
+      "Единственный способ",
+      "попасть в покои Папы —",
+      "подняться по этой лестнице и",
+      "пересечь 12 домов зодиака..."
     ],
     "text": "Единственный способ попасть в покои Папы — подняться по этой лестнице и пересечь 12 домов зодиака...",
-    "pixel_width": 248
+    "pixel_width": 246
   },
   "ru:dialog:65": {
     "font": 5,
@@ -7261,39 +7337,40 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Вот ты где, Сейя. Вы проявили",
-      "смелость и исключительную",
-      "силу, дойдя до меня."
+      "Вот ты где, Сейя. Вы",
+      "проявили смелость и",
+      "исключительную силу, дойдя",
+      "до меня."
     ],
     "text": "Вот ты где, Сейя. Вы проявили смелость и исключительную силу, дойдя до меня.",
-    "pixel_width": 249
+    "pixel_width": 241
   },
   "ru:dialog:69": {
     "font": 5,
     "line_height": 18,
     "lines": [
       "На этот раз это конец, я",
-      "собираюсь использовать свою",
-      "лучшую ледяную технику, ту,",
-      "которая достигает самой",
-      "низкой температуры во",
-      "Вселенной."
+      "собираюсь использовать",
+      "свою лучшую ледяную",
+      "технику, ту, которая",
+      "достигает самой низкой",
+      "температуры во Вселенной."
     ],
     "text": "На этот раз это конец, я собираюсь использовать свою лучшую ледяную технику, ту, которая достигает самой низкой температуры во Вселенной.",
-    "pixel_width": 252
+    "pixel_width": 232
   },
   "ru:dialog:70": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Те розы, которые ты держишь!",
-      "Это ты убил моего хозяина",
-      "Альбиора на острове",
+      "Те розы, которые ты",
+      "держишь! Это ты убил моего",
+      "хозяина Альбиора на острове",
       "Андромеда много лет назад,",
       "верно?"
     ],
     "text": "Те розы, которые ты держишь! Это ты убил моего хозяина Альбиора на острове Андромеда много лет назад, верно?",
-    "pixel_width": 254
+    "pixel_width": 246
   },
   "ru:dialog:71": {
     "font": 5,
@@ -7352,11 +7429,11 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Добро пожаловать, Бронзовый",
-      "Рыцарь!"
+      "Добро пожаловать,",
+      "Бронзовый Рыцарь!"
     ],
     "text": "Добро пожаловать, Бронзовый Рыцарь!",
-    "pixel_width": 258
+    "pixel_width": 164
   },
   "ru:dialog:76": {
     "font": 5,
@@ -7373,11 +7450,12 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Добро пожаловать в убежище,",
-      "мисс Кидо. Мы ждали тебя..."
+      "Добро пожаловать в",
+      "убежище, мисс Кидо. Мы",
+      "ждали тебя..."
     ],
     "text": "Добро пожаловать в убежище, мисс Кидо. Мы ждали тебя...",
-    "pixel_width": 257
+    "pixel_width": 200
   },
   "ru:dialog:78": {
     "font": 5,
@@ -7411,22 +7489,22 @@
     "line_height": 18,
     "lines": [
       "Что происходит? Вы не",
-      "отвечаете? Твои глаза! У тебя",
-      "что-то изменилось!"
+      "отвечаете? Твои глаза! У",
+      "тебя что-то изменилось!"
     ],
     "text": "Что происходит? Вы не отвечаете? Твои глаза! У тебя что-то изменилось!",
-    "pixel_width": 253
+    "pixel_width": 211
   },
   "ru:dialog:82": {
     "font": 5,
     "line_height": 18,
     "lines": [
       "Что это? Пол и стены этого",
-      "храма покрыты человеческими",
-      "лицами!"
+      "храма покрыты",
+      "человеческими лицами!"
     ],
     "text": "Что это? Пол и стены этого храма покрыты человеческими лицами!",
-    "pixel_width": 255
+    "pixel_width": 220
   },
   "ru:dialog:83": {
     "font": 5,
@@ -7455,11 +7533,11 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Кто позволил тебе войти в мой",
-      "храм?"
+      "Кто позволил тебе войти в",
+      "мой храм?"
     ],
     "text": "Кто позволил тебе войти в мой храм?",
-    "pixel_width": 255
+    "pixel_width": 221
   },
   "ru:dialog:86": {
     "font": 5,
@@ -7475,13 +7553,14 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Да, я же тебе говорил... Я могу",
-      "умереть в этом бою... но знай",
-      "одно... дракон никогда не",
-      "умирает в одиночку!!"
+      "Да, я же тебе говорил... Я",
+      "могу умереть в этом бою...",
+      "но знай одно... дракон",
+      "никогда не умирает в",
+      "одиночку!!"
     ],
     "text": "Да, я же тебе говорил... Я могу умереть в этом бою... но знай одно... дракон никогда не умирает в одиночку!!",
-    "pixel_width": 257
+    "pixel_width": 225
   },
   "ru:dialog:88": {
     "font": 5,
@@ -7548,11 +7627,11 @@
     "lines": [
       "Вы узурпаторы со своей",
       "ложной Афиной! Вы",
-      "заслуживаете смерти за такие",
-      "богохульства!"
+      "заслуживаете смерти за",
+      "такие богохульства!"
     ],
     "text": "Вы узурпаторы со своей ложной Афиной! Вы заслуживаете смерти за такие богохульства!",
-    "pixel_width": 254
+    "pixel_width": 202
   },
   "ru:dialog:94": {
     "font": 5,
@@ -7570,14 +7649,15 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Ты не оставляешь мне выбора,",
-      "единственный способ",
-      "победить тебя — использовать",
-      "Технику Запретного",
-      "Абсолютного Дракона!"
+      "Ты не оставляешь мне",
+      "выбора, единственный",
+      "способ победить тебя —",
+      "использовать Технику",
+      "Запретного Абсолютного",
+      "Дракона!"
     ],
     "text": "Ты не оставляешь мне выбора, единственный способ победить тебя — использовать Технику Запретного Абсолютного Дракона!",
-    "pixel_width": 257
+    "pixel_width": 210
   },
   "ru:dialog:96": {
     "font": 5,
@@ -7587,10 +7667,11 @@
       "великого папы, который",
       "контролировал ваш разум...",
       "Вы пришли в себя после",
-      "убийства кого-то... Кассиоса..."
+      "убийства кого-то...",
+      "Кассиоса..."
     ],
     "text": "Вы находились под влиянием великого папы, который контролировал ваш разум... Вы пришли в себя после убийства кого-то... Кассиоса...",
-    "pixel_width": 258
+    "pixel_width": 240
   },
   "ru:dialog:97": {
     "font": 5,
@@ -7599,11 +7680,11 @@
       "Ты умрешь, Хёга! До сих пор",
       "никому не удалось пережить",
       "множественные укусы",
-      "скорпиона; получи последний!",
-      "игла Антареса!!"
+      "скорпиона; получи",
+      "последний! игла Антареса!!"
     ],
     "text": "Ты умрешь, Хёга! До сих пор никому не удалось пережить множественные укусы скорпиона; получи последний! игла Антареса!!",
-    "pixel_width": 252
+    "pixel_width": 242
   },
   "ru:dialog:98": {
     "font": 5,
@@ -7635,21 +7716,21 @@
       "Ты никогда туда не",
       "доберешься, я выложил",
       "дорогу, ведущую к великому",
-      "папе, тысячами ядовитых роз,",
-      "их запах смертелен!!"
+      "папе, тысячами ядовитых",
+      "роз, их запах смертелен!!"
     ],
     "text": "Ты никогда туда не доберешься, я выложил дорогу, ведущую к великому папе, тысячами ядовитых роз, их запах смертелен!!",
-    "pixel_width": 248
+    "pixel_width": 244
   },
   "ru:dialog:101": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "Ваши милые лица скоро станут",
-      "частью моих стен!"
+      "Ваши милые лица скоро",
+      "станут частью моих стен!"
     ],
     "text": "Ваши милые лица скоро станут частью моих стен!",
-    "pixel_width": 254
+    "pixel_width": 210
   },
   "ru:dialog:102": {
     "font": 5,
@@ -7874,32 +7955,32 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "アイオリア！お会いできて嬉しいです！あなた",
-      "が私たちを助けてくれると頼りにしています",
-      "よね?"
+      "アイオリア！お会いできて嬉しいです！あな",
+      "たが私たちを助けてくれると頼りにしてい",
+      "ますよね?"
     ],
     "text": "アイオリア！お会いできて嬉しいです！あなたが私たちを助けてくれると頼りにしていますよね?",
-    "pixel_width": 249
+    "pixel_width": 239
   },
   "ja:dialog:4": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "さて、ここで私たち氷河！今度は全力で戦いま",
-      "す!!"
+      "さて、ここで私たち氷河！今度は全力で戦い",
+      "ます!!"
     ],
     "text": "さて、ここで私たち氷河！今度は全力で戦います!!",
-    "pixel_width": 253
+    "pixel_width": 242
   },
   "ja:dialog:5": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "しかし...私が感じるこの燃える宇宙は何です",
-      "か?"
+      "しかし...私が感じるこの燃える宇宙は何で",
+      "すか?"
     ],
     "text": "しかし...私が感じるこの燃える宇宙は何ですか?",
-    "pixel_width": 255
+    "pixel_width": 243
   },
   "ja:dialog:6": {
     "font": 5,
@@ -7914,32 +7995,32 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "カシオス！！持続する！！アイオリア、今すぐ戦い",
-      "を止めてください！"
+      "カシオス！！持続する！！アイオリア、今すぐ戦",
+      "いを止めてください！"
     ],
     "text": "カシオス！！持続する！！アイオリア、今すぐ戦いを止めてください！",
-    "pixel_width": 255
+    "pixel_width": 243
   },
   "ja:dialog:8": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "おめでとう氷河、絶対零度を使いこなすことが",
-      "できた、もう教えることはない、師匠を超え",
-      "た……。"
+      "おめでとう氷河、絶対零度を使いこなすこと",
+      "ができた、もう教えることはない、師匠を超",
+      "えた……。"
     ],
     "text": "おめでとう氷河、絶対零度を使いこなすことができた、もう教えることはない、師匠を超えた……。",
-    "pixel_width": 258
+    "pixel_width": 245
   },
   "ja:dialog:9": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "勇気…もう力はほとんどないけど、アテナ像ま",
-      "で行かないと…。"
+      "勇気…もう力はほとんどないけど、アテナ像",
+      "まで行かないと…。"
     ],
     "text": "勇気…もう力はほとんどないけど、アテナ像まで行かないと…。",
-    "pixel_width": 254
+    "pixel_width": 243
   },
   "ja:dialog:10": {
     "font": 5,
@@ -7954,53 +8035,54 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "私が寺院内のアテナ像を汚す危険を冒したと",
-      "本当に思いますか?"
+      "私が寺院内のアテナ像を汚す危険を冒した",
+      "と本当に思いますか?"
     ],
     "text": "私が寺院内のアテナ像を汚す危険を冒したと本当に思いますか?",
-    "pixel_width": 250
+    "pixel_width": 237
   },
   "ja:dialog:12": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "ということは神社は空いているのでしょうか？"
+      "ということは神社は空いているのでしょう",
+      "か？"
     ],
     "text": "ということは神社は空いているのでしょうか？",
-    "pixel_width": 257
+    "pixel_width": 236
   },
   "ja:dialog:13": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "姿は見えなくても、あなたの邪悪なエネルギー",
-      "を感じます、あなたの暗い魂は黄金聖闘士の名",
-      "声を恥じるほどです！"
+      "姿は見えなくても、あなたの邪悪なエネルギ",
+      "ーを感じます、あなたの暗い魂は黄金聖闘士",
+      "の名声を恥じるほどです！"
     ],
     "text": "姿は見えなくても、あなたの邪悪なエネルギーを感じます、あなたの暗い魂は黄金聖闘士の名声を恥じるほどです！",
-    "pixel_width": 258
+    "pixel_width": 244
   },
   "ja:dialog:14": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "あなたの周りの拷問された顔はすべて、私が",
-      "この手で殺した男のものです！"
+      "あなたの周りの拷問された顔はすべて、私",
+      "がこの手で殺した男のものです！"
     ],
     "text": "あなたの周りの拷問された顔はすべて、私がこの手で殺した男のものです！",
-    "pixel_width": 248
+    "pixel_width": 235
   },
   "ja:dialog:15": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "さらばシュン！貴様は私の最も恐ろしい攻撃、",
-      "邪悪な白薔薇に見舞われるだろう！このバラは",
-      "あなたの心臓の血を吸収してあなたを殺しま",
-      "す!"
+      "さらばシュン！貴様は私の最も恐ろしい攻",
+      "撃、邪悪な白薔薇に見舞われるだろう！この",
+      "バラはあなたの心臓の血を吸収してあなた",
+      "を殺します!"
     ],
     "text": "さらばシュン！貴様は私の最も恐ろしい攻撃、邪悪な白薔薇に見舞われるだろう！このバラはあなたの心臓の血を吸収してあなたを殺します!",
-    "pixel_width": 258
+    "pixel_width": 240
   },
   "ja:dialog:16": {
     "font": 5,
@@ -8024,55 +8106,56 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "こちらは双子座の黄金騎士！この寺院は異次",
-      "元に浮いているようで、出口がありません。"
+      "こちらは双子座の黄金騎士！この寺院は異",
+      "次元に浮いているようで、出口がありませ",
+      "ん。"
     ],
     "text": "こちらは双子座の黄金騎士！この寺院は異次元に浮いているようで、出口がありません。",
-    "pixel_width": 250
+    "pixel_width": 237
   },
   "ja:dialog:19": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "持続する！この瞬間を長い間待っていました！",
-      "星矢を倒すのは私だ！"
+      "持続する！この瞬間を長い間待っていまし",
+      "た！星矢を倒すのは私だ！"
     ],
     "text": "持続する！この瞬間を長い間待っていました！星矢を倒すのは私だ！",
-    "pixel_width": 250
+    "pixel_width": 230
   },
   "ja:dialog:20": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "どうしてそんなばかばかしいことが言えるの",
-      "でしょう！城戸沙織はアテナの生まれ変わり！",
-      "あなたの敵は間違っています、私たちは彼女を",
-      "救おうとしています！"
+      "どうしてそんなばかばかしいことが言える",
+      "のでしょう！城戸沙織はアテナの生まれ変わ",
+      "り！あなたの敵は間違っています、私たちは",
+      "彼女を救おうとしています！"
     ],
     "text": "どうしてそんなばかばかしいことが言えるのでしょう！城戸沙織はアテナの生まれ変わり！あなたの敵は間違っています、私たちは彼女を救おうとしています！",
-    "pixel_width": 256
+    "pixel_width": 245
   },
   "ja:dialog:21": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "どうしてここに聖域に来ることができたので",
-      "しょうか！私たちは二人とも復讐しなければな",
-      "りません。  ペガサスの鎧を着るのは私の生徒",
-      "カッシオスです！"
+      "どうしてここに聖域に来ることができたの",
+      "でしょうか！私たちは二人とも復讐しなけれ",
+      "ばなりません。  ペガサスの鎧を着るのは私",
+      "の生徒カッシオスです！"
     ],
     "text": "どうしてここに聖域に来ることができたのでしょうか！私たちは二人とも復讐しなければなりません。  ペガサスの鎧を着るのは私の生徒カッシオスです！",
-    "pixel_width": 257
+    "pixel_width": 245
   },
   "ja:dialog:22": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "どうして私の瞑想を邪魔することができるの",
-      "ですか？"
+      "どうして私の瞑想を邪魔することができる",
+      "のですか？"
     ],
     "text": "どうして私の瞑想を邪魔することができるのですか？",
-    "pixel_width": 252
+    "pixel_width": 239
   },
   "ja:dialog:23": {
     "font": 5,
@@ -8087,11 +8170,11 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "私は山羊座の黄金騎士シュラです！私はアテナ",
-      "の最も信頼できる従者です！"
+      "私は山羊座の黄金騎士シュラです！私はアテ",
+      "ナの最も信頼できる従者です！"
     ],
     "text": "私は山羊座の黄金騎士シュラです！私はアテナの最も信頼できる従者です！",
-    "pixel_width": 257
+    "pixel_width": 245
   },
   "ja:dialog:25": {
     "font": 5,
@@ -8116,186 +8199,188 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "私には何もできません。私の玉座の後ろに大",
-      "きなアテナ像につながる部屋があります！ ～",
-      "から光を向けます"
+      "私には何もできません。私の玉座の後ろに",
+      "大きなアテナ像につながる部屋があります！",
+      " ～から光を向けます"
     ],
     "text": "私には何もできません。私の玉座の後ろに大きなアテナ像につながる部屋があります！ ～から光を向けます",
-    "pixel_width": 247
+    "pixel_width": 243
   },
   "ja:dialog:28": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "私はあなたの褒め言葉を聞きにここに来たわ",
-      "けではありません！一刻の猶予もありません。",
-      "アテナの心臓から矢を取り除くのに協力して",
-      "ください!"
+      "私はあなたの褒め言葉を聞きにここに来た",
+      "わけではありません！一刻の猶予もありませ",
+      "ん。アテナの心臓から矢を取り除くのに協",
+      "力してください!"
     ],
     "text": "私はあなたの褒め言葉を聞きにここに来たわけではありません！一刻の猶予もありません。アテナの心臓から矢を取り除くのに協力してください!",
-    "pixel_width": 252
+    "pixel_width": 245
   },
   "ja:dialog:29": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "私はあなたを殺したくありません、アンドロメ",
-      "ダの力が無限であることに気づいていません",
-      "か？その場合、あなたには私に選択肢はありま",
-      "せん！"
+      "私はあなたを殺したくありません、アンドロ",
+      "メダの力が無限であることに気づいていま",
+      "せんか？その場合、あなたには私に選択肢は",
+      "ありません！"
     ],
     "text": "私はあなたを殺したくありません、アンドロメダの力が無限であることに気づいていませんか？その場合、あなたには私に選択肢はありません！",
-    "pixel_width": 252
+    "pixel_width": 241
   },
   "ja:dialog:30": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "正直言って楽しかったけど、まだ始まったばか",
-      "りだよ紫龍！"
+      "正直言って楽しかったけど、まだ始まったば",
+      "かりだよ紫龍！"
     ],
     "text": "正直言って楽しかったけど、まだ始まったばかりだよ紫龍！",
-    "pixel_width": 256
+    "pixel_width": 243
   },
   "ja:dialog:31": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "この幻想から抜け出すには、彼を倒すことに成",
-      "功しなければなりません!"
+      "この幻想から抜け出すには、彼を倒すことに",
+      "成功しなければなりません!"
     ],
     "text": "この幻想から抜け出すには、彼を倒すことに成功しなければなりません!",
-    "pixel_width": 256
+    "pixel_width": 243
   },
   "ja:dialog:32": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "私は青銅の騎士を本当に過小評価していまし",
-      "た！感謝の気持ちを込めて、あなたを旅立たせ",
-      "ることに同意します。"
+      "私は青銅の騎士を本当に過小評価していま",
+      "した！感謝の気持ちを込めて、あなたを旅立",
+      "たせることに同意します。"
     ],
     "text": "私は青銅の騎士を本当に過小評価していました！感謝の気持ちを込めて、あなたを旅立たせることに同意します。",
-    "pixel_width": 256
+    "pixel_width": 241
   },
   "ja:dialog:33": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "あなたの目には邪悪な表情が見えます！あなた",
-      "は取り憑かれています！あなたの心は誰かに支",
-      "配されています！"
+      "あなたの目には邪悪な表情が見えます！あな",
+      "たは取り憑かれています！あなたの心は誰か",
+      "に支配されています！"
     ],
     "text": "あなたの目には邪悪な表情が見えます！あなたは取り憑かれています！あなたの心は誰かに支配されています！",
-    "pixel_width": 258
+    "pixel_width": 246
   },
   "ja:dialog:34": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "私は魚座の黄金聖闘士アフロディーテ。よくぞ",
-      "十二番目の宮までたどり着いたものだ！"
+      "私は魚座の黄金聖闘士アフロディーテ。よく",
+      "ぞ十二番目の宮までたどり着いたものだ！"
     ],
     "text": "私は魚座の黄金聖闘士アフロディーテ。よくぞ十二番目の宮までたどり着いたものだ！",
-    "pixel_width": 257
+    "pixel_width": 244
   },
   "ja:dialog:35": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "黙って見ているつもりはありません！私のダイ",
-      "ヤモンドダストがあなたをブロックします！"
+      "黙って見ているつもりはありません！私のダ",
+      "イヤモンドダストがあなたをブロックします！"
     ],
     "text": "黙って見ているつもりはありません！私のダイヤモンドダストがあなたをブロックします！",
-    "pixel_width": 258
+    "pixel_width": 246
   },
   "ja:dialog:36": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "私、黄金の牡牛騎士アルデバラン、誰も私の神",
-      "殿を越えさせません!!"
+      "私、黄金の牡牛騎士アルデバラン、誰も私の",
+      "神殿を越えさせません!!"
     ],
     "text": "私、黄金の牡牛騎士アルデバラン、誰も私の神殿を越えさせません!!",
-    "pixel_width": 255
+    "pixel_width": 242
   },
   "ja:dialog:37": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "私があなたを渡らせると信じていて、私に勝",
-      "つ可能性が少しでもあるなら、あなたは氷河が",
-      "白鳥の夢を見ているのです！"
+      "私があなたを渡らせると信じていて、私に",
+      "勝つ可能性が少しでもあるなら、あなたは氷",
+      "河が白鳥の夢を見ているのです！"
     ],
     "text": "私があなたを渡らせると信じていて、私に勝つ可能性が少しでもあるなら、あなたは氷河が白鳥の夢を見ているのです！",
-    "pixel_width": 257
+    "pixel_width": 244
   },
   "ja:dialog:38": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "だったらバカにするなよ…魔物の香りを防い",
-      "でくれるのは女騎士の仮面だけ…だけどそれ",
-      "を手に入れるには…私を殺さなければいけな",
-      "い…。"
+      "だったらバカにするなよ…魔物の香りを防",
+      "いでくれるのは女騎士の仮面だけ…だけど",
+      "それを手に入れるには…私を殺さなければ",
+      "いけない…。"
     ],
     "text": "だったらバカにするなよ…魔物の香りを防いでくれるのは女騎士の仮面だけ…だけどそれを手に入れるには…私を殺さなければいけない…。",
-    "pixel_width": 254
+    "pixel_width": 241
   },
   "ja:dialog:39": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "この場合、あなたには私に選択の余地はありま",
-      "せん。私は戦うのは嫌いですが、最終的に偉大",
-      "な法王の部屋に到達するには、あなたを倒さな",
-      "ければなりません。"
+      "この場合、あなたには私に選択の余地はあり",
+      "ません。私は戦うのは嫌いですが、最終的に",
+      "偉大な法王の部屋に到達するには、あなたを",
+      "倒さなければなりません。"
     ],
     "text": "この場合、あなたには私に選択の余地はありません。私は戦うのは嫌いですが、最終的に偉大な法王の部屋に到達するには、あなたを倒さなければなりません。",
-    "pixel_width": 256
+    "pixel_width": 245
   },
   "ja:dialog:40": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "そんなことは気にならない、むしろその逆だ！",
-      "地獄は私がよく訪れる場所です！"
+      "そんなことは気にならない、むしろその逆",
+      "だ！地獄は私がよく訪れる場所です！"
     ],
     "text": "そんなことは気にならない、むしろその逆だ！地獄は私がよく訪れる場所です！",
-    "pixel_width": 247
+    "pixel_width": 227
   },
   "ja:dialog:41": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "フェニックスの戦いに終止符を打つ時が来た！",
-      "あなたは天国の宝物を受け取るでしょう。"
+      "フェニックスの戦いに終止符を打つ時が来",
+      "た！あなたは天国の宝物を受け取るでしょ",
+      "う。"
     ],
     "text": "フェニックスの戦いに終止符を打つ時が来た！あなたは天国の宝物を受け取るでしょう。",
-    "pixel_width": 258
+    "pixel_width": 238
   },
   "ja:dialog:42": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "アテナはもう手遅れだ！彼女はすでに死んでい",
-      "ます。彼女の笏と盾があれば、私はすぐに誰に",
-      "でも、たとえ神さえも倒すことができるでしょ",
-      "う！"
+      "アテナはもう手遅れだ！彼女はすでに死んで",
+      "います。彼女の笏と盾があれば、私はすぐに",
+      "誰にでも、たとえ神さえも倒すことができる",
+      "でしょう！"
     ],
     "text": "アテナはもう手遅れだ！彼女はすでに死んでいます。彼女の笏と盾があれば、私はすぐに誰にでも、たとえ神さえも倒すことができるでしょう！",
-    "pixel_width": 257
+    "pixel_width": 245
   },
   "ja:dialog:43": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "さあ、パスしましょう。偉大なる教皇と議論し、",
-      "アテナの生まれ変わりである沙織を救うため",
-      "に、12 の神殿を渡らなければなりません!"
+      "さあ、パスしましょう。偉大なる教皇と議論",
+      "し、アテナの生まれ変わりである沙織を救う",
+      "ために、12 の神殿を渡らなければなりませ",
+      "ん!"
     ],
     "text": "さあ、パスしましょう。偉大なる教皇と議論し、アテナの生まれ変わりである沙織を救うために、12 の神殿を渡らなければなりません!",
-    "pixel_width": 252
+    "pixel_width": 242
   },
   "ja:dialog:44": {
     "font": 5,
@@ -8310,73 +8395,73 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "マリン…鷲の騎士…命を捨てても前に進むっ",
-      "てよくわかってるよ！"
+      "マリン…鷲の騎士…命を捨てても前に進む",
+      "ってよくわかってるよ！"
     ],
     "text": "マリン…鷲の騎士…命を捨てても前に進むってよくわかってるよ！",
-    "pixel_width": 252
+    "pixel_width": 240
   },
   "ja:dialog:46": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "ムワハハ!!あなたは私を驚かせました!!私の",
-      "角を一本折ることができましたね！"
+      "ムワハハ!!あなたは私を驚かせました!!私",
+      "の角を一本折ることができましたね！"
     ],
     "text": "ムワハハ!!あなたは私を驚かせました!!私の角を一本折ることができましたね！",
-    "pixel_width": 249
+    "pixel_width": 236
   },
   "ja:dialog:47": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "チェーンが反応しません!まるでこの男には宇",
-      "宙がなく、存在していないかのようです。"
+      "チェーンが反応しません!まるでこの男には",
+      "宇宙がなく、存在していないかのようです。"
     ],
     "text": "チェーンが反応しません!まるでこの男には宇宙がなく、存在していないかのようです。",
-    "pixel_width": 253
+    "pixel_width": 240
   },
   "ja:dialog:48": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "だったら夢を信じなくていいなんて誰も言わ",
-      "なくていいよ！そんなことを信じることができ",
-      "るのは、信念のない敗者だけだ！"
+      "だったら夢を信じなくていいなんて誰も言",
+      "わなくていいよ！そんなことを信じることが",
+      "できるのは、信念のない敗者だけだ！"
     ],
     "text": "だったら夢を信じなくていいなんて誰も言わなくていいよ！そんなことを信じることができるのは、信念のない敗者だけだ！",
-    "pixel_width": 256
+    "pixel_width": 243
   },
   "ja:dialog:49": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "いいえ、もっと良いアイデアがあります!二人同",
-      "時に殺してやる！！"
+      "いいえ、もっと良いアイデアがあります!二人",
+      "同時に殺してやる！！"
     ],
     "text": "いいえ、もっと良いアイデアがあります!二人同時に殺してやる！！",
-    "pixel_width": 258
+    "pixel_width": 245
   },
   "ja:dialog:50": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "もちろん！アルビオルは大教皇の命令に従わな",
-      "い裏切り者だった！彼はそれに値するものを手",
-      "に入れた!!"
+      "もちろん！アルビオルは大教皇の命令に従わ",
+      "ない裏切り者だった！彼はそれに値するもの",
+      "を手に入れた!!"
     ],
     "text": "もちろん！アルビオルは大教皇の命令に従わない裏切り者だった！彼はそれに値するものを手に入れた!!",
-    "pixel_width": 258
+    "pixel_width": 246
   },
   "ja:dialog:51": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "哀れな愚か者よ、氷の棺の中に留まるべきだっ",
-      "た！"
+      "哀れな愚か者よ、氷の棺の中に留まるべきだ",
+      "った！"
     ],
     "text": "哀れな愚か者よ、氷の棺の中に留まるべきだった！",
-    "pixel_width": 258
+    "pixel_width": 246
   },
   "ja:dialog:52": {
     "font": 5,
@@ -8391,136 +8476,136 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "そう、あなたは不死鳥の騎士一輝ですよね？貴",
-      "様の傲慢さを懲らしめて地獄に落としてや",
-      "る！"
+      "そう、あなたは不死鳥の騎士一輝ですよね？",
+      "貴様の傲慢さを懲らしめて地獄に落として",
+      "やる！"
     ],
     "text": "そう、あなたは不死鳥の騎士一輝ですよね？貴様の傲慢さを懲らしめて地獄に落としてやる！",
-    "pixel_width": 254
+    "pixel_width": 241
   },
   "ja:dialog:54": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "へびつかい座のサイナ！ここに銀の騎士がい",
-      "るのを見るのは興味深いです!あなたの怒りが",
-      "執拗であることが分かりました！"
+      "へびつかい座のサイナ！ここに銀の騎士が",
+      "いるのを見るのは興味深いです!あなたの怒",
+      "りが執拗であることが分かりました！"
     ],
     "text": "へびつかい座のサイナ！ここに銀の騎士がいるのを見るのは興味深いです!あなたの怒りが執拗であることが分かりました！",
-    "pixel_width": 258
+    "pixel_width": 244
   },
   "ja:dialog:55": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "聖哉、兄からペガサスの鎧を盗んだ者だ！骨を",
-      "砕いてやる！！"
+      "聖哉、兄からペガサスの鎧を盗んだ者だ！骨",
+      "を砕いてやる！！"
     ],
     "text": "聖哉、兄からペガサスの鎧を盗んだ者だ！骨を砕いてやる！！",
-    "pixel_width": 256
+    "pixel_width": 244
   },
   "ja:dialog:56": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "そこで、聖域と大教皇の命令に果敢に反抗す",
-      "る反逆の青銅聖闘士たちが登場します!"
+      "そこで、聖域と大教皇の命令に果敢に反抗",
+      "する反逆の青銅聖闘士たちが登場します!"
     ],
     "text": "そこで、聖域と大教皇の命令に果敢に反抗する反逆の青銅聖闘士たちが登場します!",
-    "pixel_width": 248
+    "pixel_width": 236
   },
   "ja:dialog:57": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "ありがとう、私のマスター...あなたが私のた",
-      "めにしてくれたことすべて..."
+      "ありがとう、私のマスター...あなたが私の",
+      "ためにしてくれたことすべて..."
     ],
     "text": "ありがとう、私のマスター...あなたが私のためにしてくれたことすべて...",
-    "pixel_width": 250
+    "pixel_width": 237
   },
   "ja:dialog:58": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "友達のおかげでそんなことはなくなりました。",
-      "あなたが私に教えてくれたテクニックに感謝",
-      "したいと思っていることを知っておいてくだ",
-      "さい"
+      "友達のおかげでそんなことはなくなりまし",
+      "た。あなたが私に教えてくれたテクニックに",
+      "感謝したいと思っていることを知っておい",
+      "てください"
     ],
     "text": "友達のおかげでそんなことはなくなりました。あなたが私に教えてくれたテクニックに感謝したいと思っていることを知っておいてください",
-    "pixel_width": 254
+    "pixel_width": 243
   },
   "ja:dialog:59": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "それは 2 番目の神殿、おうし座の神殿に違い",
-      "ありません。"
+      "それは 2 番目の神殿、おうし座の神殿に違",
+      "いありません。"
     ],
     "text": "それは 2 番目の神殿、おうし座の神殿に違いありません。",
-    "pixel_width": 249
+    "pixel_width": 237
   },
   "ja:dialog:60": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "それは奇妙だ。そこからは宇宙が感じられま",
-      "せん。"
+      "それは奇妙だ。そこからは宇宙が感じられ",
+      "ません。"
     ],
     "text": "それは奇妙だ。そこからは宇宙が感じられません。",
-    "pixel_width": 247
+    "pixel_width": 236
   },
   "ja:dialog:61": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "それが私たちが見ていくものです！黄金騎士",
-      "を守れ！"
+      "それが私たちが見ていくものです！黄金騎",
+      "士を守れ！"
     ],
     "text": "それが私たちが見ていくものです！黄金騎士を守れ！",
-    "pixel_width": 249
+    "pixel_width": 236
   },
   "ja:dialog:62": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "楽しいことはもう終わりです！私の究極のテク",
-      "ニックを受けてください！"
+      "楽しいことはもう終わりです！私の究極のテ",
+      "クニックを受けてください！"
     ],
     "text": "楽しいことはもう終わりです！私の究極のテクニックを受けてください！",
-    "pixel_width": 257
+    "pixel_width": 245
   },
   "ja:dialog:63": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "ついに妄想が消えた！この鎧は遠い宇宙によっ",
-      "て制御されていましたが、誰によって制御され",
-      "たのでしょうか？"
+      "ついに妄想が消えた！この鎧は遠い宇宙によ",
+      "って制御されていましたが、誰によって制御",
+      "されたのでしょうか？"
     ],
     "text": "ついに妄想が消えた！この鎧は遠い宇宙によって制御されていましたが、誰によって制御されたのでしょうか？",
-    "pixel_width": 258
+    "pixel_width": 246
   },
   "ja:dialog:64": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "教皇の部屋に行く唯一の方法は、この階段を",
-      "使って黄道十二宮を横切ることです..."
+      "教皇の部屋に行く唯一の方法は、この階段",
+      "を使って黄道十二宮を横切ることです..."
     ],
     "text": "教皇の部屋に行く唯一の方法は、この階段を使って黄道十二宮を横切ることです...",
-    "pixel_width": 248
+    "pixel_width": 236
   },
   "ja:dialog:65": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "天上の至宝は、次々と被害者の五感を奪う破",
-      "壊術！"
+      "天上の至宝は、次々と被害者の五感を奪う",
+      "破壊術！"
     ],
     "text": "天上の至宝は、次々と被害者の五感を奪う破壊術！",
-    "pixel_width": 249
+    "pixel_width": 236
   },
   "ja:dialog:66": {
     "font": 5,
@@ -8536,84 +8621,84 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "そこにあなたは騎士です！なぜ神殿内で私たち",
-      "と戦わなかったのですか？"
+      "そこにあなたは騎士です！なぜ神殿内で私た",
+      "ちと戦わなかったのですか？"
     ],
     "text": "そこにあなたは騎士です！なぜ神殿内で私たちと戦わなかったのですか？",
-    "pixel_width": 258
+    "pixel_width": 245
   },
   "ja:dialog:68": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "そこにいるよ、聖哉。あなたは勇気と並外れた",
-      "強さを示して私に近づきました。"
+      "そこにいるよ、聖哉。あなたは勇気と並外れ",
+      "た強さを示して私に近づきました。"
     ],
     "text": "そこにいるよ、聖哉。あなたは勇気と並外れた強さを示して私に近づきました。",
-    "pixel_width": 251
+    "pixel_width": 238
   },
   "ja:dialog:69": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "今度こそ最後だ、宇宙最冷温度に達する究極",
-      "の氷術を使ってやる、"
+      "今度こそ最後だ、宇宙最冷温度に達する究",
+      "極の氷術を使ってやる、"
     ],
     "text": "今度こそ最後だ、宇宙最冷温度に達する究極の氷術を使ってやる、",
-    "pixel_width": 248
+    "pixel_width": 235
   },
   "ja:dialog:70": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "あなたが持っているあのバラよ！何年も前にア",
-      "ンドロメダ島で私の主人アルビオルを殺害し",
-      "たのはあなたですよね？"
+      "あなたが持っているあのバラよ！何年も前に",
+      "アンドロメダ島で私の主人アルビオルを殺",
+      "害したのはあなたですよね？"
     ],
     "text": "あなたが持っているあのバラよ！何年も前にアンドロメダ島で私の主人アルビオルを殺害したのはあなたですよね？",
-    "pixel_width": 256
+    "pixel_width": 244
   },
   "ja:dialog:71": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "なるほど、あなたは騎士としての勇気と名誉を",
-      "証明しました。氷河を追い越すことに同意しま",
-      "す。友達と一緒に行きましょう..."
+      "なるほど、あなたは騎士としての勇気と名誉",
+      "を証明しました。氷河を追い越すことに同意",
+      "します。友達と一緒に行きましょう..."
     ],
     "text": "なるほど、あなたは騎士としての勇気と名誉を証明しました。氷河を追い越すことに同意します。友達と一緒に行きましょう...",
-    "pixel_width": 257
+    "pixel_width": 245
   },
   "ja:dialog:72": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "考える時間はありません。今は取得することに",
-      "集中してください。を通して！さあ行こう！"
+      "考える時間はありません。今は取得すること",
+      "に集中してください。を通して！さあ行こう！"
     ],
     "text": "考える時間はありません。今は取得することに集中してください。を通して！さあ行こう！",
-    "pixel_width": 256
+    "pixel_width": 244
   },
   "ja:dialog:73": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "考える時間はありません。今は取得することに",
-      "集中してください。を通して！さあ行こう！"
+      "考える時間はありません。今は取得すること",
+      "に集中してください。を通して！さあ行こう！"
     ],
     "text": "考える時間はありません。今は取得することに集中してください。を通して！さあ行こう！",
-    "pixel_width": 256
+    "pixel_width": 244
   },
   "ja:dialog:74": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "私たちは大法王に会わなければなりません！",
-      "手遅れになって戦争が始まる前に、彼と説得し",
-      "たいのです！"
+      "私たちは大法王に会わなければなりませ",
+      "ん！手遅れになって戦争が始まる前に、彼と",
+      "説得したいのです！"
     ],
     "text": "私たちは大法王に会わなければなりません！手遅れになって戦争が始まる前に、彼と説得したいのです！",
-    "pixel_width": 257
+    "pixel_width": 240
   },
   "ja:dialog:75": {
     "font": 5,
@@ -8628,21 +8713,21 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "騎士の皆さん、ようこそ！死の隠れ家へようこ",
-      "そ！"
+      "騎士の皆さん、ようこそ！死の隠れ家へよう",
+      "こそ！"
     ],
     "text": "騎士の皆さん、ようこそ！死の隠れ家へようこそ！",
-    "pixel_width": 251
+    "pixel_width": 239
   },
   "ja:dialog:77": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "聖域へようこそ、城戸さん。私たちはあなたを",
-      "待っていました..."
+      "聖域へようこそ、城戸さん。私たちはあなた",
+      "を待っていました..."
     ],
     "text": "聖域へようこそ、城戸さん。私たちはあなたを待っていました...",
-    "pixel_width": 251
+    "pixel_width": 239
   },
   "ja:dialog:78": {
     "font": 5,
@@ -8675,21 +8760,22 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "何が起こっているのか？答えないんですか？あ",
-      "なたの目！あなたには何かが変わったのです！"
+      "何が起こっているのか？答えないんですか？",
+      "あなたの目！あなたには何かが変わったので",
+      "す！"
     ],
     "text": "何が起こっているのか？答えないんですか？あなたの目！あなたには何かが変わったのです！",
-    "pixel_width": 254
+    "pixel_width": 246
   },
   "ja:dialog:82": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "これは何ですか？この寺院の床や壁は人間の",
-      "顔で覆われています。"
+      "これは何ですか？この寺院の床や壁は人間",
+      "の顔で覆われています。"
     ],
     "text": "これは何ですか？この寺院の床や壁は人間の顔で覆われています。",
-    "pixel_width": 250
+    "pixel_width": 237
   },
   "ja:dialog:83": {
     "font": 5,
@@ -8704,75 +8790,75 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "何？彼は私の急所をすべて攻撃することに成",
-      "功しました！私の鎧の特別な抵抗がなければ、",
-      "私は死んでいたでしょう..."
+      "何？彼は私の急所をすべて攻撃することに",
+      "成功しました！私の鎧の特別な抵抗がなけれ",
+      "ば、私は死んでいたでしょう..."
     ],
     "text": "何？彼は私の急所をすべて攻撃することに成功しました！私の鎧の特別な抵抗がなければ、私は死んでいたでしょう...",
-    "pixel_width": 251
+    "pixel_width": 245
   },
   "ja:dialog:85": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "誰があなたを私の寺院に入れることを許可し",
-      "ましたか？"
+      "誰があなたを私の寺院に入れることを許可",
+      "しましたか？"
     ],
     "text": "誰があなたを私の寺院に入れることを許可しましたか？",
-    "pixel_width": 251
+    "pixel_width": 240
   },
   "ja:dialog:86": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "五感がなければ、あなたの体はただの肉片に",
-      "なってしまいます..."
+      "五感がなければ、あなたの体はただの肉片",
+      "になってしまいます..."
     ],
     "text": "五感がなければ、あなたの体はただの肉片になってしまいます...",
-    "pixel_width": 247
+    "pixel_width": 235
   },
   "ja:dialog:87": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "はい、そう言ったでしょう...私はこの戦いで",
-      "死ぬ可能性があります...しかし一つだけ知っ",
-      "ておいてください...ドラゴンは決して一人で",
-      "死ぬことはありません!!"
+      "はい、そう言ったでしょう...私はこの戦い",
+      "で死ぬ可能性があります...しかし一つだけ",
+      "知っておいてください...ドラゴンは決して",
+      "一人で死ぬことはありません!!"
     ],
     "text": "はい、そう言ったでしょう...私はこの戦いで死ぬ可能性があります...しかし一つだけ知っておいてください...ドラゴンは決して一人で死ぬことはありません!!",
-    "pixel_width": 255
+    "pixel_width": 243
   },
   "ja:dialog:88": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "あなたはスコーピオンの黄金騎士マイロですよ",
-      "ね？偉大な法王の部屋に着かなければなりま",
-      "せん。"
+      "あなたはスコーピオンの黄金騎士マイロです",
+      "よね？偉大な法王の部屋に着かなければな",
+      "りません。"
     ],
     "text": "あなたはスコーピオンの黄金騎士マイロですよね？偉大な法王の部屋に着かなければなりません。",
-    "pixel_width": 258
+    "pixel_width": 246
   },
   "ja:dialog:89": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "バカヤキだ！以前君の兄カシオスを倒したよう",
-      "に、僕も君を倒す!!"
+      "バカヤキだ！以前君の兄カシオスを倒したよ",
+      "うに、僕も君を倒す!!"
     ],
     "text": "バカヤキだ！以前君の兄カシオスを倒したように、僕も君を倒す!!",
-    "pixel_width": 255
+    "pixel_width": 243
   },
   "ja:dialog:90": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "しぶといな、氷河。だが、このスカーレットニー",
-      "ドルに耐えられるか？"
+      "しぶといな、氷河。だが、このスカーレットニ",
+      "ードルに耐えられるか？"
     ],
     "text": "しぶといな、氷河。だが、このスカーレットニードルに耐えられるか？",
-    "pixel_width": 250
+    "pixel_width": 238
   },
   "ja:dialog:91": {
     "font": 5,
@@ -8788,106 +8874,107 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "お前が乙女座の黄金聖闘士シャカ、神に最も",
-      "近いといわれる男か？"
+      "お前が乙女座の黄金聖闘士シャカ、神に最",
+      "も近いといわれる男か？"
     ],
     "text": "お前が乙女座の黄金聖闘士シャカ、神に最も近いといわれる男か？",
-    "pixel_width": 247
+    "pixel_width": 235
   },
   "ja:dialog:93": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "あなたたちは偽アテナによる簒奪者なのです！",
-      "そのような冒涜を言ったあなたは死刑に値しま",
-      "す!"
+      "あなたたちは偽アテナによる簒奪者なので",
+      "す！そのような冒涜を言ったあなたは死刑に",
+      "値します!"
     ],
     "text": "あなたたちは偽アテナによる簒奪者なのです！そのような冒涜を言ったあなたは死刑に値します!",
-    "pixel_width": 258
+    "pixel_width": 242
   },
   "ja:dialog:94": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "君たちは思った以上にタフだよ！死者の世界",
-      "でこの戦いを続けましょう!冥府の波よ！"
+      "君たちは思った以上にタフだよ！死者の世",
+      "界でこの戦いを続けましょう!冥府の波よ！"
     ],
     "text": "君たちは思った以上にタフだよ！死者の世界でこの戦いを続けましょう!冥府の波よ！",
-    "pixel_width": 247
+    "pixel_width": 237
   },
   "ja:dialog:95": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "お前に選択肢はない、お前を倒す唯一の方法は",
-      "禁断の究極龍技を使うことだ！"
+      "お前に選択肢はない、お前を倒す唯一の方法",
+      "は禁断の究極龍技を使うことだ！"
     ],
     "text": "お前に選択肢はない、お前を倒す唯一の方法は禁断の究極龍技を使うことだ！",
-    "pixel_width": 257
+    "pixel_width": 245
   },
   "ja:dialog:96": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "あなたはあなたの心を支配する偉大な教皇の",
-      "影響下にありました...人を殺した後、正気に",
-      "戻りました...カシオス..."
+      "あなたはあなたの心を支配する偉大な教皇",
+      "の影響下にありました...人を殺した後、正",
+      "気に戻りました...カシオス..."
     ],
     "text": "あなたはあなたの心を支配する偉大な教皇の影響下にありました...人を殺した後、正気に戻りました...カシオス...",
-    "pixel_width": 251
+    "pixel_width": 238
   },
   "ja:dialog:97": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "氷河死ぬよ！これまでのところ、サソリに複数",
-      "回刺されても生き延びた人はいない。最後の1",
-      "つを受け取ります！アンタレスの針！！"
+      "氷河死ぬよ！これまでのところ、サソリに複",
+      "数回刺されても生き延びた人はいない。最",
+      "後の1つを受け取ります！アンタレスの針！！"
     ],
     "text": "氷河死ぬよ！これまでのところ、サソリに複数回刺されても生き延びた人はいない。最後の1つを受け取ります！アンタレスの針！！",
-    "pixel_width": 256
+    "pixel_width": 239
   },
   "ja:dialog:98": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "教皇の部屋には決してたどり着けないでしょ",
-      "う！道路は有毒なバラで覆われています...そ",
-      "の香りはすぐにあなたを魅了します..."
+      "教皇の部屋には決してたどり着けないでし",
+      "ょう！道路は有毒なバラで覆われていま",
+      "す...その香りはすぐにあなたを魅了しま",
+      "す..."
     ],
     "text": "教皇の部屋には決してたどり着けないでしょう！道路は有毒なバラで覆われています...その香りはすぐにあなたを魅了します...",
-    "pixel_width": 251
+    "pixel_width": 238
   },
   "ja:dialog:99": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "最初の家にたどり着くことはありません!!あ",
-      "はは!!"
+      "最初の家にたどり着くことはありません!!",
+      "あはは!!"
     ],
     "text": "最初の家にたどり着くことはありません!!あはは!!",
-    "pixel_width": 251
+    "pixel_width": 239
   },
   "ja:dialog:100": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "決してそこには辿り着けないよ、私は大教皇に",
-      "続く道に何千本もの有毒なバラを並べた、そ",
-      "の香りは致命的だ!!"
+      "決してそこには辿り着けないよ、私は大教皇",
+      "に続く道に何千本もの有毒なバラを並べた、",
+      "その香りは致命的だ!!"
     ],
     "text": "決してそこには辿り着けないよ、私は大教皇に続く道に何千本もの有毒なバラを並べた、その香りは致命的だ!!",
-    "pixel_width": 254
+    "pixel_width": 246
   },
   "ja:dialog:101": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "あなたの優しい顔がすぐに私の壁の一部にな",
-      "るでしょう！"
+      "あなたの優しい顔がすぐに私の壁の一部に",
+      "なるでしょう！"
     ],
     "text": "あなたの優しい顔がすぐに私の壁の一部になるでしょう！",
-    "pixel_width": 251
+    "pixel_width": 239
   },
   "ja:dialog:102": {
     "font": 5,
@@ -8911,31 +8998,31 @@
     "font": 5,
     "line_height": 18,
     "lines": [
-      "彼女を救うためにあなたのプリンセスの心臓",
-      "に彼女の盾を向けてください。"
+      "彼女を救うためにあなたのプリンセスの心",
+      "臓に彼女の盾を向けてください。"
     ],
     "text": "彼女を救うためにあなたのプリンセスの心臓に彼女の盾を向けてください。",
-    "pixel_width": 251
+    "pixel_width": 238
   },
   "ja:dialog:105": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "兄よ、あなたは私たちのために自分を犠牲にし",
-      "ました..."
+      "兄よ、あなたは私たちのために自分を犠牲に",
+      "しました..."
     ],
     "text": "兄よ、あなたは私たちのために自分を犠牲にしました...",
-    "pixel_width": 256
+    "pixel_width": 245
   },
   "ja:dialog:106": {
     "font": 5,
     "line_height": 18,
     "lines": [
-      "私たちはあなたとアテナのために戦いを続け",
-      "ますので、ご安心ください!"
+      "私たちはあなたとアテナのために戦いを続",
+      "けますので、ご安心ください!"
     ],
     "text": "私たちはあなたとアテナのために戦いを続けますので、ご安心ください!",
-    "pixel_width": 250
+    "pixel_width": 238
   },
   "ja:mu:combo": {
     "font": 5,

@@ -46,5 +46,6 @@ anim idle
 	@cmd setVar "portraitName" "empty"
 	@cmd setVar "portraitSide" "right"
 	@cmd setVar "dialog_entity" NULL()
+	@cmd spawnDialog "dialog_aiolia3" 200 100
 	@cmd suicide
 	frame	data/chars/dialogs/textbox.png

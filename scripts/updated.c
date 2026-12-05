@@ -1,3 +1,4 @@
+#import "data/scripts/library/greek_frame.c"
 #import "data/scripts/pause_levels.c"
 #import "data/scripts/localization.c"
 #import "data/scripts/native_localization_catalog.c"
@@ -46,14 +47,14 @@ void drawPauseFrame()
     int x=openborvariant("hresolution")/2-110;
     int y=openborvariant("vresolution")/2-25;
     int z=9000;
-    if(getglobalvar("pauseFrameSprite")==NULL())setglobalvar("pauseFrameSprite",loadsprite("data/sprites/pauseframe.png"));
-    if(getglobalvar("pauseBackSprite")==NULL())setglobalvar("pauseBackSprite",loadsprite("data/sprites/pauseback.png"));
-    setdrawmethod(NULL(),1,256,256,0,0,0,6);
-    drawsprite(getglobalvar("pauseBackSprite"),x,y,z-3);
-    drawsprite(getglobalvar("pauseBackSprite"),x,y,z-2);
-    drawsprite(getglobalvar("pauseBackSprite"),x,y,z-1);
+    int width=220;
+    int height=110;
+    int blue=rgbcolor(13, 19, 32);
     setdrawmethod(NULL(),0,256,256,0,0,0,0);
-    drawsprite(getglobalvar("pauseFrameSprite"),x,y,z);
+    drawbox(x, y, width, height, z-3, blue, 6);
+    drawbox(x, y, width, height, z-2, blue, 6);
+    drawbox(x, y, width, height, z-1, blue, 6);
+    drawGreekFrame(x, y, width, height, z);
 }
 
 void main(){//MAIN START

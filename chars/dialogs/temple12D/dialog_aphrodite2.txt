@@ -7,6 +7,11 @@ ondrawscript	data/scripts/dialogs/dialog.c
 animationscript	data/scripts/dialogs/animation.c
 
 anim idle
+    @script
+    if(frame == 0){
+        setentityvar(getlocalvar("self"), "keep_dialog_combatants", 1);
+    }
+    @end_script
 	loop	0
 	delay	2
 	offset	0 -15
@@ -46,5 +51,7 @@ anim idle
 	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "dialog_entity" NULL()
+	@cmd setVar "lockButton" 0
+	@cmd finishlevel
 	@cmd suicide
 	frame	data/chars/dialogs/textbox.png

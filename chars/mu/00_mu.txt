@@ -403,10 +403,11 @@ anim freespecial2 #Attaque spéciale Ram Rush
     fastattack 1
     forcedirection -1
     range 200 400
-    delay    10
+    delay    25
     offset    116 124
     energycost  15 1 0
     frame    data/chars/mu/special21.png
+    delay    10
     frame    data/chars/mu/special22.png
     frame    data/chars/mu/special23.png
     frame    data/chars/mu/special24.png

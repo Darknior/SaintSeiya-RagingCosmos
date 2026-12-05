@@ -139,7 +139,6 @@ anim    spawn
     frame    data/chars/saga/select/spawn26.png
     offset   35 135
     frame    data/chars/saga/idle1.png
-    @cmd     spawnDialog "dialog_great_pope3" 200 100
     frame    data/chars/saga/idle1.png
 
 anim    idle
@@ -542,6 +541,7 @@ anim freespecial2 # Attaque spéciale Punch combo
     frame    data/chars/saga/special49.png
     frame    data/chars/saga/special50.png
     attack1 0
+    delay    25
     frame    data/chars/saga/special50.png
 
 anim riseattack    #Teleportation
