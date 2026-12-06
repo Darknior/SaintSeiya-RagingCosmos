@@ -57,30 +57,30 @@ at 0
 spawn soldier_shield
 alias konstantinos
 item diamantecd
-coords    350 390
+coords    850 390
 at 0
 
 spawn soldier_basic
 alias konstantinos
 item diamantecd
-coords    250 430
+coords    850 430
 at 0
 
 spawn soldier_pant
 alias konstantinos
 item diamantecd
-coords    150 480
+coords    850 480
 at 0
 
 spawn soldier3
 alias Anthonin
-coords    -200 410
+coords    -120 410 0
 at 400
 
 spawn sticksoldier
 alias Teo
 item apple
-coords    -200 470
+coords    8 470
 at 400
 
 
@@ -90,24 +90,24 @@ at 400
 
 spawn soldier3
 alias Stephan
-coords    850 400
+coords    920 400 0
 at 1000
 
 spawn soldier2
 alias Leander
 item cosmos-stars
-coords    -200 410
+coords    -120 410 0
 at 1000
 
 spawn soldier3
 alias Luka
 item 1up-bronze
-coords    -200 470
+coords    -120 470 0
 at 1000
 
 spawn sticksoldier
 alias Carlito
-coords    -230 430
+coords    8 430
 at 1000
 
 
@@ -116,7 +116,7 @@ at 1000
 
 spawn soldier1
 alias Chris
-coords    850 400
+coords    920 400 0
 at 1500
 
 spawn soldier_basic
@@ -126,13 +126,13 @@ at 1500
 
 spawn soldier2
 alias Helios
-coords    -200 410
+coords    -120 410 0
 at 1500
 
 spawn soldier3
 alias Alexy
 item limaocc
-coords    -200 470
+coords    -120 470 0
 at 1500
 
 
@@ -143,24 +143,24 @@ at 1500
 
 spawn soldier1-1
 alias Swan
-coords    850 400
+coords    920 400 0
 at 2000
 
 spawn sticksoldier
 alias Neo
 item time
-coords    -230 430
+coords    8 430
 at 2000
 
 spawn soldier2
 alias Greg
-coords    -200 410
+coords    -120 410 0
 at 2000
 
 spawn soldier1
 alias Achille
 item cosmos-stars
-coords    -200 470
+coords    -120 470 0
 at 2000
 
 
@@ -170,7 +170,7 @@ at 2000
 
 spawn soldier3
 alias Emilio
-coords    850 400
+coords    920 400 0
 at 2400
 
 spawn soldier_basic
@@ -180,13 +180,13 @@ at 2400
 
 spawn soldier1-1
 alias Linus
-coords    -200 410
+coords    -120 410 0
 at 2400
 
 spawn soldier1-1
 alias Remi
 item sacocd
-coords    -200 470
+coords    -120 470 0
 at 2400
 
 
@@ -197,19 +197,19 @@ at 2400
 spawn soldier1-1
 alias Sebastian
 item sacocd
-coords    850 400
+coords    920 400 0
 at 2800
 
 spawn soldier2
 alias Damon
 item time
-coords    -200 410
+coords    -120 410 0
 at 2800
 
 spawn soldier1-1
 alias Hugo
 item diamondff
-coords    -200 470
+coords    -120 470 0
 at 2800
 
 
@@ -219,23 +219,23 @@ at 2800
 spawn soldier3
 alias Enyo
 item 1up-silver
-coords    -250 400
+coords    -120 400 0
 at 3800
 
 spawn sticksoldier
 alias Vangelis
-coords    -230 430
+coords    8 430
 at 3800
 
 spawn soldier3
 alias Milan
-coords    -200 410
+coords    -120 410 0
 at 3800
 
 spawn soldier3
 alias Doryan
 item colarcd
-coords    -200 470
+coords    -120 470 0
 at 3800
 
 

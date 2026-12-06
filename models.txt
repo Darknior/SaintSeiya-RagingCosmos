@@ -523,6 +523,9 @@ load ikki            data/chars/ikki/00_ikki.txt
 ## SANCTUARY SOLDIERS ##
 
 know malesoldier                 data/chars/soldier_blue/00_soldier_blue.txt
+know sanctuary_archer data/chars/sanctuary_archer/sanctuary_archer.txt
+know sanctuary_arrow data/chars/sanctuary_archer/sanctuary_arrow.txt
+know mountain_scout data/chars/mountain_scout/mountain_scout.txt
 know Comboman     data/chars/soldier_blue/malesoldier_attackcombo.txt
 know Jumpman      data/chars/soldier_blue/malesoldier_jumpattack.txt
 know Specialman   data/chars/soldier_blue/malesoldier_specialattack.txt
@@ -552,6 +555,12 @@ know SOLDIER1-1      data/chars/soldier_base/00_soldier_yellow_B.txt
 know SOLDIER2        data/chars/soldier_purple/00_soldier_purple.txt
 know SOLDIERTRAINING data/chars/soldier_purple/00_soldier_purple_training.txt
 know sticksoldier    data/chars/soldier_stick/00_soldier_stick.txt
+know sanctuary_spearman data/chars/sanctuary_spearman/sanctuary_spearman.txt
+know sanctuary_catapult data/chars/sanctuary_catapult/sanctuary_catapult.txt
+know sanctuary_catapult_rock data/chars/sanctuary_catapult/sanctuary_catapult_rock.txt
+know sanctuary_wrestler data/chars/sanctuary_wrestler/sanctuary_wrestler.txt
+know sanctuary_javelin data/chars/sanctuary_spearman/sanctuary_javelin.txt
+know staff_sentinel data/chars/staff_sentinel/staff_sentinel.txt
 know SOLDIER3        data/chars/soldier_big/00_soldier_big.txt
 
 know jaki            data/chars/jaki/00_jaki.txt

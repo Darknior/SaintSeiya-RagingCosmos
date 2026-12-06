@@ -1,0 +1,17 @@
+name sanctuary_javelin
+type none
+candamage player npc
+subject_to_gravity 0
+shadow 0
+nolife 1
+remove 1
+offscreenkill 120
+lifespan 2.0
+speed 3.0
+
+anim idle
+    loop 1
+    delay 8
+    offset 4 5
+    attack1 2 2 64 7 14 0 0 0 0 16
+    frame data/chars/sanctuary_spearman/projectile.png

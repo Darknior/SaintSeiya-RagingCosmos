@@ -1,0 +1,90 @@
+name sanctuary_catapult
+type enemy
+subtype notgrab
+health 110
+speed 8
+aimove chase
+hostile player
+candamage player npc
+aggression -110
+offscreen_noatk_factor 1
+subject_to_screen 0
+gfxshadow 1 4
+notgrab 1
+death 1
+nodieblink 1
+load sanctuary_catapult_rock
+icon data/chars/sanctuary_catapult/icon.png
+animationscript data/chars/sanctuary_catapult/launch.c
+
+anim spawn
+    loop 0
+    delay 18
+    offset 100 216
+    bbox 28 91 211 125
+    frame data/chars/sanctuary_catapult/ready.png
+
+anim idle
+    loop 1
+    delay 16
+    offset 100 216
+    bbox 28 91 211 125
+    frame data/chars/sanctuary_catapult/ready.png
+
+anim walk
+    loop 1
+    delay 11
+    offset 100 216
+    bbox 28 91 211 125
+    frame data/chars/sanctuary_catapult/push1.png
+    frame data/chars/sanctuary_catapult/push2.png
+    frame data/chars/sanctuary_catapult/push3.png
+    frame data/chars/sanctuary_catapult/push4.png
+
+anim attack1
+    loop 0
+    range 160 440
+    rangez -65 65
+    offset 100 216
+    bbox 28 91 211 125
+    delay 28
+    frame data/chars/sanctuary_catapult/ready.png
+    delay 18
+    frame data/chars/sanctuary_catapult/windup1.png
+    frame data/chars/sanctuary_catapult/windup2.png
+    delay 8
+    @cmd launchCatapultRock
+    frame data/chars/sanctuary_catapult/release1.png
+    frame data/chars/sanctuary_catapult/release2.png
+    delay 30
+    frame data/chars/sanctuary_catapult/settle.png
+    frame data/chars/sanctuary_catapult/ready.png
+
+anim pain
+    loop 0
+    delay 14
+    offset 100 216
+    bbox 28 91 211 125
+    frame data/chars/sanctuary_catapult/pain.png
+    frame data/chars/sanctuary_catapult/ready.png
+
+anim fall
+    loop 0
+    delay 14
+    offset 100 216
+    frame data/chars/sanctuary_catapult/wreck.png
+    frame data/chars/sanctuary_catapult/down.png
+
+anim rise
+    loop 0
+    delay 17
+    offset 100 216
+    frame data/chars/sanctuary_catapult/pain.png
+    frame data/chars/sanctuary_catapult/ready.png
+
+anim death
+    loop 0
+    delay 18
+    offset 100 216
+    frame data/chars/sanctuary_catapult/wreck.png
+    frame data/chars/sanctuary_catapult/down.png

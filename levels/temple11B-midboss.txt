@@ -37,12 +37,12 @@ wait
 at 0
 
 spawn malesoldier
-coords 470 405 0
+coords 850 405 0
 item apple
 at 0
 
 spawn sticksoldier
-coords 670 455 0
+coords 860 455 0
 item cosmos-stars
 at 0
 
@@ -50,59 +50,59 @@ wait
 at 600
 
 spawn malesoldier
-coords 470 405 0
+coords 8 405 0
 at 600
 
 spawn sticksoldier
-coords 670 455 0
+coords 860 455 0
 at 600
 
 spawn malesoldier
-coords 700 465 0
+coords 850 465 0
 at 600
 
 wait
 at 1933
 
 spawn malesoldier
-coords 470 405 0
+coords 8 405 0
 at 1933
 
 spawn sticksoldier
-coords 670 455 0
+coords 860 455 0
 at 1933
 
 spawn malesoldier
-coords 700 465 0
+coords 850 465 0
 at 1933
 
 wait
 at 3267
 
 spawn malesoldier
-coords 470 405 0
+coords 8 405 0
 at 3267
 
 spawn sticksoldier
-coords 670 455 0
+coords 860 455 0
 at 3267
 
 spawn malesoldier
-coords 700 465 0
+coords 850 465 0
 at 3267
 
 wait
 at 4600
 
 spawn malesoldier
-coords 470 405 0
+coords 8 405 0
 at 4600
 
 spawn sticksoldier
-coords 670 455 0
+coords 860 455 0
 at 4600
 
 spawn malesoldier
-coords 700 465 0
+coords 850 465 0
 at 4600
 

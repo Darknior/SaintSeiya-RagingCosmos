@@ -1,5 +1,6 @@
 name coffre_taureau
 type obstacle
+icon data/chars/misc/coffre_taureau/coffre_taureau_icon.png
 health 25
 score 100
 gfxshadow 0

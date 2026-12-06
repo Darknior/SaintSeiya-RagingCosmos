@@ -42,5 +42,5 @@ at          0
 
 spawn soldier1
 alias SOLDIER
-coords	950 300
+coords	920 300 0
 at 400

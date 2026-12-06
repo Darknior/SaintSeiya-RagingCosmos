@@ -174,18 +174,18 @@ at 0
 
 spawn soldier1
 alias SOLDIER
-coords 850 400
+coords 920 400 0
 item apple
 at 400
 
 spawn soldier3
 alias SOLDIER
-coords -200 410
+coords -120 410 0
 at 400
 
 spawn soldier2
 alias SOLDIER
-coords -200 470
+coords -120 470 0
 item caixacc
 at 400
 
@@ -196,17 +196,17 @@ at 400
 
 spawn soldier3
 alias SOLDIER
-coords 850 400
+coords 920 400 0
 at 1000
 
 spawn soldier2
 alias SOLDIER
-coords -200 410
+coords -120 410 0
 at 1000
 
 spawn soldier3
 alias SOLDIER
-coords -200 470
+coords -120 470 0
 item boots
 at 1000
 
@@ -216,17 +216,17 @@ at 1000
 
 spawn soldier1
 alias SOLDIER
-coords 850 400
+coords 920 400 0
 at 1500
 
 spawn soldier2
 alias SOLDIER
-coords -200 410
+coords -120 410 0
 at 1500
 
 spawn soldier3
 alias SOLDIER
-coords -200 470
+coords -120 470 0
 item anelcd
 at 1500
 
@@ -238,17 +238,17 @@ at 1500
 
 spawn soldier1-1
 alias SOLDIER
-coords 850 400
+coords 920 400 0
 at 2000
 
 spawn soldier2
 alias SOLDIER
-coords -200 410
+coords -120 410 0
 at 2000
 
 spawn soldier1
 alias SOLDIER
-coords -200 470
+coords -120 470 0
 item 1up-gold
 at 2000
 
@@ -259,17 +259,17 @@ at 2000
 
 spawn soldier3
 alias SOLDIER
-coords 850 400
+coords 920 400 0
 at 2400
 
 spawn soldier1-1
 alias SOLDIER
-coords -200 410
+coords -120 410 0
 at 2400
 
 spawn soldier1-1
 alias SOLDIER
-coords -200 470
+coords -120 470 0
 item ourocd
 at 2400
 
@@ -280,18 +280,18 @@ at 2400
 
 spawn soldier1-1
 alias SOLDIER
-coords 850 400
+coords 920 400 0
 item LIFE
 at 2800
 
 spawn soldier2
 alias SOLDIER
-coords -200 410
+coords -120 410 0
 at 2800
 
 spawn soldier1-1
 alias SOLDIER
-coords -200 470
+coords -120 470 0
 item diamantecd
 at 2800
 
@@ -301,18 +301,18 @@ at 2800
 
 spawn soldier3
 alias SOLDIER
-coords 602 428
+coords 920 428 0
 item laranjaff
 at 3800
 
 spawn soldier3
 alias SOLDIER
-coords 157 433
+coords -120 433 0
 at 3800
 
 spawn soldier3
 alias SOLDIER
-coords -200 470
+coords -120 470 0
 at 3800
 
 

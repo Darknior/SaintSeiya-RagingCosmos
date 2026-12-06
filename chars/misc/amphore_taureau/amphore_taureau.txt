@@ -1,5 +1,6 @@
 name amphore_taureau
 type obstacle
+icon data/chars/misc/amphore_taureau/amphore_taureau_icon.png
 ondeathscript data/scripts/ondeath/taureau_item.c
 health 15
 score 50

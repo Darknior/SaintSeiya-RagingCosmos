@@ -87,13 +87,13 @@ at			0
 spawn		soldier1
 map			4
 flip		1
-coords		120 380 500
+coords		95 380 0
 at			0
 
 spawn		soldier1
 map			4
 flip		1
-coords		680 380 500
+coords		760 380 0
 at			0
 
 ## 2F #########################################################################################
@@ -106,13 +106,13 @@ at			1
 spawn		soldier1
 map			4
 flip		1
-coords		120 380 500
+coords		95 380 0
 at			1
 
 spawn		soldier1
 map			4
 flip		0
-coords		680 380 500
+coords		760 380 0
 at			1
 
 ## 3F #########################################################################################
@@ -125,13 +125,13 @@ at			2
 spawn		soldier1
 map			4
 flip		1
-coords		120 380 500
+coords		95 380 0
 at			2
 
 spawn		soldier1
 map			4
 flip		0
-coords		680 380 500
+coords		760 380 0
 at			2
 
 ## 4F #########################################################################################
@@ -144,13 +144,13 @@ at			3
 spawn		soldier1
 map			4
 flip		1
-coords		120 380 500
+coords		95 380 0
 at			3
 
 spawn		soldier1
 map			4
 flip		0
-coords		680 380 500
+coords		760 380 0
 at			3
 
 ## 5F #########################################################################################
@@ -163,11 +163,11 @@ at			4
 spawn		soldier1
 map			4
 flip		1
-coords		120 380 500
+coords		95 380 0
 at			4
 
 spawn		soldier1
 map			4
 flip		1
-coords		680 380 500
+coords		760 380 0
 at			4

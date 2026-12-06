@@ -55,7 +55,7 @@ at 0
 
 spawn sticksoldier
 alias Teo
-coords -200 470
+coords 8 470
 item apple
 at 400
 
@@ -66,24 +66,24 @@ at 400
 
 spawn soldier3
 alias Stephan
-coords 850 400
+coords 920 400 0
 at 1000
 
 spawn soldier2
 alias Leander
 item cosmos-stars
-coords -200 410
+coords -120 410 0
 at 1000
 
 spawn soldier3
 alias Luka
-coords -200 470
+coords -120 470 0
 item 1up-bronze
 at 1000
 
 spawn sticksoldier
 alias Carlito
-coords -230 430
+coords 8 430
 at 1000
 
 
@@ -92,7 +92,7 @@ at 1000
 
 spawn soldier1
 alias Chris
-coords 850 400
+coords 920 400 0
 at 1500
 
 spawn soldier_basic
@@ -102,12 +102,12 @@ at 1500
 
 spawn soldier2
 alias Helios
-coords -200 410
+coords -120 410 0
 at 1500
 
 spawn soldier3
 alias Alexy
-coords -200 470
+coords -120 470 0
 item limaocc
 at 1500
 
@@ -119,23 +119,23 @@ at 1500
 
 spawn soldier1-1
 alias Swan
-coords 850 400
+coords 920 400 0
 at 2000
 
 spawn sticksoldier
 alias Neo
-coords -230 430
+coords 8 430
 item time
 at 2000
 
 spawn soldier2
 alias Greg
-coords -200 410
+coords -120 410 0
 at 2000
 
 spawn soldier1
 alias Achille
-coords -200 470
+coords -120 470 0
 item cosmos-stars
 at 2000
 
@@ -146,7 +146,7 @@ at 2000
 
 spawn soldier3
 alias Emilio
-coords 850 400
+coords 920 400 0
 at 2400
 
 spawn soldier_basic
@@ -156,12 +156,12 @@ at 2400
 
 spawn soldier1-1
 alias Linus
-coords -200 410
+coords -120 410 0
 at 2400
 
 spawn soldier1-1
 alias Remi
-coords -200 470
+coords -120 470 0
 item sacocd
 at 2400
 
@@ -172,19 +172,19 @@ at 2400
 
 spawn soldier1-1
 alias Sebastian
-coords 850 400
+coords 920 400 0
 item boots
 at 2800
 
 spawn soldier2
 alias Damon
-coords -200 410
+coords -120 410 0
 item time
 at 2800
 
 spawn soldier1-1
 alias Hugo
-coords -200 470
+coords -120 470 0
 item diamondff
 at 2800
 
@@ -194,23 +194,23 @@ at 2800
 
 spawn soldier3
 alias Enyo
-coords -250 400
+coords -120 400 0
 item 1up-silver
 at 3800
 
 spawn sticksoldier
 alias Vangelis
-coords -230 430
+coords 8 430
 at 3800
 
 spawn soldier3
 alias Milan
-coords -200 410
+coords -120 410 0
 at 3800
 
 spawn soldier3
 alias Doryan
-coords -200 470
+coords -120 470 0
 item colarcd
 at 3800
 

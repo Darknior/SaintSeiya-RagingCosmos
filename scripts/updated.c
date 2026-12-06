@@ -93,9 +93,10 @@ void main(){//MAIN START
     }
     if(interfaceDraw()) return;
     restoreClosedDialog();
-    localizeSceneTitles();
-    localizeFighterLabels();
-    tintEntities();
+    if(!openborvariant("in_menuscreen")){
+        localizeFighterLabels();
+        tintEntities();
+    }
    if(getglobalvar("zoomentity"))
    {
       zoom();        
@@ -212,51 +213,30 @@ void menuScreen()
 
 		//DRAW MENU
 		drawspriteq(vScreen, 0, openborconstant("MAX_INT")/2000000000, openborconstant("MAX_INT")/1000000000, xBar, yBar);
-        // Scale the native root menu's own draw queue, retaining its entries,
-        // selection colours and input. Settings, modes, HUD and pause stay native.
-        if(!openborvariant("in_control_options") && !openborvariant("in_options") && !openborvariant("in_new_game") && !openborvariant("in_load_game") && !openborvariant("in_start_game")){
-            if(getglobalvar("menu_text_screen")==NULL())setglobalvar("menu_text_screen",allocscreen(openborvariant("hresolution"),openborvariant("vresolution")));
-            clearscreen(getglobalvar("menu_text_screen"));
-            drawspriteq(getglobalvar("menu_text_screen"),0,openborconstant("MAX_INT")/10,openborconstant("MAX_INT"),0,0);
-            uiSyncRootSelection(getglobalvar("menu_text_screen"));
-            int rootRow=getglobalvar("ui_menu");
-            int rootLang=getglobalvar("ui_lang");
-            if(rootRow>=0 && rootRow<5 && rootLang>=0 && rootLang<7){
-                changedrawmethod(NULL(),"reset",1);
-                setdrawmethod(NULL(),0,256,256,0,0,0,0);
-                localizationSprite("data/sprites/menu_hd/"+locCode(rootLang)+"/"+rootRow+".png",47,204,z+2);
-            }else{
-            changedrawmethod(NULL(),"reset",1);changedrawmethod(NULL(),"enabled",1);
-            changedrawmethod(NULL(),"scalex",600);changedrawmethod(NULL(),"scaley",600);changedrawmethod(NULL(),"transbg",1);
-            // Native silver shading and alpha masks supply the soft outline.
-            drawscreen(getglobalvar("menu_text_screen"),-767,-412,z+2);
-            }
-            drawspriteq(vScreen,0,z+1,z+2,0,0);
-        }else {
-            if(getglobalvar("menu_text_screen")==NULL())setglobalvar("menu_text_screen",allocscreen(openborvariant("hresolution"),openborvariant("vresolution")));
-            clearscreen(getglobalvar("menu_text_screen"));
-            drawspriteq(getglobalvar("menu_text_screen"),0,openborconstant("MAX_INT")/10,openborconstant("MAX_INT"),0,0);
-            changedrawmethod(NULL(),"reset",1);changedrawmethod(NULL(),"enabled",1);
-            changedrawmethod(NULL(),"scalex",384);changedrawmethod(NULL(),"scaley",384);changedrawmethod(NULL(),"transbg",1);
-            if(openborvariant("in_control_options")){
-                changedrawmethod(NULL(),"scalex",320);
-                changedrawmethod(NULL(),"scaley",320);
-                drawscreen(getglobalvar("menu_text_screen"),-297,7,z+2);
-            }else if(openborvariant("in_system_options")){
-                changedrawmethod(NULL(),"scalex",282);
-                changedrawmethod(NULL(),"scaley",320);
-                drawscreen(getglobalvar("menu_text_screen"),-226,-14,z+2);
-            }else if(openborvariant("in_options") && (openborvariant("in_video_options") || openborvariant("in_sound_options") || openborvariant("in_cheat_options"))){
-                changedrawmethod(NULL(),"scalex",282);
-                changedrawmethod(NULL(),"scaley",320);
-                drawscreen(getglobalvar("menu_text_screen"),-226,-44,z+2);
-            }else if(openborvariant("in_options")){
-                drawscreen(getglobalvar("menu_text_screen"),-405,-132,z+2);
-            }else{
-                drawscreen(getglobalvar("menu_text_screen"),-405,-129,z+2);
-            }
-            drawspriteq(vScreen,0,z+1,z+2,0,0);
+        if(getglobalvar("menu_text_screen")==NULL())setglobalvar("menu_text_screen",allocscreen(openborvariant("hresolution"),openborvariant("vresolution")));
+        clearscreen(getglobalvar("menu_text_screen"));
+        drawspriteq(getglobalvar("menu_text_screen"),0,openborconstant("MAX_INT")/10,openborconstant("MAX_INT"),0,0);
+        int rootMenu = !openborvariant("in_control_options") && !openborvariant("in_options") && !openborvariant("in_new_game") && !openborvariant("in_load_game") && !openborvariant("in_start_game");
+        changedrawmethod(NULL(),"reset",1);changedrawmethod(NULL(),"enabled",1);
+        changedrawmethod(NULL(),"scalex",384);changedrawmethod(NULL(),"scaley",384);changedrawmethod(NULL(),"transbg",1);
+        if(openborvariant("in_control_options")){
+            changedrawmethod(NULL(),"scalex",320);
+            changedrawmethod(NULL(),"scaley",320);
+            drawscreen(getglobalvar("menu_text_screen"),-297,7,z+2);
+        }else if(openborvariant("in_system_options")){
+            changedrawmethod(NULL(),"scalex",282);
+            changedrawmethod(NULL(),"scaley",320);
+            drawscreen(getglobalvar("menu_text_screen"),-226,-14,z+2);
+        }else if(openborvariant("in_options") && (openborvariant("in_video_options") || openborvariant("in_sound_options") || openborvariant("in_cheat_options"))){
+            changedrawmethod(NULL(),"scalex",282);
+            changedrawmethod(NULL(),"scaley",320);
+            drawscreen(getglobalvar("menu_text_screen"),-226,-44,z+2);
+        }else if(openborvariant("in_options")){
+            drawscreen(getglobalvar("menu_text_screen"),-405,-132,z+2);
+        }else{
+            drawscreen(getglobalvar("menu_text_screen"),-405,rootMenu ? -185 : -129,z+2);
         }
+        drawspriteq(vScreen,0,z+1,z+2,0,0);
 
 
     changedrawmethod(NULL(),"reset",1);

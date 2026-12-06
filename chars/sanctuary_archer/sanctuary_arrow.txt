@@ -1,0 +1,17 @@
+name sanctuary_arrow
+type none
+candamage player npc
+subject_to_gravity 0
+shadow 0
+nolife 1
+remove 1
+offscreenkill 120
+lifespan 1.5
+speed 4.2
+
+anim idle
+    loop 1
+    delay 8
+    offset 4 5
+    attack1 2 2 37 7 9 0 0 0 0 16
+    frame data/chars/sanctuary_archer/projectile.png

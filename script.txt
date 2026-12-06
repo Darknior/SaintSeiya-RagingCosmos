@@ -1,3 +1,4 @@
 maxentityvars   15
 #maxindexedvars 100
 alwaysupdate    1
+keyscriptrate 1

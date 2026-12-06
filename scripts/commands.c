@@ -2,9 +2,11 @@
 
 void main()
 {
+    int player = getlocalvar("player");
+    // Match the native press/release dispatch used without held-key callbacks.
+    if(!getplayerproperty(player,"newkeys") && !getplayerproperty(0,"releasekeys"))return;
     void fighter = getlocalvar("self");
     if(getentityvar(fighter, "libra_sword_equipped") == 1 && !getglobalvar("line1")){
-        int player = getlocalvar("player");
         int animation = getentityproperty(fighter, "animationID");
         if(playerkeys(player, 1, "attack") &&
            (animation == openborconstant("ANI_IDLE") || animation == openborconstant("ANI_IDLE2") ||

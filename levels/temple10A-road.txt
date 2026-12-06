@@ -35,13 +35,15 @@ spawn4 150 70 0
 wait
 at 0
 
-spawn malesoldier
-coords 470 405 0
+spawn sanctuary_archer
+alias Archer
+coords 850 405 0
 item apple
 at 0
 
-spawn sticksoldier
-coords 670 455 0
+spawn sanctuary_spearman
+alias Spearman
+coords 860 455 0
 item cosmos-stars
 at 0
 
@@ -49,74 +51,78 @@ wait
 at 600
 
 spawn malesoldier
-coords 470 405 0
+coords 8 405 0
 at 600
 
-spawn sticksoldier
-coords 670 455 0
+spawn staff_sentinel
+alias Staff Sentinel
+coords 860 455 0
 at 600
 
-spawn malesoldier
-coords 700 465 0
+spawn mountain_scout
+alias Scout
+coords 850 420 0
 at 600
 
 wait
 at 1225
 
 spawn malesoldier
-coords 470 405 0
+coords 8 405 0
 at 1225
 
-spawn sticksoldier
-coords 670 455 0
+spawn sanctuary_catapult
+alias Catapult
+coords 850 455 0
 at 1225
 
 spawn malesoldier
-coords 700 465 0
+coords 850 420 0
 at 1225
 
 wait
 at 1850
 
 spawn malesoldier
-coords 470 405 0
+coords 8 405 0
 at 1850
 
 spawn sticksoldier
-coords 670 455 0
+coords 860 455 0
 at 1850
 
-spawn malesoldier
-coords 700 465 0
+spawn sanctuary_wrestler
+alias Wrestler
+coords 850 420 0
 at 1850
 
 wait
 at 2475
 
 spawn malesoldier
-coords 470 405 0
+coords 8 405 0
 at 2475
 
 spawn sticksoldier
-coords 670 455 0
+coords 860 455 0
 at 2475
 
 spawn malesoldier
-coords 700 465 0
+coords 850 420 0
 at 2475
 
 wait
 at 3100
 
 spawn malesoldier
-coords 470 405 0
+coords 8 405 0
 at 3100
 
 spawn sticksoldier
-coords 670 455 0
+coords 860 455 0
 at 3100
 
 spawn malesoldier
-coords 700 465 0
+coords 850 420 0
 at 3100
 

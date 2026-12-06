@@ -1,6 +1,7 @@
 name		Barrel
 health		10
 type		obstacle
+icon data/chars/misc/wood/barrel_icon.png
 gfxshadow	1
 defense		normal4 10
 diesound	data/sounds/silence.wav

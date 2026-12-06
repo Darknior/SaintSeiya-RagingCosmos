@@ -79,11 +79,81 @@ int localizedDialog(void a,void b,void c,void d,int x,int y,int layer)
     localizedParagraph("dialog:"+page,x,y,layer);
     return 1;
 }
+// Text uses the same MBS glyph encoding as nativeText.
+void localizeObstacleLabel(void model)
+{
+    int lang=getglobalvar("ui_lang");
+    if(model=="coffre_taureau"){
+        if(lang==1)return "Coffre";
+        if(lang==2)return "Cofre";
+        if(lang==3)return "Cofre";
+        if(lang==4)return "„‰†Ü";
+        if(lang==5)return "€ª€È€Â€¹€È€¿";
+        if(lang==6)return "„‰†Ü";
+        return "Chest";
+    }
+    if(model=="amphore_taureau"){
+        if(lang==1)return "Amphore";
+        if(lang==2)return "€†nfora";
+        if(lang==3)return "Vaso";
+        if(lang==4)return "ƒâ†ô";
+        if(lang==5)return "€š€Á€É€Ã€Å€µ";
+        if(lang==6)return "ƒâ†ô";
+        return "Amphora";
+    }
+    if(model=="barrel"){
+        if(lang==1)return "Tonneau";
+        if(lang==2)return "Barril";
+        if(lang==3)return "Barril";
+        if(lang==4)return "…óƒ¼";
+        if(lang==5)return "€›€Ã€Ì€¿€µ";
+        if(lang==6)return "…óƒ¼";
+        return "Barrel";
+    }
+    if(model=="colonne_taureau"){
+        if(lang==1)return "Colonne";
+        if(lang==2)return "Columna";
+        if(lang==3)return "Coluna";
+        if(lang==4)return "‡˜ƒÒ";
+        if(lang==5)return "€£€Ã€À€Ã€Â€Â€µ";
+        if(lang==6)return "‡˜ƒÒ";
+        return "Column";
+    }
+    if(model=="statue_taureau"){
+        if(lang==1)return "Statue";
+        if(lang==2)return "Estatua";
+        if(lang==3)return "Est€‰tua";
+        if(lang==4)return "‰Õ‚¾";
+        if(lang==5)return "€ª€Ç€µ€Ç€È€Ô";
+        if(lang==6)return "‡˜‚¾";
+        return "Statue";
+    }
+    if(model=="socle_taureau"){
+        if(lang==1)return "Socle";
+        if(lang==2)return "Pedestal";
+        if(lang==3)return "Pedestal";
+        if(lang==4)return "„»„À";
+        if(lang==5)return "€¨€Ã€Æ€Ç€µ€Á€º€Â€Ç";
+        if(lang==6)return "ƒ˜„À";
+        return "Pedestal";
+    }
+    return NULL();
+}
 void localizeFighterLabels()
 {
     int i;for(i=0;i<openborvariant("ent_max");i++){
         void entity=getentity(i);
-        if(entity==NULL() || !getentityproperty(entity,"exists") || (getentityproperty(entity,"type")!=openborconstant("TYPE_ENEMY") && getentityproperty(entity,"type")!=openborconstant("TYPE_PLAYER") && getentityproperty(entity,"type")!=openborconstant("TYPE_NPC")))continue;
+        if(entity==NULL() || !getentityproperty(entity,"exists"))continue;
+        int type=getentityproperty(entity,"type");
+        if(type==openborconstant("TYPE_OBSTACLE")){
+            void objectModel=getentityproperty(entity,"defaultname");
+            if(getentityproperty(entity,"name")==objectModel){
+                void label=localizeObstacleLabel(objectModel);
+                if(label!=NULL())changeentityproperty(entity,"name",label);
+            }
+            continue;
+        }
+        if(type!=openborconstant("TYPE_ENEMY") && type!=openborconstant("TYPE_PLAYER") && type!=openborconstant("TYPE_NPC"))continue;
         void model=getentityproperty(entity,"defaultname");
         void current=getentityproperty(entity,"name");
         if(getentityvar(entity,"loc_named")==1 && getentityvar(entity,"loc_model")==model && getentityvar(entity,"loc_display")==current)continue;
@@ -91,13 +161,5 @@ void localizeFighterLabels()
         changeentityproperty(entity,"name",nativeDisplayName(getentityproperty(entity,"name")));
         setentityvar(entity,"loc_named",1);setentityvar(entity,"loc_model",model);setentityvar(entity,"loc_display",getentityproperty(entity,"name"));
     }
-}
-void localizeSceneTitles()
-{
-    if(openborvariant("current_scene")!="data/scenes/gameover.txt")return;
-    int x=(openborvariant("hresolution")-300)/2;
-    setdrawmethod(NULL(),0,256,256,0,0,0,0);
-    drawbox(x,35,300,42,1000000400,rgbcolor(0,0,0),0);
-    localizationSprite("data/sprites/localization/"+locCode(getglobalvar("ui_lang"))+"/game-over.png",x,35,1000000401);
 }
 #endif

@@ -964,3 +964,19 @@ skipselect seiya
 z 350 455
 file data/levels/temple2A-prototype.txt
 end
+
+set         10A_Road-Shiryu
+maxplayers  4
+lives       3
+credits     10
+cansave     2
+disablehof  0
+typemp      1
+custfade	100
+skipselect  shiryu
+branch      temple10
+z           390 480
+file        data/levels/temple10A-road.txt
+branch      gameover
+scene       data/scenes/gameover.txt
+end

@@ -1,0 +1,453 @@
+name        staff_sentinel
+health      88
+type        enemy
+
+
+#-- GENERAL CONFIG --------------------------------------------------
+
+gfxshadow   1 4         # Possède une ombre moderne basée sur la lumière du niveau
+riseinv     0 1         # Invincible après une chute X sec / Clignote pas
+makeinv     0 0         # Invincible après respawn X sec / Clignote
+risetime    -200        # Temps avant de se relever (-200 = 2 secondes)
+speed       9          # Vitesse de déplacement
+running     25 5 2 1 1  # Vitesse de course / Hauteur de saut / Longueur multiplilleur / Courir en haut et en bas/ Continue de courir apres un saut
+
+jumpmove    0 0         # Peut se déplacer en plein saut / selon l axe Z
+jumpspeed   12          # Vitesse du saut
+jumpheight  5.5         # Hauteur du saut
+antigravity -40         # Augmente la gravité pour redescendre plus vite 1/100
+
+jugglepoints 4          # Nombre de fois que l on peut etre combo dans les airs
+noquake     0 0         # Secoue l’écran qd on tombe au sol / enemi ne tremble pas
+bounce 1                # rebondit au sol quand il est projetté
+mprate      1           # Nombre de MP gagné (Réglé dans "level.txt" si on frappe un ennemi "typemp 1")
+throwdamage 10          # Degats recus si on est projetés
+grabdistance 36         # Distance à partir de laquelle on peut chopper l ennemi
+offense all 1           # puissance d attaque du perso, 2 signifie 200% de degats en plus
+defense     all 1 0 1 0 0 0.25 0    # La valeur 0.25 correspond à 1/4 des dommages totaux (le 0 à la fin permet de réduire directement la vie sans drainer la magie)
+holdblock   1           # Permet de pouvoir maintenir la parade
+nodieblink  1           # Ne clignote pas quand tu meurs
+weaploss    2           # On ne perd son arme qu' à notre mort
+modelflag   3           # L'animation et la liste d'armes sont copiées (obligatoire pour le "custom select screen")
+death       1           # Active l'animation de mort
+nolife      0           # Masque la petite barre de vie si on frappe un autre joueur
+sleepwait   1000        # Temps en centisecondes avant de jouer l'anim sleep
+diesound    data/chars/soldier_big/sounds/m3at4.wav
+atchain     0           # Attaque combo de base (anim attack 1, puis 2...)
+
+dust        round_dustB # Effet de poussière quand on tombe (animation)
+bflash      tremi_block # Flash pendant un blocage (animation)
+
+#-- ENNEMY CONFIG ---------------------------------------------------
+
+hostile     player npc  # Determine qui il va attaquer (enemy, player, npc, obstacle, none, shot)
+candamage   player npc  # Determine qui il peut attaquer (enemy, player, npc, obstacle, shot)
+aimove      chase       # IA de l enemi (chase, wander, avoid, boomerang)
+aggression  -175           # Valeur positive + agressif / valeur negative - aggressif
+
+hitenemy    0 0          # peut toucher d autres ennemis / air et sol
+blockodds   6           # capacité de l enemi pour bloquer une attraque (1 maximum, 20000 minimum)
+escapehits  1            # cet enemi declenche freespecial2 quand il est attaqué
+offscreen_noatk_factor 1 # ne peut pas attaquer hors ecran
+subject_to_screen 0      # ne peut pas aller hors ecran
+
+
+#-- SCRIPTS ---------------------------------------------------------
+
+#ondrawscript       data/scripts/_debugs/DEBUG_GRAB.c   # DEBUG GRAB
+
+script              data/scripts/entity_effects.c       # Permet d'avoir un effet de teinte quand on est attaqué
+animationscript     data/scripts/player.c               # Améliore la maniabilité du joueur
+didhitscript        data/scripts/didhit/tint_silver.c   # Effets de teinte sur sprite : ARGENT
+ondeathscript       data/scripts/timer_reset.c          # Mort du Timer à zéro
+projectilehit enemy
+
+#-- EFFECTS ANIMATIONS ----------------------------------------------
+
+load blood_ground_big
+
+
+#-- PALETTES --------------------------------------------------------
+
+icon         data/chars/staff_sentinel/icon.png 0
+palette      data/chars/staff_sentinel/palette.png
+#remap       data/chars/soldier_stick/palettes/palette1.png  # 14 Possible MAX
+
+
+#-- ANIMATIONS -------------------------------------------------------
+
+#// Select animations /////////////////////////////////////////////////
+
+anim    waiting # Animation d'attente dans l'écran de sélection
+    loop     1
+    delay    25
+    offset   44 118
+    bbox     29 8 48 115
+    frame    data/chars/soldier_stick/idle1.png
+    frame    data/chars/soldier_stick/idle2.png
+    frame    data/chars/soldier_stick/idle3.png
+    frame    data/chars/soldier_stick/idle2.png
+
+anim    select  # Personnage sélectionné
+    delay    150
+    offset   44 118
+    sound    data/sounds/select-short.wav
+    frame    data/chars/soldier_stick/idle1.png
+
+
+#// Static animations /////////////////////////////////////////////////
+
+anim spawn
+    delay    40
+    offset    58 123
+    frame    data/chars/soldier_stick/spawn.png
+    frame    data/chars/soldier_stick/spawn.png
+
+anim idle
+    loop    1
+    delay    25
+    offset    44 118
+    bbox 29 8 48 115
+    frame    data/chars/soldier_stick/idle1.png
+    frame    data/chars/soldier_stick/idle2.png
+    frame    data/chars/soldier_stick/idle3.png
+    frame    data/chars/soldier_stick/idle2.png
+
+anim walk
+    loop    1
+    delay    15
+    offset    44 118
+    bbox 29 8 48 115
+    frame    data/chars/soldier_stick/walk1.png
+    frame    data/chars/soldier_stick/walk2.png
+    frame    data/chars/soldier_stick/walk3.png
+
+anim run
+    loop    1
+    delay    15
+    offset    44 118
+    bbox 29 8 48 115
+    frame    data/chars/soldier_stick/run1.png
+    frame    data/chars/soldier_stick/run2.png
+    frame    data/chars/soldier_stick/run3.png
+    frame    data/chars/soldier_stick/run4.png
+    frame    data/chars/soldier_stick/run5.png
+    frame    data/chars/soldier_stick/run6.png
+    
+#// Basic Attacks animations /////////////////////////////////////////////////
+    
+anim attack1
+    delay    20
+    offset    44 125
+    bbox 30 10 35 115
+    frame    data/chars/soldier_stick/attack1.png
+    attack1 65 30 164 25 10 0 0 0 5 12
+    frame    data/chars/soldier_stick/attack2.png
+
+anim attack2
+    delay    8
+    offset    44 125
+    bbox 30 10 35 115
+    fastattack 1
+    attack1 65 30 180 35 10 0 0 0 5 12
+    frame    data/chars/soldier_stick/attack21.png
+    attack1 0
+    frame    data/chars/soldier_stick/attack21.png
+    attack1 65 30 180 35 10 0 0 0 5 12
+    frame    data/chars/soldier_stick/attack22.png
+    attack1 0
+    frame    data/chars/soldier_stick/attack22.png
+    attack1 65 30 180 35 10 1 0 0 5 12
+    frame    data/chars/soldier_stick/attack23.png
+    frame    data/chars/soldier_stick/attack23.png
+
+anim upper
+    delay    10
+    offset    49 179
+    bbox 37 64 35 115
+    frame    data/chars/soldier_stick/upper1.png
+    attack1 49 0 126 100 10 1 0 0 5 12
+    frame    data/chars/soldier_stick/upper2.png
+    
+#// Jump animations /////////////////////////////////////////////////
+
+anim jump # Saut Statique
+    delay    10
+    offset    52 130
+    bbox 42 10 35 71
+    frame    data/chars/soldier_stick/jump1.png
+    frame    data/chars/soldier_stick/jump2.png
+    frame    data/chars/soldier_stick/jump2.png
+    frame    data/chars/soldier_stick/jump1.png
+
+anim jumpdelay # Animation de saut intermédiaire
+    delay    10
+    offset    52 130
+    bbox 42 10 35 71
+    frame    data/chars/soldier_stick/jump1.png
+
+anim jumpland # Aterrissage du saut
+    delay    12
+    offset    68 125
+    bbox 29 10 35 115
+    frame    data/chars/soldier_stick/get.png
+
+anim jumpattack #Attaque sautée statique
+    delay    10
+    offset    44 130
+    bbox 29 10 35 71
+    sound data/sounds/punch.wav
+    frame    data/chars/soldier_stick/jumpattack1.png
+    attack1 62 45 180 26 10 1 0 0 5 12
+    frame    data/chars/soldier_stick/jumpattack2.png
+
+#// Pain/Fall/Death/Rise animations /////////////////////////////////////////////////
+
+anim rise
+    delay    15
+    offset    65 125
+    bbox 49 10 50 115
+    frame    data/chars/soldier_stick/rise1.png
+    frame    data/chars/soldier_stick/rise2.png
+    @cmd stunCounter 15 110 1 4
+    frame    data/chars/soldier_stick/rise3.png
+
+anim follow1 #STUN
+    offset    44 125
+    bbox 29 10 35 115
+    delay    50
+    frame    data/chars/soldier_stick/stun1.png
+    frame    data/chars/soldier_stick/stun2.png
+    frame    data/chars/soldier_stick/stun1.png
+    frame    data/chars/soldier_stick/stun2.png
+    frame    data/chars/soldier_stick/stun1.png
+    frame    data/chars/soldier_stick/stun2.png
+    frame    data/chars/soldier_stick/stun1.png
+    frame    data/chars/soldier_stick/stun2.png
+    frame    data/chars/soldier_stick/stun1.png
+    frame    data/chars/soldier_stick/stun2.png
+    frame    data/chars/soldier_stick/stun1.png
+    frame    data/chars/soldier_stick/stun2.png
+
+anim pain
+    offset    44 125
+    bbox 29 10 35 115
+    delay    3
+    frame    data/chars/soldier_stick/pain1.png
+    offset    42 125
+    frame    data/chars/soldier_stick/pain2.png
+    offset    44 125
+    frame    data/chars/soldier_stick/pain3.png
+    offset    42 125
+    frame    data/chars/soldier_stick/pain3.png
+    offset    44 125
+    frame    data/chars/soldier_stick/pain3.png
+    offset    42 125
+    frame    data/chars/soldier_stick/pain3.png
+    offset    44 125
+    delay    8
+    frame    data/chars/soldier_stick/pain3.png
+    
+anim pain2
+    offset    44 125
+    bbox 29 10 35 115
+    delay    3
+    @cmd     dasher -0.5 0 0 1
+    frame    data/chars/soldier_stick/pain1.png
+    offset    42 125
+    frame    data/chars/soldier_stick/pain2.png
+    offset    44 125
+    frame    data/chars/soldier_stick/pain3.png
+    offset    42 125
+    frame    data/chars/soldier_stick/pain3.png
+    offset    44 125
+    frame    data/chars/soldier_stick/pain3.png
+    offset    42 125
+    frame    data/chars/soldier_stick/pain3.png
+    offset    44 125
+    delay    8
+    frame    data/chars/soldier_stick/pain3.png
+    
+anim fall
+    bouncefactor 1.9
+    delay    15
+    offset    118 125
+	 bbox 34 15 60 100
+    @cmd     spawnbind "dash_dustB" "ANI_IDLE" 0 1 1 1 1 10
+    frame    data/chars/soldier_stick/fall1.png
+    frame    data/chars/soldier_stick/fall2.png
+	 bbox 10 90 100 35
+    frame    data/chars/soldier_stick/fall3.png
+    
+anim fall8 # touche les enemis quand il est projetté
+    bouncefactor 1.9
+    delay    15
+    offset    118 125
+    @cmd     spawnbind "dash_dustB" "ANI_IDLE" 0 1 1 1 1 10
+    attack 34 15 60 100 4 1 0 0 10 12
+    bbox 34 15 60 100
+    frame    data/chars/soldier_stick/fall1.png
+    frame    data/chars/soldier_stick/fall2.png
+    bbox 10 90 100 35
+    frame    data/chars/soldier_stick/fall3.png
+
+anim fall9 # touche les enemis quand il est projetté
+    bouncefactor 1.9
+    delay    15
+    offset    118 125
+    @cmd     spawnbind "dash_dustB" "ANI_IDLE" 0 1 1 1 1 10
+    attack 34 15 60 100 4 1 0 0 10 12
+    bbox 34 15 60 100
+    frame    data/chars/soldier_stick/fall1.png
+    frame    data/chars/soldier_stick/fall2.png
+    bbox 10 90 100 35
+    frame    data/chars/soldier_stick/fall3.png
+
+anim death
+    delay    10
+    offset    118 125
+    frame    data/chars/soldier_stick/fall1.png
+    frame    data/chars/soldier_stick/fall2.png
+    frame    data/chars/soldier_stick/fall3.png
+    @cmd     spawnbind "blood_ground_big" "ANI_IDLE" 0 0 0 0 0
+    frame    data/chars/soldier_stick/fall3.png
+    frame    data/chars/soldier_stick/fall3.png
+    frame    data/chars/soldier_stick/fall3.png
+
+#// BLOOD / FIRE / ICE / SHOCK animations /////////////////////////////////////////////////
+
+anim pain20 # Blood pain
+    offset    44 125
+    bbox 29 10 35 115
+    @cmd     spawnbind "blood_projection_big" "ANI_IDLE" 15 0 10 0 0
+    delay    3
+    frame    data/chars/soldier_stick/pain1.png
+    offset    42 125
+    frame    data/chars/soldier_stick/pain2.png
+    offset    44 125
+    frame    data/chars/soldier_stick/pain3.png
+    offset    42 125
+    frame    data/chars/soldier_stick/pain3.png
+    offset    44 125
+    frame    data/chars/soldier_stick/pain3.png
+    offset    42 125
+    frame    data/chars/soldier_stick/pain3.png
+    offset    44 125
+    delay    8
+    frame    data/chars/soldier_stick/pain3.png
+
+anim fall20 # Blood fall  
+    delay    15
+    offset    118 125
+    @cmd     spawnbind "dash_dustB" "ANI_IDLE" 0 1 1 1 1 10
+    @cmd     spawnbind "blood_projection_big" "ANI_IDLE" -40 1 20 0 0
+	 bbox 34 15 60 100
+    frame    data/chars/soldier_stick/fall1.png
+    frame    data/chars/soldier_stick/fall1.png
+    frame    data/chars/soldier_stick/fall2.png
+	 bbox 10 90 100 35
+    frame    data/chars/soldier_stick/fall3.png
+    
+anim pain15 # BURN PAIN
+    offset    44 125
+    bbox 29 10 35 115
+    @cmd     spawnbind "shaka_flame" "ANI_IDLE" 0 1 60 1 0
+    delay    3
+    frame    data/chars/soldier_stick/pain1.png
+    offset    42 125
+    frame    data/chars/soldier_stick/pain2.png
+    offset    44 125
+    frame    data/chars/soldier_stick/pain3.png
+    offset    42 125
+    frame    data/chars/soldier_stick/pain3.png
+    offset    44 125
+    frame    data/chars/soldier_stick/pain3.png
+    offset    42 125
+    frame    data/chars/soldier_stick/pain3.png
+    offset    44 125
+    delay    8
+    frame    data/chars/soldier_stick/pain3.png
+  
+anim fall15 # BURN PAIN Ground
+    delay    15
+    offset    118 125
+    @cmd     spawnbind "dash_dustB" "ANI_IDLE" 0 1 1 1 1 10
+    @cmd     spawnbind "shaka_flame" "ANI_IDLE" -45 1 60 1 0
+	 bbox 34 15 60 100
+    frame    data/chars/soldier_stick/fall1.png
+    frame    data/chars/soldier_stick/fall2.png
+	 bbox 10 90 100 35
+    @cmd     spawnbind "shaka_flame" "ANI_IDLE" -65 1 10 1 0
+    frame    data/chars/soldier_stick/fall3.png
+    
+anim pain10 # ICE PAIN
+    delay    5
+    offset    44 125
+    bbox 29 10 35 115
+    @cmd     spawnbind "hyoga_iceA" "ANI_IDLE" 0 1 1 1 1
+    frame    data/chars/soldier_stick/pain1.png
+    frame    data/chars/soldier_stick/pain2.png
+    frame    data/chars/soldier_stick/pain3.png
+    frame    data/chars/soldier_stick/pain2.png
+    delay    300
+    @cmd     spawnbind "hyoga_iceB" "ANI_IDLE" 5 1 1 1 1
+    frame    data/chars/soldier_stick/pain1.png
+
+anim pain11# ICE PAIN Big
+    delay    5
+    offset    44 125
+    bbox 29 10 35 115
+    @cmd     spawnbind "hyoga_iceA" "ANI_IDLE" 0 1 1 1 1
+    @cmd     spawnbind "hyoga_pike" "ANI_IDLE" 20 1 1 1 1
+    frame    data/chars/soldier_stick/pain1.png
+    frame    data/chars/soldier_stick/pain2.png
+    frame    data/chars/soldier_stick/pain3.png
+    frame    data/chars/soldier_stick/pain2.png
+    delay    500
+    frame    data/chars/soldier_stick/pain1.png
+
+anim pain12# ICE PAIN Small
+    delay    5
+    offset    44 125
+    bbox 29 10 35 115
+    @cmd     spawnbind "hyoga_iceA" "ANI_IDLE" 0 1 1 1 1
+    @cmd     spawnbind "hyoga_iceD" "ANI_IDLE" 0 1 1 1 1
+    frame    data/chars/soldier_stick/pain1.png
+    frame    data/chars/soldier_stick/pain2.png
+    frame    data/chars/soldier_stick/pain3.png
+    frame    data/chars/soldier_stick/pain2.png
+    delay    500
+    frame    data/chars/soldier_stick/pain1.png
+
+anim pain30# Shock Pain
+    offset    44 125
+    bbox 29 10 35 115
+    @cmd     spawnbind "shock1" "ANI_IDLE" 15 1 70 0 0
+    delay    3
+    frame    data/chars/soldier_stick/pain1.png
+    offset    42 125
+    frame    data/chars/soldier_stick/pain2.png
+    offset    44 125
+    frame    data/chars/soldier_stick/pain3.png
+    offset    42 125
+    frame    data/chars/soldier_stick/pain3.png
+    offset    44 125
+    frame    data/chars/soldier_stick/pain3.png
+    offset    42 125
+    frame    data/chars/soldier_stick/pain3.png
+    offset    44 125
+    delay    8
+    frame    data/chars/soldier_stick/pain3.png
+  
+anim fall30# Shock PAIN Ground
+    delay    15
+    offset    118 125
+    @cmd     spawnbind "dash_dustB" "ANI_IDLE" 0 1 1 1 1 10
+    @cmd     spawnbind "shock1" "ANI_IDLE" -30 1 70 0 0
+	 bbox 34 15 60 100
+    frame    data/chars/soldier_stick/fall1.png
+    frame    data/chars/soldier_stick/fall2.png
+	 bbox 10 90 100 35
+    @cmd     spawnbind "shock1" "ANI_IDLE" -60 1 5 0 0
+    frame    data/chars/soldier_stick/fall3.png
+

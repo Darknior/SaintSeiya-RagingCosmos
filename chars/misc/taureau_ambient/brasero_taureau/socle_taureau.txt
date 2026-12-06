@@ -1,5 +1,6 @@
 name socle_taureau
 type obstacle
+icon data/chars/misc/taureau_ambient/brasero_taureau/socle_taureau_icon.png
 health 30
 score 100
 gfxshadow 0

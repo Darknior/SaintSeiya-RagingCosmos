@@ -26,9 +26,62 @@ void uiClearKeys()
     setglobalvar("ui_key_moveleft",0);setglobalvar("ui_key_moveright",0);setglobalvar("ui_key_moveup",0);setglobalvar("ui_key_movedown",0);
     setglobalvar("ui_key_attack",0);setglobalvar("ui_key_start",0);setglobalvar("ui_key_jump",0);setglobalvar("ui_key_esc",0);
 }
+void uiRepeatMenuDirection(int player)
+{
+    int direction=0;
+    int up=playerkeys(player,0,"moveup");
+    int down=playerkeys(player,0,"movedown");
+    if(up && !down)direction=1; // OpenBOR SDID_MOVEUP
+    if(down && !up)direction=2; // OpenBOR SDID_MOVEDOWN
+    if(!openborvariant("in_menuscreen") || openborvariant("in_level") ||
+       openborvariant("in_titlescreen") || openborvariant("in_selectscreen") ||
+       openborvariant("in_halloffamescreen") || getglobalvar("ui_main_guide")){
+        setglobalvar("ui_repeat_dir_"+player,NULL());
+        setglobalvar("ui_repeat_release_"+player,NULL());
+        return;
+    }
+
+    int previous=getglobalvar("ui_repeat_dir_"+player);
+    int released=getglobalvar("ui_repeat_release_"+player);
+    int now=openborvariant("ticks");
+    if(!direction){
+        // Never emit movement while the input is neutral.
+        if(previous && released==NULL())setglobalvar("ui_repeat_release_"+player,now);
+        return;
+    }
+
+    int keys=getplayerproperty(player,"newkeys");
+    if(released!=NULL())setglobalvar("ui_repeat_release_"+player,NULL());
+    // A brief neutral reading must not restart the initial repeat delay.
+    if(direction!=previous || (released!=NULL() && now-released>=120)){
+        setglobalvar("ui_repeat_dir_"+player,direction);
+        setglobalvar("ui_repeat_at_"+player,now+475);
+        return;
+    }
+
+    int next=getglobalvar("ui_repeat_at_"+player);
+    if(now<next){
+        // Filter repeated events for the same hold, preserving actual new taps.
+        if(released==NULL() && (keys & direction)){
+            changeplayerproperty(player,"newkeys",keys & ~direction);
+        }
+        return;
+    }
+
+    int interval=150;
+    if(!keys){
+        changeplayerproperty(player,"newkeys",direction);
+        // Keep a steady cadence and discard elapsed repeats after a slow frame.
+        setglobalvar("ui_repeat_at_"+player,next+((now-next)/interval+1)*interval);
+    }else if(keys & direction){
+        setglobalvar("ui_repeat_at_"+player,now+interval);
+    }
+}
+
 void uiInput(int player)
 {
     uiInit();
+    uiRepeatMenuDirection(player);
     if(getglobalvar("ui_main_guide")){
         if(playerkeys(player,1,"moveleft"))setglobalvar("ui_key_moveleft",getglobalvar("ui_key_moveleft")+1);if(playerkeys(player,1,"moveright"))setglobalvar("ui_key_moveright",getglobalvar("ui_key_moveright")+1);
         if(playerkeys(player,1,"moveup"))setglobalvar("ui_key_moveup",getglobalvar("ui_key_moveup")+1);if(playerkeys(player,1,"movedown"))setglobalvar("ui_key_movedown",getglobalvar("ui_key_movedown")+1);
@@ -46,8 +99,12 @@ void uiInput(int player)
         return;
     }
     if(openborvariant("in_menuscreen") && !openborvariant("in_options") && !openborvariant("in_new_game") && !openborvariant("in_load_game") && !openborvariant("in_start_game")){
-        int row=getglobalvar("ui_menu");
-        if(row==2 && !playerkeys(player,1,"moveup") && !playerkeys(player,1,"movedown") && (playerkeys(player,1,"attack") || playerkeys(player,1,"start"))){
+        if(playerkeys(player,1,"moveup") || playerkeys(player,1,"movedown"))return;
+        if(!playerkeys(player,1,"attack") && !playerkeys(player,1,"start"))return;
+        void screen=getglobalvar("menu_text_screen");
+        if(screen==NULL())return;
+        uiSyncRootSelection(screen);
+        if(getglobalvar("ui_menu")==2){
             setglobalvar("ui_main_guide",1);setglobalvar("ui_view",2);setglobalvar("ui_page",0);setglobalvar("ui_clock",openborvariant("ticks"));uiClearKeys();changeplayerproperty(player,"newkeys",0);
         }
     }
@@ -99,22 +156,45 @@ int interfaceDraw()
     return 0;
 }
 
+int uiRootHighlight(void screen,int x,int y,int rm,int gm,int bm)
+{
+    int pixel=getgfxproperty(screen,"pixel",x,y);
+    if(pixel==0)return 0;
+    float red=(pixel & rm)*1.0/rm;
+    float green=(pixel & gm)*1.0/gm;
+    float blue=(pixel & bm)*1.0/bm;
+    return red>0.30 && green>0.24 && blue<green*0.65;
+}
+
 void uiSyncRootSelection(void screen)
 {
-    // Read the selected native label, so keyboard repeat cannot desynchronise
-    // the existing How To Play shortcut from OpenBOR's own cursor.
-    int row;int x;int y;
+    // Match the native cursor so the How To Play shortcut follows keyboard repeat.
+    int row;int x;int y;int top;
     int rm=rgbcolor(255,0,0);int gm=rgbcolor(0,255,0);int bm=rgbcolor(0,0,255);
     int common=rm & gm & bm;rm=rm-common;gm=gm-common;bm=bm-common;
     setglobalvar("ui_menu",-1);
-    // Native coordinates before the 410/256 scale and -451,-198 offset.
+    if(rm==0 || gm==0 || bm==0)return;
+
+    // Check known highlight pixels first. Scan the labels only when needed.
     for(row=0;row<5;row++){
-        int top=261+row*11;
+        x=getglobalvar("ui_highlight_x_"+row);
+        if(x!=NULL()){
+            y=getglobalvar("ui_highlight_y_"+row);
+            if(uiRootHighlight(screen,x,y,rm,gm,bm)){
+                setglobalvar("ui_menu",row);
+                return;
+            }
+        }
+    }
+
+    for(row=0;row<5;row++){
+        top=261+row*11;
         for(y=top;y<top+11;y++)for(x=350;x<510;x++){
-            int pixel=getgfxproperty(screen,"pixel",x,y);
-            if(pixel!=0 && rm!=0 && gm!=0 && bm!=0){
-                float red=(pixel & rm)*1.0/rm;float green=(pixel & gm)*1.0/gm;float blue=(pixel & bm)*1.0/bm;
-                if(red>0.30 && green>0.24 && blue<green*0.65){setglobalvar("ui_menu",row);return;}
+            if(uiRootHighlight(screen,x,y,rm,gm,bm)){
+                setglobalvar("ui_highlight_x_"+row,x);
+                setglobalvar("ui_highlight_y_"+row,y);
+                setglobalvar("ui_menu",row);
+                return;
             }
         }
     }

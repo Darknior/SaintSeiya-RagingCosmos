@@ -1,5 +1,6 @@
 name statue_taureau
 type obstacle
+icon data/chars/misc/statue_taureau/statue_taureau_icon.png
 health 40
 score 150
 gfxshadow 0

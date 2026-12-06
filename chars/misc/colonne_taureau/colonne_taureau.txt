@@ -1,5 +1,6 @@
 name colonne_taureau
 type obstacle
+icon data/chars/misc/colonne_taureau/colonne_taureau_icon.png
 health 30
 score 100
 gfxshadow 0
