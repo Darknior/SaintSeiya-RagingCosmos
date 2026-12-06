@@ -56,7 +56,7 @@ coords      0 0
 at          0
 
 spawn marin
-coords	550 390
+coords	620 390
 item diamantecd
 at 0
 

@@ -43,7 +43,7 @@ at          0
 
 spawn       great_pope
 #boss 		1
-coords	    600 390
+coords	    670 390
 at          0
 
 group			1 1

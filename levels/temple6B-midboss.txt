@@ -47,12 +47,12 @@ at          0
 
 spawn           shiva
 boss 			1
-coords          650 390
+coords          720 390
 at              0
 
 spawn           agora
 boss 			1
-coords          450 420
+coords          520 420
 at              0
 
 group			1 1

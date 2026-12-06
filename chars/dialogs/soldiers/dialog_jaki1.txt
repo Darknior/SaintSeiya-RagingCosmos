@@ -12,7 +12,7 @@ anim idle
 	offset	0 -15
 	@cmd setVar "lockButton" 1
 	@cmd spawnScreen "seiya_idle" 80 0 450 1 "ANI_IDLE"
-	@cmd spawnScreen "jaki_idle" 650 0 450 0 "ANI_IDLE"
+	@cmd spawnScreen "jaki_idle" 720 0 450 0 "ANI_IDLE"
 	frame	data/chars/dialogs/empty.png
 
 	delay	300

@@ -83,7 +83,7 @@ at              0
 
 spawn           aphrodite
 boss 			1
-coords          650 410
+coords          720 410
 at              0
 
 group			1 1

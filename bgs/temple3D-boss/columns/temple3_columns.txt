@@ -3,6 +3,7 @@ type                none
 shadow              0
 setlayer            100
 subject_to_gravity  1
+ondrawscript        data/bgs/temple3D-boss/dialog_illusion.c
 
 
 anim idle

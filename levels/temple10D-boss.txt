@@ -45,7 +45,7 @@ at          0
 
 spawn           shura
 boss 			1
-coords          650 390
+coords          720 390
 at              0
 
 group			1 1

@@ -1,6 +1,7 @@
 name                temple3_grid
 type                none
 subject_to_gravity  1
+ondrawscript        data/bgs/temple3D-boss/dialog_illusion.c
 shadow              0
 setlayer            2
 

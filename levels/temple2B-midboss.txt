@@ -45,7 +45,7 @@ at          0
 
 spawn           jaki
 boss 			1
-coords          650 430
+coords          720 430
 at              0
 
 group			1 1

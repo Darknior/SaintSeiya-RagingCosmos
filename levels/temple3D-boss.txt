@@ -2,10 +2,10 @@ noslow 1
 loadingbg		data/sprites/loading/loading_temple3.png 1 -51 405 460 999 999 0
 
 music		data/music/7sens.ogg
-background  	data/bgs/temple3D-boss/layer5.png
-panel		data/bgs/temple3D-boss/layer2.png 
-bglayer  	data/bgs/temple3D-boss/layer5.png		0.3 1 0 0 0 0 1 1 1 0
-bglayer     data/bgs/temple3D-boss/layer4.png   	0.13 1 -30 0 0 0 1 1 1 0
+background  data/bgs/temple3D-boss/gemini-cosmos.png          0.9 1 0 0 0 0 -1 1 0 0 0 0 0 0 0.18
+bglayer     data/bgs/temple3D-boss/gemini-parallax-stars.png  0.45 1 0 0 0 0 -1 1 1 0 0 0 0 0 0.65
+panel       data/bgs/temple3D-boss/gemini-illusion-hall.png
+bgspeed 0.8 0
 
 
 order           a
@@ -15,9 +15,11 @@ noreset 2
 cameratype      0
 light           100 -100
 at              0
-shadowcolor     -2  # Mirror effect
+shadowcolor     10_16_23  # Ground shadow
 at              0
-shadowalpha     3   # Mirror transparency
+shadowalpha     6
+at              0
+shadowopacity   80
 at              0
 
 #-------- Players spawn position -----------------------------------------------
@@ -58,7 +60,7 @@ at              0
 
 spawn           gemini
 boss 			1
-coords          650 390
+coords          720 390
 at              0
 
 group			1 1

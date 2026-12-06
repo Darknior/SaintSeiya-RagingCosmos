@@ -53,7 +53,7 @@ at          0
 spawn       cube
 alias       Hyoga____Ice____Coffin
 boss        1
-coords      650 400
+coords      720 400
 at          0
 
 spawn       libra_box

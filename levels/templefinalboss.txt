@@ -34,7 +34,7 @@ spawn4 110 190 0 # position du joueur4 (x, z, Y)
 
 spawn       SAGA
 boss        1
-coords      600 430
+coords      670 430
 at          0
 
 wait

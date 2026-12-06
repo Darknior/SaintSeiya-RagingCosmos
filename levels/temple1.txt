@@ -52,7 +52,7 @@ at          0
 
 
 spawn mu
-coords	594 256
+coords	664 256
 at 0
 
 spawn mu_dialog

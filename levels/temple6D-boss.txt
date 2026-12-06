@@ -42,7 +42,7 @@ at 0
 
 spawn       shaka
 boss 		1
-coords      600 370
+coords      670 370
 at          0
 
 group			1 1
