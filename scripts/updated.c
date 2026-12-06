@@ -266,6 +266,7 @@ void hudGradientBar(void sprite, int x, int y, int width, int fullWidth, int z)
 void drawOverlay()
 {//Draw image for overlay effect in lifebar
             if(getglobalvar("hudCosmosFill") == NULL()){setglobalvar("hudCosmosFill", loadsprite("data/sprites/hudCosmosFill.png"));}
+            if(getglobalvar("hudCosmosStar") == NULL()){setglobalvar("hudCosmosStar", loadsprite("data/chars/hyoga/palettes/iconmphalf.png"));}
             if(getglobalvar("hudEnemyFill") == NULL()){setglobalvar("hudEnemyFill", loadsprite("data/sprites/hudEnemyFill.png"));}
             if(getglobalvar("hudEnergyFill") == NULL()){setglobalvar("hudEnergyFill", loadsprite("data/sprites/hudEnergyFill.png"));}
 			if(getglobalvar("hudBack1") == NULL()){setglobalvar("hudBack1", loadsprite("data/sprites/hudback1.png"));}
@@ -325,8 +326,8 @@ void overlayFunction(void player, int pIndex)
 			hudBackground(getglobalvar("hudBack1"), xPos+xAdd, yPos1, layer1);
 			drawsprite(getglobalvar("charIcon1"), xPos+xAdd, yPos1, layer1); //PLAYER CHARACTER ICON OVERLAY
 			setdrawmethod(NULL(),1,256,256,0,0,0,2);
-			drawstring(xPos+xAdd+18, 1+yText1, 0, nativeText("Energy"), layer1);
-			drawstring(xPos+xAdd+18, 1+yText2, 0, nativeText("Cosmos"), layer1);
+			drawstring(xPos+xAdd+18, 1+yText1, 0, nativeText("Cosmos"), layer1);
+			drawstring(xPos+xAdd+18, 1+yText2, 0, nativeText("Energy"), layer1);
 
 			//DRAW CUSTOM LIFE BARS
 			int pIndex		= getentityproperty(player, "playerindex");
@@ -339,12 +340,12 @@ void overlayFunction(void player, int pIndex)
 			int xPLife		= 88;
 			int xELife		= 62;
 			int xMp			= 88;
-			int yPLife		= 83;
+			int yPLife		= 100;
 			int yELife		= 158;
-			int yMp			= 100;
-			float xLSize	= 70; //BAR WIDTH INCREASE FACTOR, MORE VALUE IS MORE SIZE (PLAYER LIFE)
+			int yMp			= 83;
+			float xLSize	= 81; //BAR WIDTH INCREASE FACTOR, MORE VALUE IS MORE SIZE (PLAYER LIFE)
 			float xESize	= 96; //BAR WIDTH INCREASE FACTOR, MORE VALUE IS MORE SIZE (ENEMY LIFE)
-			float xMSize	= 70; //BAR WIDTH INCREASE FACTOR, MORE VALUE IS MORE SIZE (PLAYER MP)
+			float xMSize	= 60; //BAR WIDTH INCREASE FACTOR, MORE VALUE IS MORE SIZE (PLAYER MP)
 			float ySize		= 7; //BAR HEIGHT INCREASE FACTOR, MORE VALUE IS MORE SIZE
 
 			//PLAYERS
@@ -353,12 +354,18 @@ void overlayFunction(void player, int pIndex)
 				//LIFE BAR
 				pLife		= (pLife*xLSize)/(maxPLife); //CALCULATE REMAINING LIFE BAR SIZE
 				maxPLife	= (maxPLife*xLSize)/(maxPLife); //CALCULATE MAX LIFE BAR SIZE
-				hudGradientBar(getglobalvar("hudEnergyFill"), xPLife+xAdd, yPLife, pLife, 70, layer3); // LIFE REMAINING
+				hudGradientBar(getglobalvar("hudEnergyFill"), xPLife+xAdd, yPLife, pLife, xLSize, layer3); // LIFE REMAINING
 				
-				//MP BAR
-				mp			= (mp*xMSize)/(maxMp); //CALCULATE REMAINING LIFE BAR SIZE
-				maxMp		= (maxMp*xMSize)/(maxMp); //CALCULATE MAX LIFE BAR SIZE
-				hudGradientBar(getglobalvar("hudCosmosFill"), xMp+xAdd, yMp, mp, 70, layer3); // LIFE REMAINING
+				if(maxMp > 0){
+					hudGradientBar(getglobalvar("hudCosmosFill"), xMp+xAdd, yMp, mp*xMSize/maxMp, xMSize, layer3);
+					// The source sprite places the star at (74, 81).
+					if(mp*2 >= maxMp){
+						drawsprite(getglobalvar("hudCosmosStar"), xMp+xAdd+xMSize-70, yMp-83, layer3);
+					}
+					if(mp >= maxMp){
+						drawsprite(getglobalvar("hudCosmosStar"), xMp+xAdd+xMSize-59, yMp-83, layer3);
+					}
+				}
 			}
 			
 			//OPPONENTS
