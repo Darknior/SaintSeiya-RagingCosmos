@@ -31,6 +31,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "deathmask1"
 	@cmd setVar "portraitSide" "right"
+	sound	data/chars/dialogs/temple4D/voices-ja/deathmask1-02-deathmask.wav
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "Every tortured face around you"
@@ -39,6 +40,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "deathmask1"
 	@cmd setVar "portraitSide" "right"
+	sound	data/chars/dialogs/temple4D/voices-ja/deathmask1-03-deathmask.wav
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "Even though I can't see you, I sense"
@@ -47,6 +49,7 @@ anim idle
 	@cmd setVar "line4" "Knights to shame!"
 	@cmd setVar "portraitName" "shiryu1"
 	@cmd setVar "portraitSide" "left"
+	sound	data/chars/dialogs/temple4D/voices-ja/deathmask1-04-shiryu.wav
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "Your sweet faces will soon be part"
@@ -55,6 +58,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "deathmask1"
 	@cmd setVar "portraitSide" "right"
+	sound	data/chars/dialogs/temple4D/voices-ja/deathmask1-05-deathmask.wav
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" NULL()

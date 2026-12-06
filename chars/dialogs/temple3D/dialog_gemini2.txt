@@ -36,6 +36,7 @@ anim idle
 	@cmd setVar "portraitName" "shun2"
 	@cmd setVar "portraitSide" "right"
 	delay 500
+	sound	data/chars/dialogs/temple3D/voices-ja/gemini2-02-shun.wav
 	frame	data/chars/dialogs/textbox.png
 	@cmd spawnFade "out" 0 0 0 10000000001 0.5
 	

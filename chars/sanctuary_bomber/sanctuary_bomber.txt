@@ -1,0 +1,110 @@
+name sanctuary_bomber
+type enemy
+health 102
+speed 8
+aimove chase
+hostile player npc
+candamage player npc
+aggression -95
+offscreen_noatk_factor 1
+subject_to_screen 0
+gfxshadow 1 4
+bounce 1
+death 1
+nodieblink 1
+dust bomber_fall_dust
+ondrawscript data/chars/sanctuary_bomber/ground_shadow.c
+load sanctuary_bomb
+icon data/chars/sanctuary_bomber/icon.png
+palette data/chars/sanctuary_bomber/idle.png
+animationscript data/chars/sanctuary_bomber/launch.c
+thinkscript data/chars/sanctuary_bomber/landing.c
+
+anim spawn
+    loop 0
+    delay 16
+    offset 123 190
+    bbox 87 93 71 97
+    frame data/chars/sanctuary_bomber/idle.png
+
+anim idle
+    loop 1
+    delay 20
+    offset 123 190
+    bbox 87 93 71 97
+    frame data/chars/sanctuary_bomber/idle.png
+
+anim walk
+    loop 1
+    delay 12
+    offset 123 190
+    bbox 87 93 71 97
+    frame data/chars/sanctuary_bomber/walk_contact.png
+    frame data/chars/sanctuary_bomber/walk_pass.png
+    frame data/chars/sanctuary_bomber/walk_stride.png
+    frame data/chars/sanctuary_bomber/walk_pass.png
+
+anim attack1
+    loop 0
+    range 95 315
+    rangez -34 34
+    offset 123 190
+    bbox 87 93 71 97
+    delay 18
+    frame data/chars/sanctuary_bomber/idle.png
+    delay 38
+    frame data/chars/sanctuary_bomber/lift.png
+    delay 13
+    @cmd launchSanctuaryBomb
+    frame data/chars/sanctuary_bomber/throw.png
+    delay 49
+    frame data/chars/sanctuary_bomber/idle.png
+
+anim attack2
+    loop 0
+    range 0 94
+    rangez -12 12
+    offset 123 190
+    bbox 87 93 71 97
+    delay 22
+    frame data/chars/sanctuary_bomber/idle.png
+    delay 10
+    attack 149 101 44 31 8 0 0 0 8 11
+    frame data/chars/sanctuary_bomber/grab.png
+    delay 32
+    attack 0
+    frame data/chars/sanctuary_bomber/idle.png
+
+anim pain
+    loop 0
+    delay 16
+    offset 123 190
+    bbox 87 93 71 97
+    frame data/chars/sanctuary_bomber/pain.png
+
+anim fall
+    loop 0
+    delay -1000
+    offset 123 190
+    frame data/chars/sanctuary_bomber/fall.png
+    delay 12
+    offset 123 186
+    fshadow 0
+    frame data/chars/sanctuary_bomber/down.png
+
+anim rise
+    loop 0
+    delay 16
+    offset 123 190
+    bbox 87 93 71 97
+    frame data/chars/sanctuary_bomber/rise.png
+
+anim death
+    loop 0
+    delay -1000
+    offset 123 190
+    frame data/chars/sanctuary_bomber/fall.png
+    delay 16
+    offset 123 186
+    fshadow 0
+    frame data/chars/sanctuary_bomber/down.png

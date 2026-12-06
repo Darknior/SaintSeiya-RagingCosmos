@@ -23,6 +23,7 @@ anim idle
 	@cmd setVar "portraitName" "seiya1"
 	@cmd setVar "portraitSide" "left"
 	delay 500
+	sound	data/chars/seiya/sounds/13-aiolia.wav
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "....."
@@ -55,6 +56,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "seiya4"
 	@cmd setVar "portraitSide" "left"
+	sound	data/chars/dialogs/temple5D/voices-ja/aiolia1-05-seiya.wav
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "Grrrr!"

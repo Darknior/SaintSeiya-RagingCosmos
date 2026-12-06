@@ -21,6 +21,7 @@ anim idle
 	@cmd setVar "portraitName" "milo1"
 	@cmd setVar "portraitSide" "right"
 	delay 500
+	sound	data/chars/dialogs/temple8D/voices-ja/milo3-01-milo.wav
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "I'm not going to stand idly by!"
@@ -29,6 +30,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "hyoga2"
 	@cmd setVar "portraitSide" "right"
+	sound	data/chars/dialogs/temple8D/voices-ja/milo3-02-hyoga.wav
 	frame	data/chars/dialogs/textbox.png
 
 	delay	250

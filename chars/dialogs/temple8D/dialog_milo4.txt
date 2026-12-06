@@ -21,6 +21,7 @@ anim idle
 	@cmd setVar "portraitName" "milo1"
 	@cmd setVar "portraitSide" "right"
 	delay 500
+	sound	data/chars/dialogs/temple8D/voices-ja/milo4-01-milo.wav
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "Very well, you have proven your"

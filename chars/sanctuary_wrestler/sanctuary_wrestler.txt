@@ -23,8 +23,11 @@ noquake     0 0         # Secoue l’écran qd on tombe au sol / enemi ne trembl
 bounce 1                # rebondit au sol quand il est projetté
 mprate      1           # Nombre de MP gagné (Réglé dans "level.txt" si on frappe un ennemi "typemp 1")
 throwdamage 16          # Degats recus si on est projetés
-throwframewait 2
-grabdistance 42         # Distance à partir de laquelle on peut chopper l ennemi
+throwframewait 10
+grabforce 10
+grabfinish 1
+grabflip 3
+grabdistance 39         # Distance à partir de laquelle on peut chopper l ennemi
 offense all 1.5           # puissance d attaque du perso, 2 signifie 200% de degats en plus
 defense     all 1 0 1 0 0 0.25 0    # La valeur 0.25 correspond à 1/4 des dommages totaux (le 0 à la fin permet de réduire directement la vie sans drainer la magie)
 holdblock   1           # Permet de pouvoir maintenir la parade
@@ -37,7 +40,7 @@ sleepwait   1000        # Temps en centisecondes avant de jouer l'anim sleep
 diesound    data/chars/soldier_big/sounds/big06.wav
 atchain     0           # Attaque combo de base (anim attack 1, puis 2...)
 
-dust        fall_dust # Effet de poussière quand on tombe (animation)
+dust        wrestler_fall_dust # Effet de poussière quand on tombe (animation)
 bflash      tremi_block # Flash pendant un blocage (animation)
 
 #-- ENNEMY CONFIG ---------------------------------------------------
@@ -59,6 +62,8 @@ projectilehit enemy
 #ondrawscript       data/scripts/_debugs/DEBUG_GRAB.c   # DEBUG GRAB
 
 script              data/scripts/entity_effects.c       # Permet d'avoir un effet de teinte quand on est attaqué
+thinkscript         data/chars/sanctuary_wrestler/grab_ai.c
+ondrawscript        data/chars/sanctuary_wrestler/ground_shadow.c
 animationscript     data/scripts/player.c               # Améliore la maniabilité du joueur
 didhitscript        data/scripts/didhit/tint_gold.c     # Effets de teinte sur sprite : OR
 ondeathscript       data/scripts/timer_reset.c          # Mort du Timer à zéro
@@ -71,7 +76,7 @@ load shaka_flame
 #-- PALETTES --------------------------------------------------------
 
 icon         data/chars/sanctuary_wrestler/icon.png
-palette      data/chars/sanctuary_wrestler/palette.png
+palette      data/chars/sanctuary_wrestler/idle.png
 #remap       data/chars/soldier_big/palettes/palette1.png  # 14 Possible MAX
 
 #-- ANIMATIONS -------------------------------------------------------
@@ -81,130 +86,135 @@ palette      data/chars/sanctuary_wrestler/palette.png
 anim    waiting # Animation d'attente dans l'écran de sélection
     loop     1
     delay    10
-    offset   120 195
-	 bbox 62 57 93 132
-    frame    data/chars/soldier_big/01.png
+    offset   123 190
+	 bbox 73 48 104 142
+    frame    data/chars/sanctuary_wrestler/idle.png
 
 anim    select  # Personnage sélectionné
     delay    150
-    offset   120 195
+    offset   123 190
     sound    data/sounds/select-short.wav
-    frame    data/chars/soldier_big/01.png
+    frame    data/chars/sanctuary_wrestler/idle.png
 
 #// Static animations /////////////////////////////////////////////////
 
 anim spawn
     loop 0
     delay 16
-    offset 120 190
-    bbox 82 68 93 132
-    frame data/chars/soldier_big/02.png
+    offset 123 190
+    bbox 73 48 104 142
+    frame data/chars/sanctuary_wrestler/idle.png
 
 anim idle
     loop    1
     delay    10
-    offset    120 190
-	 bbox 82 68 93 132
-    frame    data/chars/soldier_big/01.png
+    offset    123 190
+	 bbox 73 48 104 142
+    frame    data/chars/sanctuary_wrestler/idle.png
 
 #// Block animations /////////////////////////////////////////////////
 
 anim    block
     loop    0
-    offset    120 190
+    offset    123 190
     delay    10
-	 bbox 74 49 95 150
-    frame    data/chars/soldier_big/02.png
-    frame    data/chars/soldier_big/02.png
-    frame    data/chars/soldier_big/02.png
-    frame    data/chars/soldier_big/02.png
+	 bbox 73 48 104 142
+    frame    data/chars/sanctuary_wrestler/block.png
+    frame    data/chars/sanctuary_wrestler/block.png
+    frame    data/chars/sanctuary_wrestler/block.png
+    frame    data/chars/sanctuary_wrestler/block.png
 
 #// Walk/Run animations /////////////////////////////////////////////////
 
 anim walk
+    range 0 39
+    rangea 0 0
+    rangeb 0 0
+    rangez -24 24
     loop    1
     delay    15
-    offset    120 191
-	 bbox 81 49 85 150
-    frame    data/chars/soldier_big/07.png
-    frame    data/chars/soldier_big/08.png
-    frame    data/chars/soldier_big/09.png
-    frame    data/chars/soldier_big/10.png
-    frame    data/chars/soldier_big/11.png
-    frame    data/chars/soldier_big/12.png
+    offset    123 190
+	 bbox 73 48 104 142
+    frame    data/chars/sanctuary_wrestler/walk_contact.png
+    frame    data/chars/sanctuary_wrestler/walk_pass.png
+    frame    data/chars/sanctuary_wrestler/walk_stride.png
+    frame    data/chars/sanctuary_wrestler/walk_pass.png
+    frame    data/chars/sanctuary_wrestler/walk_contact.png
+    frame    data/chars/sanctuary_wrestler/walk_pass.png
 
 anim BACKWALK
     loop    1
     delay    15
-    offset    120 190
-	 bbox 80 48 85 150
-    frame    data/chars/soldier_big/13.png
-    frame    data/chars/soldier_big/14.png
-    frame    data/chars/soldier_big/15.png
-    frame    data/chars/soldier_big/16.png
-    frame    data/chars/soldier_big/17.png
-    frame    data/chars/soldier_big/18.png
+    offset    123 190
+	 bbox 73 48 104 142
+    frame    data/chars/sanctuary_wrestler/walk_contact.png
+    frame    data/chars/sanctuary_wrestler/walk_pass.png
+    frame    data/chars/sanctuary_wrestler/walk_stride.png
+    frame    data/chars/sanctuary_wrestler/walk_pass.png
+    frame    data/chars/sanctuary_wrestler/walk_contact.png
+    frame    data/chars/sanctuary_wrestler/walk_pass.png
 
 #// Pain/Fall/Death/Rise animations /////////////////////////////////////////////////
 
 anim pain
     loop    0
     delay    3
-    offset    120 187
-	 bbox 57 68 93 132
-    frame    data/chars/soldier_big/03.png
-    offset    118 187
-    frame    data/chars/soldier_big/03.png
-    offset    120 187
-    frame    data/chars/soldier_big/03.png
-    offset    118 187
-    frame    data/chars/soldier_big/03.png
-    offset    120 187
-    frame    data/chars/soldier_big/03.png
-    offset    118 187
-    frame    data/chars/soldier_big/03.png
-    offset    120 187
+    offset    123 190
+	 bbox 73 48 104 142
+    frame    data/chars/sanctuary_wrestler/pain.png
+    offset    123 190
+    frame    data/chars/sanctuary_wrestler/pain.png
+    offset    123 190
+    frame    data/chars/sanctuary_wrestler/pain.png
+    offset    123 190
+    frame    data/chars/sanctuary_wrestler/pain.png
+    offset    123 190
+    frame    data/chars/sanctuary_wrestler/pain.png
+    offset    123 190
+    frame    data/chars/sanctuary_wrestler/pain.png
+    offset    123 190
     delay    8
-    frame    data/chars/soldier_big/03.png
+    frame    data/chars/sanctuary_wrestler/pain.png
     
 anim pain2
     loop    0
     delay    3
-    offset    120 187
-	 bbox 57 68 93 132
+    offset    123 190
+	 bbox 73 48 104 142
     @cmd     dasher -0.5 0 0 1
-    frame    data/chars/soldier_big/03.png
-    offset    118 187
-    frame    data/chars/soldier_big/03.png
-    offset    120 187
-    frame    data/chars/soldier_big/03.png
-    offset    118 187
-    frame    data/chars/soldier_big/03.png
-    offset    120 187
-    frame    data/chars/soldier_big/03.png
-    offset    118 187
-    frame    data/chars/soldier_big/03.png
-    offset    120 187
+    frame    data/chars/sanctuary_wrestler/pain.png
+    offset    123 190
+    frame    data/chars/sanctuary_wrestler/pain.png
+    offset    123 190
+    frame    data/chars/sanctuary_wrestler/pain.png
+    offset    123 190
+    frame    data/chars/sanctuary_wrestler/pain.png
+    offset    123 190
+    frame    data/chars/sanctuary_wrestler/pain.png
+    offset    123 190
+    frame    data/chars/sanctuary_wrestler/pain.png
+    offset    123 190
     delay    8
-    frame    data/chars/soldier_big/03.png   
+    frame    data/chars/sanctuary_wrestler/pain.png   
     
 anim fall
     bouncefactor 1.9
     landframe 4
     loop    0
     delay    10
-    offset    120 187
-    bbox 66 65 85 130
+    offset    123 190
+    bbox 73 48 104 142
     @cmd     spawnbind "jump_dust" "ANI_IDLE" 0 1 1 1 1 10
-    frame    data/chars/soldier_big/fall1.png
-    frame    data/chars/soldier_big/fall2.png
+    frame    data/chars/sanctuary_wrestler/fall.png
+    frame    data/chars/sanctuary_wrestler/fall.png
     delay    -1000
-    frame    data/chars/soldier_big/fall3.png
+    frame    data/chars/sanctuary_wrestler/fall.png
     delay    10
-    frame    data/chars/soldier_big/fall4.png
-    bbox 29 150 165 50
-    frame    data/chars/soldier_big/fall4.png
-    frame    data/chars/soldier_big/fall5.png
+    fshadow 0
+    frame    data/chars/sanctuary_wrestler/down.png
+    bbox 40 133 164 57
+    frame    data/chars/sanctuary_wrestler/down.png
+    frame    data/chars/sanctuary_wrestler/down.png
 
     
 anim fall8 # touche les enemis quand il est projetté
@@ -212,74 +222,77 @@ anim fall8 # touche les enemis quand il est projetté
     landframe 4
     loop    0
     delay    10
-    offset    120 187
+    offset    123 190
     attack 66 65 85 130 4 1 0 0 10 12
-    bbox 66 65 85 130
+    bbox 73 48 104 142
     @cmd     spawnbind "jump_dust" "ANI_IDLE" 0 1 1 1 1 10
-    frame    data/chars/soldier_big/fall1.png
-    frame    data/chars/soldier_big/fall2.png
+    frame    data/chars/sanctuary_wrestler/fall.png
+    frame    data/chars/sanctuary_wrestler/fall.png
     delay    -1000
-    frame    data/chars/soldier_big/fall3.png
+    frame    data/chars/sanctuary_wrestler/fall.png
     delay    10
-    frame    data/chars/soldier_big/fall4.png
-    bbox 29 150 165 50
-    frame    data/chars/soldier_big/fall4.png
-    frame    data/chars/soldier_big/fall5.png
+    fshadow 0
+    frame    data/chars/sanctuary_wrestler/down.png
+    bbox 40 133 164 57
+    frame    data/chars/sanctuary_wrestler/down.png
+    frame    data/chars/sanctuary_wrestler/down.png
 
 anim fall9 # touche les enemis quand il est projetté
     bouncefactor 1.9
     landframe 4
     loop    0
     delay    10
-    offset    120 187
+    offset    123 190
     attack 66 65 85 130 4 1 0 0 10 12
-    bbox 66 65 85 130
+    bbox 73 48 104 142
     @cmd     spawnbind "jump_dust" "ANI_IDLE" 0 1 1 1 1 10
-    frame    data/chars/soldier_big/fall1.png
-    frame    data/chars/soldier_big/fall2.png
+    frame    data/chars/sanctuary_wrestler/fall.png
+    frame    data/chars/sanctuary_wrestler/fall.png
     delay    -1000
-    frame    data/chars/soldier_big/fall3.png
+    frame    data/chars/sanctuary_wrestler/fall.png
     delay    10
-    frame    data/chars/soldier_big/fall4.png
-    bbox 29 150 165 50
-    frame    data/chars/soldier_big/fall4.png
-    frame    data/chars/soldier_big/fall5.png
+    fshadow 0
+    frame    data/chars/sanctuary_wrestler/down.png
+    bbox 40 133 164 57
+    frame    data/chars/sanctuary_wrestler/down.png
+    frame    data/chars/sanctuary_wrestler/down.png
 
 anim rise # Se releve avec compteur de chuttes
     loop    0
-    offset    120 195
+    offset    123 190
     delay    10
     ## PARAMETERS: X, Y, Z, LIMIT
     ## THE "LIMIT" PARAMETER MEANS HOW MANY TIMES THE ENTITY MUST FALL TO START A STUN
-    @cmd stunCounter -5 80 1 4
-    frame    data/chars/soldier_big/05.png
+    @cmd stunCounter -27 160 1 4
+    frame    data/chars/sanctuary_wrestler/rise.png
     
 anim follow1 # Stun aprés X chuttes
-    offset    120 195
-	 bbox 84 117 80 80
+    offset    123 190
+	 bbox 40 133 164 57
     delay    50
-    frame    data/chars/soldier_big/stun1.png
-    frame    data/chars/soldier_big/stun2.png
-    frame    data/chars/soldier_big/stun1.png
-    frame    data/chars/soldier_big/stun2.png
-    frame    data/chars/soldier_big/stun1.png
-    frame    data/chars/soldier_big/stun2.png
-    frame    data/chars/soldier_big/stun1.png
-    frame    data/chars/soldier_big/stun2.png
-    frame    data/chars/soldier_big/stun1.png
-    frame    data/chars/soldier_big/stun2.png
-    frame    data/chars/soldier_big/stun1.png
-    frame    data/chars/soldier_big/stun2.png
+    frame    data/chars/sanctuary_wrestler/pain.png
+    frame    data/chars/sanctuary_wrestler/pain.png
+    frame    data/chars/sanctuary_wrestler/pain.png
+    frame    data/chars/sanctuary_wrestler/pain.png
+    frame    data/chars/sanctuary_wrestler/pain.png
+    frame    data/chars/sanctuary_wrestler/pain.png
+    frame    data/chars/sanctuary_wrestler/pain.png
+    frame    data/chars/sanctuary_wrestler/pain.png
+    frame    data/chars/sanctuary_wrestler/pain.png
+    frame    data/chars/sanctuary_wrestler/pain.png
+    frame    data/chars/sanctuary_wrestler/pain.png
+    frame    data/chars/sanctuary_wrestler/pain.png
     
 anim death
     delay    10
-    offset    120 187
-    frame    data/chars/soldier_big/03.png
-    frame    data/chars/soldier_big/03.png
+    offset    123 190
+    frame    data/chars/sanctuary_wrestler/fall.png
+    frame    data/chars/sanctuary_wrestler/fall.png
     @cmd     spawnbind "blood_ground_big" "ANI_IDLE" 0 0 0 0 0
-    frame    data/chars/soldier_big/04.png
-    frame    data/chars/soldier_big/04.png
-    frame    data/chars/soldier_big/04.png
+    fshadow 0
+    frame    data/chars/sanctuary_wrestler/down.png
+    frame    data/chars/sanctuary_wrestler/down.png
+    frame    data/chars/sanctuary_wrestler/down.png
    
 #// BLOOD / FIRE / ICE / SHOCK animations /////////////////////////////////////////////////
  
@@ -287,163 +300,190 @@ anim pain20 # Blood pain
     @cmd     spawnbind "blood_projection_big" "ANI_IDLE" -35 0 30 0 0
     loop    0
     delay    3
-    offset    120 187
-	 bbox 57 68 93 132
-    frame    data/chars/soldier_big/03.png
-    offset    118 187
-    frame    data/chars/soldier_big/03.png
-    offset    120 187
-    frame    data/chars/soldier_big/03.png
-    offset    118 187
-    frame    data/chars/soldier_big/03.png
-    offset    120 187
+    offset    123 190
+	 bbox 73 48 104 142
+    frame    data/chars/sanctuary_wrestler/pain.png
+    offset    123 190
+    frame    data/chars/sanctuary_wrestler/pain.png
+    offset    123 190
+    frame    data/chars/sanctuary_wrestler/pain.png
+    offset    123 190
+    frame    data/chars/sanctuary_wrestler/pain.png
+    offset    123 190
     delay    8
-    frame    data/chars/soldier_big/03.png
+    frame    data/chars/sanctuary_wrestler/pain.png
     
 anim fall20 # blood fall
     landframe 4
     @cmd     spawnbind "blood_projection_big" "ANI_IDLE" -40 0 30 0 0
     loop    0
     delay    10
-    offset    120 187
-    bbox 66 65 85 130
+    offset    123 190
+    bbox 73 48 104 142
     @cmd     spawnbind "jump_dust" "ANI_IDLE" 0 1 1 1 1 10
     sound    data/chars/soldier_big/sounds/bguy12.wav
-    frame    data/chars/soldier_big/fall1.png
-    frame    data/chars/soldier_big/fall2.png
+    frame    data/chars/sanctuary_wrestler/fall.png
+    frame    data/chars/sanctuary_wrestler/fall.png
     delay    -1000
-    frame    data/chars/soldier_big/fall3.png
+    frame    data/chars/sanctuary_wrestler/fall.png
     delay    10
-    frame    data/chars/soldier_big/fall4.png
-    bbox 29 150 165 50
-    frame    data/chars/soldier_big/fall4.png
-    frame    data/chars/soldier_big/fall5.png
+    fshadow 0
+    frame    data/chars/sanctuary_wrestler/down.png
+    bbox 40 133 164 57
+    frame    data/chars/sanctuary_wrestler/down.png
+    frame    data/chars/sanctuary_wrestler/down.png
  
 anim pain15# BURN PAIN
     @cmd     spawnbind "shaka_flame" "ANI_IDLE" -10 1 60 1 0
     loop    0
     delay    3
-    offset    120 187
-	 bbox 57 68 93 132
-    frame    data/chars/soldier_big/03.png
-    offset    118 187
-    frame    data/chars/soldier_big/03.png
-    offset    120 187
-    frame    data/chars/soldier_big/03.png
-    offset    118 187
-    frame    data/chars/soldier_big/03.png
-    offset    120 187
+    offset    123 190
+	 bbox 73 48 104 142
+    frame    data/chars/sanctuary_wrestler/pain.png
+    offset    123 190
+    frame    data/chars/sanctuary_wrestler/pain.png
+    offset    123 190
+    frame    data/chars/sanctuary_wrestler/pain.png
+    offset    123 190
+    frame    data/chars/sanctuary_wrestler/pain.png
+    offset    123 190
     delay    8
-    frame    data/chars/soldier_big/03.png
+    frame    data/chars/sanctuary_wrestler/pain.png
  
 anim fall15# BURN PAIN Ground
     @cmd     spawnbind "shaka_flame" "ANI_IDLE" -20 1 60 1 0
     loop    0
     delay    10
-    offset    120 187
-    bbox 66 65 85 130
+    offset    123 190
+    bbox 73 48 104 142
     landframe 4
     @cmd     spawnbind "jump_dust" "ANI_IDLE" 0 1 1 1 1 10
-    frame    data/chars/soldier_big/fall1.png
-    frame    data/chars/soldier_big/fall2.png
+    frame    data/chars/sanctuary_wrestler/fall.png
+    frame    data/chars/sanctuary_wrestler/fall.png
     delay    -1000
-    frame    data/chars/soldier_big/fall3.png
+    frame    data/chars/sanctuary_wrestler/fall.png
     delay    10
-    frame    data/chars/soldier_big/fall4.png
-    bbox 29 150 165 50
-    frame    data/chars/soldier_big/fall4.png
+    fshadow 0
+    frame    data/chars/sanctuary_wrestler/down.png
+    bbox 40 133 164 57
+    frame    data/chars/sanctuary_wrestler/down.png
     @cmd     spawnbind "shaka_flame" "ANI_IDLE" -30 1 10 1 0
-    frame    data/chars/soldier_big/fall5.png
+    frame    data/chars/sanctuary_wrestler/down.png
 
 anim pain10# ICE PAIN
     @cmd     spawnbind "hyoga_iceA" "ANI_IDLE" 0 1 1 1 1
     loop    0
     delay    10
-    offset    120 187
-	 bbox 57 68 93 132
-    frame    data/chars/soldier_big/03.png
-    frame    data/chars/soldier_big/03.png
+    offset    123 190
+	 bbox 73 48 104 142
+    frame    data/chars/sanctuary_wrestler/pain.png
+    frame    data/chars/sanctuary_wrestler/pain.png
     delay    300
     @cmd     spawnbind "hyoga_iceB" "ANI_IDLE" 0 1 1 1 1
-    frame    data/chars/soldier_big/03.png
+    frame    data/chars/sanctuary_wrestler/pain.png
     
 anim pain11# ICE PAIN Big
     @cmd     spawnbind "hyoga_iceA" "ANI_IDLE" 0 1 1 1 1
     @cmd     spawnbind "hyoga_pike" "ANI_IDLE" 10 1 1 1 1
     loop    0
     delay    10
-    offset    120 187
-	 bbox 57 68 93 132
-    frame    data/chars/soldier_big/03.png
-    frame    data/chars/soldier_big/03.png
+    offset    123 190
+	 bbox 73 48 104 142
+    frame    data/chars/sanctuary_wrestler/pain.png
+    frame    data/chars/sanctuary_wrestler/pain.png
     delay    500
-    frame    data/chars/soldier_big/03.png
+    frame    data/chars/sanctuary_wrestler/pain.png
     
 anim pain12# ICE PAIN Small
     @cmd     spawnbind "hyoga_iceA" "ANI_IDLE" 0 1 1 1 1
     @cmd     spawnbind "hyoga_iceD" "ANI_IDLE" 0 1 1 1 1
     loop    0
     delay    10
-    offset    120 187
-	 bbox 57 68 93 132
-    frame    data/chars/soldier_big/03.png
-    frame    data/chars/soldier_big/03.png
+    offset    123 190
+	 bbox 73 48 104 142
+    frame    data/chars/sanctuary_wrestler/pain.png
+    frame    data/chars/sanctuary_wrestler/pain.png
     delay    500
-    frame    data/chars/soldier_big/03.png
+    frame    data/chars/sanctuary_wrestler/pain.png
 
 anim pain30# Shock Pain
     @cmd     spawnbind "shock1" "ANI_IDLE" 15 1 80 0 0
     loop    0
     delay    3
-    offset    120 187
-	 bbox 57 68 93 132
-    frame    data/chars/soldier_big/03.png
-    offset    118 187
-    frame    data/chars/soldier_big/03.png
-    offset    120 187
-    frame    data/chars/soldier_big/03.png
-    offset    118 187
-    frame    data/chars/soldier_big/03.png
-    offset    120 187
+    offset    123 190
+	 bbox 73 48 104 142
+    frame    data/chars/sanctuary_wrestler/pain.png
+    offset    123 190
+    frame    data/chars/sanctuary_wrestler/pain.png
+    offset    123 190
+    frame    data/chars/sanctuary_wrestler/pain.png
+    offset    123 190
+    frame    data/chars/sanctuary_wrestler/pain.png
+    offset    123 190
     delay    8
-    frame    data/chars/soldier_big/03.png
+    frame    data/chars/sanctuary_wrestler/pain.png
  
 anim fall30# Shock PAIN Ground
     landframe 4
     @cmd     spawnbind "shock1" "ANI_IDLE" -10 1 70 0 0
     loop    0
     delay    10
-    offset    120 187
-    bbox 66 65 85 130
+    offset    123 190
+    bbox 73 48 104 142
     @cmd     spawnbind "jump_dust" "ANI_IDLE" 0 1 1 1 1 10
-    frame    data/chars/soldier_big/fall1.png
-    frame    data/chars/soldier_big/fall2.png
+    frame    data/chars/sanctuary_wrestler/fall.png
+    frame    data/chars/sanctuary_wrestler/fall.png
     delay    -1000
-    frame    data/chars/soldier_big/fall3.png
+    frame    data/chars/sanctuary_wrestler/fall.png
     delay    10
-    frame    data/chars/soldier_big/fall4.png
-    bbox 29 150 165 50
-    frame    data/chars/soldier_big/fall4.png
+    fshadow 0
+    frame    data/chars/sanctuary_wrestler/down.png
+    bbox 40 133 164 57
+    frame    data/chars/sanctuary_wrestler/down.png
     @cmd     spawnbind "shock1" "ANI_IDLE" -10 1 5 0 0
-    frame    data/chars/soldier_big/fall5.png
+    frame    data/chars/sanctuary_wrestler/down.png
 
 #//Basic Attacks animations/////////////////////////////////////////////////
 
-anim grab
+anim attack1
     loop 0
-    delay 12
-    offset 120 195
-    bbox 62 49 93 150
-    frame data/chars/soldier_big/01.png
+    range 0 39
+    rangez -24 24
+    offset 123 190
+    bbox 73 48 104 142
+    delay 18
+    frame data/chars/sanctuary_wrestler/idle.png
+    delay 16
+    frame data/chars/sanctuary_wrestler/grab.png
+    delay 24
+    frame data/chars/sanctuary_wrestler/idle.png
 
 anim throw
     loop 0
-    offset 120 195
-    bbox 62 49 93 150
-    delay 17
-    frame data/chars/soldier_big/01.png
-    frame data/chars/soldier_big/02.png
+    offset 123 190
+    bbox 73 48 104 142
+    delay 11
+    frame data/chars/sanctuary_wrestler/grab.png
+    delay 12
+    frame data/chars/sanctuary_wrestler/lift.png
+    delay 12
+    frame data/chars/sanctuary_wrestler/carry_contact.png
+    delay 13
+    frame data/chars/sanctuary_wrestler/carry_pass.png
+    delay 12
+    frame data/chars/sanctuary_wrestler/carry_stride.png
+    delay 13
+    frame data/chars/sanctuary_wrestler/carry_pass.png
+    delay 12
+    frame data/chars/sanctuary_wrestler/carry_contact.png
+    delay 13
+    frame data/chars/sanctuary_wrestler/carry_pass.png
+    delay 12
+    frame data/chars/sanctuary_wrestler/carry_stride.png
+    delay 13
+    frame data/chars/sanctuary_wrestler/carry_pass.png
     delay 14
-    frame data/chars/soldier_big/03.png
+    frame data/chars/sanctuary_wrestler/throw.png
     delay 23
-    frame data/chars/soldier_big/01.png
+    frame data/chars/sanctuary_wrestler/idle.png
+

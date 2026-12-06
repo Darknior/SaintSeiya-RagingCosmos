@@ -727,6 +727,12 @@ anim jumpland    # Aterrissage du saut
     frame    data/chars/hyoga/get1.png
 
 anim land   # Atterissage safe au sol (haut+ jump pendant la projection)
+    @script
+    // Safe landing skips the engine rise routine, which normally clears nograb.
+    if(frame == 10){
+        changeentityproperty(getlocalvar("self"),"nograb",0);
+    }
+    @end_script
     flipframe  1
     delay    5
     offset   55 140
@@ -1519,3 +1525,10 @@ anim freespecial9    # Attaque au sol
     delay    10
     @cmd     dasher 0 0 0 1
     frame    data/chars/hyoga/downattack-5.png
+
+anim follow49 # Horizontal pose while carried by the Sanctuary wrestler.
+    loop 1
+    delay 16
+    offset 62 87
+    bbox 0 59 125 57
+    frame data/chars/hyoga/fall4.png

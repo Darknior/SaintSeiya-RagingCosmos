@@ -21,6 +21,7 @@ anim idle
 	@cmd setVar "portraitName" "milo1"
 	@cmd setVar "portraitSide" "right"
 	delay 500
+	sound	data/chars/dialogs/temple8D/voices-ja/milo2-01-milo.wav
 	frame	data/chars/dialogs/textbox.png
 
 	delay	250

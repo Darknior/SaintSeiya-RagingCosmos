@@ -21,6 +21,7 @@ anim idle
 	@cmd setVar "portraitName" "camus1"
 	@cmd setVar "portraitSide" "right"
 	delay 500
+	sound	data/chars/dialogs/temple11D/voices-ja/camus2-01-camus.wav
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "absolute zero! Execution aurora!!"
@@ -29,6 +30,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "camus1"
 	@cmd setVar "portraitSide" "right"
+	sound	data/chars/dialogs/temple11D/voices-ja/camus2-02-camus.wav
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "....."

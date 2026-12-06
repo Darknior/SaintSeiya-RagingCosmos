@@ -23,6 +23,7 @@ anim idle
 	@cmd setVar "portraitName" "shaka1"
 	@cmd setVar "portraitSide" "right"
 	delay 500
+	sound	data/chars/dialogs/temple6D/voices-ja/shaka1-01-shaka.wav
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "You are the golden knight of the"
@@ -31,6 +32,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "ikki1"
 	@cmd setVar "portraitSide" "left"
+	sound	data/chars/dialogs/temple6D/voices-ja/shaka1-02-ikki.wav
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "Right, and you're Ikki the phoenix"
@@ -39,6 +41,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "shaka1"
 	@cmd setVar "portraitSide" "right"
+	sound	data/chars/shaka/sounds/spawn5.wav
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "It doesn't bother me, quite the"
@@ -47,6 +50,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "ikki1"
 	@cmd setVar "portraitSide" "left"
+	sound	data/chars/dialogs/temple6D/voices-ja/shaka1-04-ikki.wav
 	frame	data/chars/dialogs/textbox.png
 
 

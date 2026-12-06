@@ -26,6 +26,7 @@ anim idle
 	@cmd setVar "portraitName" "seiya7"
 	@cmd setVar "portraitSide" "left"
 	delay 500
+	sound	data/chars/dialogs/temple13D/voices-ja/great_pope4-01-seiya.wav
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" NULL()

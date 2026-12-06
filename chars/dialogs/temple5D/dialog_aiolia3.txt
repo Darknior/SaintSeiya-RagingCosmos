@@ -30,6 +30,7 @@ anim idle
 	@cmd setVar "portraitName" "aiolia2"
 	@cmd setVar "portraitSide" "right"
 	delay 500
+	sound	data/chars/dialogs/temple5D/voices-ja/aiolia3-01-aiolia.wav
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "Cassios!! Hold on!!"
@@ -38,6 +39,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "seiya4"
 	@cmd setVar "portraitSide" "left"
+	sound	data/chars/seiya/sounds/14-cassios.wav
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "No, I have a better idea! I'm going "
@@ -46,6 +48,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "aiolia2"
 	@cmd setVar "portraitSide" "right"
+	sound	data/chars/dialogs/temple5D/voices-ja/aiolia3-03-aiolia.wav
 	frame	data/chars/dialogs/textbox.png
 
 		delay	250

@@ -36,6 +36,7 @@ anim idle
 	@cmd setVar "portraitName" "saga0"
 	@cmd setVar "portraitSide" "right"
 	delay 500
+	sound	data/chars/dialogs/temple13D/voices-ja/great_pope2-02-saga.wav
 	frame	data/chars/dialogs/textbox.png
 
 

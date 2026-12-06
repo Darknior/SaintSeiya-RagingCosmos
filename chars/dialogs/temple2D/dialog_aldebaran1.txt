@@ -23,6 +23,7 @@ anim idle
 	@cmd setVar "portraitName" "aldebaran1"
 	@cmd setVar "portraitSide" "right"
 	delay 500
+	sound	data/chars/dialogs/temple2D/voices-ja/aldebaran-01.wav
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "Let us pass, we must cross the 12"
@@ -31,6 +32,7 @@ anim idle
 	@cmd setVar "line4" "reincarnation of Athena!"
 	@cmd setVar "portraitName" "seiya1"
 	@cmd setVar "portraitSide" "left"
+	sound	data/chars/dialogs/temple2D/voices-ja/seiya-02.wav
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "I, Aldebaran, golden knight of the"
@@ -39,6 +41,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "aldebaran1"
 	@cmd setVar "portraitSide" "right"
+	sound	data/chars/dialogs/temple2D/voices-ja/aldebaran-03.wav
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "That's what we're going to see!"
@@ -47,6 +50,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "seiya3"
 	@cmd setVar "portraitSide" "left"
+	sound	data/chars/dialogs/temple2D/voices-ja/seiya-04.wav
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" NULL()

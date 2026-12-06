@@ -14,7 +14,7 @@ void main()
     }
     float startX = getentityvar(rock,"launch_x");
     float startZ = getentityvar(rock,"launch_z");
-    float altitude = (109 + 290 * progress) * (1 - progress);
+    float altitude = (102 + 290 * progress) * (1 - progress);
     changeentityproperty(rock,"position",startX + (targetX - startX) * progress,
                          startZ + (targetZ - startZ) * progress,altitude);
 }

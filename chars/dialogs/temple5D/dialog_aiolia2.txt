@@ -21,6 +21,7 @@ anim idle
 	@cmd setVar "portraitName" "aiolia2"
 	@cmd setVar "portraitSide" "right"
 	delay 500
+	sound	data/chars/dialogs/temple5D/voices-ja/aiolia2-01-aiolia.wav
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "Hold on! I've been waiting for"
@@ -37,6 +38,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "aiolia2"
 	@cmd setVar "portraitSide" "right"
+	sound	data/chars/dialogs/temple5D/voices-ja/aiolia2-03-aiolia.wav
 	frame	data/chars/dialogs/textbox.png
 
 		delay	250

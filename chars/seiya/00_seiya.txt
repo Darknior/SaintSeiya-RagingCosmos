@@ -698,6 +698,12 @@ anim jumpland # Aterrissage du saut
     frame    data/chars/seiya/get1.png
 
 anim land # atterissage safe au sol (haut+ jump pendant la projection)
+    @script
+    // Safe landing skips the engine rise routine, which normally clears nograb.
+    if(frame == 8){
+        changeentityproperty(getlocalvar("self"),"nograb",0);
+    }
+    @end_script
     summonframe  0 0 0 0
     subentity    round_dust
     flipframe    1
@@ -1608,3 +1614,10 @@ anim freespecial9 # Attaque au sol
     frame    data/chars/seiya/downattack-1.png
     sound    data/sounds/punch.wav
     frame    data/chars/seiya/downattack-0.png
+
+anim follow49 # Horizontal pose while carried by the Sanctuary wrestler.
+    loop 1
+    delay 16
+    offset 77 74
+    bbox 18 53 118 43
+    frame data/chars/seiya/fall3.png

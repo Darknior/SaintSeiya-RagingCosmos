@@ -26,6 +26,7 @@ anim idle
 	@cmd setVar "portraitName" "deathmask2"
 	@cmd setVar "portraitSide" "right"
 	delay 500
+	sound	data/chars/dialogs/temple4D/voices-ja/deathmask2-01-deathmask.wav
 	frame	data/chars/dialogs/textbox.png
 
 		delay	250

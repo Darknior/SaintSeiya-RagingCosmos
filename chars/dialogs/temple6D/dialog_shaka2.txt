@@ -26,6 +26,7 @@ anim idle
 	@cmd setVar "portraitName" "shaka2"
 	@cmd setVar "portraitSide" "right"
 	delay 500
+	sound	data/chars/dialogs/temple6D/voices-ja/shaka2-01-shaka.wav
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "The treasure of heaven is a"
@@ -34,6 +35,7 @@ anim idle
 	@cmd setVar "line4" "senses, one after the other!"
 	@cmd setVar "portraitName" "shaka2"
 	@cmd setVar "portraitSide" "right"
+	sound	data/chars/dialogs/temple6D/voices-ja/shaka2-02-shaka.wav
 	frame	data/chars/dialogs/textbox.png
 
 	delay	250

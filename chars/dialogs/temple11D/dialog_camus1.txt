@@ -23,6 +23,7 @@ anim idle
 	@cmd setVar "portraitName" "hyoga1"
 	@cmd setVar "portraitSide" "left"
 	delay 500
+	sound	data/chars/dialogs/temple11D/voices-ja/camus1-01-hyoga.wav
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "Poor fool, you should have stayed"
@@ -31,6 +32,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "camus1"
 	@cmd setVar "portraitSide" "right"
+	sound	data/chars/dialogs/temple11D/voices-ja/camus1-02-camus.wav
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "Thanks to my friends, that's no"
@@ -39,6 +41,7 @@ anim idle
 	@cmd setVar "line4" "techniques that you taught me"
 	@cmd setVar "portraitName" "hyoga1"
 	@cmd setVar "portraitSide" "left"
+	sound	data/chars/dialogs/temple11D/voices-ja/camus1-03-hyoga.wav
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "during our previous fights."
@@ -55,6 +58,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "camus1"
 	@cmd setVar "portraitSide" "right"
+	sound	data/chars/dialogs/temple11D/voices-ja/camus1-05-camus.wav
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" NULL()

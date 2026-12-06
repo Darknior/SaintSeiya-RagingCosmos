@@ -700,6 +700,12 @@ anim jumpland # Aterrissage du saut
     frame    data/chars/shun/get1.png
 	
 anim land #  atterissage safe au sol (haut+ jump pendant la projection)
+    @script
+    // Safe landing skips the engine rise routine, which normally clears nograb.
+    if(frame == 4){
+        changeentityproperty(getlocalvar("self"),"nograb",0);
+    }
+    @end_script
     flipframe 1
 	 delay 8
     offset    62 131
@@ -1513,3 +1519,9 @@ anim freespecial9
     frame    data/chars/shun/jumpattack22.png
     frame    data/chars/shun/jumpattack23.png
 
+anim follow49 # Horizontal pose while carried by the Sanctuary wrestler.
+    loop 1
+    delay 16
+    offset 61 68
+    bbox 5 44 113 49
+    frame data/chars/shun/fall3.png

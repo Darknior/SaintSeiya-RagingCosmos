@@ -21,6 +21,7 @@ anim idle
 	@cmd setVar "portraitName" "shaina1"
 	@cmd setVar "portraitSide" "right"
 	delay 500
+	sound	data/chars/dialogs/silver-saints/voices-ja/shaina1-01-shaina.wav
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "Saina of Ophiuchus! interesting to"
@@ -29,6 +30,7 @@ anim idle
 	@cmd setVar "line4" "tenacious!"
 	@cmd setVar "portraitName" "seiya3"
 	@cmd setVar "portraitSide" "left"
+	sound	data/chars/dialogs/silver-saints/voices-ja/shaina1-02-seiya.wav
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" NULL()

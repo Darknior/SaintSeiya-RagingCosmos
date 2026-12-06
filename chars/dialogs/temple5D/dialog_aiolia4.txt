@@ -21,6 +21,7 @@ anim idle
 	@cmd setVar "portraitName" "aiolia3"
 	@cmd setVar "portraitSide" "right"
 	delay 500
+	sound	data/chars/dialogs/temple5D/voices-ja/aiolia4-01-aiolia.wav
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "You were under the influence"
@@ -29,6 +30,7 @@ anim idle
 	@cmd setVar "line4" "after killing someone... Cassios..."
 	@cmd setVar "portraitName" "seiya4"
 	@cmd setVar "portraitSide" "left"
+	sound	data/chars/dialogs/temple5D/voices-ja/aiolia4-02-seiya.wav
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "I am really sorry..."

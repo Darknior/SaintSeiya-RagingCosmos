@@ -1,7 +1,9 @@
 #import "data/scripts/gold_boss_test_damage.c"
+#import "data/scripts/library/dialog_scroll.c"
 
 void main()
 {//
+    scrollDialogueLayers();
     if(openborvariant("in_menuscreen")==1 || openborvariant("in_titlescreen")){
       setglobalvar("F1", NULL());
       setglobalvar("F2", NULL());

@@ -703,6 +703,12 @@ anim jumpland # Aterrissage du saut
     frame    data/chars/ikki/get1.png
 
 anim land # atterissage safe au sol (haut+ jump pendant la projection)
+    @script
+    // Safe landing skips the engine rise routine, which normally clears nograb.
+    if(frame == 3){
+        changeentityproperty(getlocalvar("self"),"nograb",0);
+    }
+    @end_script
     delay    8
     offset    27 139
     bbox 2 19 51 120
@@ -1473,3 +1479,9 @@ anim    freespecial9    # Attaque au sol
     delay    10
     frame    data/chars/ikki/groundattack-0.png
 
+anim follow49 # Horizontal pose while carried by the Sanctuary wrestler.
+    loop 1
+    delay 16
+    offset 66 129
+    bbox 0 110 133 39
+    frame data/chars/ikki/fall6.png

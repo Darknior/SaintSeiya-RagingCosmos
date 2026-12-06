@@ -1,0 +1,38 @@
+name sanctuary_bomb
+type none
+candamage player npc
+nolife 1
+subject_to_gravity 0
+shadow 1
+remove 0
+lifespan 4
+load bomber_impact_fire
+thinkscript data/chars/sanctuary_bomber/flight.c
+didhitscript data/chars/sanctuary_bomber/burn_hit.c
+animationscript data/scripts/player.c
+
+anim idle
+    loop 1
+    delay 8
+    offset 16 24
+    frame data/chars/sanctuary_bomber/bomb1.png
+    frame data/chars/sanctuary_bomber/bomb2.png
+
+anim follow1
+    loop 0
+    delay 5
+    offset 54 67
+    hitflash shaka_flame
+    attack15 28 15 54 52 13 1 0 0 12 20
+    sound data/chars/marin/sounds/01-explosion.wav
+    @cmd spawn01 "bomber_impact_fire" 0 2 2
+    frame data/chars/sanctuary_catapult/impact1.png
+    frame data/chars/sanctuary_catapult/impact3.png
+    frame data/chars/sanctuary_catapult/impact5.png
+    attack 0
+    frame data/chars/sanctuary_catapult/impact7.png
+    frame data/chars/sanctuary_catapult/impact9.png
+    frame data/chars/sanctuary_catapult/impact11.png
+    frame data/chars/sanctuary_catapult/impact14.png
+    @cmd suicide
+    frame data/chars/misc/empty.gif

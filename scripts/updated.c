@@ -587,5 +587,20 @@ void quakeEffect()
 		}
 	}
 }
-void tintEntities(){int i;int count=openborvariant("ent_max");for(i=0;i<count;i++) effect_tint(getentity(i));}
+void tintEntities()
+{
+    int i;
+    int count = openborvariant("ent_max");
+    for(i = 0; i < count; i++){
+        void entity = getentity(i);
+        effect_tint(entity);
+
+        if(entity && getentityvar(entity, "fall_dust_shown") &&
+           !getentityproperty(entity, "aiflag", "falling") &&
+           getentityproperty(entity, "tossv") == 0 &&
+           getentityproperty(entity, "y") <= getentityproperty(entity, "base")){
+            setentityvar(entity, "fall_dust_shown", NULL());
+        }
+    }
+}
 

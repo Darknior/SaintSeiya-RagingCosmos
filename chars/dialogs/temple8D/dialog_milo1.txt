@@ -23,6 +23,7 @@ anim idle
 	@cmd setVar "portraitName" "milo1"
 	@cmd setVar "portraitSide" "right"
 	delay 500
+	sound	data/chars/dialogs/temple8D/voices-ja/milo1-01-milo.wav
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "You are Milo, the Golden Knight"
@@ -31,6 +32,7 @@ anim idle
 	@cmd setVar "line4" "of the great Pope!"
 	@cmd setVar "portraitName" "hyoga1"
 	@cmd setVar "portraitSide" "left"
+	sound	data/chars/dialogs/temple8D/voices-ja/milo1-02-hyoga.wav
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "If you believe that I will let"
@@ -39,6 +41,7 @@ anim idle
 	@cmd setVar "line4" "dreaming Hyoga of the swan!"
 	@cmd setVar "portraitName" "milo1"
 	@cmd setVar "portraitSide" "right"
+	sound	data/chars/dialogs/temple8D/voices-ja/milo1-03-milo.wav
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "No one has to tell me that I"
@@ -47,6 +50,7 @@ anim idle
 	@cmd setVar "line4" "convictions can believe such a thing!"
 	@cmd setVar "portraitName" "hyoga4"
 	@cmd setVar "portraitSide" "left"
+	sound	data/chars/dialogs/temple8D/voices-ja/milo1-04-hyoga.wav
 	frame	data/chars/dialogs/textbox.png
 
 

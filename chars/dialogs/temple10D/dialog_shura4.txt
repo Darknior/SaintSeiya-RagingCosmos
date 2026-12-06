@@ -29,6 +29,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "shun1"
 	@cmd setVar "portraitSide" "left"
+	sound	data/chars/dialogs/temple10D/voices-ja/shura4-02-shun.wav
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" NULL()

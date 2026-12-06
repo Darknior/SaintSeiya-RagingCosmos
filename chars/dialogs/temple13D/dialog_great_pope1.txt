@@ -34,6 +34,7 @@ anim idle
 	@cmd setVar "line4" "Athena's heart!"
 	@cmd setVar "portraitName" "seiya5"
 	@cmd setVar "portraitSide" "left"
+	sound	data/chars/dialogs/temple13D/voices-ja/great_pope1-02-seiya.wav
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "I can't do anything to help you."
@@ -58,6 +59,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "great_pope2"
 	@cmd setVar "portraitSide" "right"
+	sound	data/chars/dialogs/temple13D/voices-ja/great_pope1-05-great_pope.wav
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "What's going on?"
@@ -82,6 +84,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "great_pope3"
 	@cmd setVar "portraitSide" "right"
+	sound	data/chars/dialogs/temple13D/voices-ja/great_pope1-08-great_pope.wav
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" NULL()

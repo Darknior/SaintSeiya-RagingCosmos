@@ -21,6 +21,7 @@ anim idle
 	@cmd setVar "portraitName" "aldebaran5"
 	@cmd setVar "portraitSide" "right"
 	delay 500
+	sound	data/chars/dialogs/temple2D/voices-ja/aldebaran2-01-aldebaran.wav
 	frame	data/chars/dialogs/textbox.png
 
 		delay	250

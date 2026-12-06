@@ -21,6 +21,7 @@ anim idle
 	@cmd setVar "portraitName" "shura1"
 	@cmd setVar "portraitSide" "right"
 	delay 500
+	sound	data/chars/dialogs/temple10D/voices-ja/shura3-01-shura.wav
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "You leave me no choice, the only"
@@ -29,6 +30,7 @@ anim idle
 	@cmd setVar "line4" "Technique!"
 	@cmd setVar "portraitName" "shiryu6"
 	@cmd setVar "portraitSide" "left"
+	sound	data/chars/dialogs/temple10D/voices-ja/shura3-02-shiryu.wav
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "The ultimate dragon technique?"
@@ -45,6 +47,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "shiryu4"
 	@cmd setVar "portraitSide" "left"
+	sound	data/chars/dialogs/temple10D/voices-ja/shura3-04-shiryu.wav
 	frame	data/chars/dialogs/textbox.png
 
 	delay	250

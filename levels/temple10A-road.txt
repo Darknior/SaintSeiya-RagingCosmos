@@ -32,36 +32,66 @@ spawn2 90 40 0
 spawn3 120 55 0
 spawn4 150 70 0
 
+spawn       horloge-segment
+coords      411 89
+at          0
+
+spawn       horloge-capricorne
+coords      411 89
+at          0
+
+spawn       horloge-flame
+coords      430 47
+at          0
+
 wait
 at 0
+
+spawn sanctuary_catapult
+alias Catapult
+coords 852 449 0
+at 0
+
+wait
+at 180
+
+spawn sanctuary_bomber
+alias Bomber
+coords 854 430 0
+at 180
+
+wait
+at 600
+
+spawn malesoldier
+coords 8 405 0
+at 600
 
 spawn sanctuary_archer
 alias Archer
 coords 850 405 0
 item apple
-at 0
+at 600
 
 spawn sanctuary_spearman
 alias Spearman
-coords 860 455 0
+coords 860 475 0
 item cosmos-stars
-at 0
-
-wait
-at 600
-
-spawn malesoldier
-coords 8 405 0
 at 600
 
 spawn staff_sentinel
-alias Staff Sentinel
-coords 860 455 0
+alias Sentinel
+coords 8 404 0
 at 600
 
 spawn mountain_scout
 alias Scout
-coords 850 420 0
+coords 9 450 0
+at 600
+
+spawn sanctuary_wrestler
+alias Wrestler
+coords 854 425 0
 at 600
 
 wait
@@ -69,11 +99,6 @@ at 1225
 
 spawn malesoldier
 coords 8 405 0
-at 1225
-
-spawn sanctuary_catapult
-alias Catapult
-coords 850 455 0
 at 1225
 
 spawn malesoldier
@@ -89,11 +114,6 @@ at 1850
 
 spawn sticksoldier
 coords 860 455 0
-at 1850
-
-spawn sanctuary_wrestler
-alias Wrestler
-coords 850 420 0
 at 1850
 
 wait

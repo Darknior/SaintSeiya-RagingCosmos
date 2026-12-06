@@ -138,6 +138,8 @@ load yellow_swing    data/chars/misc/flash/yellow_swing.txt
 load dash_dust       data/chars/misc/dust/dash_dust.txt
 load dash_dustB       data/chars/misc/dust/dash_dustB.txt
 load fall_dust       data/chars/misc/dust/fall_dust.txt
+load wrestler_fall_dust data/chars/sanctuary_wrestler/fall_dust.txt
+load bomber_fall_dust data/chars/sanctuary_bomber/fall_dust.txt
 load jump_dust      data/chars/misc/dust/jump_dust.txt
 load kick_dust       data/chars/misc/dust/kick_dust.txt
 load round_dust      data/chars/misc/dust/round_dust.txt
@@ -559,6 +561,9 @@ know sanctuary_spearman data/chars/sanctuary_spearman/sanctuary_spearman.txt
 know sanctuary_catapult data/chars/sanctuary_catapult/sanctuary_catapult.txt
 know sanctuary_catapult_rock data/chars/sanctuary_catapult/sanctuary_catapult_rock.txt
 know sanctuary_wrestler data/chars/sanctuary_wrestler/sanctuary_wrestler.txt
+know sanctuary_bomber data/chars/sanctuary_bomber/sanctuary_bomber.txt
+know sanctuary_bomb data/chars/sanctuary_bomber/sanctuary_bomb.txt
+know bomber_impact_fire data/chars/sanctuary_bomber/impact_fire.txt
 know sanctuary_javelin data/chars/sanctuary_spearman/sanctuary_javelin.txt
 know staff_sentinel data/chars/staff_sentinel/staff_sentinel.txt
 know SOLDIER3        data/chars/soldier_big/00_soldier_big.txt

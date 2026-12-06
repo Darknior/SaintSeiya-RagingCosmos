@@ -663,6 +663,12 @@ anim jumpland    # Aterrissage du saut
     frame    data/chars/shiryu/get1.png
 
 anim land    # atterissage safe au sol (haut+ jump pendant la projection)
+    @script
+    // Safe landing skips the engine rise routine, which normally clears nograb.
+    if(frame == 11){
+        changeentityproperty(getlocalvar("self"),"nograb",0);
+    }
+    @end_script
     flipframe  1
     delay    8
     offset   37 146
@@ -1373,3 +1379,9 @@ anim freespecial9    # Attaque au sol
     
  
 
+anim follow49 # Horizontal pose while carried by the Sanctuary wrestler.
+    loop 1
+    delay 16
+    offset 81 57
+    bbox 0 29 163 57
+    frame data/chars/shiryu/fall4.png

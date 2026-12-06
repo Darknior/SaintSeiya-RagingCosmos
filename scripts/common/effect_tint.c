@@ -43,11 +43,20 @@ void effect_tint(void ent)
     // Only fighters need hit tints. Enabling entity-level draw methods on
     // dust/projectiles overrides their animation alpha and makes black boxes.
     int type = getentityproperty(ent, "type");
-    if(type != openborconstant("TYPE_PLAYER") && type != openborconstant("TYPE_ENEMY")) return;
+    void bombBurnUntil = getentityvar(ent, "bomb_burn_until");
+    if(type != openborconstant("TYPE_PLAYER") && type != openborconstant("TYPE_ENEMY") &&
+       (type != openborconstant("TYPE_NPC") || bombBurnUntil == NULL())) return;
     animation = getentityproperty(ent, "animationid");
-    int affected = getentityproperty(ent, "aiflag", "frozen") == 1 ||
+    // Grabs also set frozen to hold a pose, without an active ice timer.
+    time_current = openborvariant("elapsed_time");
+    time_effect = getentityproperty(ent, "freezetime");
+    int frozen = getentityproperty(ent, "aiflag", "frozen") == 1 && time_effect > time_current;
+    int bombBurn = bombBurnUntil != NULL() && bombBurnUntil > time_current;
+    int burning = bombBurn ||
         animation == openborconstant("ANI_BURN") || animation == openborconstant("ANI_BURNPAIN");
+    int affected = frozen || burning;
     if(!affected){
+        if(bombBurnUntil != NULL()) setentityvar(ent, "bomb_burn_until", NULL());
         if(getentityvar(ent, "effect_tint_active")){
             changedrawmethod(ent, "tintmode", 0);
             changedrawmethod(ent, "tintcolor", 0);
@@ -67,15 +76,11 @@ void effect_tint(void ent)
     // For time controlled effects, we need to know
     // current time and the time an effect was first
     // applied.
-    time_current    += openborvariant("elapsed_time");
     time_initial    += getentityvar(ent, EFFECT_TINT_VAR_KEY + "_initial");
 
     // If entity is frozen, apply a freeze tint.
-    if(getentityproperty(ent, "aiflag", "frozen") == 1)
+    if(frozen)
     {
-        // First we need to know how long the entity is meant to be frozen.
-        time_effect = getentityproperty(ent, "freezetime");
-
         // Now let's see if we have a time when the freeze took place.
         // If not, this, entity was just frozen, so let's
         // record the time to an entity var.
@@ -117,12 +122,7 @@ void effect_tint(void ent)
     }
 
 
-    // For most effects checking the animations will work, so
-    // let's grab the current animation here.
-    animation = getentityproperty(ent, "animationid");
-
-    // In a burning animation? Then we'll apply burn tint.
-    if(animation == openborconstant("ANI_BURN") || animation == openborconstant("ANI_BURNPAIN"))
+    if(burning)
     {
         // Set transparency mode for tint, and apply tint color.
         changedrawmethod(ent, "tintmode", EFFECT_TINT_BURN_MODE);

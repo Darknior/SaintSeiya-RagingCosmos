@@ -31,6 +31,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "seiya3"
 	@cmd setVar "portraitSide" "left"
+	sound	data/chars/dialogs/soldiers/voices-ja/jaki1-02-seiya.wav
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" NULL()
