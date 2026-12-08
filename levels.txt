@@ -206,8 +206,6 @@ z           378 484
 scene       data/bgs/temple6D-boss/temple6D-boss-intro.txt
 z           390 484
 file        data/levels/temple6D-boss.txt
-scene       data/bgs/temple6D-boss/temple6D-boss-video.txt
-scene       data/bgs/temple6D-boss/temple6D-boss-video2.txt
 
 #-- Temple 7 Libra (Balance, casser le cerceuil de glace) --
 
@@ -663,8 +661,6 @@ skipselect  ikki
 branch      temple6boss
 z           390 484
 file        data/levels/temple6D-boss.txt
-scene       data/bgs/temple6D-boss/temple6D-boss-video.txt
-scene       data/bgs/temple6D-boss/temple6D-boss-video2.txt
 branch      gameover
 scene       data/scenes/gameover.txt
 end

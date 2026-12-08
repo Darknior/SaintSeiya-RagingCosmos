@@ -48,7 +48,7 @@ coords      411 89
 at          0
 
 spawn       horloge-flame
-coords      430 47
+coords      430 44
 at          0
 
 # ---------DECORS-----------------------------------------------

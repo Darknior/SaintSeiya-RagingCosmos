@@ -8,7 +8,7 @@ animationscript	data/scripts/player.c
 anim	idle
 	loop	0
 	delay	4
-	offset	800 0
+	offset	876 16
    drawmethod  alpha 6
    drawmethod  channel 0.20
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation1.png

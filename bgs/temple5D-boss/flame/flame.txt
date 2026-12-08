@@ -7,13 +7,21 @@ setlayer            2
 anim idle
     loop        1
     delay       16
-    offset      48 85
-    drawmethod  scale 0.5 0.5
+    drawmethod  scale 0.6 0.6
+    drawmethod  alpha 1
+    offset      17 86
     frame       data/bgs/temple5D-boss/flame/e_2-0.png
+    offset      17 84
     frame       data/bgs/temple5D-boss/flame/e_2-1.png
+    offset      17 85
     frame       data/bgs/temple5D-boss/flame/e_2-2.png
+    offset      16 78
     frame       data/bgs/temple5D-boss/flame/e_2-3.png
+    offset      17 86
     frame       data/bgs/temple5D-boss/flame/e_2-4.png    
+    offset      17 84
     frame       data/bgs/temple5D-boss/flame/e_2-5.png
+    offset      17 86
     frame       data/bgs/temple5D-boss/flame/e_2-6.png    
+    offset      16 78
     frame       data/bgs/temple5D-boss/flame/e_2-7.png

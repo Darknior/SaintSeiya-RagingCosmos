@@ -12,7 +12,6 @@ anim idle
 	offset	0 -15
 	@cmd setVar "lockButton" 1
 	@cmd spawnScreen "ikki_idle" 60 0 400 1 "ANI_IDLE"
-	@cmd spawnScreen "shaka_idle" 720 0 400 0 "ANI_IDLE"
 	frame	data/chars/dialogs/empty.png
 
 	delay	300
@@ -22,7 +21,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "shaka1"
 	@cmd setVar "portraitSide" "right"
-	delay 500
+	delay 800
 	sound	data/chars/dialogs/temple6D/voices-ja/shaka1-01-shaka.wav
 	frame	data/chars/dialogs/textbox.png
 
@@ -71,7 +70,6 @@ anim idle
 	delay	10
 	@cmd setVar "lockButton" 0
 	@cmd removEntity "ikki_idle"
-	@cmd removEntity "shaka_idle"
 	frame	data/chars/dialogs/empty.png
 
 	@cmd suicide

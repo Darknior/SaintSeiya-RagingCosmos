@@ -4,7 +4,7 @@ subtype			noskip
 setlayer		100000001
 shadow			0
 ondrawscript	data/scripts/dialogs/dialog.c
-animationscript	data/scripts/dialogs/animation.c
+animationscript	data/chars/dialogs/temple5D/cassios_timeline.c
 
 anim idle
 	loop	0
@@ -30,6 +30,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "cassios1"
 	@cmd setVar "portraitSide" "left"
+	@cmd startCassiosRescue
 	frame	data/chars/dialogs/textbox.png
 
 	@cmd setVar "line1" "What are you doing? You fool!"

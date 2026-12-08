@@ -1,0 +1,13 @@
+name                temple6_scene_shun
+type                none
+facing              1
+gfxshadow           1 4
+offscreenkill       10000
+subject_to_gravity  0
+palette             data/chars/shun/rise4.png
+
+anim idle
+    loop        0
+    delay       infinite
+    offset      72 143
+    frame       data/chars/shun/rise4.png

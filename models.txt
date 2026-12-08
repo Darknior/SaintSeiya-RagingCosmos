@@ -672,6 +672,9 @@ know temple6raindrop3      data/bgs/temple6C-road/temple6raindrop3.txt
 know temple6raindrop4      data/bgs/temple6C-road/temple6raindrop4.txt
 
 ## TEMPLE 6D BOSS: SHAKA
+know temple6_scene_actor data/bgs/temple6D-boss/scene-actor.txt
+know temple6_scene_shun  data/bgs/temple6D-boss/scene-shun.txt
+know temple6_scene_armor data/bgs/temple6D-boss/scene-armor.txt
 know temple6columns      data/bgs/temple6D-boss/temple6columns.txt
 
 ## TEMPLE 7A Road: Elevator

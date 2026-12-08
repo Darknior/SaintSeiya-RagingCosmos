@@ -1,4 +1,6 @@
 #import "data/scripts/library/safe_expire.c"
+#import "data/scripts/library/dialog_combat_effects.c"
+#import "data/scripts/library/dialog_players.c"
 void spawnFade(void operation, float fX, float fY, float fZ, int layer, float rate, int scalex, int scaley)
 {//Spawn black image with alpha channel change to simulate a "Fade" effect
 	void vSpawn;
@@ -55,7 +57,9 @@ void spawnDialog(void entity, float fX, float fY)
 
 	changeentityproperty(vSpawn, "position", fX, fY, 0);
 	changeentityproperty(vSpawn, "direction", iDir);
-	
+    idlePlayersAtDialogueStart(vSpawn);
+    clearDialogueCombatEffects();
+
 	return vSpawn;
 }
 

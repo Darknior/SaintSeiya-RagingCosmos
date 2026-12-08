@@ -9,7 +9,7 @@ animationscript	data/scripts/player.c
 anim	idle
 	loop	0
 	delay	15
-	offset	800 0
+	offset	876 16
 	drawmethod scale 1 1
    drawmethod  alpha 1
 	frame	data/chars/gemini/special/gemini_dimension_back/dimension_back0.png

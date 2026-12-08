@@ -56,7 +56,7 @@ coords 411 140 50
 at 0
 
 spawn       horloge-flame
-coords 430 98 50
+coords 430 95 50
 at 0
 
 #spawn       temple2roadcolumns

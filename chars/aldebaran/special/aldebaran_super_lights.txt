@@ -9,7 +9,7 @@ lifespan 3.6
 anim	idle
 	loop	1
 	delay	10
-	offset	800 0
+	offset	876 16
 	drawmethod alpha 1
 	frame	data/chars/aldebaran/special/aldebaran_super_lights/aldebaran_super_lights0.png
 	frame	data/chars/aldebaran/special/aldebaran_super_lights/aldebaran_super_lights1.png

@@ -1,9 +1,13 @@
 #import "data/scripts/gold_boss_test_damage.c"
 #import "data/scripts/library/dialog_scroll.c"
+#import "data/scripts/library/dialog_combat_effects.c"
+#import "data/scripts/library/dialog_players.c"
 
 void main()
 {//
     scrollDialogueLayers();
+    idlePlayersAtDialogueStart(openborvariant("textbox"));
+    clearDialogueCombatEffects();
     if(openborvariant("in_menuscreen")==1 || openborvariant("in_titlescreen")){
       setglobalvar("F1", NULL());
       setglobalvar("F2", NULL());

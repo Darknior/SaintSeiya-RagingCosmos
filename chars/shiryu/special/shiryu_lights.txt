@@ -9,7 +9,7 @@ lifespan 3.6
 anim	idle
 	loop	1
 	delay	10
-	offset	800 0
+	offset	876 16
 	drawmethod alpha 1
 	frame	data/chars/shiryu/special/shiryu_lights/shiryu_lights-0.png
 	frame	data/chars/shiryu/special/shiryu_lights/shiryu_lights-1.png

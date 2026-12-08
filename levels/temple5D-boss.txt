@@ -1,11 +1,11 @@
 noslow 1
 updatescript data/scripts/cassios_support.c
+updatedscript data/bgs/temple5D-boss/torch-halos/render.c
 load cassios_support
 loadingbg		data/sprites/loading/loading_temple5.png 1 -51 405 460 999 999 0
 
 music           data/music/ryuseiken.ogg
-background           data/bgs/temple5D-boss/layer2.png
-panel           data/bgs/temple5D-boss/layer2.png
+panel           data/bgs/temple5D-boss/lion-torch-hall.png
 # offscreenkill 10000
 order           a
 direction       both
@@ -14,8 +14,11 @@ noreset 2
 cameratype      0
 light        256 -44
 at        0
+shadowcolor 22_13_16
+at        0
 shadowalpha 6
-shadowopacity 0
+at        0
+shadowopacity 140
 at        0
 
 #-------- Players spawn position -----------------------------------------------
@@ -35,29 +38,9 @@ coords      411 89
 at          0
 
 spawn       horloge-flame
-coords      430 47
+coords      430 44
 at          0
 
-
-spawn       temple5columns
-coords      0 0
-at          0
-
-spawn       flame
-coords      922 150
-at          0
-
-spawn       flame
-coords      615 150
-at          0
-
-spawn       flame
-coords      311 150
-at          0
-
-spawn       flame
-coords      10 150
-at          0
 
 
 #-- BOSS -----------------------------------

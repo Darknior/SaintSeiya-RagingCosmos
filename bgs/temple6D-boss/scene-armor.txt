@@ -1,0 +1,13 @@
+name                temple6_scene_armor
+type                none
+facing              1
+gfxshadow           1 4
+offscreenkill       10000
+subject_to_gravity  0
+palette             data/chars/shaka/palettes/palette1.png
+
+anim idle
+    loop        0
+    delay       infinite
+    offset      105 160
+    frame       data/chars/shaka/death14.png

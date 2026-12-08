@@ -1,0 +1,18 @@
+name                temple6_scene_actor
+type                none
+facing              1
+gfxshadow           1 4
+offscreenkill       10000
+subject_to_gravity  0
+
+anim idle
+    loop        0
+    delay       infinite
+    offset      72 77
+    shadowcoords 72 71
+    frame       data/bgs/temple6D-boss/ikki-after-vision/pose-2.png
+    shadowcoords 72 77
+    frame       data/bgs/temple6D-boss/ikki-after-vision/pose-3.png
+    frame       data/bgs/temple6D-boss/ikki-after-vision/pose-4.png
+    frame       data/bgs/temple6D-boss/ikki-after-vision/pose-5.png
+    frame       data/bgs/temple6D-boss/ikki-after-vision/pose-6.png

@@ -89,6 +89,7 @@ load dialog_aiolia1
 load dialog_aiolia2
 load dialog_aiolia3
 load dialog_aiolia4
+load cassios_rescue
 load aiolia_idle
 
 #-- PALETTES --------------------------------------------------------
@@ -459,8 +460,17 @@ anim death
     frame    data/chars/aiolia/rise2.png
     frame    data/chars/aiolia/rise3.png
     frame    data/chars/aiolia/rise4.png
+    delay    infinite
     @cmd spawnDialog "dialog_aiolia2" 200 100
     frame    data/chars/aiolia/rise4.png
+    offset    45 137
+    frame    data/chars/aiolia/pain1.png
+    offset    124 135
+    frame    data/chars/aiolia/rise4.png
+    frame    data/chars/aiolia/fall5.png
+    frame    data/chars/aiolia/rise1.png
+    frame    data/chars/aiolia/rise2.png
+    frame    data/chars/aiolia/rise3.png
     frame    data/chars/aiolia/rise4.png
 
 

@@ -12,7 +12,7 @@ subject_to_platform 0
 anim	idle
 	loop	1
 	delay	10
-	offset	34 18
+	offset	34 14
 	drawmethod scale 1 1
 	drawmethod alpha 6
         drawmethod channel 0.99

@@ -2,10 +2,10 @@ noslow 1
 loadingbg		data/sprites/loading/loading_temple3.png 1 -51 405 460 999 999 0
 
 music		data/music/7sens.ogg
-background  data/bgs/temple3D-boss/gemini-cosmos.png          0.9 1 0 0 0 0 -1 1 0 0 0 0 0 0 0.18
-bglayer     data/bgs/temple3D-boss/gemini-parallax-stars.png  0.45 1 0 0 0 0 -1 1 1 0 0 0 0 0 0.65
+background  data/bgs/temple3D-boss/gemini-parallax-stars.png  1 1 0 0 0 0 -1 1 0 0 0 0 0 0 0
+bglayer     data/bgs/temple3D-boss/gemini-cosmos.png          1 1 0 0 0 0 -1 1 1 1 0 0 0 0 0
 panel       data/bgs/temple3D-boss/gemini-illusion-hall.png
-bgspeed 0.8 0
+updatedscript data/bgs/temple3D-boss/galaxy_scroll.c
 
 
 order           a
@@ -39,7 +39,7 @@ coords      411 89
 at          0
 
 spawn       horloge-flame
-coords      430 47
+coords      430 44
 at          0
 
 

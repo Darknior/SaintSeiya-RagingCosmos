@@ -1,6 +1,6 @@
 name        cassios_support
 type        none
-shadow      0
+gfxshadow           1 4
 lifespan    1.5
 
 anim idle

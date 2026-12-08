@@ -15,6 +15,7 @@ anim idle
 
 		delay	50
 	@cmd setVar "line1" "What happened?"
+	@cmd setVar "aiolia" "rise"
 	@cmd setVar "line2" ""
 	@cmd setVar "line3" ""
 	@cmd setVar "line4" ""

@@ -9,7 +9,7 @@ lifespan 6
 anim	idle
 	loop	1
 	delay	5
-	offset	800 0
+	offset	876 16
 	drawmethod alpha 1
         drawmethod  channel 0.5
 	frame	data/chars/camus/special/camus_lights/camus_lights0.png
