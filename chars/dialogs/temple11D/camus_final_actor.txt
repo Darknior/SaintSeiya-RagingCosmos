@@ -1,0 +1,42 @@
+name camus_final_actor
+type text
+gfxshadow 1 4
+palette data/chars/camus/palettes/palette1.png
+
+anim idle
+    loop 1
+    delay 16
+    offset 56 128
+    frame data/chars/camus/idle1.png
+    frame data/chars/camus/idle2.png
+    frame data/chars/camus/idle3.png
+    frame data/chars/camus/idle4.png
+    frame data/chars/camus/idle5.png
+    frame data/chars/camus/idle4.png
+    frame data/chars/camus/idle3.png
+    frame data/chars/camus/idle2.png
+
+anim follow1
+    loop 0
+    delay 10
+    offset 81 150
+    frame data/chars/camus/special21.png
+    frame data/chars/camus/special22.png
+    frame data/chars/camus/special23.png
+    frame data/chars/camus/special24.png
+    frame data/chars/camus/special25.png
+    frame data/chars/camus/special26.png
+    frame data/chars/camus/special27.png
+    delay -1000
+    frame data/chars/camus/special28.png
+
+anim follow2
+    loop 0
+    delay 11
+    offset 97 127
+    frame data/chars/camus/fall1.png
+    frame data/chars/camus/fall2.png
+    frame data/chars/camus/fall3.png
+    frame data/chars/camus/fall4.png
+    delay -1000
+    frame data/chars/camus/fall5.png

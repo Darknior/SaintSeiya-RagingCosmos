@@ -4,7 +4,7 @@ subtype			noskip
 setlayer		100000001
 shadow			0
 ondrawscript	data/scripts/dialogs/dialog.c
-animationscript	data/scripts/dialogs/animation.c
+animationscript	data/chars/dialogs/temple11D/camus_final.c
 
 anim idle
 	loop	0
@@ -23,6 +23,12 @@ anim idle
 	delay 500
 	frame	data/chars/dialogs/textbox.png
 
+	delay 65
+	@cmd setVar "line1" NULL()
+	@cmd collapseCamusFinal
+	frame	data/chars/dialogs/empty.png
+
+	delay 500
 	@cmd setVar "line1" "Thank you my master..."
 	@cmd setVar "line2" "for all you have done for me..."
 	@cmd setVar "line3" ""
@@ -39,6 +45,10 @@ anim idle
 	@cmd setVar "portraitName" "empty"
 	@cmd setVar "portraitSide" "right"
 	@cmd setVar "dialog_entity" NULL()
+	@cmd collapseHyogaFinal
+	delay 90
+	frame	data/chars/dialogs/empty.png
+
 	@cmd finishlevel
 	@cmd suicide
 	delay 50

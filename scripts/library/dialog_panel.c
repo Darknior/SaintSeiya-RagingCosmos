@@ -36,7 +36,42 @@ void drawDialoguePortrait(void name, int x, int y, int layer)
     if(getglobalvar(name) != NULL())drawsprite(getglobalvar(name), x, y, layer);
 }
 
-void drawDialoguePanel(void key, void portraitName, int portraitOnLeft,
+int dialoguePortraitOnLeft(void name, int authoredSide)
+{
+    if(strinfirst(name, "seiya") == name || strinfirst(name, "shiryu") == name ||
+       strinfirst(name, "hyoga") == name || strinfirst(name, "shun") == name ||
+       strinfirst(name, "ikki") == name)return 1;
+
+    if(name == "mu_tutorial" || strinfirst(name, "aldebaran") == name ||
+       strinfirst(name, "gemini") == name || strinfirst(name, "saga") == name ||
+       strinfirst(name, "deathmask") == name || strinfirst(name, "aiolia") == name ||
+       strinfirst(name, "shaka") == name || strinfirst(name, "milo") == name ||
+       strinfirst(name, "shura") == name || strinfirst(name, "camus") == name ||
+       strinfirst(name, "aphrodite") == name || strinfirst(name, "great_pope") == name)return 0;
+
+    return authoredSide;
+}
+
+int dialoguePortraitSize(void name)
+{
+    if(name == "empty")return 0;
+    // These icon families and the tutorial crop are 75 pixels square.
+    if(name == "mu_tutorial" || name == "marin1" ||
+       strinfirst(name, "athena") == name || strinfirst(name, "tremi") == name)return 75;
+    return 77;
+}
+
+void dialoguePanelLine(void key, int line, void a, void b, void c, void d)
+{
+    if(key != NULL())return getglobalvar("loc_line_" + line);
+    if(line == 0)return a;
+    if(line == 1)return b;
+    if(line == 2)return c;
+    return d;
+}
+
+void drawDialoguePanel(void key, void portraitName, int portraitOnLeft, int timeline,
+                       void frenchSprite,
                        void a, void b, void c, void d)
 {
     int count = 4;
@@ -48,41 +83,81 @@ void drawDialoguePanel(void key, void portraitName, int portraitOnLeft,
         if(b == "" && c == "" && d == "")count = 1;
     }
 
-    int width = 349;
-    int height = count * 18 + 22;
+    void self = getlocalvar("self");
+    void paragraph = key;
+    if(paragraph == NULL())paragraph = a + "|" + b + "|" + c + "|" + d;
+    paragraph = portraitName + "|" + paragraph;
+    int now = openborvariant("elapsed_time");
+    int pageTime = openborvariant("game_speed") * 5;
+    int pages = (count + 2) / 3;
+    if(getentityvar(self, "dialog_paged_text") != paragraph){
+        setentityvar(self, "dialog_paged_text", paragraph);
+        setentityvar(self, "dialog_paged_start", now);
+        int duration = pages * pageTime;
+        if(timeline){
+            changeentityproperty(self, "nextanim", now + duration);
+        }else{
+            changeentityproperty(self, "lifespancountdown", duration);
+            setglobalvar("mu_dialog_until", now + duration);
+        }
+    }
+    int page = 0;
+    if(pages > 1){
+        page = (now - getentityvar(self, "dialog_paged_start")) / pageTime;
+        if(page >= pages)page = pages - 1;
+    }
+    int firstLine = (page * count + pages - 1) / pages;
+    int rows = ((page + 1) * count + pages - 1) / pages - firstLine;
+
+    int portraitSize = dialoguePortraitSize(portraitName);
+    int onLeft = dialoguePortraitOnLeft(portraitName, portraitOnLeft);
+    int padding = 8;
+    // The frame adds 12 pixels on each side.
+    int width = 346;
+    int i;
+    int lineSpacing = 18;
+    int fontHeight = 13;
+    int height = rows * lineSpacing + 22;
     if(height < 102)height = 102;
 
     int x = (openborvariant("hresolution") - width) / 2;
     int y = 190;
-    int textX = x + 12;
-    int textY = y + (height - count * 18) / 2;
-    int portraitX = x + width - 86;
-    int layer = 1000000002;
+    int textY = y + (height - ((rows - 1) * lineSpacing + fontHeight)) / 2;
+    int portraitX = x + padding;
+    if(!onLeft)portraitX = x + width - padding - portraitSize;
 
-    if(portraitName != "empty" && portraitOnLeft){
-        portraitX = x + 12;
-        textX = x + 94;
-    }
-    if(portraitName == "mu_tutorial"){
-        // Preserve the tutorial catalogue's existing 258-pixel text lines.
-        textX = x + 8;
-        portraitX = x + width - 79;
-    }
+    int textLeft = x + padding;
+    if(portraitSize > 0 && onLeft)textLeft = portraitX + portraitSize + 10;
+    int layer = 1000000002;
 
     setdrawmethod(NULL(), 0, 256, 256, 0, 0, 0, 0);
     int blue = rgbcolor(13, 19, 32);
     drawbox(x, y, width, height, layer, blue, 6);
     drawbox(x, y, width, height, layer, blue, 6);
     drawGreekFrame(x, y, width, height, layer + 1);
-    drawDialoguePortrait(portraitName, portraitX, y + (height - 76) / 2, layer + 2);
+    drawDialoguePortrait(portraitName, portraitX, y + (height - portraitSize) / 2, layer + 2);
 
-    if(key != NULL()){
-        localizedParagraph(key, textX, textY, layer + 3);
-    }else{
-        drawstring(textX, textY, 5, a, layer + 3);
-        drawstring(textX, textY + 18, 5, b, layer + 3);
-        drawstring(textX, textY + 36, 5, c, layer + 3);
-        drawstring(textX, textY + 54, 5, d, layer + 3);
+    if(getglobalvar("ui_lang") == 1 && frenchSprite != NULL()){
+        void cacheKey = "dialog_fr_" + frenchSprite;
+        void sprite = getglobalvar(cacheKey);
+        if(sprite == NULL()){
+            void path = "data/sprites/localization/fr-text/" + frenchSprite;
+            sprite = loadsprite(path + ".png", path + "-mask.png");
+            if(sprite != NULL())setglobalvar(cacheKey, sprite);
+        }
+        if(sprite != NULL()){
+            changedrawmethod(NULL(), "enabled", 1);
+            changedrawmethod(NULL(), "clip", textLeft, textY, width - padding, rows * lineSpacing);
+            drawsprite(sprite, textLeft, textY - firstLine * lineSpacing, layer + 3);
+            changedrawmethod(NULL(), "clip", 0, 0, 0, 0);
+            changedrawmethod(NULL(), "enabled", 0);
+            return;
+        }
+    }
+
+    for(i = 0; i < rows; i++){
+        void line = dialoguePanelLine(key, firstLine + i, a, b, c, d);
+        if(line != "")drawstring(textLeft, textY + i * lineSpacing, 5, line, layer + 3);
     }
 }
 #endif

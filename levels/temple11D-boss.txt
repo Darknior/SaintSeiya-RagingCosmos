@@ -1,13 +1,17 @@
 noslow 1
+updatedscript data/bgs/temple11D-boss/frost-glints.c
 loadingbg		data/sprites/loading/loading_temple11.png 1 -51 405 460 999 999 0
 
 music		data/music/ryuseiken.ogg
 
-background      data/bgs/temple11D-boss/temple11_back.png      0.4 0 0 0 0 0 1 1 1 0 0 0 0 0 0 0
-panel		data/bgs/temple11D-boss/layer2.png
+background      data/bgs/temple11D-boss/aquarius-night-sky.png 1 1 0 0 0 0 1 1 0
+bglayer         data/bgs/temple11D-boss/aquarius-stars.png     1 1 0 0 0 0 1 1 1
+bglayer         data/bgs/temple11D-boss/aquarius-clouds-far.png  0.88 1 -1200 0 0 0 -1 1 1 0 0 0 0 0 1.4 0
+bglayer         data/bgs/temple11D-boss/aquarius-clouds-near.png 0.75 1 -1200 0 0 0 -1 1 1 0 0 0 0 0 2.1 0
+panel           data/bgs/temple11D-boss/aquarius-frost-colonnade.png
 fglayer         data/bgs/temple11D-boss/crystals.png        100 0.1 0 -20 100 0 0 1 1 1 1 0 0 0 0 0.5
-fglayer         data/bgs/temple11D-boss/clouds.png        -150 -0.4 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2
-fglayer         data/bgs/temple11D-boss/clouds.png        -25 -0.4 0 0 0 0 0 -1 -1 1 1 0 0 0 0 1
+fglayer         data/bgs/temple11D-boss/aquarius-frost-mist.png        -150 -0.4 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2
+fglayer         data/bgs/temple11D-boss/aquarius-frost-mist.png        -25 -0.4 0 0 0 0 0 -1 -1 1 1 0 0 0 0 1
 bgspeed -1 0
 # offscreenkill 10000
 order	a
@@ -43,10 +47,6 @@ at          0
 spawn       horloge-flame
 coords      430 44
 at          0
-
-spawn temple11columns
-coords	0 0
-at 0
 
 spawn           camus
 boss 			1

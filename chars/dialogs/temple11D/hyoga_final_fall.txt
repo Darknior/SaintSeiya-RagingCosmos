@@ -1,0 +1,31 @@
+name hyoga_final_fall
+type text
+gfxshadow 1 4
+palette none
+
+anim idle
+    loop 0
+    delay 7
+    offset 19 88
+    frame data/chars/dialogs/temple11D/hyoga-final-fall/hyo_3300-14.png
+    delay 10
+    offset 21 89
+    frame data/chars/dialogs/temple11D/hyoga-final-fall/hyo_3300-15.png
+    delay 22
+    offset 28 118
+    frame data/chars/dialogs/temple11D/hyoga-final-fall/hyo_3301-0.png
+    delay 10
+    offset 28 116
+    frame data/chars/dialogs/temple11D/hyoga-final-fall/hyo_3301-1.png
+    delay 8
+    offset 26 79
+    frame data/chars/dialogs/temple11D/hyoga-final-fall/hyo_3301-2.png
+    delay -1000
+    offset 26 12
+    frame data/chars/dialogs/temple11D/hyoga-final-fall/hyo_3301-3.png
+
+anim follow1
+    loop 0
+    delay -1000
+    offset 19 88
+    frame data/chars/dialogs/temple11D/hyoga-final-fall/hyo_3300-14.png

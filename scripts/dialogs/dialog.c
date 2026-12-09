@@ -23,7 +23,10 @@ void main()
     void c = getglobalvar("line3");
     void d = getglobalvar("line4");
     void portraitName = getglobalvar("portraitName");
-    if(a == NULL() || a == "" || portraitName == NULL())return;
+    if(a == NULL() || a == "" || portraitName == NULL()){
+        setentityvar(self, "dialog_paged_text", NULL());
+        return;
+    }
 
     void owner = getglobalvar("dialog_entity");
     if(owner != self){
@@ -36,12 +39,15 @@ void main()
     if(d == NULL())d = "";
     int page = nativeDialogPage(a, b, c, d);
     void key = NULL();
-    if(page >= 0)key = "dialog:" + page;
-    else{
+    void frenchSprite = NULL();
+    if(page >= 0){
+        key = "dialog:" + page;
+        frenchSprite = "dialog-" + page;
+    }else{
         a = nativeText(a);
         b = nativeText(b);
         c = nativeText(c);
         d = nativeText(d);
     }
-    drawDialoguePanel(key, portraitName, getglobalvar("portraitSide") == "left", a, b, c, d);
+    drawDialoguePanel(key, portraitName, getglobalvar("portraitSide") == "left", 1, frenchSprite, a, b, c, d);
 }

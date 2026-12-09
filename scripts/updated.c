@@ -327,7 +327,21 @@ void overlayFunction(void player, int pIndex)
 			drawsprite(getglobalvar("charIcon1"), xPos+xAdd, yPos1, layer1); //PLAYER CHARACTER ICON OVERLAY
 			setdrawmethod(NULL(),1,256,256,0,0,0,2);
 			drawstring(xPos+xAdd+18, 1+yText1, 0, nativeText("Cosmos"), layer1);
-			drawstring(xPos+xAdd+18, 1+yText2, 0, nativeText("Energy"), layer1);
+            if(getglobalvar("ui_lang") == 1){
+                void label = getglobalvar("hudEnergyFrench");
+                if(label == NULL()){
+                    label = loadsprite("data/sprites/localization/fr-text/energy.png",
+                                      "data/sprites/localization/fr-text/energy-mask.png");
+                    if(label != NULL())setglobalvar("hudEnergyFrench", label);
+                }
+                if(label != NULL()){
+                    setdrawmethod(NULL(),0,256,256,0,0,0,0);
+                    drawsprite(label, xPos+xAdd+18, 1+yText2, layer1);
+                    setdrawmethod(NULL(),1,256,256,0,0,0,2);
+                }
+            }else{
+                drawstring(xPos+xAdd+18, 1+yText2, 0, nativeText("Energy"), layer1);
+            }
 
 			//DRAW CUSTOM LIFE BARS
 			int pIndex		= getentityproperty(player, "playerindex");

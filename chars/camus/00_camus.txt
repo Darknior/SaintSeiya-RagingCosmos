@@ -88,6 +88,8 @@ load dialog_camus1
 load dialog_camus2
 load dialog_camus3
 load camus_idle
+load camus_final_actor
+load hyoga_final_fall
 
 #-- PALETTES --------------------------------------------------------
 
@@ -380,14 +382,10 @@ anim death
     frame    data/chars/camus/rise2.png
     frame    data/chars/camus/rise3.png
     frame    data/chars/camus/rise4.png
-    offset    56 143
-    frame    data/chars/camus/special21.png
-    frame    data/chars/camus/special22.png
-    frame    data/chars/camus/special23.png
-    frame    data/chars/camus/special24.png
+    offset    56 128
+    frame    data/chars/camus/idle1.png
     @cmd spawnDialog "dialog_camus2" 200 100
-    frame    data/chars/camus/death7.png
-    frame    data/chars/camus/death7.png
+    frame    data/chars/camus/idle1.png
 
 #// BLOOD / FIRE / ICE / SHOCK animations /////////////////////////////////////////////////
 

@@ -13,9 +13,9 @@ anim idle
 
     if(frame==1){
       changeentityproperty(self, "health", Health-1);
-      if(Health <= 0){
-        changeentityproperty(self,"lifespancountdown",-1);
-      }
+    }
+    if(Health <= 0 && openborvariant("elapsed_time") >= getglobalvar("mu_dialog_until")){
+      changeentityproperty(self,"lifespancountdown",-1);
     }
 @end_script
 	loop	1

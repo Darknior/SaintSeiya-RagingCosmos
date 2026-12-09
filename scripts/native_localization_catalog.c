@@ -2809,7 +2809,8 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==1)return "morir...";
    return "";}
   if(n==3){
-   if(line==0)return "Ah... Mas como?? Voc€ vai d...";
+   if(line==0)return "Ah... Mas como?? Voc€ vai";
+   if(line==1)return "d...";
    return "";}
   if(n==4){
    if(line==0)return "ƒ¸€Û€Û‚Ÿ…á„àõ‚ïŠ‰‚§„—ˆ¦...";
@@ -2831,13 +2832,14 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
   if(n==1){
    if(line==0)return "Aiolia ! Je suis heureux de te";
    if(line==1)return "revoir ! Nous pouvons";
-   if(line==2)return "compter sur ton aide, n€Øest-ce";
-   if(line==3)return "pas ?";
+   if(line==2)return "compter sur ton aide,";
+   if(line==3)return "n€Øest-ce pas ?";
    return "";}
   if(n==2){
-   if(line==0)return "€Aiolia! €Estoy feliz de verte!";
-   if(line==1)return "Podemos contar contigo para";
-   if(line==2)return "ayudarnos, €„verdad?";
+   if(line==0)return "€Aiolia! €Estoy feliz de";
+   if(line==1)return "verte! Podemos contar";
+   if(line==2)return "contigo para ayudarnos,";
+   if(line==3)return "€„verdad?";
    return "";}
   if(n==3){
    if(line==0)return "Aiolia! Estou feliz em ver";
@@ -2845,8 +2847,8 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==2)return "voc€ para nos ajudar, certo?";
    return "";}
   if(n==4){
-   if(line==0)return "ˆ…†›‚å‚ƒŠ……„„Ó‰ò‚Ìˆª‚ç‚§Š……„‚”ƒ—‚“…°…ñ";
-   if(line==1)return "‚§†€„°‚ó…„‚”Š†„“ƒ Š‰";
+   if(line==0)return "ˆ…†›‚å‚ƒŠ……„„Ó‰ò‚Ìˆª‚ç‚§Š……„‚”ƒ—‚“…°";
+   if(line==1)return "…ñ‚§†€„°‚ó…„‚”Š†„“ƒ Š‰";
    return "";}
   if(n==5){
    if(line==0)return "€š€¾€Ã€À€½€Ô! €´ €Å€µ€¹ €Ç€º€¶€Ô €·€½€¹€º€Ç€Ñ!";
@@ -2854,9 +2856,9 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==2)return "€·€µ€Í€È €Ä€Ã€Á€Ã€Î€Ñ, €·€º€Å€Â€Ã?";
    return "";}
   if(n==6){
-   if(line==0)return " ¢§İ Š…€å‚˜€â€€è€şƒú€ğ€â€€òŠ…€áƒ";
-   if(line==1)return "€ø€ç‡¥€ø€ú‚ó€ë€ş€éš™‰ß˜„€ğ€ş€â";
-   if(line==2)return "€ò–†?";
+   if(line==0)return " ¢§İ Š…€å‚˜€â€€è€şƒú€ğ€â€€òŠ…€á";
+   if(line==1)return "ƒ€ø€ç‡¥€ø€ú‚ó€ë€ş€éš™‰ß˜„€ğ";
+   if(line==2)return "€ş€â€ò–†?";
    return "";}
  }
  if(key=="dialog:4"){
@@ -2866,31 +2868,32 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==2)return "my might!!";
    return "";}
   if(n==1){
-   if(line==0)return "Tr€s bien, Hyoga ! Cette fois,";
-   if(line==1)return "je combattrai de toutes mes";
-   if(line==2)return "forces !";
+   if(line==0)return "Tr€s bien, Hyoga ! Cette";
+   if(line==1)return "fois, je combattrai de toutes";
+   if(line==2)return "mes forces !";
    return "";}
   if(n==2){
    if(line==0)return "€Muy bien, entre nosotros";
-   if(line==1)return "Hyoga! €€Esta vez luchar€ con";
-   if(line==2)return "todas mis fuerzas!!";
+   if(line==1)return "Hyoga! €€Esta vez luchar€";
+   if(line==2)return "con todas mis fuerzas!!";
    return "";}
   if(n==3){
    if(line==0)return "Tudo bem, entre n€“s Hyoga!";
-   if(line==1)return "Dessa vez vou lutar com todas";
-   if(line==2)return "as minhas for€Œas!!";
+   if(line==1)return "Dessa vez vou lutar com";
+   if(line==2)return "todas as minhas for€Œas!!";
    return "";}
   if(n==4){
-   if(line==0)return "ƒñƒ£Š†…„‚”ö‰Ã‚Ô†·Š…‰ƒ†™…„‚˜‚É‚î…†…ÑŠ…Š…";
+   if(line==0)return "ƒñƒ£Š†…„‚”ö‰Ã‚Ô†·Š…‰ƒ†™…„‚˜‚É‚î…†";
+   if(line==1)return "…ÑŠ…Š…";
    return "";}
   if(n==5){
-   if(line==0)return "€¤€µ€¹€Â€Ã, €Á€º€»€¹€È €Â€µ€Á€½, €®€Õ€¸€µ! €¦€µ";
-   if(line==1)return "€Ò€Ç€Ã€Ç €Å€µ€¼ €Ô €¶€È€¹€È €Æ€Å€µ€»€µ€Ç€Ñ€Æ€Ô";
-   if(line==2)return "€½€¼€Ã €·€Æ€º€Ê €Æ€½€À!!";
+   if(line==0)return "€¤€µ€¹€Â€Ã, €Á€º€»€¹€È €Â€µ€Á€½, €®€Õ€¸€µ!";
+   if(line==1)return "€¦€µ €Ò€Ç€Ã€Ç €Å€µ€¼ €Ô €¶€È€¹€È";
+   if(line==2)return "€Æ€Å€µ€»€µ€Ç€Ñ€Æ€Ô €½€¼€Ã €·€Æ€º€Ê €Æ€½€À!!";
    return "";}
   if(n==6){
-   if(line==0)return "€ï€ş€Ü€í€í€‡¥€ø€ú†°†·Š…‚„¿ˆ‚É‚î€…‡€â";
-   if(line==1)return "€ò!!";
+   if(line==0)return "€ï€ş€Ü€í€í€‡¥€ø€ú†°†·Š…‚„¿ˆ‚É‚î€…‡";
+   if(line==1)return "€â€ò!!";
    return "";}
  }
  if(key=="dialog:5"){
@@ -2911,16 +2914,16 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==1)return "ardente que sinto?";
    return "";}
   if(n==4){
-   if(line==0)return "‚Ÿ…á€Û€Û…„„üˆ®‚ç‡‡‰ƒğ†Õ†Ò‡‡„„†…á‚‹";
-   if(line==1)return "õŠ‰";
+   if(line==0)return "‚Ÿ…á€Û€Û…„„üˆ®‚ç‡‡‰ƒğ†Õ†Ò‡‡„„†…á";
+   if(line==1)return "‚‹õŠ‰";
    return "";}
   if(n==5){
    if(line==0)return "€¦€Ã... €Ì€Ç€Ã €Ò€Ç€Ã €¼€µ €¸€Ã€Å€Ô€Î€½€¾";
    if(line==1)return "€¿€Ã€Æ€Á€Ã€Æ €Ô €Ì€È€·€Æ€Ç€·€È€Ó?";
    return "";}
   if(n==6){
-   if(line==0)return "€ğ€æ€ğ...‡¥€ç„ü€ñ™€í‡†Õ€ä™„„†ˆ‚¤€";
-   if(line==1)return "€ò€æ?";
+   if(line==0)return "€ğ€æ€ğ...‡¥€ç„ü€ñ™€í‡†Õ€ä™„„†ˆ‚¤";
+   if(line==1)return "€€ò€æ?";
    return "";}
  }
  if(key=="dialog:6"){
@@ -2958,16 +2961,16 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==1)return "combat, Aiolia !";
    return "";}
   if(n==2){
-   if(line==0)return "Casios!! €€Esperar!! €Det€n la";
-   if(line==1)return "pelea ahora Aioria!";
+   if(line==0)return "Casios!! €€Esperar!! €Det€n";
+   if(line==1)return "la pelea ahora Aioria!";
    return "";}
   if(n==3){
    if(line==0)return "C€‰ssios!! Aguentar!! Pare a";
    if(line==1)return "luta agora, Aiolia!";
    return "";}
   if(n==4){
-   if(line==0)return "ƒ‚ˆ¥ƒí…ÔŠ…Š…ƒÉ…¯Š†‡­‡¼Š…Š…ˆ…†›‚å‚ƒŠ†‚·†…†";
-   if(line==1)return "…Ñƒ£Š…";
+   if(line==0)return "ƒ‚ˆ¥ƒí…ÔŠ…Š…ƒÉ…¯Š†‡­‡¼Š…Š…ˆ…†›‚å‚ƒŠ†‚·†";
+   if(line==1)return "…†…Ñƒ£Š…";
    return "";}
   if(n==5){
    if(line==0)return "€£€µ€Æ€Æ€½€Ã€Æ!! €¨€Ã€¹€Ã€»€¹€½!!";
@@ -2975,30 +2978,30 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==2)return "€š€¾€Ã€À€½€Ô!";
    return "";}
   if(n==6){
-   if(line==0)return "¨³§µŠ…Š……¯‡Ï€ò™Š…Š… ¢§İ €Ü‚€ò€ê…‡";
-   if(line==1)return "€â†’€ş€é€ù€ï€âŠ…";
+   if(line==0)return "¨³§µŠ…Š……¯‡Ï€ò™Š…Š… ¢§İ €Ü‚€ò€ê";
+   if(line==1)return "…‡€â†’€ş€é€ù€ï€âŠ…";
    return "";}
  }
  if(key=="dialog:8"){
   if(n==0){
    if(line==0)return "Congratulations Hyoga, you";
-   if(line==1)return "managed to use absolute zero,";
-   if(line==2)return "I have nothing more to teach";
-   if(line==3)return "you, you have exceeded your";
-   if(line==4)return "master...";
+   if(line==1)return "managed to use absolute";
+   if(line==2)return "zero, I have nothing more to";
+   if(line==3)return "teach you, you have";
+   if(line==4)return "exceeded your master...";
    return "";}
   if(n==1){
    if(line==0)return "F€licitations, Hyoga. Tu as";
-   if(line==1)return "atteint le z€ro absolu. Je n€Øai";
-   if(line==2)return "plus rien €ˆ t€Øapprendre : tu as";
-   if(line==3)return "surpass€ ton ma€‘tre€Û";
+   if(line==1)return "atteint le z€ro absolu. Je";
+   if(line==2)return "n€Øai plus rien €ˆ t€Øapprendre :";
+   if(line==3)return "tu as surpass€ ton ma€‘tre€Û";
    return "";}
   if(n==2){
    if(line==0)return "Felicidades Hyoga, lograste";
    if(line==1)return "usar el cero absoluto, no";
    if(line==2)return "tengo nada m€‰s que";
-   if(line==3)return "ense€’arte, has superado a tu";
-   if(line==4)return "maestro...";
+   if(line==3)return "ense€’arte, has superado a";
+   if(line==4)return "tu maestro...";
    return "";}
   if(n==3){
    if(line==0)return "Parab€ns Hyoga, voc€";
@@ -3008,8 +3011,8 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==4)return "superou seu mestre...";
    return "";}
   if(n==4){
-   if(line==0)return "„ïƒº‚Ô†·Š†‚§…ƒ‚ğ‚¨†÷û‡Ş„“‰×Š†…„†¶‚‹õƒ—";
-   if(line==1)return "…Ì‚§‡‡ûŠ†‚§„¬‡Ûˆèˆéû‚§‡‡ó‚Š€Û€Û";
+   if(line==0)return "„ïƒº‚Ô†·Š†‚§…ƒ‚ğ‚¨†÷û‡Ş„“‰×Š†…„†¶‚‹õ";
+   if(line==1)return "ƒ—…Ì‚§‡‡ûŠ†‚§„¬‡Ûˆèˆéû‚§‡‡ó‚Š€Û€Û";
    return "";}
   if(n==5){
    if(line==0)return "€¨€Ã€¼€¹€Å€µ€·€À€Ô€Ó, €®€Õ€¸€µ, €Ç€º€¶€º";
@@ -3020,26 +3023,29 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==5)return "€Á€µ€Æ€Ç€º€Å€µ...";
    return "";}
   if(n==6){
-   if(line==0)return "€å’€€ã†°†·€Ü‡Î„•‰×„¿‚¨€â€íƒ€ò€í";
-   if(line==1)return "€ç€€è€ø€Ü“€ã…Ì€ä™€íˆƒ€â€Ü„¯‚ûˆè";
-   if(line==2)return "€ä€ø€Û€Û€İ";
+   if(line==0)return "€å’€€ã†°†·€Ü‡Î„•‰×„¿‚¨€â€íƒ€ò€í";
+   if(line==1)return "€ç€€è€ø€Ü“€ã…Ì€ä™€íˆƒ€â€Ü„¯‚û";
+   if(line==2)return "ˆè€ä€ø€Û€Û€İ";
    return "";}
  }
  if(key=="dialog:9"){
   if(n==0){
    if(line==0)return "Courage... I have almost no";
    if(line==1)return "more strength but I have to";
-   if(line==2)return "reach the statue of Athena...";
+   if(line==2)return "reach the statue of";
+   if(line==3)return "Athena...";
    return "";}
   if(n==1){
-   if(line==0)return "Courage€Û Je n€Øai presque plus";
-   if(line==1)return "de forces, mais je dois";
-   if(line==2)return "atteindre la statue d€ØAth€na€Û";
+   if(line==0)return "Courage€Û Je n€Øai presque";
+   if(line==1)return "plus de forces, mais je dois";
+   if(line==2)return "atteindre la statue";
+   if(line==3)return "d€ØAth€na€Û";
    return "";}
   if(n==2){
    if(line==0)return "€†nimo... Ya casi no tengo";
-   if(line==1)return "fuerzas pero tengo que llegar";
-   if(line==2)return "a la estatua de Atenea...";
+   if(line==1)return "fuerzas pero tengo que";
+   if(line==2)return "llegar a la estatua de";
+   if(line==3)return "Atenea...";
    return "";}
   if(n==3){
    if(line==0)return "Coragem... Quase n€‹o tenho";
@@ -3048,26 +3054,27 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==3)return "Atena...";
    return "";}
   if(n==4){
-   if(line==0)return "‚ö†­€Û€Û…„‚Ù÷†¶…î‚î†­ûŠ†‚Ÿ…„„Ü‰ã‚çˆû";
-   if(line==1)return "‰Ó‚Ïƒø‰Õ‚¾€Û€Û";
+   if(line==0)return "‚ö†­€Û€Û…„‚Ù÷†¶…î‚î†­ûŠ†‚Ÿ…„„Ü‰ã‚ç";
+   if(line==1)return "ˆû‰Ó‚Ïƒø‰Õ‚¾€Û€Û";
    return "";}
   if(n==5){
-   if(line==0)return "€¥€È€»€º€Æ€Ç€·€µ... €ª€½€À €È €Á€º€Â€Ô €Ä€Ã€Ì€Ç€½";
-   if(line==1)return "€Â€º€Ç, €Â€Ã €Á€Â€º €Â€µ€¹€Ã €¹€Ã€¾€Ç€½ €¹€Ã";
-   if(line==2)return "€Æ€Ç€µ€Ç€È€½ €š€É€½€Â€Ğ...";
+   if(line==0)return "€¥€È€»€º€Æ€Ç€·€µ... €ª€½€À €È €Á€º€Â€Ô";
+   if(line==1)return "€Ä€Ã€Ì€Ç€½ €Â€º€Ç, €Â€Ã €Á€Â€º €Â€µ€¹€Ã";
+   if(line==2)return "€¹€Ã€¾€Ç€½ €¹€Ã €Æ€Ç€µ€Ç€È€½ €š€É€½€Â€Ğ...";
    return "";}
   if(n==6){
-   if(line==0)return "‚ö†®€Û“€ã‚îˆ‚ƒ€â€ë‚€Ü ½Á‚¾";
-   if(line==1)return "€ˆ™€æƒ€â€Û€İ";
+   if(line==0)return "‚ö†®€Û“€ã‚îˆ‚ƒ€â€ë‚€Ü ½Á";
+   if(line==1)return "‚¾€ˆ™€æƒ€â€Û€İ";
    return "";}
  }
  if(key=="dialog:10"){
   if(n==0){
-   if(line==0)return "Die Seiya! Lightning plasma...";
+   if(line==0)return "Die Seiya! Lightning";
+   if(line==1)return "plasma...";
    return "";}
   if(n==1){
-   if(line==0)return "Meurs, Seiya ! Par le Lightning";
-   if(line==1)return "Plasma !";
+   if(line==0)return "Meurs, Seiya ! Par le";
+   if(line==1)return "Lightning Plasma !";
    return "";}
   if(n==2){
    if(line==0)return "€Muere Seiya! Plasma";
@@ -3092,49 +3099,50 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
   if(n==0){
    if(line==0)return "Do you really think I would";
    if(line==1)return "have taken the risk of";
-   if(line==2)return "dirtying the statue of Athena";
-   if(line==3)return "inside my temple?";
+   if(line==2)return "dirtying the statue of";
+   if(line==3)return "Athena inside my temple?";
    return "";}
   if(n==1){
    if(line==0)return "Tu crois vraiment que je";
-   if(line==1)return "prendrais le risque de salir la";
-   if(line==2)return "statue d€ØAth€na qui se trouve";
-   if(line==3)return "dans mon temple ?";
+   if(line==1)return "prendrais le risque de salir";
+   if(line==2)return "la statue d€ØAth€na qui se";
+   if(line==3)return "trouve dans mon temple ?";
    return "";}
   if(n==2){
    if(line==0)return "€„De verdad crees que me";
-   if(line==1)return "habr€a arriesgado a ensuciar";
-   if(line==2)return "la estatua de Atenea dentro";
-   if(line==3)return "de mi templo?";
+   if(line==1)return "habr€a arriesgado a";
+   if(line==2)return "ensuciar la estatua de";
+   if(line==3)return "Atenea dentro de mi templo?";
    return "";}
   if(n==3){
    if(line==0)return "Voc€ realmente acha que eu";
-   if(line==1)return "teria corrido o risco de sujar a";
-   if(line==2)return "est€‰tua de Atena dentro do";
-   if(line==3)return "meu templo?";
+   if(line==1)return "teria corrido o risco de sujar";
+   if(line==2)return "a est€‰tua de Atena dentro";
+   if(line==3)return "do meu templo?";
    return "";}
   if(n==4){
-   if(line==0)return "‚§‡‡‡ˆÇò…„‚˜‚Ò‰Ë„Æ‡÷‡¢„¼‰¦‡‡‰Ó‚Ïƒø‰Õ";
-   if(line==1)return "‚¾ƒ Š‰";
+   if(line==0)return "‚§‡‡‡ˆÇò…„‚˜‚Ò‰Ë„Æ‡÷‡¢„¼‰¦‡‡‰Ó‚Ïƒø";
+   if(line==1)return "‰Õ‚¾ƒ Š‰";
    return "";}
   if(n==5){
    if(line==0)return "€¦€º€È€»€º€À€½ €Ç€Ğ €¹€È€Á€µ€º€Í€Ñ, €Ì€Ç€Ã €Ô";
-   if(line==1)return "€¶€Ğ €Å€½€Æ€¿€Â€È€À €½€Æ€Ä€µ€Ì€¿€µ€Ç€Ñ €Æ€Ç€µ€Ç€È€Ó";
-   if(line==2)return "€š€É€½€Â€Ğ €·€Â€È€Ç€Å€½ €Á€Ã€º€¸€Ã €Ê€Å€µ€Á€µ?";
+   if(line==1)return "€¶€Ğ €Å€½€Æ€¿€Â€È€À €½€Æ€Ä€µ€Ì€¿€µ€Ç€Ñ";
+   if(line==2)return "€Æ€Ç€µ€Ç€È€Ó €š€É€½€Â€Ğ €·€Â€È€Ç€Å€½ €Á€Ã€º€¸€Ã";
+   if(line==3)return "€Ê€Å€µ€Á€µ?";
    return "";}
   if(n==6){
-   if(line==0)return "‡¥€ç„”‰É‚Ğ‡ ½Á‚¾†²€òƒ„‰Ì‚Ò€ğ€ø";
-   if(line==1)return "…õ„Í„„ä€â€ò€æ?";
+   if(line==0)return "‡¥€ç„”‰É‚Ğ‡ ½Á‚¾†²€òƒ„‰Ì‚Ò€ğ";
+   if(line==1)return "€ø…õ„Í„„ä€â€ò€æ?";
    return "";}
  }
  if(key=="dialog:12"){
   if(n==0){
-   if(line==0)return "Does that mean the temple is";
-   if(line==1)return "empty?";
+   if(line==0)return "Does that mean the temple";
+   if(line==1)return "is empty?";
    return "";}
   if(n==1){
-   if(line==0)return "Cela signifie-t-il que ce temple";
-   if(line==1)return "est vide ?";
+   if(line==0)return "Cela signifie-t-il que ce";
+   if(line==1)return "temple est vide ?";
    return "";}
   if(n==2){
    if(line==0)return "€„Eso significa que el templo";
@@ -3152,30 +3160,31 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==1)return "€Ä€È€Æ€Ç?";
    return "";}
   if(n==6){
-   if(line==0)return "€â€ã€íˆ‡¢‡¡ˆ‡°€â€ş€â™‡€€ğ•€ã";
-   if(line==1)return "€æŠ‰";
+   if(line==0)return "€â€ã€íˆ‡¢‡¡ˆ‡°€â€ş€â™‡€€ğ•";
+   if(line==1)return "€ã€æŠ‰";
    return "";}
  }
  if(key=="dialog:13"){
   if(n==0){
-   if(line==0)return "Even though I can't see you, I";
-   if(line==1)return "sense your evil energy, your";
-   if(line==2)return "dark soul puts the reputation";
-   if(line==3)return "of the Golden Knights to";
-   if(line==4)return "shame!";
+   if(line==0)return "Even though I can't see you,";
+   if(line==1)return "I sense your evil energy,";
+   if(line==2)return "your dark soul puts the";
+   if(line==3)return "reputation of the Golden";
+   if(line==4)return "Knights to shame!";
    return "";}
   if(n==1){
-   if(line==0)return "M€me sans te voir, je ressens";
-   if(line==1)return "ton €nergie mal€fique. Ton";
-   if(line==2)return "€Šme sombre d€shonore les";
-   if(line==3)return "Chevaliers d€ØOr !";
+   if(line==0)return "M€me sans te voir, je";
+   if(line==1)return "ressens ton €nergie";
+   if(line==2)return "mal€fique. Ton €Šme sombre";
+   if(line==3)return "d€shonore les Chevaliers";
+   if(line==4)return "d€ØOr !";
    return "";}
   if(n==2){
-   if(line==0)return "Aunque no puedo verte, siento";
-   if(line==1)return "tu energ€a maligna, €tu alma";
-   if(line==2)return "oscura averg€˜enza la";
-   if(line==3)return "reputaci€“n de los Caballeros";
-   if(line==4)return "Dorados!";
+   if(line==0)return "Aunque no puedo verte,";
+   if(line==1)return "siento tu energ€a maligna,";
+   if(line==2)return "€tu alma oscura averg€˜enza";
+   if(line==3)return "la reputaci€“n de los";
+   if(line==4)return "Caballeros Dorados!";
    return "";}
   if(n==3){
    if(line==0)return "Mesmo que eu n€‹o possa ver";
@@ -3185,9 +3194,9 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==4)return "Cavaleiros de Ouro!";
    return "";}
   if(n==4){
-   if(line==0)return "ˆ”†Ô‡ç‚ç‚§Š†‚Ÿ…„„üƒ‘‚çû‚§‡‡‰Ÿ„ñ‡ö‰©Š†";
-   if(line==1)return "‚§‡‡‰ş…é†Ğ‰óˆÉ‰ı‰ªƒÄ…Ñƒ×‡‡ƒƒÙŠ‚†Ôƒç";
-   if(line==2)return "ˆ„Š…";
+   if(line==0)return "ˆ”†Ô‡ç‚ç‚§Š†‚Ÿ…„„üƒ‘‚çû‚§‡‡‰Ÿ„ñ‡ö";
+   if(line==1)return "‰©Š†‚§‡‡‰ş…é†Ğ‰óˆÉ‰ı‰ªƒÄ…Ñƒ×‡‡ƒƒÙŠ‚";
+   if(line==2)return "†Ôƒçˆ„Š…";
    return "";}
   if(n==5){
    if(line==0)return "€®€Ã€Ç€Ñ €Ô €½ €Â€º €·€½€»€È €Ç€º€¶€Ô, €Ô";
@@ -3197,9 +3206,9 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==4)return "€¡€Ã€À€Ã€Ç€Ğ€Ê €©€Ğ€Ë€µ€Å€º€¾!";
    return "";}
   if(n==6){
-   if(line==0)return "ƒ÷ˆˆ¨€äƒ€é€ş“€Ü€áƒ€ø‡‰Ÿ„ôƒ¥ÄŞ«";
-   if(line==1)return "ã„ü€ñ€ò€Ü€áƒ€ø‡…é€â‰óˆ‰ı‰ª‡ğ‰Àƒ×";
-   if(line==2)return "‡ƒƒÙ„í€ñ™‚€€òŠ…";
+   if(line==0)return "ƒ÷ˆˆ¨€äƒ€é€ş“€Ü€áƒ€ø‡‰Ÿ„ôƒ¥ÄŞ";
+   if(line==1)return "«ã„ü€ñ€ò€Ü€áƒ€ø‡…é€â‰óˆ‰ı‰ª‡ğ";
+   if(line==2)return "‰Àƒ×‡ƒƒÙ„í€ñ™‚€€òŠ…";
    return "";}
  }
  if(key=="dialog:14"){
@@ -3227,8 +3236,8 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==3)return "pr€“prias m€‹os!";
    return "";}
   if(n==4){
-   if(line==0)return "‚§ƒ«ƒÀ†¨„Ê‰éƒ‘…‡Ÿ‡‡‡ù‰¢„£‚…„‚ˆ……ù";
-   if(line==1)return "†¡‡‡‚ŠŠ…";
+   if(line==0)return "‚§ƒ«ƒÀ†¨„Ê‰éƒ‘…‡Ÿ‡‡‡ù‰¢„£‚…„‚ˆ…";
+   if(line==1)return "…ù†¡‡‡‚ŠŠ…";
    return "";}
   if(n==5){
    if(line==0)return "€£€µ€»€¹€Ã€º €½€¼€Á€È€Ì€º€Â€Â€Ã€º €À€½€Ë€Ã";
@@ -3237,24 +3246,24 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==3)return "€Æ€Ã€¶€Æ€Ç€·€º€Â€Â€Ğ€Á€½ €Å€È€¿€µ€Á€½!";
    return "";}
   if(n==6){
-   if(line==0)return "€áƒ€ø‡ƒ«˜‡…­ƒ¹€ïš€ø‰àˆ€ò€ş€Ü‡¥";
-   if(line==1)return "€ç€í‡…€†¥€ğ€ø†ü‡“‡€€òŠ…";
+   if(line==0)return "€áƒ€ø‡ƒ«˜‡…­ƒ¹€ïš€ø‰àˆ€ò€ş€Ü";
+   if(line==1)return "‡¥€ç€í‡…€†¥€ğ€ø†ü‡“‡€€òŠ…";
    return "";}
  }
  if(key=="dialog:15"){
   if(n==0){
-   if(line==0)return "Farewell Shun! You will suffer";
-   if(line==1)return "my most fearsome attack, the";
-   if(line==2)return "evil white rose! This rose will";
-   if(line==3)return "absorb your heart's blood and";
-   if(line==4)return "kill you!";
+   if(line==0)return "Farewell Shun! You will";
+   if(line==1)return "suffer my most fearsome";
+   if(line==2)return "attack, the evil white rose!";
+   if(line==3)return "This rose will absorb your";
+   if(line==4)return "heart's blood and kill you!";
    return "";}
   if(n==1){
    if(line==0)return "Adieu, Shun ! Subis mon";
-   if(line==1)return "attaque la plus redoutable : la";
-   if(line==2)return "rose blanche ! Elle absorbera";
-   if(line==3)return "le sang de ton c€™ur jusqu€Ø€ˆ te";
-   if(line==4)return "tuer !";
+   if(line==1)return "attaque la plus redoutable :";
+   if(line==2)return "la rose blanche ! Elle";
+   if(line==3)return "absorbera le sang de ton";
+   if(line==4)return "c€™ur jusqu€Ø€ˆ te tuer !";
    return "";}
   if(n==2){
    if(line==0)return "€Adi€“s Shun! €Sufrir€‰s mi";
@@ -3264,29 +3273,30 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==4)return "tu coraz€“n y te matar€‰!";
    return "";}
   if(n==3){
-   if(line==0)return "Adeus Shun! Voc€ sofrer€‰ meu";
-   if(line==1)return "ataque mais tem€vel, a";
+   if(line==0)return "Adeus Shun! Voc€ sofrer€‰";
+   if(line==1)return "meu ataque mais tem€vel, a";
    if(line==2)return "malvada rosa branca! Esta";
-   if(line==3)return "rosa vai absorver o sangue do";
-   if(line==4)return "seu cora€Œ€‹o e te matar!";
+   if(line==3)return "rosa vai absorver o sangue";
+   if(line==4)return "do seu cora€Œ€‹o e te matar!";
    return "";}
   if(n==4){
-   if(line==0)return "‚Ñˆªˆ€Š…‚§„—‰œƒ‘…„…íƒ—„â‡‡…Å‚ßŠ†‰Ÿ„ñ‡‡‡†";
-   if(line==1)return "†î†òŠ…‰ƒ…÷†î†ò‚˜ƒ¦…Ä‚§‡‡„Ûˆ˜„µ…ù†¡‚§Š…";
+   if(line==0)return "‚Ñˆªˆ€Š…‚§„—‰œƒ‘…„…íƒ—„â‡‡…Å‚ßŠ†‰Ÿ„ñ";
+   if(line==1)return "‡‡‡††î†òŠ…‰ƒ…÷†î†ò‚˜ƒ¦…Ä‚§‡‡„Ûˆ˜„µ…ù";
+   if(line==2)return "†¡‚§Š…";
    return "";}
   if(n==5){
    if(line==0)return "€¨€Å€Ã€Î€µ€¾, €°€È€Â! €«€Ğ";
    if(line==1)return "€Ä€Ã€Æ€Ç€Å€µ€¹€µ€º€Í€Ñ €Ã€Ç €Á€Ã€º€¾ €Æ€µ€Á€Ã€¾";
-   if(line==2)return "€Æ€Ç€Å€µ€Í€Â€Ã€¾ €µ€Ç€µ€¿€½ €× €¼€À€Ã€¾ €¶€º€À€Ã€¾";
-   if(line==3)return "€Å€Ã€¼€Ğ! €³€Ç€µ €Å€Ã€¼€µ €Ä€Ã€¸€À€Ã€Ç€½€Ç";
-   if(line==4)return "€¿€Å€Ã€·€Ñ €Ç€·€Ã€º€¸€Ã €Æ€º€Å€¹€Ë€µ €½ €È€¶€Ñ€º€Ç";
-   if(line==5)return "€Ç€º€¶€Ô!";
+   if(line==2)return "€Æ€Ç€Å€µ€Í€Â€Ã€¾ €µ€Ç€µ€¿€½ €× €¼€À€Ã€¾";
+   if(line==3)return "€¶€º€À€Ã€¾ €Å€Ã€¼€Ğ! €³€Ç€µ €Å€Ã€¼€µ";
+   if(line==4)return "€Ä€Ã€¸€À€Ã€Ç€½€Ç €¿€Å€Ã€·€Ñ €Ç€·€Ã€º€¸€Ã";
+   if(line==5)return "€Æ€º€Å€¹€Ë€µ €½ €È€¶€Ñ€º€Ç €Ç€º€¶€Ô!";
    return "";}
   if(n==6){
    if(line==0)return "€ï—‰³ÚâŠ…ˆİ†–ˆ‡¥‡…í“„ê›€ğ€â…Å";
-   if(line==1)return "…¿€Ü‰Ÿ„ôƒ‡†ˆ’ˆ‘„ˆ¨ˆœš™€ù›€ãŠ…€í‡";
-   if(line==2)return "ÆÜˆ€áƒ€ø‡„Û‡ú‡ˆ˜ƒ¦ƒ€ğ€ş€áƒ€ø";
-   if(line==3)return "†¥€ğ€ò!";
+   if(line==1)return "…¿€Ü‰Ÿ„ôƒ‡†ˆ’ˆ‘„ˆ¨ˆœš™€ù›€ãŠ…€í";
+   if(line==2)return "‡ÆÜˆ€áƒ€ø‡„Û‡ú‡ˆ˜ƒ¦ƒ€ğ€ş€á";
+   if(line==3)return "ƒ€ø†¥€ğ€ò!";
    return "";}
  }
  if(key=="dialog:16"){
@@ -3337,21 +3347,22 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
  }
  if(key=="dialog:18"){
   if(n==0){
-   if(line==0)return "Here are the golden knight of";
-   if(line==1)return "Gemini! This temple semble to";
-   if(line==2)return "float in another dimension";
-   if(line==3)return "and has no exit!";
+   if(line==0)return "Here are the golden knight";
+   if(line==1)return "of Gemini! This temple";
+   if(line==2)return "semble to float in another";
+   if(line==3)return "dimension and has no exit!";
    return "";}
   if(n==1){
    if(line==0)return "Voici le Chevalier d€ØOr des";
    if(line==1)return "G€meaux ! Ce temple semble";
    if(line==2)return "flotter dans une autre";
-   if(line==3)return "dimension, sans aucune issue !";
+   if(line==3)return "dimension, sans aucune";
+   if(line==4)return "issue !";
    return "";}
   if(n==2){
-   if(line==0)return "€Aqu€ est€‰ el caballero dorado";
-   if(line==1)return "de G€minis! €Este templo";
-   if(line==2)return "parece flotar en otra";
+   if(line==0)return "€Aqu€ est€‰ el caballero";
+   if(line==1)return "dorado de G€minis! €Este";
+   if(line==2)return "templo parece flotar en otra";
    if(line==3)return "dimensi€“n y no tiene salida!";
    return "";}
   if(n==3){
@@ -3361,31 +3372,34 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==3)return "dimens€‹o e n€‹o tem sa€da!";
    return "";}
   if(n==4){
-   if(line==0)return "‰ƒ‰¦…áƒŒƒû„À‡‡‰ı‰ª‰ğƒ×Š…‰ƒ„À„”„¼„œ‚¾†Í";
-   if(line==1)return "†¾ƒÅƒ•äğ‡â„¿Š††¶…î‚Şƒ”Š…";
+   if(line==0)return "‰ƒ‰¦…áƒŒƒû„À‡‡‰ı‰ª‰ğƒ×Š…‰ƒ„À„”„¼„œ‚¾";
+   if(line==1)return "†Í†¾ƒÅƒ•äğ‡â„¿Š††¶…î‚Şƒ”Š…";
    return "";}
   if(n==5){
    if(line==0)return "€œ€Ã€Ç €¼€Ã€À€Ã€Ç€Ã€¾ €Å€Ğ€Ë€µ€Å€Ñ";
-   if(line==1)return "€›€À€½€¼€Â€º€Ë€Ã€·! €³€Ç€Ã€Ç €Ê€Å€µ€Á €Æ€À€Ã€·€Â€Ã";
-   if(line==2)return "€Ä€µ€Å€½€Ç €· €¹€Å€È€¸€Ã€Á €½€¼€Á€º€Å€º€Â€½€½ €½";
-   if(line==3)return "€Â€º €½€Á€º€º€Ç €·€Ğ€Ê€Ã€¹€µ!";
+   if(line==1)return "€›€À€½€¼€Â€º€Ë€Ã€·! €³€Ç€Ã€Ç €Ê€Å€µ€Á";
+   if(line==2)return "€Æ€À€Ã€·€Â€Ã €Ä€µ€Å€½€Ç €· €¹€Å€È€¸€Ã€Á";
+   if(line==3)return "€½€¼€Á€º€Å€º€Â€½€½ €½ €Â€º €½€Á€º€º€Ç";
+   if(line==4)return "€·€Ğ€Ê€Ã€¹€µ!";
    return "";}
   if(n==6){
-   if(line==0)return "€í€ú—ˆƒŒƒû„À‡‰ı‰ª‰íƒ×Š…€í‡„”‰Éˆ‡‚";
-   if(line==1)return "†™‚Â„†¾€â€ş€â™–€ã€€Ü‚Şƒ”€ç€á˜€ô";
-   if(line==2)return "€İ";
+   if(line==0)return "€í€ú—ˆƒŒƒû„À‡‰ı‰ª‰íƒ×Š…€í‡„”‰Éˆ";
+   if(line==1)return "‡‚†™‚Â„†¾€â€ş€â™–€ã€€Ü‚Şƒ”€ç€á˜";
+   if(line==2)return "€ô€İ";
    return "";}
  }
  if(key=="dialog:19"){
   if(n==0){
-   if(line==0)return "Hold on! I've been waiting for";
-   if(line==1)return "this moment for too long! It's";
-   if(line==2)return "up to me to kill Seiya!";
+   if(line==0)return "Hold on! I've been waiting";
+   if(line==1)return "for this moment for too";
+   if(line==2)return "long! It's up to me to kill";
+   if(line==3)return "Seiya!";
    return "";}
   if(n==1){
-   if(line==0)return "Attends ! J€Øattends ce moment";
-   if(line==1)return "depuis trop longtemps. C€Øest";
-   if(line==2)return "€ˆ moi de tuer Seiya !";
+   if(line==0)return "Attends ! J€Øattends ce";
+   if(line==1)return "moment depuis trop";
+   if(line==2)return "longtemps. C€Øest €ˆ moi de";
+   if(line==3)return "tuer Seiya !";
    return "";}
   if(n==2){
    if(line==0)return "€Esperar! €He estado";
@@ -3401,8 +3415,8 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==3)return "Seiya!";
    return "";}
   if(n==4){
-   if(line==0)return "ƒÉ…¯Š†‡­‡¼Š……„‡¼‰ƒä‚ê„¬‡ÛƒäôûŠ……ù†¡ƒÄ";
-   if(line==1)return "ƒ´…á…„‡‡şŠ…";
+   if(line==0)return "ƒÉ…¯Š†‡­‡¼Š……„‡¼‰ƒä‚ê„¬‡ÛƒäôûŠ……ù†¡";
+   if(line==1)return "ƒÄƒ´…á…„‡‡şŠ…";
    return "";}
   if(n==5){
    if(line==0)return "€¨€Ã€¹€Ã€»€¹€½! €´ €Æ€À€½€Í€¿€Ã€Á €¹€Ã€À€¸€Ã";
@@ -3418,36 +3432,37 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
   if(n==0){
    if(line==0)return "How can you say such";
    if(line==1)return "nonsense! Saori Kido is the";
-   if(line==2)return "reincarnation of Athena! You";
-   if(line==3)return "have the wrong enemy, we";
-   if(line==4)return "are trying to save her!";
+   if(line==2)return "reincarnation of Athena!";
+   if(line==3)return "You have the wrong enemy,";
+   if(line==4)return "we are trying to save her!";
    return "";}
   if(n==1){
    if(line==0)return "Comment peux-tu dire cela ?";
    if(line==1)return "Saori Kido est la";
-   if(line==2)return "r€incarnation d€ØAth€na ! Tu te";
-   if(line==3)return "trompes d€Øennemis : nous";
+   if(line==2)return "r€incarnation d€ØAth€na ! Tu";
+   if(line==3)return "te trompes d€Øennemis : nous";
    if(line==4)return "essayons de la sauver !";
    return "";}
   if(n==2){
    if(line==0)return "€C€“mo puedes decir";
-   if(line==1)return "semejantes tonter€as! €Saori";
-   if(line==2)return "Kido es la reencarnaci€“n de";
-   if(line==3)return "Atenea! €Tienes el enemigo";
-   if(line==4)return "equivocado, estamos tratando";
-   if(line==5)return "de salvarla!";
+   if(line==1)return "semejantes tonter€as!";
+   if(line==2)return "€Saori Kido es la";
+   if(line==3)return "reencarnaci€“n de Atenea!";
+   if(line==4)return "€Tienes el enemigo";
+   if(line==5)return "equivocado, estamos";
+   if(line==6)return "tratando de salvarla!";
    return "";}
   if(n==3){
    if(line==0)return "Como voc€ pode dizer tal";
    if(line==1)return "bobagem! Saori Kido € a";
-   if(line==2)return "reencarna€Œ€‹o de Atena! Voc€";
-   if(line==3)return "tem o inimigo errado, estamos";
-   if(line==4)return "tentando salv€‰-la!";
+   if(line==2)return "reencarna€Œ€‹o de Atena!";
+   if(line==3)return "Voc€ tem o inimigo errado,";
+   if(line==4)return "estamos tentando salv€‰-la!";
    return "";}
   if(n==4){
-   if(line==0)return "‚§„àõ‡öˆÕ‚Ş‰ƒ†Š‡‡„¾ˆÒŠ…ƒÍ…‰†µ‡Ù…á‰Ó‚Ï";
-   if(line==1)return "ƒø‡‡ˆôêŠ…‚§…–‰¹û…É‚ŠŠ†…„‚”†ƒÅ‚ô‚î…«…Ê";
-   if(line==2)return "ƒğŠ…";
+   if(line==0)return "‚§„àõ‡öˆÕ‚Ş‰ƒ†Š‡‡„¾ˆÒŠ…ƒÍ…‰†µ‡Ù…á‰Ó";
+   if(line==1)return "‚Ïƒø‡‡ˆôêŠ…‚§…–‰¹û…É‚ŠŠ†…„‚”†ƒÅ‚ô‚î";
+   if(line==2)return "…«…ÊƒğŠ…";
    return "";}
   if(n==5){
    if(line==0)return "€£€µ€¿ €Á€Ã€»€Â€Ã €¸€Ã€·€Ã€Å€½€Ç€Ñ €Ç€µ€¿€È€Ó";
@@ -3457,10 +3472,10 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==4)return "€Æ€Ä€µ€Æ€Ç€½!";
    return "";}
   if(n==6){
-   if(line==0)return "‚€ã€ğ€ş€öƒ‰€æ‰€æ€ğ€â€í€çˆ²€ä™";
-   if(line==1)return "‡€€ğ•€ãŠ…ƒÍ…Š†µ‡Òˆ ½Á‡†öšƒÜœ";
-   if(line==2)return "˜Š…€áƒ€ø‡…Ïˆ‰¿‰˜€û€ş€â€ò€Ü‡¥€ø€úˆ";
-   if(line==3)return "„Ğƒï…Ê€å€ã€ğ€ş€â€òŠ…";
+   if(line==0)return "‚€ã€ğ€ş€öƒ‰€æ‰€æ€ğ€â€í€çˆ²€ä";
+   if(line==1)return "™‡€€ğ•€ãŠ…ƒÍ…Š†µ‡Òˆ ½Á‡†öš";
+   if(line==2)return "ƒÜœ˜Š…€áƒ€ø‡…Ïˆ‰¿‰˜€û€ş€â€ò€Ü‡¥";
+   if(line==3)return "€ø€úˆ„Ğƒï…Ê€å€ã€ğ€ş€â€òŠ…";
    return "";}
  }
  if(key=="dialog:21"){
@@ -3468,8 +3483,9 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==0)return "How dare you come here to";
    if(line==1)return "the sanctuary! We both have";
    if(line==2)return "a revenge to take; it's my";
-   if(line==3)return "student cassios who deserved";
-   if(line==4)return "the pegasus armor!";
+   if(line==3)return "student cassios who";
+   if(line==4)return "deserved the pegasus";
+   if(line==5)return "armor!";
    return "";}
   if(n==1){
    if(line==0)return "Comment oses-tu venir au";
@@ -3479,36 +3495,37 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==4)return "l€Øarmure de P€gase !";
    return "";}
   if(n==2){
-   if(line==0)return "€„C€“mo te atreves a venir aqu€";
-   if(line==1)return "al santuario? Ambos tenemos";
-   if(line==2)return "una venganza que tomar; €Es";
-   if(line==3)return "mi alumno Cassios quien";
-   if(line==4)return "merec€a la armadura de";
-   if(line==5)return "Pegaso!";
+   if(line==0)return "€„C€“mo te atreves a venir";
+   if(line==1)return "aqu€ al santuario? Ambos";
+   if(line==2)return "tenemos una venganza que";
+   if(line==3)return "tomar; €Es mi alumno";
+   if(line==4)return "Cassios quien merec€a la";
+   if(line==5)return "armadura de Pegaso!";
    return "";}
   if(n==3){
-   if(line==0)return "Como voc€ ousa vir aqui para";
-   if(line==1)return "o santu€‰rio! Ambos temos uma";
-   if(line==2)return "vingan€Œa a realizar; € meu";
-   if(line==3)return "aluno Cassios que mereceu a";
-   if(line==4)return "armadura de P€gaso!";
+   if(line==0)return "Como voc€ ousa vir aqui";
+   if(line==1)return "para o santu€‰rio! Ambos";
+   if(line==2)return "temos uma vingan€Œa a";
+   if(line==3)return "realizar; € meu aluno";
+   if(line==4)return "Cassios que mereceu a";
+   if(line==5)return "armadura de P€gaso!";
    return "";}
   if(n==4){
-   if(line==0)return "‚§„†Ô…Í†€ƒÄƒÎŠ……„‚”‰¢…îƒİ‚‡‡…ø‚˜Šˆ  ‚²";
-   if(line==1)return "„×…©…îƒã‰ï‰´‡‡…á…„‡‡ƒş†öƒ‚ˆ¥ƒí…ÔŠ…";
+   if(line==0)return "‚§„†Ô…Í†€ƒÄƒÎŠ……„‚”‰¢…îƒİ‚‡‡…ø‚˜Šˆ  ";
+   if(line==1)return "‚²„×…©…îƒã‰ï‰´‡‡…á…„‡‡ƒş†öƒ‚ˆ¥ƒí…ÔŠ…";
    return "";}
   if(n==5){
-   if(line==0)return "€£€µ€¿ €Ç€Ğ €Ä€Ã€Æ€Á€º€À €Ä€Å€½€¾€Ç€½ €Æ€Ó€¹€µ, €·";
-   if(line==1)return "€Æ€·€Ô€Ç€½€À€½€Î€º! €¦€µ€Á €Ã€¶€Ã€½€Á €Â€È€»€Â€Ã";
-   if(line==2)return "€Ã€Ç€Ã€Á€Æ€Ç€½€Ç€Ñ; €Ò€Ç€Ã €Á€Ã€½ €È€Ì€º€Â€½€¿€½";
-   if(line==3)return "€£€µ€Æ€Æ€½€Ã €¼€µ€Æ€À€È€»€½€À€½ €¹€Ã€Æ€Ä€º€Ê€½";
-   if(line==4)return "€Ä€º€¸€µ€Æ€µ!";
+   if(line==0)return "€£€µ€¿ €Ç€Ğ €Ä€Ã€Æ€Á€º€À €Ä€Å€½€¾€Ç€½ €Æ€Ó€¹€µ,";
+   if(line==1)return "€· €Æ€·€Ô€Ç€½€À€½€Î€º! €¦€µ€Á €Ã€¶€Ã€½€Á";
+   if(line==2)return "€Â€È€»€Â€Ã €Ã€Ç€Ã€Á€Æ€Ç€½€Ç€Ñ; €Ò€Ç€Ã €Á€Ã€½";
+   if(line==3)return "€È€Ì€º€Â€½€¿€½ €£€µ€Æ€Æ€½€Ã €¼€µ€Æ€À€È€»€½€À€½";
+   if(line==4)return "€¹€Ã€Æ€Ä€º€Ê€½ €Ä€º€¸€µ€Æ€µ!";
    return "";}
   if(n==6){
-   if(line==0)return "‚€ã€ğ€ş€í€í„‡ğƒÎ„†€™€í€ç€€è€ø‡";
-   if(line==1)return "€€ğ•€ã€æŠ…‡¥€ø€úˆ‚€‚Š“„ÙˆÅ€ğƒ€ëš";
-   if(line==2)return "‰ƒ˜€ô€İ  Ğ©²µ‡‰¯‡’™‡ˆ‡¥";
-   if(line==3)return "‡†ö„Õ¨¼³§µ€€òŠ…";
+   if(line==0)return "‚€ã€ğ€ş€í€í„‡ğƒÎ„†€™€í€ç€€è€ø";
+   if(line==1)return "‡€€ğ•€ã€æŠ…‡¥€ø€úˆ‚€‚Š“„ÙˆÅ€ğƒ";
+   if(line==2)return "€ëš‰ƒ˜€ô€İ  Ğ©²µ‡‰¯‡’™";
+   if(line==3)return "‡ˆ‡¥‡†ö„Õ¨¼³§µ€€òŠ…";
    return "";}
  }
  if(key=="dialog:22"){
@@ -3517,12 +3534,12 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==1)return "meditation?";
    return "";}
   if(n==1){
-   if(line==0)return "Comment oses-tu troubler ma";
-   if(line==1)return "m€ditation ?";
+   if(line==0)return "Comment oses-tu troubler";
+   if(line==1)return "ma m€ditation ?";
    return "";}
   if(n==2){
-   if(line==0)return "€„C€“mo te atreves a perturbar";
-   if(line==1)return "mi meditaci€“n?";
+   if(line==0)return "€„C€“mo te atreves a";
+   if(line==1)return "perturbar mi meditaci€“n?";
    return "";}
   if(n==3){
    if(line==0)return "Como ousa perturbar minha";
@@ -3536,8 +3553,8 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==1)return "€Á€º€¹€½€Ç€µ€Ë€½€½?";
    return "";}
   if(n==6){
-   if(line==0)return "‚€ã€ğ€ş‡¥‡‡”„ù‰Ÿ‰õ€ò™€í€ç€€è™";
-   if(line==1)return "‡€€ò€æŠ‰";
+   if(line==0)return "‚€ã€ğ€ş‡¥‡‡”„ù‰Ÿ‰õ€ò™€í€ç€€è";
+   if(line==1)return "™‡€€ò€æŠ‰";
    return "";}
  }
  if(key=="dialog:23"){
@@ -3566,18 +3583,19 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
  if(key=="dialog:24"){
   if(n==0){
    if(line==0)return "I am Shura, Golden Knight of";
-   if(line==1)return "Capricorn! I am Athena's most";
-   if(line==2)return "trusted servant!";
+   if(line==1)return "Capricorn! I am Athena's";
+   if(line==2)return "most trusted servant!";
    return "";}
   if(n==1){
    if(line==0)return "Je suis Shura, Chevalier d€ØOr";
-   if(line==1)return "du Capricorne ! Je suis le plus";
-   if(line==2)return "fid€le serviteur d€ØAth€na !";
+   if(line==1)return "du Capricorne ! Je suis le";
+   if(line==2)return "plus fid€le serviteur";
+   if(line==3)return "d€ØAth€na !";
    return "";}
   if(n==2){
-   if(line==0)return "€Soy Shura, Caballero Dorado";
-   if(line==1)return "de Capricornio! €Soy el";
-   if(line==2)return "sirviente m€‰s confiable de";
+   if(line==0)return "€Soy Shura, Caballero";
+   if(line==1)return "Dorado de Capricornio! €Soy";
+   if(line==2)return "el sirviente m€‰s confiable de";
    if(line==3)return "Atenea!";
    return "";}
   if(n==3){
@@ -3587,8 +3605,8 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==3)return "confian€Œa de Atena!";
    return "";}
   if(n==4){
-   if(line==0)return "…„…á…½‡é„À‰ı‰ª‰ğƒ×‚­‡äŠ……„…á‰Ó‚Ïƒø…í‚¬";
-   if(line==1)return "‚—‡‡‚Œ‚ŠŠ…";
+   if(line==0)return "…„…á…½‡é„À‰ı‰ª‰ğƒ×‚­‡äŠ……„…á‰Ó‚Ïƒø…í";
+   if(line==1)return "‚¬‚—‡‡‚Œ‚ŠŠ…";
    return "";}
   if(n==5){
    if(line==0)return "€´ €°€È€Å€µ, €¡€Ã€À€Ã€Ç€Ã€¾ €©€Ğ€Ë€µ€Å€Ñ";
@@ -3596,25 +3614,25 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==2)return "€¹€Ã€·€º€Å€º€Â€Â€Ğ€¾ €Æ€À€È€¸€µ €š€É€½€Â€Ğ!";
    return "";}
   if(n==6){
-   if(line==0)return "‡¥ˆ„¤‡ç„À‡‰ı‰ª‰íƒ×³ÚÜ€€òŠ…‡¥ˆ ½";
-   if(line==1)return "Á‡…í“‚¬‰ß€€è™„Ö‡ë€€òŠ…";
+   if(line==0)return "‡¥ˆ„¤‡ç„À‡‰ı‰ª‰íƒ×³ÚÜ€€òŠ…‡¥ˆ ";
+   if(line==1)return "½Á‡…í“‚¬‰ß€€è™„Ö‡ë€€òŠ…";
    return "";}
  }
  if(key=="dialog:25"){
   if(n==0){
-   if(line==0)return "I am honored to see you again";
-   if(line==1)return "my master, Camus, knight of";
-   if(line==2)return "Aquarius!";
+   if(line==0)return "I am honored to see you";
+   if(line==1)return "again my master, Camus,";
+   if(line==2)return "knight of Aquarius!";
    return "";}
   if(n==1){
-   if(line==0)return "Je suis honor€ de vous revoir,";
-   if(line==1)return "ma€‘tre Camus, Chevalier du";
-   if(line==2)return "Verseau !";
+   if(line==0)return "Je suis honor€ de vous";
+   if(line==1)return "revoir, ma€‘tre Camus,";
+   if(line==2)return "Chevalier du Verseau !";
    return "";}
   if(n==2){
-   if(line==0)return "€Es un honor volver a verte mi";
-   if(line==1)return "maestro, Camus, caballero de";
-   if(line==2)return "Acuario!";
+   if(line==0)return "€Es un honor volver a verte";
+   if(line==1)return "mi maestro, Camus,";
+   if(line==2)return "caballero de Acuario!";
    return "";}
   if(n==3){
    if(line==0)return "Tenho a honra de v€-lo";
@@ -3622,8 +3640,8 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==2)return "Camus, cavaleiro de Aqu€‰rio!";
    return "";}
   if(n==4){
-   if(line==0)return "„ÓˆŒ„¶‚Ñ†™ˆª‚ç„óŠ†…„‡‡ó‚ŠŠ††¯†ô„À‰ğƒ×‚ñ";
-   if(line==1)return "‡ãŠ…";
+   if(line==0)return "„ÓˆŒ„¶‚Ñ†™ˆª‚ç„óŠ†…„‡‡ó‚ŠŠ††¯†ô„À‰ğƒ×";
+   if(line==1)return "‚ñ‡ãŠ…";
    return "";}
   if(n==5){
    if(line==0)return "€€À€Ô €Á€º€Â€Ô €¶€Ã€À€Ñ€Í€µ€Ô €Ì€º€Æ€Ç€Ñ";
@@ -3632,8 +3650,8 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==3)return "€œ€Ã€¹€Ã€À€º€Ô!";
    return "";}
   if(n==6){
-   if(line==0)return "Óµ¹ã€Ü†¯†ô„À‡‰íƒ×€Ü¨ÔÚ„€ø€å‚˜€â";
-   if(line==1)return "€€è€ş‚Æ†‡€€òŠ…";
+   if(line==0)return "Óµ¹ã€Ü†¯†ô„À‡‰íƒ×€Ü¨ÔÚ„€ø€å";
+   if(line==1)return "‚˜€â€€è€ş‚Æ†‡€€òŠ…";
    return "";}
  }
  if(key=="dialog:26"){
@@ -3662,55 +3680,57 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
  if(key=="dialog:27"){
   if(n==0){
    if(line==0)return "I can't do anything to help";
-   if(line==1)return "you. There's a room behind my";
-   if(line==2)return "throne which leads to the big";
-   if(line==3)return "statue of Athena! Direct the";
-   if(line==4)return "light from";
+   if(line==1)return "you. There's a room behind";
+   if(line==2)return "my throne which leads to";
+   if(line==3)return "the big statue of Athena!";
+   if(line==4)return "Direct the light from";
    return "";}
   if(n==1){
    if(line==0)return "Je ne peux rien faire pour";
    if(line==1)return "t€Øaider. Derri€re mon tr€”ne,";
    if(line==2)return "une salle m€ne €ˆ la statue";
-   if(line==3)return "d€ØAth€na. Dirige la lumi€re de";
+   if(line==3)return "d€ØAth€na. Dirige la lumi€re";
+   if(line==4)return "de";
    return "";}
   if(n==2){
    if(line==0)return "No puedo hacer nada para";
-   if(line==1)return "ayudarte. €Hay una habitaci€“n";
-   if(line==2)return "detr€‰s de mi trono que";
-   if(line==3)return "conduce a la gran estatua de";
-   if(line==4)return "Atenea! Dirigir la luz desde";
+   if(line==1)return "ayudarte. €Hay una";
+   if(line==2)return "habitaci€“n detr€‰s de mi";
+   if(line==3)return "trono que conduce a la gran";
+   if(line==4)return "estatua de Atenea! Dirigir la";
+   if(line==5)return "luz desde";
    return "";}
   if(n==3){
    if(line==0)return "N€‹o posso fazer nada para";
-   if(line==1)return "ajud€‰-lo. H€‰ uma sala atr€‰s do";
-   if(line==2)return "meu trono que leva €ˆ grande";
-   if(line==3)return "est€‰tua de Atena! Direcione a";
-   if(line==4)return "luz de";
+   if(line==1)return "ajud€‰-lo. H€‰ uma sala atr€‰s";
+   if(line==2)return "do meu trono que leva €ˆ";
+   if(line==3)return "grande est€‰tua de Atena!";
+   if(line==4)return "Direcione a luz de";
    return "";}
   if(n==4){
-   if(line==0)return "…„…Ú‡öò‚î„°‚ó‚§€İ…„‡‡†ë„Àƒ‰Û…îäğ…Œ";
-   if(line==1)return "‰ÃŠ†‰ƒŸ‰Ó‚Ïƒø‡‡ƒâ‰Õ‚¾Š…„—‚Æ‡×‡Œ…¸‚";
+   if(line==0)return "…„…Ú‡öò‚î„°‚ó‚§€İ…„‡‡†ë„Àƒ‰Û…îäğ";
+   if(line==1)return "…Œ‰ÃŠ†‰ƒŸ‰Ó‚Ïƒø‡‡ƒâ‰Õ‚¾Š…„—‚Æ‡×‡Œ…¸‚";
    return "";}
   if(n==5){
-   if(line==0)return "€´ €Â€½€Ì€º€Á €Â€º €Á€Ã€¸€È €·€µ€Á €Ä€Ã€Á€Ã€Ì€Ñ.";
-   if(line==1)return "€¡€µ €Á€Ã€½€Á €Ç€Å€Ã€Â€Ã€Á €º€Æ€Ç€Ñ";
-   if(line==2)return "€¿€Ã€Á€Â€µ€Ç€µ, €·€º€¹€È€Î€µ€Ô €¿ €¶€Ã€À€Ñ€Í€Ã€¾";
-   if(line==3)return "€Æ€Ç€µ€Ç€È€º €š€É€½€Â€Ğ! €¦€µ€Ä€Å€µ€·€Ñ€Ç€º";
-   if(line==4)return "€Æ€·€º€Ç €Ã€Ç";
+   if(line==0)return "€´ €Â€½€Ì€º€Á €Â€º €Á€Ã€¸€È €·€µ€Á";
+   if(line==1)return "€Ä€Ã€Á€Ã€Ì€Ñ. €¡€µ €Á€Ã€½€Á €Ç€Å€Ã€Â€Ã€Á";
+   if(line==2)return "€º€Æ€Ç€Ñ €¿€Ã€Á€Â€µ€Ç€µ, €·€º€¹€È€Î€µ€Ô €¿";
+   if(line==3)return "€¶€Ã€À€Ñ€Í€Ã€¾ €Æ€Ç€µ€Ç€È€º €š€É€½€Â€Ğ!";
+   if(line==4)return "€¦€µ€Ä€Å€µ€·€Ñ€Ç€º €Æ€·€º€Ç €Ã€Ç";
    return "";}
   if(n==6){
-   if(line==0)return "‡¥„ˆ‚¤“€€è€ô€İ‡¥‡†ê„À‡„Ô›„";
-   if(line==1)return "ƒâ€èƒ ½Á‚¾„€üƒ€ç™‰¡„ €ç€á˜€òŠ…";
-   if(line==2)return " ŠŠ€æ—‚ÆƒŸ€ë€ò";
+   if(line==0)return "‡¥„ˆ‚¤“€€è€ô€İ‡¥‡†ê„À‡„Ô›";
+   if(line==1)return "„ƒâ€èƒ ½Á‚¾„€üƒ€ç™‰¡„ €ç€á˜";
+   if(line==2)return "€òŠ… ŠŠ€æ—‚ÆƒŸ€ë€ò";
    return "";}
  }
  if(key=="dialog:28"){
   if(n==0){
    if(line==0)return "I didn't come here to hear";
-   if(line==1)return "your compliments! There's no";
-   if(line==2)return "time to lose, help us remove";
-   if(line==3)return "the arrow from Athena's";
-   if(line==4)return "heart!";
+   if(line==1)return "your compliments! There's";
+   if(line==2)return "no time to lose, help us";
+   if(line==3)return "remove the arrow from";
+   if(line==4)return "Athena's heart!";
    return "";}
   if(n==1){
    if(line==0)return "Je ne suis pas venu €couter";
@@ -3721,33 +3741,34 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
   if(n==2){
    if(line==0)return "€No vine aqu€ para escuchar";
    if(line==1)return "tus elogios! €No hay tiempo";
-   if(line==2)return "que perder, ay€–danos a quitar";
-   if(line==3)return "la flecha del coraz€“n de";
-   if(line==4)return "Atenea!";
+   if(line==2)return "que perder, ay€–danos a";
+   if(line==3)return "quitar la flecha del coraz€“n";
+   if(line==4)return "de Atenea!";
    return "";}
   if(n==3){
    if(line==0)return "N€‹o vim aqui para ouvir seus";
    if(line==1)return "elogios! N€‹o h€‰ tempo a";
-   if(line==2)return "perder, ajude-nos a retirar a";
-   if(line==3)return "flecha do cora€Œ€‹o de Atena!";
+   if(line==2)return "perder, ajude-nos a retirar";
+   if(line==3)return "a flecha do cora€Œ€‹o de";
+   if(line==4)return "Atena!";
    return "";}
   if(n==4){
-   if(line==0)return "…„†€‰ƒ‰¦ç…áòûƒ¤‚§‡‡ˆå‡èŠ…şç„ˆ‰ˆŠ†„Ş";
-   if(line==1)return "„°…„‚”…™‰Ó‚Ïƒø„Û‡÷å‡‡‡À…¦…·ƒ£Š…";
+   if(line==0)return "…„†€‰ƒ‰¦ç…áòûƒ¤‚§‡‡ˆå‡èŠ…şç„ˆ‰ˆŠ†";
+   if(line==1)return "„Ş„°…„‚”…™‰Ó‚Ïƒø„Û‡÷å‡‡‡À…¦…·ƒ£Š…";
    return "";}
   if(n==5){
    if(line==0)return "€´ €Ä€Å€½€Í€º€À €Æ€Ó€¹€µ €Â€º €¹€À€Ô €Ç€Ã€¸€Ã,";
    if(line==1)return "€Ì€Ç€Ã€¶€Ğ €È€Æ€À€Ğ€Í€µ€Ç€Ñ €·€µ€Í€½";
-   if(line==2)return "€¿€Ã€Á€Ä€À€½€Á€º€Â€Ç€Ğ! €¦€º€À€Ñ€¼€Ô €Ç€º€Å€Ô€Ç€Ñ";
-   if(line==3)return "€·€Å€º€Á€º€Â€½, €Ä€Ã€Á€Ã€¸€½€Ç€º €Â€µ€Á";
-   if(line==4)return "€·€Ğ€Ç€µ€Î€½€Ç€Ñ €Æ€Ç€Å€º€À€È €½€¼ €Æ€º€Å€¹€Ë€µ";
-   if(line==5)return "€š€É€½€Â€Ğ!";
+   if(line==2)return "€¿€Ã€Á€Ä€À€½€Á€º€Â€Ç€Ğ! €¦€º€À€Ñ€¼€Ô";
+   if(line==3)return "€Ç€º€Å€Ô€Ç€Ñ €·€Å€º€Á€º€Â€½, €Ä€Ã€Á€Ã€¸€½€Ç€º";
+   if(line==4)return "€Â€µ€Á €·€Ğ€Ç€µ€Î€½€Ç€Ñ €Æ€Ç€Å€º€À€È €½€¼";
+   if(line==5)return "€Æ€º€Å€¹€Ë€µ €š€É€½€Â€Ğ!";
    return "";}
   if(n==6){
-   if(line==0)return "‡¥ˆ€áƒ€ø‡ˆ¤’ˆ²ˆ‡ñ€è„€í€í„†€€ø";
-   if(line==1)return "œ€ë€ˆ€á˜€ôŠ…ä‚ê‡†çü“€á˜€ô";
-   if(line==2)return "€İ ½Á‡„Û‡ú€æ—‡–ƒ˜‰Ê€é‡„‚ş";
-   if(line==3)return "‚î€ğ€ş€é€ù€ï€â!";
+   if(line==0)return "‡¥ˆ€áƒ€ø‡ˆ¤’ˆ²ˆ‡ñ€è„€í€í„†€";
+   if(line==1)return "€øœ€ë€ˆ€á˜€ôŠ…ä‚ê‡†çü“€á";
+   if(line==2)return "˜€ô€İ ½Á‡„Û‡ú€æ—‡–ƒ˜‰Ê";
+   if(line==3)return "€é‡„‚ş‚î€ğ€ş€é€ù€ï€â!";
    return "";}
  }
  if(key=="dialog:29"){
@@ -3761,52 +3782,54 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
   if(n==1){
    if(line==0)return "Je ne veux pas te tuer. Ne";
    if(line==1)return "comprends-tu pas que le";
-   if(line==2)return "pouvoir d€ØAndrom€de est sans";
-   if(line==3)return "limites ? Tu ne me laisses pas";
-   if(line==4)return "le choix !";
+   if(line==2)return "pouvoir d€ØAndrom€de est";
+   if(line==3)return "sans limites ? Tu ne me";
+   if(line==4)return "laisses pas le choix !";
    return "";}
   if(n==2){
-   if(line==0)return "No quiero matarte, €„no te das";
-   if(line==1)return "cuenta de que el poder de";
-   if(line==2)return "Andr€“meda es ilimitado? €En";
-   if(line==3)return "ese caso, no me dejas";
+   if(line==0)return "No quiero matarte, €„no te";
+   if(line==1)return "das cuenta de que el poder";
+   if(line==2)return "de Andr€“meda es ilimitado?";
+   if(line==3)return "€En ese caso, no me dejas";
    if(line==4)return "opciones!";
    return "";}
   if(n==3){
    if(line==0)return "Eu n€‹o quero te matar, voc€";
    if(line==1)return "n€‹o percebe que o poder de";
-   if(line==2)return "Andr€”meda € ilimitado? Nesse";
-   if(line==3)return "caso, voc€ n€‹o me deixa";
-   if(line==4)return "escolha!";
+   if(line==2)return "Andr€”meda € ilimitado?";
+   if(line==3)return "Nesse caso, voc€ n€‹o me";
+   if(line==4)return "deixa escolha!";
    return "";}
   if(n==4){
-   if(line==0)return "…„ç„ù…ù‚§Š†‚§‰Ñ‰–ç‡—‰–‚‘ƒï„À‡‡‚î‰©…á";
-   if(line==1)return "…Ú‰È‡‡ƒ Š‰…Û†Ôƒò†ŸŠ†‚§„œˆÉ…„‚æ…Ú‰…ªŠ…";
+   if(line==0)return "…„ç„ù…ù‚§Š†‚§‰Ñ‰–ç‡—‰–‚‘ƒï„À‡‡‚î‰©";
+   if(line==1)return "…á…Ú‰È‡‡ƒ Š‰…Û†Ôƒò†ŸŠ†‚§„œˆÉ…„‚æ…Ú‰";
+   if(line==2)return "…ªŠ…";
    return "";}
   if(n==5){
    if(line==0)return "€´ €Â€º €Ê€Ã€Ì€È €Ç€º€¶€Ô €È€¶€½€·€µ€Ç€Ñ, €Ç€Ğ";
-   if(line==1)return "€Ì€Ç€Ã, €Â€º €Ä€Ã€Â€½€Á€µ€º€Í€Ñ, €Ì€Ç€Ã €Æ€½€À€µ";
-   if(line==2)return "€š€Â€¹€Å€Ã€Á€º€¹€Ğ €¶€º€¼€¸€Å€µ€Â€½€Ì€Â€µ? €œ";
-   if(line==3)return "€Ç€µ€¿€Ã€Á €Æ€À€È€Ì€µ€º €·€Ğ €Â€º";
-   if(line==4)return "€Ã€Æ€Ç€µ€·€À€Ô€º€Ç€º €Á€Â€º €·€Ğ€¶€Ã€Å€µ!";
+   if(line==1)return "€Ì€Ç€Ã, €Â€º €Ä€Ã€Â€½€Á€µ€º€Í€Ñ, €Ì€Ç€Ã";
+   if(line==2)return "€Æ€½€À€µ €š€Â€¹€Å€Ã€Á€º€¹€Ğ";
+   if(line==3)return "€¶€º€¼€¸€Å€µ€Â€½€Ì€Â€µ? €œ €Ç€µ€¿€Ã€Á";
+   if(line==4)return "€Æ€À€È€Ì€µ€º €·€Ğ €Â€º €Ã€Æ€Ç€µ€·€À€Ô€º€Ç€º";
+   if(line==5)return "€Á€Â€º €·€Ğ€¶€Ã€Å€µ!";
    return "";}
   if(n==6){
-   if(line==0)return "‡¥ˆ€áƒ€ø†¥€ğ€ø€é€á˜€ô€Ü âÀà";
-   if(line==1)return "Öº‡‚î€ç†Ó‰È€€á™€í„†®€ı€â€ş€â";
-   if(line==2)return "€ô€æŠ‰€ö‡ƒÑƒ›€Ü€áƒ€ø„ˆ‡¥„‰…Ÿ‡óˆ";
-   if(line==3)return "€á˜€ôŠ…";
+   if(line==0)return "‡¥ˆ€áƒ€ø†¥€ğ€ø€é€á˜€ô€Ü âÀ";
+   if(line==1)return "àÖº‡‚î€ç†Ó‰È€€á™€í„†®€ı€â€ş";
+   if(line==2)return "€â€ô€æŠ‰€ö‡ƒÑƒ›€Ü€áƒ€ø„ˆ‡¥„‰";
+   if(line==3)return "…Ÿ‡óˆ€á˜€ôŠ…";
    return "";}
  }
  if(key=="dialog:30"){
   if(n==0){
-   if(line==0)return "I had fun with you, to tell the";
-   if(line==1)return "truth, but it's just the";
+   if(line==0)return "I had fun with you, to tell";
+   if(line==1)return "the truth, but it's just the";
    if(line==2)return "beginning Shiryu!";
    return "";}
   if(n==1){
    if(line==0)return "Je me suis bien amus€ avec";
-   if(line==1)return "toi, Shiryu€Û mais ce n€Øest que";
-   if(line==2)return "le d€but !";
+   if(line==1)return "toi, Shiryu€Û mais ce n€Øest";
+   if(line==2)return "que le d€but !";
    return "";}
   if(n==2){
    if(line==0)return "Me divert€ contigo, a decir";
@@ -3814,22 +3837,22 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==2)return "comienzo, Shiryu!";
    return "";}
   if(n==3){
-   if(line==0)return "Me diverti com voc€, pra falar";
-   if(line==1)return "a verdade, mas € s€“ o come€Œo";
-   if(line==2)return "Shiryu!";
+   if(line==0)return "Me diverti com voc€, pra";
+   if(line==1)return "falar a verdade, mas € s€“ o";
+   if(line==2)return "come€Œo Shiryu!";
    return "";}
   if(n==4){
-   if(line==0)return "ˆÕ„ŠˆÒŠ†…„ƒ®‚§†í„×„Ó„Ä„ÛŠ†‚Ÿ‰ƒƒ–…á„ÄƒõŠ†";
-   if(line==1)return "ShiryuŠ…";
+   if(line==0)return "ˆÕ„ŠˆÒŠ†…„ƒ®‚§†í„×„Ó„Ä„ÛŠ†‚Ÿ‰ƒƒ–…á„Ä";
+   if(line==1)return "ƒõŠ†ShiryuŠ…";
    return "";}
   if(n==5){
    if(line==0)return "€¯€º€Æ€Ç€Â€Ã €¸€Ã€·€Ã€Å€Ô, €Á€Â€º €¶€Ğ€À€Ã €Æ";
-   if(line==1)return "€Ç€Ã€¶€Ã€¾ €·€º€Æ€º€À€Ã, €Â€Ã €Ò€Ç€Ã €Ç€Ã€À€Ñ€¿€Ã";
-   if(line==2)return "€Â€µ€Ì€µ€À€Ã, €ª€½€Å€Ó!";
+   if(line==1)return "€Ç€Ã€¶€Ã€¾ €·€º€Æ€º€À€Ã, €Â€Ã €Ò€Ç€Ã";
+   if(line==2)return "€Ç€Ã€À€Ñ€¿€Ã €Â€µ€Ì€µ€À€Ã, €ª€½€Å€Ó!";
    return "";}
   if(n==6){
-   if(line==0)return "†‡Œˆ²€û€ş†”€ğ€æ€û€ø€ë‚€Ü€ùƒõ€û€ø‰";
-   if(line==1)return "€æ˜€ù–‡ËŠƒŠ…";
+   if(line==0)return "†‡Œˆ²€û€ş†”€ğ€æ€û€ø€ë‚€Ü€ùƒõ€û€ø";
+   if(line==1)return "‰€æ˜€ù–‡ËŠƒŠ…";
    return "";}
  }
  if(key=="dialog:31"){
@@ -3843,8 +3866,9 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==1)return "de cette illusion !";
    return "";}
   if(n==2){
-   if(line==0)return "€Debo lograr derrotarlo para";
-   if(line==1)return "poder salir de esta ilusi€“n!";
+   if(line==0)return "€Debo lograr derrotarlo";
+   if(line==1)return "para poder salir de esta";
+   if(line==2)return "ilusi€“n!";
    return "";}
   if(n==3){
    if(line==0)return "Devo conseguir derrot€‰-lo";
@@ -3859,8 +3883,8 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==2)return "€½€À€À€Ó€¼€½€½!";
    return "";}
   if(n==6){
-   if(line==0)return "€í‡„·„ù€æ—…€ë‚Ş€ò„ˆ€Ü„Ğ‚®€ò€í„";
-   if(line==1)return "…ƒ‚ğ€ğƒ€ëš‰ƒ˜€ô!";
+   if(line==0)return "€í‡„·„ù€æ—…€ë‚Ş€ò„ˆ€Ü„Ğ‚®€ò€í";
+   if(line==1)return "„…ƒ‚ğ€ğƒ€ëš‰ƒ˜€ô!";
    return "";}
  }
  if(key=="dialog:32"){
@@ -3880,40 +3904,42 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    return "";}
   if(n==2){
    if(line==0)return "€Realmente los subestim€,";
-   if(line==1)return "caballeros de bronce! A modo";
-   if(line==2)return "de agradecimiento, acepto";
-   if(line==3)return "dejarte seguir tu camino.";
+   if(line==1)return "caballeros de bronce! A";
+   if(line==2)return "modo de agradecimiento,";
+   if(line==3)return "acepto dejarte seguir tu";
+   if(line==4)return "camino.";
    return "";}
   if(n==3){
    if(line==0)return "Eu realmente subestimei";
-   if(line==1)return "voc€s, cavaleiros de bronze! A";
-   if(line==2)return "t€tulo de gratid€‹o, concordo";
-   if(line==3)return "em deix€‰-lo seguir seu";
-   if(line==4)return "caminho.";
+   if(line==1)return "voc€s, cavaleiros de bronze!";
+   if(line==2)return "A t€tulo de gratid€‹o,";
+   if(line==3)return "concordo em deix€‰-lo seguir";
+   if(line==4)return "seu caminho.";
    return "";}
   if(n==4){
-   if(line==0)return "…„‡…á‚¡‚œ‚§‚”‰Ù‰³ƒÄ…Ñƒ×ûŠ…‚Ş‚„ü†Îö";
-   if(line==1)return "„õŠ†…„ƒœ„úˆÉ‚§‡à‡á‚ëˆ™€İ";
+   if(line==0)return "…„‡…á‚¡‚œ‚§‚”‰Ù‰³ƒÄ…Ñƒ×ûŠ…‚Ş‚„ü†Î";
+   if(line==1)return "ö„õŠ†…„ƒœ„úˆÉ‚§‡à‡á‚ëˆ™€İ";
    return "";}
   if(n==5){
-   if(line==0)return "€´ €¹€º€¾€Æ€Ç€·€½€Ç€º€À€Ñ€Â€Ã €Â€º€¹€Ã€Ã€Ë€º€Â€½€À";
-   if(line==1)return "€·€µ€Æ, €¶€Å€Ã€Â€¼€Ã€·€Ğ€º €Å€Ğ€Ë€µ€Å€½! €œ";
-   if(line==2)return "€¼€Â€µ€¿ €¶€À€µ€¸€Ã€¹€µ€Å€Â€Ã€Æ€Ç€½ €Ô";
-   if(line==3)return "€Æ€Ã€¸€À€µ€Æ€º€Â €Ã€Ç€Ä€È€Æ€Ç€½€Ç€Ñ €·€µ€Æ €Æ€·€Ã€º€¾";
-   if(line==4)return "€¹€Ã€Å€Ã€¸€Ã€¾.";
+   if(line==0)return "€´ €¹€º€¾€Æ€Ç€·€½€Ç€º€À€Ñ€Â€Ã";
+   if(line==1)return "€Â€º€¹€Ã€Ã€Ë€º€Â€½€À €·€µ€Æ, €¶€Å€Ã€Â€¼€Ã€·€Ğ€º";
+   if(line==2)return "€Å€Ğ€Ë€µ€Å€½! €œ €¼€Â€µ€¿";
+   if(line==3)return "€¶€À€µ€¸€Ã€¹€µ€Å€Â€Ã€Æ€Ç€½ €Ô €Æ€Ã€¸€À€µ€Æ€º€Â";
+   if(line==4)return "€Ã€Ç€Ä€È€Æ€Ç€½€Ç€Ñ €·€µ€Æ €Æ€·€Ã€º€¾";
+   if(line==5)return "€¹€Ã€Å€Ã€¸€Ã€¾.";
    return "";}
   if(n==6){
-   if(line==0)return "‡¥ˆ‰Ù‰­‡‰íƒ×…õ„Í„‰•„˜ˆ¹‚ª€ğ€ş€â";
-   if(line==1)return "€ğ€øŠ…„üˆÃ‡†®…¯€úˆú’€ş€Ü€áƒ€ø…Ù‡µ";
-   if(line==2)return "€ø€ô™€í„ƒœ„ú€ğ€ò€İ";
+   if(line==0)return "‡¥ˆ‰Ù‰­‡‰íƒ×…õ„Í„‰•„˜ˆ¹‚ª€ğ€ş€â";
+   if(line==1)return "€ğ€øŠ…„üˆÃ‡†®…¯€úˆú’€ş€Ü€áƒ€ø";
+   if(line==2)return "…Ù‡µ€ø€ô™€í„ƒœ„ú€ğ€ò€İ";
    return "";}
  }
  if(key=="dialog:33"){
   if(n==0){
-   if(line==0)return "I see an evil look in your eyes!";
-   if(line==1)return "You are possessed! Your mind";
-   if(line==2)return "is being controlled by";
-   if(line==3)return "someone!";
+   if(line==0)return "I see an evil look in your";
+   if(line==1)return "eyes! You are possessed!";
+   if(line==2)return "Your mind is being controlled";
+   if(line==3)return "by someone!";
    return "";}
   if(n==1){
    if(line==0)return "Tes yeux ont un €clat";
@@ -3931,30 +3957,31 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==0)return "Eu vejo um olhar maligno em";
    if(line==1)return "seus olhos! Voc€ est€‰";
    if(line==2)return "possu€do! Sua mente est€‰";
-   if(line==3)return "sendo controlada por algu€m!";
+   if(line==3)return "sendo controlada por";
+   if(line==4)return "algu€m!";
    return "";}
   if(n==4){
-   if(line==0)return "…„‡‚ç‚§‡‡‡‘‡¢‰¦‚Ä†Ëû‰Ÿ„ñŠ…‚§‡’‰õûŠ…‚§";
-   if(line==1)return "‡‡„Û…çˆ ††‚Š…¹‚èûŠ…";
+   if(line==0)return "…„‡‚ç‚§‡‡‡‘‡¢‰¦‚Ä†Ëû‰Ÿ„ñŠ…‚§‡’‰õûŠ…";
+   if(line==1)return "‚§‡‡„Û…çˆ ††‚Š…¹‚èûŠ…";
    return "";}
   if(n==5){
    if(line==0)return "€´ €·€½€»€È €¼€À€Ã€¶€Â€Ğ€¾ €·€¼€¸€À€Ô€¹ €·";
-   if(line==1)return "€Ç€·€Ã€½€Ê €¸€À€µ€¼€µ€Ê! €œ€Ğ €Ã€¹€º€Å€»€½€Á€Ğ!";
-   if(line==2)return "€œ€µ€Í€½€Á €Å€µ€¼€È€Á€Ã€Á €¿€Ç€Ã-€Ç€Ã";
-   if(line==3)return "€È€Ä€Å€µ€·€À€Ô€º€Ç!";
+   if(line==1)return "€Ç€·€Ã€½€Ê €¸€À€µ€¼€µ€Ê! €œ€Ğ";
+   if(line==2)return "€Ã€¹€º€Å€»€½€Á€Ğ! €œ€µ€Í€½€Á €Å€µ€¼€È€Á€Ã€Á";
+   if(line==3)return "€¿€Ç€Ã-€Ç€Ã €È€Ä€Å€µ€·€À€Ô€º€Ç!";
    return "";}
   if(n==6){
-   if(line==0)return "€áƒ€ø‡‡‹„ˆ‰Ÿ„ôƒˆ„õ€çˆ¨€ä€òŠ…€áƒ";
-   if(line==1)return "€øˆƒ˜…€€æš€ş€â€òŠ…€áƒ€ø‡„ÛˆˆÁ€æ";
-   if(line==2)return "„…Ã‰£€ïš€ş€â€òŠ…";
+   if(line==0)return "€áƒ€ø‡‡‹„ˆ‰Ÿ„ôƒˆ„õ€çˆ¨€ä€òŠ…€á";
+   if(line==1)return "ƒ€øˆƒ˜…€€æš€ş€â€òŠ…€áƒ€ø‡„Ûˆ";
+   if(line==2)return "ˆÁ€æ„…Ã‰£€ïš€ş€â€òŠ…";
    return "";}
  }
  if(key=="dialog:34"){
   if(n==0){
-   if(line==0)return "I'm Afrodite, the knight of the";
-   if(line==1)return "fishes, it's a real miracle that";
-   if(line==2)return "you made it to the twelfth";
-   if(line==3)return "house!!";
+   if(line==0)return "I'm Afrodite, the knight of";
+   if(line==1)return "the fishes, it's a real miracle";
+   if(line==2)return "that you made it to the";
+   if(line==3)return "twelfth house!!";
    return "";}
   if(n==1){
    if(line==0)return "Je suis Aphrodite, Chevalier";
@@ -3965,8 +3992,8 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
   if(n==2){
    if(line==0)return "Soy Afrodita, el caballero de";
    if(line==1)return "los peces, €€es un verdadero";
-   if(line==2)return "milagro que hayas llegado a la";
-   if(line==3)return "duod€cima casa!!";
+   if(line==2)return "milagro que hayas llegado a";
+   if(line==3)return "la duod€cima casa!!";
    return "";}
   if(n==3){
    if(line==0)return "Eu sou Afrodite, o cavaleiro";
@@ -3975,25 +4002,26 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==3)return "d€cima segunda casa!!";
    return "";}
   if(n==4){
-   if(line==0)return "…„…áƒŒ‰÷„À‰ı‰ªƒÄ…Ñƒ×‰Ç„­‡ä†ã€İ‚§‡ö…¢ˆû";
-   if(line==1)return "‡»‚ü‚€„ŒŠ†‡…áğƒë‰ŠŠ…";
+   if(line==0)return "…„…áƒŒ‰÷„À‰ı‰ªƒÄ…Ñƒ×‰Ç„­‡ä†ã€İ‚§‡ö…¢";
+   if(line==1)return "ˆû‡»‚ü‚€„ŒŠ†‡…áğƒë‰ŠŠ…";
    return "";}
   if(n==5){
-   if(line==0)return "€´ €š€É€Å€Ã€¹€½€Ç€µ, €Å€Ğ€Ë€µ€Å€Ñ €Å€Ğ€¶, €Ò€Ç€Ã";
-   if(line==1)return "€Â€µ€Æ€Ç€Ã€Ô€Î€º€º €Ì€È€¹€Ã, €Ì€Ç€Ã €·€Ğ";
-   if(line==2)return "€¹€Ã€¶€Å€µ€À€½€Æ€Ñ €¹€Ã €¹€·€º€Â€µ€¹€Ë€µ€Ç€Ã€¸€Ã";
-   if(line==3)return "€¹€Ã€Á€µ!!";
+   if(line==0)return "€´ €š€É€Å€Ã€¹€½€Ç€µ, €Å€Ğ€Ë€µ€Å€Ñ €Å€Ğ€¶,";
+   if(line==1)return "€Ò€Ç€Ã €Â€µ€Æ€Ç€Ã€Ô€Î€º€º €Ì€È€¹€Ã, €Ì€Ç€Ã €·€Ğ";
+   if(line==2)return "€¹€Ã€¶€Å€µ€À€½€Æ€Ñ €¹€Ã";
+   if(line==3)return "€¹€·€º€Â€µ€¹€Ë€µ€Ç€Ã€¸€Ã €¹€Ã€Á€µ!!";
    return "";}
   if(n==6){
-   if(line==0)return "‡¥ˆ‰ö„À‡‰ı‰ª‡ğ‰Àƒ× Ëà¾¡ã½€İ–€é";
-   if(line==1)return "€÷‚ü‚€‡‡‹‡„€€ø‚˜‡’€â€ø“‡€ùŠ…";
+   if(line==0)return "‡¥ˆ‰ö„À‡‰ı‰ª‡ğ‰Àƒ× Ëà¾¡ã½€İ–";
+   if(line==1)return "€é€÷‚ü‚€‡‡‹‡„€€ø‚˜‡’€â€ø“‡";
+   if(line==2)return "€ùŠ…";
    return "";}
  }
  if(key=="dialog:35"){
   if(n==0){
-   if(line==0)return "I'm not going to stand idly by!";
-   if(line==1)return "My diamond dust will block";
-   if(line==2)return "you!";
+   if(line==0)return "I'm not going to stand idly";
+   if(line==1)return "by! My diamond dust will";
+   if(line==2)return "block you!";
    return "";}
   if(n==1){
    if(line==0)return "Je ne resterai pas sans rien";
@@ -4001,44 +4029,45 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==2)return "diamant va t€Øarr€ter !";
    return "";}
   if(n==2){
-   if(line==0)return "€No me voy a quedar de brazos";
-   if(line==1)return "cruzados! €Mi polvo de";
-   if(line==2)return "diamante te bloquear€‰!";
+   if(line==0)return "€No me voy a quedar de";
+   if(line==1)return "brazos cruzados! €Mi polvo";
+   if(line==2)return "de diamante te bloquear€‰!";
    return "";}
   if(n==3){
    if(line==0)return "N€‹o vou ficar de bra€Œos";
-   if(line==1)return "cruzados! Meu p€“ de diamante";
-   if(line==2)return "ir€‰ bloquear voc€!";
+   if(line==1)return "cruzados! Meu p€“ de";
+   if(line==2)return "diamante ir€‰ bloquear voc€!";
    return "";}
   if(n==4){
    if(line==0)return "…„ç‚˜ˆŸ……Øˆ«Š……„‡‡‰²‡˜„›‚˜…³‚¢‚§Š…";
    return "";}
   if(n==5){
-   if(line==0)return "€´ €Â€º €Æ€Ã€¶€½€Å€µ€Ó€Æ€Ñ €Æ€Ç€Ã€Ô€Ç€Ñ €Æ€À€Ã€»€µ";
-   if(line==1)return "€Å€È€¿€½! €¥€Ã€Ô €µ€À€Á€µ€¼€Â€µ€Ô €Ä€Ğ€À€Ñ";
-   if(line==2)return "€¼€µ€¶€À€Ã€¿€½€Å€È€º€Ç €Ç€º€¶€Ô!";
+   if(line==0)return "€´ €Â€º €Æ€Ã€¶€½€Å€µ€Ó€Æ€Ñ €Æ€Ç€Ã€Ô€Ç€Ñ";
+   if(line==1)return "€Æ€À€Ã€»€µ €Å€È€¿€½! €¥€Ã€Ô €µ€À€Á€µ€¼€Â€µ€Ô";
+   if(line==2)return "€Ä€Ğ€À€Ñ €¼€µ€¶€À€Ã€¿€½€Å€È€º€Ç €Ç€º€¶€Ô!";
    return "";}
   if(n==6){
-   if(line==0)return "Š€û€şˆ¨€ş€â™€ü“˜ˆ€á˜€ôŠ…‡¥‡º";
-   if(line==1)return "¢Ù×âÀºµ¿€ç€áƒ€øÌà¼¬€ğ€òŠ…";
+   if(line==0)return "Š€û€şˆ¨€ş€â™€ü“˜ˆ€á˜€ôŠ…‡¥‡";
+   if(line==1)return "º¢Ù×âÀºµ¿€ç€áƒ€øÌà¼¬€ğ";
+   if(line==2)return "€òŠ…";
    return "";}
  }
  if(key=="dialog:36"){
   if(n==0){
-   if(line==0)return "I, Aldebaran, golden knight of";
-   if(line==1)return "the bull, i will not let anyone";
-   if(line==2)return "cross my temple!!";
+   if(line==0)return "I, Aldebaran, golden knight";
+   if(line==1)return "of the bull, i will not let";
+   if(line==2)return "anyone cross my temple!!";
    return "";}
   if(n==1){
    if(line==0)return "Moi, Ald€baran, Chevalier";
    if(line==1)return "d€ØOr du Taureau, je ne";
-   if(line==2)return "laisserai personne traverser";
-   if(line==3)return "mon temple !";
+   if(line==2)return "laisserai personne";
+   if(line==3)return "traverser mon temple !";
    return "";}
   if(n==2){
    if(line==0)return "€€Yo, Aldebar€‰n, caballero";
-   if(line==1)return "dorado del toro, no dejar€ que";
-   if(line==2)return "nadie cruce mi templo!!";
+   if(line==1)return "dorado del toro, no dejar€";
+   if(line==2)return "que nadie cruce mi templo!!";
    return "";}
   if(n==3){
    if(line==0)return "Eu, Aldebaran, cavaleiro";
@@ -4047,17 +4076,18 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==3)return "templo!!";
    return "";}
   if(n==4){
-   if(line==0)return "…„Š††«„‘‚‚Š†‚Ê†Ú‡‡‰ı‰ª‰ğƒ×Š†…„ç‚˜ˆÉ‚—‚¤";
-   if(line==1)return "‚Šˆíˆé…„‡‡ƒä‰Å‡®Š…Š…";
+   if(line==0)return "…„Š††«„‘‚‚Š†‚Ê†Ú‡‡‰ı‰ª‰ğƒ×Š†…„ç‚˜ˆÉ‚—";
+   if(line==1)return "‚¤‚Šˆíˆé…„‡‡ƒä‰Å‡®Š…Š…";
    return "";}
   if(n==5){
    if(line==0)return "€´, €š€À€Ñ€¹€º€¶€µ€Å€µ€Â, €¼€Ã€À€Ã€Ç€Ã€¾";
    if(line==1)return "€Å€Ğ€Ë€µ€Å€Ñ €¶€Ğ€¿€µ, €Ô €Â€½€¿€Ã€Á€È €Â€º";
-   if(line==2)return "€Ä€Ã€¼€·€Ã€À€Ó €Ä€º€Å€º€Æ€º€Ì€Ñ €Á€Ã€¾ €Ê€Å€µ€Á!!";
+   if(line==2)return "€Ä€Ã€¼€·€Ã€À€Ó €Ä€º€Å€º€Æ€º€Ì€Ñ €Á€Ã€¾";
+   if(line==3)return "€Ê€Å€µ€Á!!";
    return "";}
   if(n==6){
-   if(line==0)return "‡¥€Ü‰ı‰ª‡†Û†Ú‰íƒ× Ş¾ÆÜâ€ÜˆÁ“‡¥‡";
-   if(line==1)return "‡¢†¦ˆé€ä€ï€ô€ô!!";
+   if(line==0)return "‡¥€Ü‰ı‰ª‡†Û†Ú‰íƒ× Ş¾ÆÜâ€ÜˆÁ“‡¥";
+   if(line==1)return "‡‡¢†¦ˆé€ä€ï€ô€ô!!";
    return "";}
  }
  if(key=="dialog:37"){
@@ -4075,22 +4105,23 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==3)return "vaincre !";
    return "";}
   if(n==2){
-   if(line==0)return "Si crees que te dejar€ cruzar y";
-   if(line==1)return "tienes la m€‰s m€nima";
+   if(line==0)return "Si crees que te dejar€ cruzar";
+   if(line==1)return "y tienes la m€‰s m€nima";
    if(line==2)return "posibilidad de vencerme,";
-   if(line==3)return "€est€‰s so€’ando con Hyoga del";
-   if(line==4)return "cisne!";
+   if(line==3)return "€est€‰s so€’ando con Hyoga";
+   if(line==4)return "del cisne!";
    return "";}
   if(n==3){
    if(line==0)return "Se voc€ acredita que vou";
-   if(line==1)return "deixar voc€ atravessar e tem";
-   if(line==2)return "a menor chance de me vencer,";
-   if(line==3)return "voc€ est€‰ sonhando Hyoga";
-   if(line==4)return "com o cisne!";
+   if(line==1)return "deixar voc€ atravessar e";
+   if(line==2)return "tem a menor chance de me";
+   if(line==3)return "vencer, voc€ est€‰ sonhando";
+   if(line==4)return "Hyoga com o cisne!";
    return "";}
   if(n==4){
-   if(line==0)return "ƒò†„‚§‡‚¬…„‚˜ˆÉ‚§‡±ˆéŠ†‡ì‚§…îäìä†¬";
-   if(line==1)return "‡‡…ø‚˜…ˆà…„Š†‰‚§„œ…áƒÅ‚¶ƒã‰ú‡‡‚Ô†·Š…";
+   if(line==0)return "ƒò†„‚§‡‚¬…„‚˜ˆÉ‚§‡±ˆéŠ†‡ì‚§…îäìä";
+   if(line==1)return "†¬‡‡…ø‚˜…ˆà…„Š†‰‚§„œ…áƒÅ‚¶ƒã‰ú‡‡‚Ô";
+   if(line==2)return "†·Š…";
    return "";}
   if(n==5){
    if(line==0)return "€Ÿ€Æ€À€½ €Ç€Ğ €·€º€Å€½€Í€Ñ, €Ì€Ç€Ã €Ô";
@@ -4101,60 +4132,63 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==5)return "€®€Õ€¸€µ-€À€º€¶€º€¹€Ñ!";
    return "";}
   if(n==6){
-   if(line==0)return "‡¥€ç€áƒ€ø†Å—€ô™‚¬€ñ€ş€â€ş€Ü‡¥„";
-   if(line==1)return "‚ø€üƒ—‡ö„æ€ç„™€ğ€“€á™ƒ—€Ü€áƒ€øˆ†°";
-   if(line==2)return "†·€ç‡†‰ø‡ƒáˆ¨€ş€â™‡€€òŠ…";
+   if(line==0)return "‡¥€ç€áƒ€ø†Å—€ô™‚¬€ñ€ş€â€ş€Ü‡¥";
+   if(line==1)return "„‚ø€üƒ—‡ö„æ€ç„™€ğ€“€á™ƒ—€Ü€áƒ€ø";
+   if(line==2)return "ˆ†°†·€ç‡†‰ø‡ƒáˆ¨€ş€â™‡€€òŠ…";
    return "";}
  }
  if(key=="dialog:38"){
   if(n==0){
-   if(line==0)return "In that case don't be stupid...";
-   if(line==1)return "Only the female knights' mask";
-   if(line==2)return "protects from the demonic";
-   if(line==3)return "scent... But to get it... you";
-   if(line==4)return "have to kill me...";
+   if(line==0)return "In that case don't be";
+   if(line==1)return "stupid... Only the female";
+   if(line==2)return "knights' mask protects from";
+   if(line==3)return "the demonic scent... But to";
+   if(line==4)return "get it... you have to kill";
+   if(line==5)return "me...";
    return "";}
   if(n==1){
-   if(line==0)return "Alors ne fais pas l€Øidiot€Û Seul";
-   if(line==1)return "le masque des femmes";
+   if(line==0)return "Alors ne fais pas l€Øidiot€Û";
+   if(line==1)return "Seul le masque des femmes";
    if(line==2)return "Chevaliers prot€ge de ce";
-   if(line==3)return "parfum d€moniaque. Mais pour";
-   if(line==4)return "l€Øobtenir€Û il faudra me tuer€Û";
+   if(line==3)return "parfum d€moniaque. Mais";
+   if(line==4)return "pour l€Øobtenir€Û il faudra me";
+   if(line==5)return "tuer€Û";
    return "";}
   if(n==2){
    if(line==0)return "En ese caso no seas";
-   if(line==1)return "est€–pido... S€“lo la m€‰scara de";
-   if(line==2)return "las caballeros protege del";
+   if(line==1)return "est€–pido... S€“lo la m€‰scara";
+   if(line==2)return "de las caballeros protege del";
    if(line==3)return "olor demon€aco... Pero para";
    if(line==4)return "conseguirlo... tienes que";
    if(line==5)return "matarme...";
    return "";}
   if(n==3){
    if(line==0)return "Nesse caso n€‹o seja";
-   if(line==1)return "est€–pido... Apenas a m€‰scara";
-   if(line==2)return "das cavaleiras protege do";
-   if(line==3)return "cheiro demon€aco... Mas para";
-   if(line==4)return "consegui-la... voc€ tem que me";
-   if(line==5)return "matar...";
+   if(line==1)return "est€–pido... Apenas a";
+   if(line==2)return "m€‰scara das cavaleiras";
+   if(line==3)return "protege do cheiro";
+   if(line==4)return "demon€aco... Mas para";
+   if(line==5)return "consegui-la... voc€ tem que";
+   if(line==6)return "me matar...";
    return "";}
   if(n==4){
-   if(line==0)return "‰†Š‡‡ˆÒ„œ‚æ†á‚½û€Û€Ûƒ–…îƒï‰ğƒ×‡‡‰Û‚Î";
-   if(line==1)return "…‡ö…¢„Ø„ñ‰õ‡‡†­ƒ¬€Û€Û‚Ÿ…áˆ¦„×‚ç";
+   if(line==0)return "‰†Š‡‡ˆÒ„œ‚æ†á‚½û€Û€Ûƒ–…îƒï‰ğƒ×‡‡‰Û";
+   if(line==1)return "‚Î…‡ö…¢„Ø„ñ‰õ‡‡†­ƒ¬€Û€Û‚Ÿ…áˆ¦„×‚ç";
    if(line==2)return "„€€Û€Û‚§„Ü‰ã…ùû…„€Û€Û";
    return "";}
   if(n==5){
-   if(line==0)return "€œ €Ç€µ€¿€Ã€Á €Æ€À€È€Ì€µ€º €Â€º €¹€È€Å€½... €§€Ç";
-   if(line==1)return "€¹€º€Á€Ã€Â€½€Ì€º€Æ€¿€Ã€¸€Ã €¼€µ€Ä€µ€Ê€µ";
+   if(line==0)return "€œ €Ç€µ€¿€Ã€Á €Æ€À€È€Ì€µ€º €Â€º €¹€È€Å€½...";
+   if(line==1)return "€§€Ç €¹€º€Á€Ã€Â€½€Ì€º€Æ€¿€Ã€¸€Ã €¼€µ€Ä€µ€Ê€µ";
    if(line==2)return "€¼€µ€Î€½€Î€µ€º€Ç €Ç€Ã€À€Ñ€¿€Ã €Á€µ€Æ€¿€µ";
-   if(line==3)return "€»€º€Â€Æ€¿€Ã€¸€Ã €Å€Ğ€Ë€µ€Å€Ô... €¦€Ã €Ì€Ç€Ã€¶€Ğ";
-   if(line==4)return "€Ä€Ã€À€È€Ì€½€Ç€Ñ €º€º... €Ç€º€¶€º €Ä€Å€½€¹€º€Ç€Æ€Ô";
-   if(line==5)return "€Á€º€Â€Ô €È€¶€½€Ç€Ñ...";
+   if(line==3)return "€»€º€Â€Æ€¿€Ã€¸€Ã €Å€Ğ€Ë€µ€Å€Ô... €¦€Ã";
+   if(line==4)return "€Ì€Ç€Ã€¶€Ğ €Ä€Ã€À€È€Ì€½€Ç€Ñ €º€º... €Ç€º€¶€º";
+   if(line==5)return "€Ä€Å€½€¹€º€Ç€Æ€Ô €Á€º€Â€Ô €È€¶€½€Ç€Ñ...";
    return "";}
   if(n==6){
-   if(line==0)return "€ù€û€ø—Æ¨„€ò™ƒ–€Û‰õ†Ü‡‰ë˜‰Ä";
-   if(line==1)return "€â€€éš™‡ˆƒï‰íƒ×‡‚•‰Û€ù€ë€Û€ù€ë‚";
-   if(line==2)return "€öš…„‚Èš™„ˆ€Û‡¥†¥€ïƒ€ëš‰";
-   if(line==3)return "€â€ëƒ€â€Û€İ";
+   if(line==0)return "€ù€û€ø—Æ¨„€ò™ƒ–€Û‰õ†Ü‡‰ë˜";
+   if(line==1)return "‰Ä€â€€éš™‡ˆƒï‰íƒ×‡‚•‰Û€ù€ë€Û€ù";
+   if(line==2)return "€ë‚€öš…„‚Èš™„ˆ€Û‡¥†¥€ïƒ";
+   if(line==3)return "€ëš‰€â€ëƒ€â€Û€İ";
    return "";}
  }
  if(key=="dialog:39"){
@@ -4166,43 +4200,45 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==4)return "Pope!";
    return "";}
   if(n==1){
-   if(line==0)return "Tu ne me laisses pas le choix.";
-   if(line==1)return "Je d€teste me battre, mais je";
-   if(line==2)return "dois te vaincre pour atteindre";
-   if(line==3)return "la chambre du Grand Pope !";
+   if(line==0)return "Tu ne me laisses pas le";
+   if(line==1)return "choix. Je d€teste me battre,";
+   if(line==2)return "mais je dois te vaincre pour";
+   if(line==3)return "atteindre la chambre du";
+   if(line==4)return "Grand Pope !";
    return "";}
   if(n==2){
    if(line==0)return "En este caso, no me dejas";
-   if(line==1)return "otra opci€“n, odio luchar, €pero";
-   if(line==2)return "tengo que derrotarte para";
-   if(line==3)return "finalmente llegar a la";
+   if(line==1)return "otra opci€“n, odio luchar,";
+   if(line==2)return "€pero tengo que derrotarte";
+   if(line==3)return "para finalmente llegar a la";
    if(line==4)return "habitaci€“n del gran Papa!";
    return "";}
   if(n==3){
-   if(line==0)return "Neste caso, voc€ n€‹o me deixa";
-   if(line==1)return "escolha, odeio lutar, mas";
-   if(line==2)return "tenho que derrot€‰-lo para";
-   if(line==3)return "finalmente chegar ao quarto";
-   if(line==4)return "do grande Papa!";
+   if(line==0)return "Neste caso, voc€ n€‹o me";
+   if(line==1)return "deixa escolha, odeio lutar,";
+   if(line==2)return "mas tenho que derrot€‰-lo";
+   if(line==3)return "para finalmente chegar ao";
+   if(line==4)return "quarto do grande Papa!";
    return "";}
   if(n==4){
-   if(line==0)return "…Û†Ôƒò†ŸŠ†‚§ˆÉ…„‚æ…Ú‰…ªŠ†…„ˆÈƒ†…†…ÑŠ†‚Ÿ";
-   if(line==1)return "…„„Ü‰ã…ˆà‚§Š†…‡ö…í‡Ú‚çˆû‚™ƒâ…Ì‡‰‡‡…Œ";
-   if(line==2)return "‰ÃŠ…";
+   if(line==0)return "…Û†Ôƒò†ŸŠ†‚§ˆÉ…„‚æ…Ú‰…ªŠ†…„ˆÈƒ†…†…ÑŠ†";
+   if(line==1)return "‚Ÿ…„„Ü‰ã…ˆà‚§Š†…‡ö…í‡Ú‚çˆû‚™ƒâ…Ì‡‰";
+   if(line==2)return "‡‡…Œ‰ÃŠ…";
    return "";}
   if(n==5){
    if(line==0)return "€œ €Ç€µ€¿€Ã€Á €Æ€À€È€Ì€µ€º €Ç€Ğ €Â€º";
    if(line==1)return "€Ã€Æ€Ç€µ€·€À€Ô€º€Í€Ñ €Á€Â€º €·€Ğ€¶€Ã€Å€µ, €Ô";
-   if(line==2)return "€Â€º€Â€µ€·€½€»€È €Æ€Å€µ€»€µ€Ç€Ñ€Æ€Ô, €Â€Ã €Á€Â€º";
-   if(line==3)return "€Ä€Å€½€¹€º€Ç€Æ€Ô €Ä€Ã€¶€º€¹€½€Ç€Ñ €Ç€º€¶€Ô,";
-   if(line==4)return "€Ì€Ç€Ã€¶€Ğ €Â€µ€¿€Ã€Â€º€Ë €¹€Ã€¶€Å€µ€Ç€Ñ€Æ€Ô €¹€Ã";
-   if(line==5)return "€¿€Ã€Á€Â€µ€Ç€Ğ €·€º€À€½€¿€Ã€¸€Ã €¨€µ€Ä€Ğ!";
+   if(line==2)return "€Â€º€Â€µ€·€½€»€È €Æ€Å€µ€»€µ€Ç€Ñ€Æ€Ô, €Â€Ã";
+   if(line==3)return "€Á€Â€º €Ä€Å€½€¹€º€Ç€Æ€Ô €Ä€Ã€¶€º€¹€½€Ç€Ñ";
+   if(line==4)return "€Ç€º€¶€Ô, €Ì€Ç€Ã€¶€Ğ €Â€µ€¿€Ã€Â€º€Ë";
+   if(line==5)return "€¹€Ã€¶€Å€µ€Ç€Ñ€Æ€Ô €¹€Ã €¿€Ã€Á€Â€µ€Ç€Ğ";
+   if(line==6)return "€·€º€À€½€¿€Ã€¸€Ã €¨€µ€Ä€Ğ!";
    return "";}
   if(n==6){
-   if(line==0)return "€í‡ƒÑƒ›€Ü€áƒ€ø„ˆ‡¥„‰…Ÿ‡‚¥ƒÆˆ€á˜";
-   if(line==1)return "€ô€İ‡¥ˆ…‡€ã‡ˆƒù€â€€ò€ç€Ü…í‡Í‡‡„";
-   if(line==2)return "‚´ƒâƒ†¸†ë‡‰¡„ „‚ç‰—€ò™„ˆ€Ü€áƒ€ø";
-   if(line==3)return "‚®€ïƒ€ëš‰ƒ˜€ô€İ";
+   if(line==0)return "€í‡ƒÑƒ›€Ü€áƒ€ø„ˆ‡¥„‰…Ÿ‡‚¥ƒÆˆ€á";
+   if(line==1)return "˜€ô€İ‡¥ˆ…‡€ã‡ˆƒù€â€€ò€ç€Ü…í‡Í";
+   if(line==2)return "‡‡„‚´ƒâƒ†¸†ë‡‰¡„ „‚ç‰—€ò™„ˆ€Ü€á";
+   if(line==3)return "ƒ€ø‚®€ïƒ€ëš‰ƒ˜€ô€İ";
    return "";}
  }
  if(key=="dialog:40"){
@@ -4212,9 +4248,10 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==2)return "visit often!";
    return "";}
   if(n==1){
-   if(line==0)return "Cela ne me d€range pas, bien";
-   if(line==1)return "au contraire ! L€Øenfer est un";
-   if(line==2)return "lieu que je visite souvent !";
+   if(line==0)return "Cela ne me d€range pas,";
+   if(line==1)return "bien au contraire ! L€Øenfer";
+   if(line==2)return "est un lieu que je visite";
+   if(line==3)return "souvent !";
    return "";}
   if(n==2){
    if(line==0)return "€No me molesta, todo lo";
@@ -4223,18 +4260,19 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    return "";}
   if(n==3){
    if(line==0)return "Isso n€‹o me incomoda, muito";
-   if(line==1)return "pelo contr€‰rio! O inferno € um";
-   if(line==2)return "lugar que visito com";
+   if(line==1)return "pelo contr€‰rio! O inferno €";
+   if(line==2)return "um lugar que visito com";
    if(line==3)return "frequ€ncia!";
    return "";}
   if(n==4){
-   if(line==0)return "‰ƒ„µçƒ¾…•…„Š†„ğ„ğ‡ƒŠ…ƒÆ†å…á…„‡Û„±ƒ‰";
-   if(line==1)return "‡‡ƒÆ…ÖŠ…";
+   if(line==0)return "‰ƒ„µçƒ¾…•…„Š†„ğ„ğ‡ƒŠ…ƒÆ†å…á…„‡Û„±";
+   if(line==1)return "ƒ‰‡‡ƒÆ…ÖŠ…";
    return "";}
   if(n==5){
-   if(line==0)return "€¥€º€Â€Ô €Ò€Ç€Ã €Â€º €¶€º€Æ€Ä€Ã€¿€Ã€½€Ç, €¹€µ€»€º";
-   if(line==1)return "€Â€µ€Ã€¶€Ã€Å€Ã€Ç! €š€¹ €× €Ò€Ç€Ã €Á€º€Æ€Ç€Ã,";
-   if(line==2)return "€¿€Ã€Ç€Ã€Å€Ã€º €Ô €Ì€µ€Æ€Ç€Ã €Ä€Ã€Æ€º€Î€µ€Ó!";
+   if(line==0)return "€¥€º€Â€Ô €Ò€Ç€Ã €Â€º €¶€º€Æ€Ä€Ã€¿€Ã€½€Ç,";
+   if(line==1)return "€¹€µ€»€º €Â€µ€Ã€¶€Ã€Å€Ã€Ç! €š€¹ €× €Ò€Ç€Ã";
+   if(line==2)return "€Á€º€Æ€Ç€Ã, €¿€Ã€Ç€Ã€Å€Ã€º €Ô €Ì€µ€Æ€Ç€Ã";
+   if(line==3)return "€Ä€Ã€Æ€º€Î€µ€Ó!";
    return "";}
   if(n==6){
    if(line==0)return "€öƒ€íˆ†®„ƒ—ƒ€â€Ü‘€ğ›€ö‡‰";
@@ -4243,14 +4281,15 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
  }
  if(key=="dialog:41"){
   if(n==0){
-   if(line==0)return "It's time to put an end to this";
-   if(line==1)return "fight phoenix! You will receive";
-   if(line==2)return "the treasure of heaven.";
+   if(line==0)return "It's time to put an end to";
+   if(line==1)return "this fight phoenix! You will";
+   if(line==2)return "receive the treasure of";
+   if(line==3)return "heaven.";
    return "";}
   if(n==1){
    if(line==0)return "Il est temps d€Øen finir,";
-   if(line==1)return "Chevalier du Ph€nix ! Subis le";
-   if(line==2)return "Tr€sor du Ciel !";
+   if(line==1)return "Chevalier du Ph€nix ! Subis";
+   if(line==2)return "le Tr€sor du Ciel !";
    return "";}
   if(n==2){
    if(line==0)return "€Es hora de poner fin a esta";
@@ -4263,8 +4302,8 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==2)return "tesouro do c€u.";
    return "";}
   if(n==4){
-   if(line==0)return "…á…Ş‚¯‡Ü…ı‰ƒƒÇ‚Û‚İö…†ûŠ…‚§„—„×‚çƒãƒÁ";
-   if(line==1)return "‡‡„‰ˆ“€İ";
+   if(line==0)return "…á…Ş‚¯‡Ü…ı‰ƒƒÇ‚Û‚İö…†ûŠ…‚§„—„×‚çƒã";
+   if(line==1)return "ƒÁ‡‡„‰ˆ“€İ";
    return "";}
   if(n==5){
    if(line==0)return "€¨€Å€½€Í€À€Ã €·€Å€º€Á€Ô €Ä€Ã€À€Ã€»€½€Ç€Ñ";
@@ -4273,32 +4312,33 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==3)return "€Æ€Ã€¿€Å€Ã€·€½€Î€º €Â€º€¶€º€Æ.";
    return "";}
   if(n==6){
-   if(line==0)return "Ë¤Â¼¬µ‡…‡€â„‡Í†‡º…€ü…ã€ç†€";
-   if(line==1)return "€øŠ…€áƒ€øˆƒãƒÁ‡„‰†Üƒ‘€ëƒ™€€ğ•";
-   if(line==2)return "€ã€İ";
+   if(line==0)return "Ë¤Â¼¬µ‡…‡€â„‡Í†‡º…€ü…ã€ç";
+   if(line==1)return "†€€øŠ…€áƒ€øˆƒãƒÁ‡„‰†Üƒ‘€ëƒ™€€ğ";
+   if(line==2)return "•€ã€İ";
    return "";}
  }
  if(key=="dialog:42"){
   if(n==0){
-   if(line==0)return "It's too late for athena! She is";
-   if(line==1)return "already dead, with her";
+   if(line==0)return "It's too late for athena! She";
+   if(line==1)return "is already dead, with her";
    if(line==2)return "scepter and her shield I will";
-   if(line==3)return "soon be able to beat anyone,";
-   if(line==4)return "even the gods!";
+   if(line==3)return "soon be able to beat";
+   if(line==4)return "anyone, even the gods!";
    return "";}
   if(n==1){
-   if(line==0)return "Il est trop tard pour Ath€na !";
-   if(line==1)return "Elle est d€j€ˆ morte. Avec son";
-   if(line==2)return "sceptre et son bouclier, je";
-   if(line==3)return "pourrai vaincre n€Øimporte qui,";
-   if(line==4)return "m€me les dieux !";
+   if(line==0)return "Il est trop tard pour";
+   if(line==1)return "Ath€na ! Elle est d€j€ˆ morte.";
+   if(line==2)return "Avec son sceptre et son";
+   if(line==3)return "bouclier, je pourrai vaincre";
+   if(line==4)return "n€Øimporte qui, m€me les";
+   if(line==5)return "dieux !";
    return "";}
   if(n==2){
    if(line==0)return "€Es demasiado tarde para";
-   if(line==1)return "Atenea! €Ella ya est€‰ muerta,";
-   if(line==2)return "con su cetro y su escudo";
-   if(line==3)return "pronto podr€ vencer a";
-   if(line==4)return "cualquiera, incluso a los";
+   if(line==1)return "Atenea! €Ella ya est€‰";
+   if(line==2)return "muerta, con su cetro y su";
+   if(line==3)return "escudo pronto podr€ vencer";
+   if(line==4)return "a cualquiera, incluso a los";
    if(line==5)return "dioses!";
    return "";}
   if(n==3){
@@ -4309,31 +4349,31 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==4)return "at€ mesmo os deuses!";
    return "";}
   if(n==4){
-   if(line==0)return "„“‚‰Ó‚Ïƒø†€ˆÕ„¬‡Ûƒä…åûŠ…ƒğ„¬‡Û†¡ûŠ†‚Ü";
-   if(line==1)return "‚°ƒğ‡‡…ú…üƒ®‡†ÙŠ†…„„Ó„Ş„œ‡ö‚ßˆà‚—‚¤‚ŠŠ†";
-   if(line==2)return "†õ‡ü…áˆ×‡¢Š…";
+   if(line==0)return "„“‚‰Ó‚Ïƒø†€ˆÕ„¬‡Ûƒä…åûŠ…ƒğ„¬‡Û†¡ûŠ†";
+   if(line==1)return "‚Ü‚°ƒğ‡‡…ú…üƒ®‡†ÙŠ†…„„Ó„Ş„œ‡ö‚ßˆà‚—";
+   if(line==2)return "‚¤‚ŠŠ††õ‡ü…áˆ×‡¢Š…";
    return "";}
   if(n==5){
    if(line==0)return "€€À€Ô €š€É€½€Â€Ğ €È€»€º €Æ€À€½€Í€¿€Ã€Á";
-   if(line==1)return "€Ä€Ã€¼€¹€Â€Ã! €§€Â€µ €È€»€º €Á€º€Å€Ç€·€µ, €Æ €º€º";
-   if(line==2)return "€Æ€¿€½€Ä€º€Ç€Å€Ã€Á €½ €Î€½€Ç€Ã€Á €Ô €Æ€¿€Ã€Å€Ã";
-   if(line==3)return "€Æ€Á€Ã€¸€È €Ä€Ã€¶€º€¹€½€Ç€Ñ €¿€Ã€¸€Ã €È€¸€Ã€¹€Â€Ã,";
-   if(line==4)return "€¹€µ€»€º €¶€Ã€¸€Ã€·!";
+   if(line==1)return "€Ä€Ã€¼€¹€Â€Ã! €§€Â€µ €È€»€º €Á€º€Å€Ç€·€µ, €Æ";
+   if(line==2)return "€º€º €Æ€¿€½€Ä€º€Ç€Å€Ã€Á €½ €Î€½€Ç€Ã€Á €Ô";
+   if(line==3)return "€Æ€¿€Ã€Å€Ã €Æ€Á€Ã€¸€È €Ä€Ã€¶€º€¹€½€Ç€Ñ €¿€Ã€¸€Ã";
+   if(line==4)return "€È€¸€Ã€¹€Â€Ã, €¹€µ€»€º €¶€Ã€¸€Ã€·!";
    return "";}
   if(n==6){
-   if(line==0)return " ½Áˆ“€ã…‰“š€ùŠ…„Ğƒïˆ€ò€„†¡€";
-   if(line==1)return "€â€ò€İ„Ğƒï‡‡¸‡€ç€áš‰€Ü‡¥ˆ€ò€ê„";
-   if(line==2)return "ˆÁ„€“€Ü€ø€ä‡¢€ï€ä“‚®€ò€í€ç€€è™";
-   if(line==3)return "€€ğ•€ãŠ…";
+   if(line==0)return " ½Áˆ“€ã…‰“š€ùŠ…„Ğƒïˆ€ò€„†¡";
+   if(line==1)return "€€â€ò€İ„Ğƒï‡‡¸‡€ç€áš‰€Ü‡¥ˆ€ò";
+   if(line==2)return "€ê„ˆÁ„€“€Ü€ø€ä‡¢€ï€ä“‚®€ò€í€ç";
+   if(line==3)return "€€è™€€ğ•€ãŠ…";
    return "";}
  }
  if(key=="dialog:43"){
   if(n==0){
    if(line==0)return "Let us pass, we must cross";
-   if(line==1)return "the 12 temples to reason with";
-   if(line==2)return "the great pope and save";
-   if(line==3)return "Saori, the reincarnation of";
-   if(line==4)return "Athena!";
+   if(line==1)return "the 12 temples to reason";
+   if(line==2)return "with the great pope and";
+   if(line==3)return "save Saori, the";
+   if(line==4)return "reincarnation of Athena!";
    return "";}
   if(n==1){
    if(line==0)return "Laisse-nous passer ! Nous";
@@ -4343,34 +4383,35 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==4)return "la r€incarnation d€ØAth€na !";
    return "";}
   if(n==2){
-   if(line==0)return "€Pasemos, debemos cruzar los";
-   if(line==1)return "12 templos para razonar con";
-   if(line==2)return "el gran papa y salvar a Saori,";
-   if(line==3)return "la reencarnaci€“n de Atenea!";
+   if(line==0)return "€Pasemos, debemos cruzar";
+   if(line==1)return "los 12 templos para razonar";
+   if(line==2)return "con el gran papa y salvar a";
+   if(line==3)return "Saori, la reencarnaci€“n de";
+   if(line==4)return "Atenea!";
    return "";}
   if(n==3){
    if(line==0)return "Vamos passar, devemos";
    if(line==1)return "atravessar os 12 templos";
-   if(line==2)return "para argumentar com o grande";
-   if(line==3)return "papa e salvar Saori, a";
-   if(line==4)return "reencarna€Œ€‹o de Atena!";
+   if(line==2)return "para argumentar com o";
+   if(line==3)return "grande papa e salvar Saori,";
+   if(line==4)return "a reencarna€Œ€‹o de Atena!";
    return "";}
   if(n==4){
-   if(line==0)return "…„‚”ˆæƒ£Š†…„‚”„Ü‰ã‡±ˆé‚ü‚€‡¢†¦è‚™ƒâ‡‡";
-   if(line==1)return "…Ì‡‰ˆÌ†ğŠ†…«…Ê‰Ó‚Ïƒøˆôê†µ‡ÙŠ…";
+   if(line==0)return "…„‚”ˆæƒ£Š†…„‚”„Ü‰ã‡±ˆé‚ü‚€‡¢†¦è‚™ƒâ";
+   if(line==1)return "‡‡…Ì‡‰ˆÌ†ğŠ†…«…Ê‰Ó‚Ïƒøˆôê†µ‡ÙŠ…";
    return "";}
   if(n==5){
    if(line==0)return "€¨€Å€Ã€¾€¹€º€Á, €Á€Ğ €¹€Ã€À€»€Â€Ğ";
    if(line==1)return "€Ä€º€Å€º€Æ€º€Ì€Ñ 12 €Ê€Å€µ€Á€Ã€·, €Ì€Ç€Ã€¶€Ğ";
-   if(line==2)return "€Ã€¶€Å€µ€¼€È€Á€½€Ç€Ñ €·€º€À€½€¿€Ã€¸€Ã €Ä€µ€Ä€È €½";
-   if(line==3)return "€Æ€Ä€µ€Æ€Ç€½ €ª€µ€Ã€Å€½, €Å€º€½€Â€¿€µ€Å€Â€µ€Ë€½€Ó";
-   if(line==4)return "€š€É€½€Â€Ğ!";
+   if(line==2)return "€Ã€¶€Å€µ€¼€È€Á€½€Ç€Ñ €·€º€À€½€¿€Ã€¸€Ã €Ä€µ€Ä€È";
+   if(line==3)return "€½ €Æ€Ä€µ€Æ€Ç€½ €ª€µ€Ã€Å€½,";
+   if(line==4)return "€Å€º€½€Â€¿€µ€Å€Â€µ€Ë€½€Ó €š€É€½€Â€Ğ!";
    return "";}
   if(n==6){
-   if(line==0)return "€ï€á€ÜÇµ€ğ€ğ•€ã€İ‚´ƒâƒ™…Ì‡‰ˆÄˆÂ";
-   if(line==1)return "€ğ€Ü ½Á‡†öšƒÜœ˜€€á™†µ‡Ò…Ê€ã";
-   if(line==2)return "€ø’„€Ü12 ‡‡¢†¦†Å—ƒ€ëš‰ƒ˜€ô";
-   if(line==3)return "!";
+   if(line==0)return "€ï€á€ÜÇµ€ğ€ğ•€ã€İ‚´ƒâƒ™…Ì‡‰ˆÄ";
+   if(line==1)return "ˆÂ€ğ€Ü ½Á‡†öšƒÜœ˜€€á™†µ‡Ò";
+   if(line==2)return "…Ê€ã€ø’„€Ü12 ‡‡¢†¦†Å—ƒ€ëš‰ƒ";
+   if(line==3)return "˜€ô!";
    return "";}
  }
  if(key=="dialog:44"){
@@ -4379,16 +4420,16 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==1)return "at all, either.";
    return "";}
   if(n==1){
-   if(line==0)return "Regarde : ma cha€‘ne ne r€agit";
-   if(line==1)return "pas non plus.";
+   if(line==0)return "Regarde : ma cha€‘ne ne";
+   if(line==1)return "r€agit pas non plus.";
    return "";}
   if(n==2){
    if(line==0)return "Mirar. Mi cadena tampoco";
    if(line==1)return "reacciona en absoluto.";
    return "";}
   if(n==3){
-   if(line==0)return "Olhar. Minha corrente tamb€m";
-   if(line==1)return "n€‹o est€‰ reagindo.";
+   if(line==0)return "Olhar. Minha corrente";
+   if(line==1)return "tamb€m n€‹o est€‰ reagindo.";
    return "";}
   if(n==4){
    if(line==0)return "‡€İ…„‡‡‰¶…şú„„‚É†¶…îƒ„º€İ";
@@ -4416,8 +4457,8 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
   if(n==2){
    if(line==0)return "Marin... caballero €‰guila...";
    if(line==1)return "€Sabes muy bien que aunque";
-   if(line==2)return "tenga que renunciar a mi vida,";
-   if(line==3)return "seguir€ adelante!";
+   if(line==2)return "tenga que renunciar a mi";
+   if(line==3)return "vida, seguir€ adelante!";
    return "";}
   if(n==3){
    if(line==0)return "Marin... cavaleiro €‰guia...";
@@ -4427,25 +4468,26 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==4)return "seguirei em frente!";
    return "";}
   if(n==4){
-   if(line==0)return "‰ï†ƒ€Û€Û‰û‰ğƒ×€Û€Û‚§„Ó†Ã†‘Š†„œ‡¿ˆ¦…Æ„Å";
-   if(line==1)return "†öƒ­Š†…„ú‚˜‚ö„Ñ‡Œ‚ëŠ…";
+   if(line==0)return "‰ï†ƒ€Û€Û‰û‰ğƒ×€Û€Û‚§„Ó†Ã†‘Š†„œ‡¿ˆ¦…Æ";
+   if(line==1)return "„Å†öƒ­Š†…„ú‚˜‚ö„Ñ‡Œ‚ëŠ…";
    return "";}
   if(n==5){
    if(line==0)return "€¥€µ€Å€½€Â... €Å€Ğ€Ë€µ€Å€Ñ-€Ã€Å€Õ€À... €«€Ğ";
-   if(line==1)return "€Ä€Å€º€¿€Å€µ€Æ€Â€Ã €¼€Â€µ€º€Í€Ñ, €Ì€Ç€Ã €¹€µ€»€º";
-   if(line==2)return "€º€Æ€À€½ €Á€Â€º €Ä€Å€½€¹€Õ€Ç€Æ€Ô €Ã€Ç€¹€µ€Ç€Ñ";
-   if(line==3)return "€»€½€¼€Â€Ñ, €Ô €¶€È€¹€È €½€¹€Ç€½ €·€Ä€º€Å€Õ€¹!";
+   if(line==1)return "€Ä€Å€º€¿€Å€µ€Æ€Â€Ã €¼€Â€µ€º€Í€Ñ, €Ì€Ç€Ã";
+   if(line==2)return "€¹€µ€»€º €º€Æ€À€½ €Á€Â€º €Ä€Å€½€¹€Õ€Ç€Æ€Ô";
+   if(line==3)return "€Ã€Ç€¹€µ€Ç€Ñ €»€½€¼€Â€Ñ, €Ô €¶€È€¹€È €½€¹€Ç€½";
+   if(line==4)return "€·€Ä€º€Å€Õ€¹!";
    return "";}
   if(n==6){
-   if(line==0)return "Óİâ€Û‰ù‡‰íƒ×€Ûƒ­…µ€ş€ş“‚ë„‰’‘";
-   if(line==1)return "€û€ş–€éœ€æ€û€ş™–Š…";
+   if(line==0)return "Óİâ€Û‰ù‡‰íƒ×€Ûƒ­…µ€ş€ş“‚ë„‰’";
+   if(line==1)return "‘€û€ş–€éœ€æ€û€ş™–Š…";
    return "";}
  }
  if(key=="dialog:46"){
   if(n==0){
    if(line==0)return "Mwahaha!! You blew me";
-   if(line==1)return "away!! You managed to break";
-   if(line==2)return "one of my horns!";
+   if(line==1)return "away!! You managed to";
+   if(line==2)return "break one of my horns!";
    return "";}
   if(n==1){
    if(line==0)return "Mwahaha ! Tu m€Øas";
@@ -4459,21 +4501,23 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    return "";}
   if(n==3){
    if(line==0)return "Mwahaha!! Voc€ me";
-   if(line==1)return "surpreendeu!! Voc€ conseguiu";
-   if(line==2)return "quebrar um dos meus chifres!";
+   if(line==1)return "surpreendeu!! Voc€";
+   if(line==2)return "conseguiu quebrar um dos";
+   if(line==3)return "meus chifres!";
    return "";}
   if(n==4){
-   if(line==0)return "ƒ²ƒ³ƒ³ƒ³Š…Š…‚§ˆÉ…„ƒâƒšä„öŠ…Š…‚§…ƒ‚ğ……Ó";
-   if(line==1)return "û…„‡‡äƒ–ˆ¯Š…";
+   if(line==0)return "ƒ²ƒ³ƒ³ƒ³Š…Š…‚§ˆÉ…„ƒâƒšä„öŠ…Š…‚§…ƒ‚ğ…";
+   if(line==1)return "…Óû…„‡‡äƒ–ˆ¯Š…";
    return "";}
   if(n==5){
-   if(line==0)return "€¥€·€µ€Ê€µ€Ê€µ!! €«€Ğ €Á€º€Â€Ô €Ä€Ã€Å€µ€¼€½€À!!";
-   if(line==1)return "€«€º€¶€º €È€¹€µ€À€Ã€Æ€Ñ €Æ€À€Ã€Á€µ€Ç€Ñ €Ã€¹€½€Â";
-   if(line==2)return "€½€¼ €Á€Ã€½€Ê €Å€Ã€¸€Ã€·!";
+   if(line==0)return "€¥€·€µ€Ê€µ€Ê€µ!! €«€Ğ €Á€º€Â€Ô";
+   if(line==1)return "€Ä€Ã€Å€µ€¼€½€À!! €«€º€¶€º €È€¹€µ€À€Ã€Æ€Ñ";
+   if(line==2)return "€Æ€À€Ã€Á€µ€Ç€Ñ €Ã€¹€½€Â €½€¼ €Á€Ã€½€Ê";
+   if(line==3)return "€Å€Ã€¸€Ã€·!";
    return "";}
   if(n==6){
-   if(line==0)return "ÕáÅÅ!!€áƒ€øˆ‡¥‰î€æ€ô€ğ€ø!!‡¥";
-   if(line==1)return "‡ˆ¯ä…õ…™€í€ç€€è€ğ€ø†Š…";
+   if(line==0)return "ÕáÅÅ!!€áƒ€øˆ‡¥‰î€æ€ô€ğ€ø!!";
+   if(line==1)return "‡¥‡ˆ¯ä…õ…™€í€ç€€è€ğ€ø†Š…";
    return "";}
  }
  if(key=="dialog:47"){
@@ -4485,19 +4529,20 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
   if(n==1){
    if(line==0)return "Ma cha€‘ne ne r€agit pas !";
    if(line==1)return "C€Øest comme si cet homme";
-   if(line==2)return "n€Øavait aucun Cosmos€Û comme";
-   if(line==3)return "s€Øil n€Øexistait pas !";
+   if(line==2)return "n€Øavait aucun Cosmos€Û";
+   if(line==3)return "comme s€Øil n€Øexistait pas !";
    return "";}
   if(n==2){
    if(line==0)return "€Mi cadena no responde! €Es";
    if(line==1)return "como si este hombre no";
-   if(line==2)return "tuviera cosmos y no existiera!";
+   if(line==2)return "tuviera cosmos y no";
+   if(line==3)return "existiera!";
    return "";}
   if(n==3){
    if(line==0)return "Minha corrente n€‹o est€‰";
-   if(line==1)return "respondendo! €‡ como se este";
-   if(line==2)return "homem n€‹o tivesse cosmos e";
-   if(line==3)return "n€‹o existisse!";
+   if(line==1)return "respondendo! €‡ como se";
+   if(line==2)return "este homem n€‹o tivesse";
+   if(line==3)return "cosmos e n€‹o existisse!";
    return "";}
   if(n==4){
    if(line==0)return "…„‡‡‰¶…ş†¶…îƒ„ºŠ…„œƒñ‚¾‰ƒğ‚Š†¶…î„";
@@ -4510,8 +4555,9 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==3)return "€Æ€È€Î€º€Æ€Ç€·€Ã€·€µ€À!";
    return "";}
   if(n==6){
-   if(line==0)return "»¤ãâ€çƒ„İ€ğ€ô!™€€í‡†ü„ˆ";
-   if(line==1)return "„„†€çƒ€é€ÜƒıƒÅ€ğ€ş€âƒ€â€æ‡–€ã€€ò€İ";
+   if(line==0)return "»¤ãâ€çƒ„İ€ğ€ô!™€€í‡†ü„";
+   if(line==1)return "ˆ„„†€çƒ€é€ÜƒıƒÅ€ğ€ş€âƒ€â€æ‡–€ã€";
+   if(line==2)return "€ò€İ";
    return "";}
  }
  if(key=="dialog:48"){
@@ -4520,48 +4566,49 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==1)return "shouldn't believe in my";
    if(line==2)return "dreams if that's the case!";
    if(line==3)return "Only a loser without";
-   if(line==4)return "convictions can believe such a";
-   if(line==5)return "thing!";
+   if(line==4)return "convictions can believe such";
+   if(line==5)return "a thing!";
    return "";}
   if(n==1){
    if(line==0)return "Je ne renoncerai pas €ˆ mes";
    if(line==1)return "r€ves parce qu€Øon me le";
    if(line==2)return "demande ! Seul un perdant";
-   if(line==3)return "sans conviction peut croire le";
-   if(line==4)return "contraire !";
+   if(line==3)return "sans conviction peut croire";
+   if(line==4)return "le contraire !";
    return "";}
   if(n==2){
    if(line==0)return "€Nadie tiene que decirme que";
    if(line==1)return "no deber€a creer en mis";
-   if(line==2)return "sue€’os si ese es el caso! €S€“lo";
-   if(line==3)return "un perdedor sin convicciones";
-   if(line==4)return "puede creer semejante cosa!";
+   if(line==2)return "sue€’os si ese es el caso!";
+   if(line==3)return "€S€“lo un perdedor sin";
+   if(line==4)return "convicciones puede creer";
+   if(line==5)return "semejante cosa!";
    return "";}
   if(n==3){
-   if(line==0)return "Ningu€m precisa me dizer que";
-   if(line==1)return "eu n€‹o deveria acreditar nos";
-   if(line==2)return "meus sonhos, se for esse o";
-   if(line==3)return "caso! S€“ um perdedor sem";
-   if(line==4)return "convic€Œ€•es pode acreditar em";
-   if(line==5)return "tal coisa!";
+   if(line==0)return "Ningu€m precisa me dizer";
+   if(line==1)return "que eu n€‹o deveria acreditar";
+   if(line==2)return "nos meus sonhos, se for";
+   if(line==3)return "esse o caso! S€“ um perdedor";
+   if(line==4)return "sem convic€Œ€•es pode";
+   if(line==5)return "acreditar em tal coisa!";
    return "";}
   if(n==4){
-   if(line==0)return "ƒò†„…á‰ƒ†Š‡‡ˆÒŠ††¶…î‚Š‚˜ƒ©ˆĞ…„…„ç„ºˆÓ";
-   if(line==1)return "‡‚¬…„‡‡†‹„ùŠ…ƒ–…î†¶…î‚¬„ß‡‡ƒçˆà‡ë…‚˜";
-   if(line==2)return "‡‚¬‰ƒ‡¦şŠ…";
+   if(line==0)return "ƒò†„…á‰ƒ†Š‡‡ˆÒŠ††¶…î‚Š‚˜ƒ©ˆĞ…„…„ç„º";
+   if(line==1)return "ˆÓ‡‚¬…„‡‡†‹„ùŠ…ƒ–…î†¶…î‚¬„ß‡‡ƒçˆà‡ë";
+   if(line==2)return "…‚˜‡‚¬‰ƒ‡¦şŠ…";
    return "";}
   if(n==5){
    if(line==0)return "€¦€½€¿€Ç€Ã €Â€º €¹€Ã€À€»€º€Â €¸€Ã€·€Ã€Å€½€Ç€Ñ";
    if(line==1)return "€Á€Â€º, €Ì€Ç€Ã €Á€Â€º €Â€º €Æ€À€º€¹€È€º€Ç";
-   if(line==2)return "€·€º€Å€½€Ç€Ñ €· €Æ€·€Ã€½ €Á€º€Ì€Ç€Ğ, €º€Æ€À€½ €Ò€Ç€Ã";
-   if(line==3)return "€Ç€µ€¿! €¨€Ã€·€º€Å€½€Ç€Ñ €· €Ç€µ€¿€Ã€º €Á€Ã€»€º€Ç";
-   if(line==4)return "€Ç€Ã€À€Ñ€¿€Ã €Â€º€È€¹€µ€Ì€Â€½€¿ €¶€º€¼";
-   if(line==5)return "€È€¶€º€»€¹€º€Â€½€¾!";
+   if(line==2)return "€·€º€Å€½€Ç€Ñ €· €Æ€·€Ã€½ €Á€º€Ì€Ç€Ğ, €º€Æ€À€½";
+   if(line==3)return "€Ò€Ç€Ã €Ç€µ€¿! €¨€Ã€·€º€Å€½€Ç€Ñ €· €Ç€µ€¿€Ã€º";
+   if(line==4)return "€Á€Ã€»€º€Ç €Ç€Ã€À€Ñ€¿€Ã €Â€º€È€¹€µ€Ì€Â€½€¿";
+   if(line==5)return "€¶€º€¼ €È€¶€º€»€¹€º€Â€½€¾!";
    return "";}
   if(n==6){
-   if(line==0)return "€ù€û€ø—ƒá‚¬€ñƒ€é€ş€â€âƒ€şˆÁ“ˆ²";
-   if(line==1)return "œƒ€é€ş€â€â–Š…€öƒ€í‚¬€ñ™€í€ç";
-   if(line==2)return "€€è™‡ˆ€Ü‚¬„ß‡ƒ€â…Ë‡ë€ù€ë€ùŠ…";
+   if(line==0)return "€ù€û€ø—ƒá‚¬€ñƒ€é€ş€â€âƒ€şˆÁ“";
+   if(line==1)return "ˆ²œƒ€é€ş€â€â–Š…€öƒ€í‚¬€ñ™€í";
+   if(line==2)return "€ç€€è™‡ˆ€Ü‚¬„ß‡ƒ€â…Ë‡ë€ù€ë€ùŠ…";
    return "";}
  }
  if(key=="dialog:49"){
@@ -4577,17 +4624,17 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    return "";}
   if(n==2){
    if(line==0)return "€No, tengo una idea mejor!";
-   if(line==1)return "€€Los voy a matar a los dos al";
-   if(line==2)return "mismo tiempo!!";
+   if(line==1)return "€€Los voy a matar a los dos";
+   if(line==2)return "al mismo tiempo!!";
    return "";}
   if(n==3){
-   if(line==0)return "N€‹o, tenho uma ideia melhor!";
-   if(line==1)return "Eu vou matar voc€s dois ao";
-   if(line==2)return "mesmo tempo!!";
+   if(line==0)return "N€‹o, tenho uma ideia";
+   if(line==1)return "melhor! Eu vou matar voc€s";
+   if(line==2)return "dois ao mesmo tempo!!";
    return "";}
   if(n==4){
-   if(line==0)return "çŠ†…„…î…ìƒñ‡‡ó„úŠ……„ˆ¦ƒœ…Ş…ù…·‚§‚”î";
-   if(line==1)return "ğŠ…Š…";
+   if(line==0)return "çŠ†…„…î…ìƒñ‡‡ó„úŠ……„ˆ¦ƒœ…Ş…ù…·‚§‚”";
+   if(line==1)return "îğŠ…Š…";
    return "";}
   if(n==5){
    if(line==0)return "€¦€º€Ç, €È €Á€º€Â€Ô €º€Æ€Ç€Ñ €½€¹€º€Ô";
@@ -4595,8 +4642,8 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==2)return "€Ã€¹€Â€Ã€·€Å€º€Á€º€Â€Â€Ã!!";
    return "";}
   if(n==6){
-   if(line==0)return "€â€â€ä€Ü“€ûˆ‚€â ¢¾ €ç€á˜€ò!‚€‚Š";
-   if(line==1)return "ƒœ…ã„†¥€ğ€ş”™Š…Š…";
+   if(line==0)return "€â€â€ä€Ü“€ûˆ‚€â ¢¾ €ç€á˜€ò!‚€";
+   if(line==1)return "‚Šƒœ…ã„†¥€ğ€ş”™Š…Š…";
    return "";}
  }
  if(key=="dialog:50"){
@@ -4608,9 +4655,9 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    return "";}
   if(n==1){
    if(line==0)return "Bien s€—r ! Albior €tait un";
-   if(line==1)return "tra€‘tre qui refusait d€Øob€ir au";
-   if(line==2)return "Grand Pope. Il a eu ce qu€Øil";
-   if(line==3)return "m€ritait !";
+   if(line==1)return "tra€‘tre qui refusait d€Øob€ir";
+   if(line==2)return "au Grand Pope. Il a eu ce";
+   if(line==3)return "qu€Øil m€ritait !";
    return "";}
   if(n==2){
    if(line==0)return "€Por supuesto! €Albior fue un";
@@ -4621,12 +4668,12 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
   if(n==3){
    if(line==0)return "Claro! Albior foi um traidor";
    if(line==1)return "que n€‹o obedeceu €ˆs ordens";
-   if(line==2)return "do grande papa! Ele teve o que";
-   if(line==3)return "merecia!!";
+   if(line==2)return "do grande papa! Ele teve o";
+   if(line==3)return "que merecia!!";
    return "";}
   if(n==4){
-   if(line==0)return "„Í†ÔŠ…‰Ç„š†ªƒí„š…áäğç…ğ‚‚™ƒâ…Ì‡‰ƒ­";
-   if(line==1)return "‚’‡‡ƒ“„ÕŠ…‚„×‚çû‚„º„×‡‡Š…Š…";
+   if(line==0)return "„Í†ÔŠ…‰Ç„š†ªƒí„š…áäğç…ğ‚‚™ƒâ…Ì‡‰";
+   if(line==1)return "ƒ­‚’‡‡ƒ“„ÕŠ…‚„×‚çû‚„º„×‡‡Š…Š…";
    return "";}
   if(n==5){
    if(line==0)return "€£€Ã€Â€º€Ì€Â€Ã! €š€À€Ñ€¶€½€Ã€Å €¶€Ğ€À";
@@ -4636,9 +4683,9 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==4)return "€Ç€Ã, €Ì€Ç€Ã €¼€µ€Æ€À€È€»€½€À!!";
    return "";}
   if(n==6){
-   if(line==0)return "“€ú›Š… ŞÉ§Şˆƒâ…Ì‡‰‡ƒ­‚’„„Öœ";
-   if(line==1)return "ƒ€âˆ¢‚á˜‡ë€ù€û€øŠ…„Ğˆ€öš„‚±€ò™“‡";
-   if(line==2)return "…„‚Èš€ø!!";
+   if(line==0)return "“€ú›Š… ŞÉ§Şˆƒâ…Ì‡‰‡ƒ­‚’„„Ö";
+   if(line==1)return "œƒ€âˆ¢‚á˜‡ë€ù€û€øŠ…„Ğˆ€öš„‚±€ò™";
+   if(line==2)return "“‡…„‚Èš€ø!!";
    return "";}
  }
  if(key=="dialog:51"){
@@ -4653,13 +4700,13 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    return "";}
   if(n==2){
    if(line==0)return "€Pobre tonto, deber€as";
-   if(line==1)return "haberte quedado dentro de tu";
-   if(line==2)return "ata€–d de hielo!";
+   if(line==1)return "haberte quedado dentro de";
+   if(line==2)return "tu ata€–d de hielo!";
    return "";}
   if(n==3){
-   if(line==0)return "Pobre idiota, voc€ deveria ter";
-   if(line==1)return "ficado dentro do seu caix€‹o de";
-   if(line==2)return "gelo!";
+   if(line==0)return "Pobre idiota, voc€ deveria";
+   if(line==1)return "ter ficado dentro do seu";
+   if(line==2)return "caix€‹o de gelo!";
    return "";}
   if(n==4){
    if(line==0)return "ƒ—„ã‡‡‚½†óŠ†‚§„ºˆÓƒ¨ƒÅ‚Ô†‰¦Š…";
@@ -4670,8 +4717,8 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==2)return "€À€º€¹€Ô€Â€Ã€Á €¸€Å€Ã€¶€È!";
    return "";}
   if(n==6){
-   if(line==0)return "ƒ°šƒ„û€æ‡ë–€Ü†°‡†‡ñ„‡€™€è€ù";
-   if(line==1)return "€û€øŠ…";
+   if(line==0)return "ƒ°šƒ„û€æ‡ë–€Ü†°‡†‡ñ„‡€™€è";
+   if(line==1)return "€ù€û€øŠ…";
    return "";}
  }
  if(key=="dialog:52"){
@@ -4682,7 +4729,8 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==0)return "Pr€pare-toi €ˆ mourir, Seiya !";
    return "";}
   if(n==2){
-   if(line==0)return "€Prep€‰rate para morir Seiya!";
+   if(line==0)return "€Prep€‰rate para morir";
+   if(line==1)return "Seiya!";
    return "";}
   if(n==3){
    if(line==0)return "Prepare-se para morrer";
@@ -4706,26 +4754,27 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==3)return "send you to hell!";
    return "";}
   if(n==1){
-   if(line==0)return "Exact. Tu es Ikki, le Chevalier";
-   if(line==1)return "du Ph€nix, n€Øest-ce pas ? Je";
-   if(line==2)return "vais punir ton arrogance et";
-   if(line==3)return "t€Øenvoyer en enfer !";
+   if(line==0)return "Exact. Tu es Ikki, le";
+   if(line==1)return "Chevalier du Ph€nix,";
+   if(line==2)return "n€Øest-ce pas ? Je vais punir";
+   if(line==3)return "ton arrogance et t€Øenvoyer";
+   if(line==4)return "en enfer !";
    return "";}
   if(n==2){
    if(line==0)return "Cierto, y t€– eres Ikki el";
    if(line==1)return "caballero f€nix, €„verdad?";
-   if(line==2)return "€Castigar€ tu arrogancia y te";
-   if(line==3)return "enviar€ al infierno!";
+   if(line==2)return "€Castigar€ tu arrogancia y";
+   if(line==3)return "te enviar€ al infierno!";
    return "";}
   if(n==3){
    if(line==0)return "Certo, e voc€ € Ikki, o";
    if(line==1)return "cavaleiro f€nix, certo? Vou";
-   if(line==2)return "punir sua arrog€Šncia e mandar";
-   if(line==3)return "voc€ para o inferno!";
+   if(line==2)return "punir sua arrog€Šncia e";
+   if(line==3)return "mandar voc€ para o inferno!";
    return "";}
   if(n==4){
-   if(line==0)return "„“ûŠ†‚§„œ…á‚Û‚İ‰ğƒ×äˆùŠ†„“ƒ£Š‰…„ˆ¦„ø‡å";
-   if(line==1)return "‚§‡‡†âƒóŠ†‰‚§æƒÆ†åŠ…";
+   if(line==0)return "„“ûŠ†‚§„œ…á‚Û‚İ‰ğƒ×äˆùŠ†„“ƒ£Š‰…„ˆ¦„ø";
+   if(line==1)return "‡å‚§‡‡†âƒóŠ†‰‚§æƒÆ†åŠ…";
    return "";}
   if(n==5){
    if(line==0)return "€œ€º€Å€Â€Ã, €µ €Ç€Ğ €¢€¿€¿€½,";
@@ -4734,23 +4783,24 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==3)return "€Ã€Ç€Ä€Å€µ€·€À€Ó €Ç€º€¶€Ô €· €µ€¹!";
    return "";}
   if(n==6){
-   if(line==0)return "€ö€ã€Ü€áƒ€øˆç†¡‰ø‡‰íƒ×äˆó€€ò–†Š‰";
-   if(line==1)return "ˆİ†–‡‚¼„ş€ï…—€ğ’€şƒÆ†è„ˆ€ğ€ş";
-   if(line==2)return "”™Š…";
+   if(line==0)return "€ö€ã€Ü€áƒ€øˆç†¡‰ø‡‰íƒ×äˆó€€ò–";
+   if(line==1)return "†Š‰ˆİ†–‡‚¼„ş€ï…—€ğ’€şƒÆ†è„ˆ";
+   if(line==2)return "€ğ€ş”™Š…";
    return "";}
  }
  if(key=="dialog:54"){
   if(n==0){
    if(line==0)return "Saina of Ophiuchus!";
-   if(line==1)return "interesting to see some silver";
-   if(line==2)return "knights around Here! I see";
-   if(line==3)return "that your resentment is";
+   if(line==1)return "interesting to see some";
+   if(line==2)return "silver knights around Here! I";
+   if(line==3)return "see that your resentment is";
    if(line==4)return "tenacious!";
    return "";}
   if(n==1){
-   if(line==0)return "Shaina d€ØOphiuchus ! Voil€ˆ un";
-   if(line==1)return "Chevalier d€ØArgent€Û Je vois";
-   if(line==2)return "que ta rancune est tenace !";
+   if(line==0)return "Shaina d€ØOphiuchus ! Voil€ˆ";
+   if(line==1)return "un Chevalier d€ØArgent€Û Je";
+   if(line==2)return "vois que ta rancune est";
+   if(line==3)return "tenace !";
    return "";}
   if(n==2){
    if(line==0)return "€Saina de Ofiuco! €Es";
@@ -4763,23 +4813,25 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==0)return "Saina de Ophiuchus!";
    if(line==1)return "interessante ver alguns";
    if(line==2)return "cavaleiros de prata por aqui!";
-   if(line==3)return "Vejo que seu ressentimento €";
-   if(line==4)return "tenaz!";
+   if(line==3)return "Vejo que seu ressentimento";
+   if(line==4)return "€ tenaz!";
    return "";}
   if(n==4){
-   if(line==0)return "ˆ•ƒå„À‡‡ˆäƒøŠ…ƒÅ‰ƒ‰¦‡‚çä‚„‰µ‰ğƒ×„Ó…î";
-   if(line==1)return "ˆêŠ……„‡‚§‡‡„ç„î„Ó‰ä„ÌŠ…";
+   if(line==0)return "ˆ•ƒå„À‡‡ˆäƒøŠ…ƒÅ‰ƒ‰¦‡‚çä‚„‰µ‰ğƒ×„Ó";
+   if(line==1)return "…îˆêŠ……„‡‚§‡‡„ç„î„Ó‰ä„ÌŠ…";
    return "";}
   if(n==5){
-   if(line==0)return "€ª€µ€¾€Â€µ €¡€Á€º€º€Â€Ã€Æ€Ë€µ! €½€Â€Ç€º€Å€º€Æ€Â€Ã";
-   if(line==1)return "€È€·€½€¹€º€Ç€Ñ €¼€¹€º€Æ€Ñ €Æ€º€Å€º€¶€Å€Ô€Â€Ğ€Ê";
-   if(line==2)return "€Å€Ğ€Ë€µ€Å€º€¾! €´ €·€½€»€È, €Ì€Ç€Ã €Ç€·€Ã€Ô";
-   if(line==3)return "€Ã€¶€½€¹€µ €»€½€·€È€Ì€µ!";
+   if(line==0)return "€ª€µ€¾€Â€µ €¡€Á€º€º€Â€Ã€Æ€Ë€µ!";
+   if(line==1)return "€½€Â€Ç€º€Å€º€Æ€Â€Ã €È€·€½€¹€º€Ç€Ñ €¼€¹€º€Æ€Ñ";
+   if(line==2)return "€Æ€º€Å€º€¶€Å€Ô€Â€Ğ€Ê €Å€Ğ€Ë€µ€Å€º€¾! €´";
+   if(line==3)return "€·€½€»€È, €Ì€Ç€Ã €Ç€·€Ã€Ô €Ã€¶€½€¹€µ";
+   if(line==4)return "€»€½€·€È€Ì€µ!";
    return "";}
   if(n==6){
-   if(line==0)return "ŒŠ€ü€æ€â„À‡²¢ÁŠ…€í€í„‰¬‡‰íƒ×€ç";
-   if(line==1)return "€â™‡ˆ¨™‡ˆ‡şƒ¬†Â€â€€ò!€áƒ€ø‡„á";
-   if(line==2)return "˜€çƒÏ…§€€á™€í€ç‚à€æ˜€ğ€øŠ…";
+   if(line==0)return "ŒŠ€ü€æ€â„À‡²¢ÁŠ…€í€í„‰¬‡‰íƒ×";
+   if(line==1)return "€ç€â™‡ˆ¨™‡ˆ‡şƒ¬†Â€â€€ò!€áƒ€ø";
+   if(line==2)return "‡„á˜€çƒÏ…§€€á™€í€ç‚à€æ˜€ğ";
+   if(line==3)return "€øŠ…";
    return "";}
  }
  if(key=="dialog:55"){
@@ -4790,9 +4842,10 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==3)return "bones!!";
    return "";}
   if(n==1){
-   if(line==0)return "Seiya ! Toi qui as vol€ l€Øarmure";
-   if(line==1)return "de P€gase €ˆ mon fr€re, je vais";
-   if(line==2)return "te broyer les os !";
+   if(line==0)return "Seiya ! Toi qui as vol€";
+   if(line==1)return "l€Øarmure de P€gase €ˆ mon";
+   if(line==2)return "fr€re, je vais te broyer les";
+   if(line==3)return "os !";
    return "";}
   if(n==2){
    if(line==0)return "€Seiya, el que le rob€“ la";
@@ -4807,17 +4860,18 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==3)return "ossos!!";
    return "";}
   if(n==4){
-   if(line==0)return "ƒÄƒ´Š†‚¹ˆæû…„ƒ¶ƒ¶‡‡ƒã‰ï‰´†ù‡‡‚ŠŠ……„ˆ¦…";
-   if(line==1)return "‡‚§‡‡‰ñƒèŠ…Š…";
+   if(line==0)return "ƒÄƒ´Š†‚¹ˆæû…„ƒ¶ƒ¶‡‡ƒã‰ï‰´†ù‡‡‚ŠŠ……„ˆ¦";
+   if(line==1)return "…‡‚§‡‡‰ñƒèŠ…Š…";
    return "";}
   if(n==5){
-   if(line==0)return "€ª€º€¾€Ô, €Ç€Ã€Ç, €¿€Ç€Ã €È€¿€Å€µ€À €¹€Ã€Æ€Ä€º€Ê€½";
-   if(line==1)return "€Ä€º€¸€µ€Æ€µ €È €Á€Ã€º€¸€Ã €¶€Å€µ€Ç€µ! €´";
-   if(line==2)return "€Å€µ€¼€¹€Å€Ã€¶€À€Ó €Ç€º€¶€º €¿€Ã€Æ€Ç€½!!";
+   if(line==0)return "€ª€º€¾€Ô, €Ç€Ã€Ç, €¿€Ç€Ã €È€¿€Å€µ€À";
+   if(line==1)return "€¹€Ã€Æ€Ä€º€Ê€½ €Ä€º€¸€µ€Æ€µ €È €Á€Ã€º€¸€Ã";
+   if(line==2)return "€¶€Å€µ€Ç€µ! €´ €Å€µ€¼€¹€Å€Ã€¶€À€Ó €Ç€º€¶€º";
+   if(line==3)return "€¿€Ã€Æ€Ç€½!!";
    return "";}
   if(n==6){
-   if(line==0)return "‡ğƒ´€Ü‚Ã€æ—Ğ©²µ‡‰¯‡Š€ù‡ë€ùŠ…‰ñ";
-   if(line==1)return "‡š€â€ş”™Š…Š…";
+   if(line==0)return "‡ğƒ´€Ü‚Ã€æ—Ğ©²µ‡‰¯‡Š€ù‡ë€ùŠ…";
+   if(line==1)return "‰ñ‡š€â€ş”™Š…Š…";
    return "";}
  }
  if(key=="dialog:56"){
@@ -4841,47 +4895,50 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==4)return "€“rdenes del Gran Papa!";
    return "";}
   if(n==3){
-   if(line==0)return "Ent€‹o, aqui est€‹o os rebeldes";
-   if(line==1)return "Cavaleiros de Bronze que";
-   if(line==2)return "ousam desafiar o Santu€‰rio e";
-   if(line==3)return "as ordens do Grande Papa!";
+   if(line==0)return "Ent€‹o, aqui est€‹o os";
+   if(line==1)return "rebeldes Cavaleiros de";
+   if(line==2)return "Bronze que ousam desafiar o";
+   if(line==3)return "Santu€‰rio e as ordens do";
+   if(line==4)return "Grande Papa!";
    return "";}
   if(n==4){
-   if(line==0)return "…‚“Š†‰ƒ„œ…á…Í‚‰†…œƒÄƒÎƒ®ƒâ…Ì‡‰ƒ­‚’‡‡";
-   if(line==1)return "ƒ“‰‰Ù‰³ƒÄ…Ñƒ×Š…";
+   if(line==0)return "…‚“Š†‰ƒ„œ…á…Í‚‰†…œƒÄƒÎƒ®ƒâ…Ì‡‰ƒ­‚’";
+   if(line==1)return "‡‡ƒ“‰‰Ù‰³ƒÄ…Ñƒ×Š…";
    return "";}
   if(n==5){
    if(line==0)return "€¢€Ç€µ€¿, €·€Ã€Ç €Á€Ô€Ç€º€»€Â€Ğ€º";
    if(line==1)return "€›€Å€Ã€Â€¼€Ã€·€Ğ€º €©€Ğ€Ë€µ€Å€½,";
-   if(line==2)return "€Ã€Æ€Á€º€À€½€·€Í€½€º€Æ€Ô €¶€Å€Ã€Æ€½€Ç€Ñ €·€Ğ€¼€Ã€·";
-   if(line==3)return "€ª€·€Ô€Ç€½€À€½€Î€È €½ €Ä€Å€½€¿€µ€¼€µ€Á";
-   if(line==4)return "€œ€º€À€½€¿€Ã€¸€Ã €¨€µ€Ä€Ğ!";
+   if(line==2)return "€Ã€Æ€Á€º€À€½€·€Í€½€º€Æ€Ô €¶€Å€Ã€Æ€½€Ç€Ñ";
+   if(line==3)return "€·€Ğ€¼€Ã€· €ª€·€Ô€Ç€½€À€½€Î€È €½";
+   if(line==4)return "€Ä€Å€½€¿€µ€¼€µ€Á €œ€º€À€½€¿€Ã€¸€Ã €¨€µ€Ä€Ğ!";
    return "";}
   if(n==6){
-   if(line==0)return "€ö€í€€Ü‡ğƒÎƒâ…Ì‡‰‡ƒ­‚’„†„…Í„ƒ…œ";
-   if(line==1)return "€ò™ƒ‰‡‰Ù‰­‡ğ‰Àƒ×€ø€ú€ç‡…ƒÑ€ğ€ò!";
+   if(line==0)return "€ö€í€€Ü‡ğƒÎƒâ…Ì‡‰‡ƒ­‚’„†„…Í„ƒ";
+   if(line==1)return "…œ€ò™ƒ‰‡‰Ù‰­‡ğ‰Àƒ×€ø€ú€ç‡…ƒÑ€ğ";
+   if(line==2)return "€ò!";
    return "";}
  }
  if(key=="dialog:57"){
   if(n==0){
-   if(line==0)return "Thank you my master... for all";
-   if(line==1)return "you have done for me...";
+   if(line==0)return "Thank you my master... for";
+   if(line==1)return "all you have done for me...";
    return "";}
   if(n==1){
    if(line==0)return "Merci, ma€‘tre€Û pour tout ce";
    if(line==1)return "que vous avez fait pour moi€Û";
    return "";}
   if(n==2){
-   if(line==0)return "Gracias mi maestro... por todo";
-   if(line==1)return "lo que has hecho por m€...";
+   if(line==0)return "Gracias mi maestro... por";
+   if(line==1)return "todo lo que has hecho por";
+   if(line==2)return "m€...";
    return "";}
   if(n==3){
    if(line==0)return "Obrigado meu mestre... por";
    if(line==1)return "tudo que voc€ fez por mim...";
    return "";}
   if(n==4){
-   if(line==0)return "ˆÛˆÛ‚§Š†…„‡‡ó‚Š€Û€ÛˆÛˆÛ‚§ò…„…‚¶‡‡ä";
-   if(line==1)return "‚á€Û€Û";
+   if(line==0)return "ˆÛˆÛ‚§Š†…„‡‡ó‚Š€Û€ÛˆÛˆÛ‚§ò…„…‚¶‡‡";
+   if(line==1)return "ä‚á€Û€Û";
    return "";}
   if(n==5){
    if(line==0)return "€ª€Ä€µ€Æ€½€¶€Ã €Ç€º€¶€º, €Á€Ã€¾ €Ê€Ã€¼€Ô€½€Â...";
@@ -4889,51 +4946,54 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==2)return "€Á€º€Â€Ô...";
    return "";}
   if(n==6){
-   if(line==0)return "€á˜€ç€ã€Ü‡¥‡Óµ¹ã...€áƒ€ø€ç‡¥‡";
-   if(line==1)return "€ø’„€ğ€ş€éš€ø€í€ò€ş...";
+   if(line==0)return "€á˜€ç€ã€Ü‡¥‡Óµ¹ã...€áƒ€ø€ç‡¥";
+   if(line==1)return "‡€ø’„€ğ€ş€éš€ø€í€ò€ş...";
    return "";}
  }
  if(key=="dialog:58"){
   if(n==0){
    if(line==0)return "Thanks to my friends, that's";
-   if(line==1)return "no longer the case. Know that";
-   if(line==2)return "I want to thank you for the";
-   if(line==3)return "techniques that you taught me";
+   if(line==1)return "no longer the case. Know";
+   if(line==2)return "that I want to thank you for";
+   if(line==3)return "the techniques that you";
+   if(line==4)return "taught me";
    return "";}
   if(n==1){
    if(line==0)return "Gr€Šce €ˆ mes amis, ce n€Øest";
    if(line==1)return "plus le cas. Je tiens €ˆ te";
-   if(line==2)return "remercier pour les techniques";
-   if(line==3)return "que tu m€Øas enseign€es";
+   if(line==2)return "remercier pour les";
+   if(line==3)return "techniques que tu m€Øas";
+   if(line==4)return "enseign€es";
    return "";}
   if(n==2){
    if(line==0)return "Gracias a mis amigos, ese ya";
-   if(line==1)return "no es el caso. Sepa que quiero";
-   if(line==2)return "agradecerle por las t€cnicas";
-   if(line==3)return "que me ense€’€“.";
+   if(line==1)return "no es el caso. Sepa que";
+   if(line==2)return "quiero agradecerle por las";
+   if(line==3)return "t€cnicas que me ense€’€“.";
    return "";}
   if(n==3){
-   if(line==0)return "Gra€Œas aos meus amigos, esse";
-   if(line==1)return "n€‹o € mais o caso. Saiba que";
-   if(line==2)return "quero agradecer pelas";
-   if(line==3)return "t€cnicas que voc€ me ensinou";
+   if(line==0)return "Gra€Œas aos meus amigos,";
+   if(line==1)return "esse n€‹o € mais o caso.";
+   if(line==2)return "Saiba que quero agradecer";
+   if(line==3)return "pelas t€cnicas que voc€ me";
+   if(line==4)return "ensinou";
    return "";}
   if(n==4){
-   if(line==0)return "„üˆÛ…„‡‡…ïƒ‹‚”Š†„õ‚Öç‚Ñ…á‰ƒ†Šû€İ…„„ù„ü";
-   if(line==1)return "ˆÛ‚§…Ì‡İ…„‡‡…˜„©";
+   if(line==0)return "„üˆÛ…„‡‡…ïƒ‹‚”Š†„õ‚Öç‚Ñ…á‰ƒ†Šû€İ…„„ù";
+   if(line==1)return "„üˆÛ‚§…Ì‡İ…„‡‡…˜„©";
    return "";}
   if(n==5){
-   if(line==0)return "€›€À€µ€¸€Ã€¹€µ€Å€Ô €Á€Ã€½€Á €¹€Å€È€¼€Ñ€Ô€Á, €Ò€Ç€Ã";
-   if(line==1)return "€È€»€º €Â€º €Ç€µ€¿. €¡€Â€µ€¾, €Ì€Ç€Ã €Ô €Ê€Ã€Ì€È";
-   if(line==2)return "€Ä€Ã€¶€À€µ€¸€Ã€¹€µ€Å€½€Ç€Ñ €Ç€º€¶€Ô €¼€µ";
-   if(line==3)return "€Á€º€Ç€Ã€¹€Ğ, €¿€Ã€Ç€Ã€Å€Ğ€Á €Ç€Ğ €Á€º€Â€Ô";
-   if(line==4)return "€Â€µ€È€Ì€½€À.";
+   if(line==0)return "€›€À€µ€¸€Ã€¹€µ€Å€Ô €Á€Ã€½€Á €¹€Å€È€¼€Ñ€Ô€Á,";
+   if(line==1)return "€Ò€Ç€Ã €È€»€º €Â€º €Ç€µ€¿. €¡€Â€µ€¾, €Ì€Ç€Ã €Ô";
+   if(line==2)return "€Ê€Ã€Ì€È €Ä€Ã€¶€À€µ€¸€Ã€¹€µ€Å€½€Ç€Ñ €Ç€º€¶€Ô";
+   if(line==3)return "€¼€µ €Á€º€Ç€Ã€¹€Ğ, €¿€Ã€Ç€Ã€Å€Ğ€Á €Ç€Ğ";
+   if(line==4)return "€Á€º€Â€Ô €Â€µ€È€Ì€½€À.";
    return "";}
   if(n==6){
-   if(line==0)return "ƒ‹‰—‡€å€æ€ì€€öƒ€íˆƒ€éƒ˜€ğ";
-   if(line==1)return "€ø€İ€áƒ€ø€ç‡¥„…Ì€ä€ş€éš€ø½¬Â¼¬„";
-   if(line==2)return "„üˆÃ€ğ€ø€â„ä€û€ş€â™€í‡—€û€ş€å€â";
-   if(line==3)return "€ş€é€ù€ï€â";
+   if(line==0)return "ƒ‹‰—‡€å€æ€ì€€öƒ€íˆƒ€éƒ˜";
+   if(line==1)return "€ğ€ø€İ€áƒ€ø€ç‡¥„…Ì€ä€ş€éš€ø½¬Â¼";
+   if(line==2)return "¬„„üˆÃ€ğ€ø€â„ä€û€ş€â™€í‡—€û";
+   if(line==3)return "€ş€å€â€ş€é€ù€ï€â";
    return "";}
  }
  if(key=="dialog:59"){
@@ -4961,8 +5021,8 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==1)return "€Ê€Å€µ€Á, €«€µ€È€Å€È€Æ!";
    return "";}
   if(n==6){
-   if(line==0)return "€öšˆ 2 ‡‡‹‡‡¢†¦€Ü€å€ã€ğ„À‡‡¢†¦„‰˜";
-   if(line==1)return "€â€á˜€ô€İ";
+   if(line==0)return "€öšˆ 2 ‡‡‹‡‡¢†¦€Ü€å€ã€ğ„À‡‡¢†¦„";
+   if(line==1)return "‰˜€â€á˜€ô€İ";
    return "";}
  }
  if(key=="dialog:60"){
@@ -4971,19 +5031,21 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==1)return "cosmos coming from it.";
    return "";}
   if(n==1){
-   if(line==0)return "C€Øest €trange€Û Je n€Øy ressens";
-   if(line==1)return "aucun Cosmos.";
+   if(line==0)return "C€Øest €trange€Û Je n€Øy";
+   if(line==1)return "ressens aucun Cosmos.";
    return "";}
   if(n==2){
-   if(line==0)return "Eso es raro. No siento ning€–n";
-   if(line==1)return "cosmos proveniente de ello.";
+   if(line==0)return "Eso es raro. No siento";
+   if(line==1)return "ning€–n cosmos proveniente";
+   if(line==2)return "de ello.";
    return "";}
   if(n==3){
    if(line==0)return "Isso € estranho. N€‹o sinto";
    if(line==1)return "nenhum cosmo vindo disso.";
    return "";}
   if(n==4){
-   if(line==0)return "‰ƒ„Óƒë„è€İ…„„üˆ®ç‚ç‚—‚¤„„†‚ñ‚š†€€İ";
+   if(line==0)return "‰ƒ„Óƒë„è€İ…„„üˆ®ç‚ç‚—‚¤„„†‚ñ‚š";
+   if(line==1)return "†€€İ";
    return "";}
   if(n==5){
    if(line==0)return "€³€Ç€Ã €Æ€Ç€Å€µ€Â€Â€Ã. €´ €Â€º €Ì€È€·€Æ€Ç€·€È€Ó";
@@ -4991,8 +5053,8 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==2)return "€½€Æ€Ê€Ã€¹€Ô€Î€º€¸€Ã €Ã€Ç €Â€º€¸€Ã.";
    return "";}
   if(n==6){
-   if(line==0)return "€öšˆƒëƒô€ù€İ€ö€í€æ—ˆ„„†€ç„ü€ñ—š";
-   if(line==1)return "€ô€İ";
+   if(line==0)return "€öšˆƒëƒô€ù€İ€ö€í€æ—ˆ„„†€ç„ü€ñ—";
+   if(line==1)return "š€ô€İ";
    return "";}
  }
  if(key=="dialog:61"){
@@ -5001,12 +5063,14 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==1)return "see! On guard golden knight!";
    return "";}
   if(n==1){
-   if(line==0)return "C€Øest ce que nous allons voir !";
-   if(line==1)return "En garde, Chevalier d€ØOr !";
+   if(line==0)return "C€Øest ce que nous allons";
+   if(line==1)return "voir ! En garde, Chevalier";
+   if(line==2)return "d€ØOr !";
    return "";}
   if(n==2){
    if(line==0)return "€Eso es lo que vamos a ver!";
-   if(line==1)return "€En guardia caballero dorado!";
+   if(line==1)return "€En guardia caballero";
+   if(line==2)return "dorado!";
    return "";}
   if(n==3){
    if(line==0)return "€‡ isso que vamos ver! Em";
@@ -5017,12 +5081,12 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    return "";}
   if(n==5){
    if(line==0)return "€œ€Ã€Ç €Ì€Ç€Ã €Á€Ğ €Æ€Ã€¶€½€Å€µ€º€Á€Æ€Ô";
-   if(line==1)return "€È€·€½€¹€º€Ç€Ñ! €¦€µ €Æ€Ç€Å€µ€»€º €¼€Ã€À€Ã€Ç€Ã€¾";
-   if(line==2)return "€Å€Ğ€Ë€µ€Å€Ñ!";
+   if(line==1)return "€È€·€½€¹€º€Ç€Ñ! €¦€µ €Æ€Ç€Å€µ€»€º";
+   if(line==2)return "€¼€Ã€À€Ã€Ç€Ã€¾ €Å€Ğ€Ë€µ€Å€Ñ!";
    return "";}
   if(n==6){
-   if(line==0)return "€öš€ç‡¥€ø€ú€çˆ¨€ş€â€é“‡€€òŠ…‰ı‰ª‰í";
-   if(line==1)return "ƒ×„‚šŠ…";
+   if(line==0)return "€öš€ç‡¥€ø€ú€çˆ¨€ş€â€é“‡€€òŠ…‰ı‰ª";
+   if(line==1)return "‰íƒ×„‚šŠ…";
    return "";}
  }
  if(key=="dialog:62"){
@@ -5054,22 +5118,23 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==2)return "€Ç€º€Ê€Â€½€¿€È!";
    return "";}
   if(n==6){
-   if(line==0)return "†”€ğ€â€íˆ“€ã‡Íœ˜€€òŠ…‡¥‡‡¯†’‡½";
-   if(line==1)return "¬Â¼¬ƒ‘€ë€ş€é€ù€ï€âŠ…";
+   if(line==0)return "†”€ğ€â€íˆ“€ã‡Íœ˜€€òŠ…‡¥‡‡¯†’‡";
+   if(line==1)return "½¬Â¼¬ƒ‘€ë€ş€é€ù€ï€âŠ…";
    return "";}
  }
  if(key=="dialog:63"){
   if(n==0){
    if(line==0)return "The illusion is finally gone!";
-   if(line==1)return "This armor was controlled by";
-   if(line==2)return "a distant cosmos, but by";
+   if(line==1)return "This armor was controlled";
+   if(line==2)return "by a distant cosmos, but by";
    if(line==3)return "whom?";
    return "";}
   if(n==1){
    if(line==0)return "L€Øillusion s€Øest enfin";
-   if(line==1)return "dissip€e ! Cette armure €tait";
-   if(line==2)return "manipul€e par un Cosmos";
-   if(line==3)return "lointain€Û mais par qui ?";
+   if(line==1)return "dissip€e ! Cette armure";
+   if(line==2)return "€tait manipul€e par un";
+   if(line==3)return "Cosmos lointain€Û mais par";
+   if(line==4)return "qui ?";
    return "";}
   if(n==2){
    if(line==0)return "€La ilusi€“n finalmente se ha";
@@ -5080,37 +5145,39 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
   if(n==3){
    if(line==0)return "A ilus€‹o finalmente";
    if(line==1)return "desapareceu! Esta armadura";
-   if(line==2)return "era controlada por um cosmos";
-   if(line==3)return "distante, mas por quem?";
+   if(line==2)return "era controlada por um";
+   if(line==3)return "cosmos distante, mas por";
+   if(line==4)return "quem?";
    return "";}
   if(n==4){
-   if(line==0)return "„·„ù‡Ú‚‡›†ÏûŠ…‰ƒ‰´†ù…á†ø‰š‰…‡‡„„†…¹";
-   if(line==1)return "‚è‡‡Š†‚ŸƒŠ…áˆØ…¹‚è‡‡ƒªŠ‰";
+   if(line==0)return "„·„ù‡Ú‚‡›†ÏûŠ…‰ƒ‰´†ù…á†ø‰š‰…‡‡„„†";
+   if(line==1)return "…¹‚è‡‡Š†‚ŸƒŠ…áˆØ…¹‚è‡‡ƒªŠ‰";
    return "";}
   if(n==5){
    if(line==0)return "€¢€À€À€Ó€¼€½€Ô €Â€µ€¿€Ã€Â€º€Ë-€Ç€Ã";
    if(line==1)return "€½€Æ€Ì€º€¼€À€µ! €³€Ç€½€Á€½ €¹€Ã€Æ€Ä€º€Ê€µ€Á€½";
-   if(line==2)return "€È€Ä€Å€µ€·€À€Ô€À €¹€µ€À€º€¿€½€¾ €¿€Ã€Æ€Á€Ã€Æ, €Â€Ã";
-   if(line==3)return "€¿€Ç€Ã?";
+   if(line==2)return "€È€Ä€Å€µ€·€À€Ô€À €¹€µ€À€º€¿€½€¾ €¿€Ã€Æ€Á€Ã€Æ,";
+   if(line==3)return "€Â€Ã €¿€Ç€Ã?";
    return "";}
   if(n==6){
-   if(line==0)return "€ü€â„ƒó„ù€ç†¿€ä€øŠ…€í‡‰¯ˆ‰™€â„„†„–";
-   if(line==1)return "€û€ş‚è„Ø€ïš€ş€â€ğ€ø€ç€ÜˆÁ„–€û€ş‚è„Ø";
-   if(line==2)return "€ïš€ø‡€€ğ•€ã€æŠ‰";
+   if(line==0)return "€ü€â„ƒó„ù€ç†¿€ä€øŠ…€í‡‰¯ˆ‰™€â„„†";
+   if(line==1)return "„–€û€ş‚è„Ø€ïš€ş€â€ğ€ø€ç€ÜˆÁ„–€û";
+   if(line==2)return "€ş‚è„Ø€ïš€ø‡€€ğ•€ã€æŠ‰";
    return "";}
  }
  if(key=="dialog:64"){
   if(n==0){
    if(line==0)return "The only way to get to the";
    if(line==1)return "Pope's chamber is to take";
-   if(line==2)return "these stairs and cross the 12";
-   if(line==3)return "houses of the zodiac...";
+   if(line==2)return "these stairs and cross the";
+   if(line==3)return "12 houses of the zodiac...";
    return "";}
   if(n==1){
-   if(line==0)return "Pour atteindre la chambre du";
-   if(line==1)return "Grand Pope, il faut gravir ces";
-   if(line==2)return "escaliers et traverser les";
-   if(line==3)return "douze temples du Zodiaque€Û";
+   if(line==0)return "Pour atteindre la chambre";
+   if(line==1)return "du Grand Pope, il faut gravir";
+   if(line==2)return "ces escaliers et traverser";
+   if(line==3)return "les douze temples du";
+   if(line==4)return "Zodiaque€Û";
    return "";}
   if(n==2){
    if(line==0)return "La €–nica forma de llegar a la";
@@ -5120,31 +5187,34 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    return "";}
   if(n==3){
    if(line==0)return "A €–nica maneira de chegar €ˆ";
-   if(line==1)return "c€Šmara do Papa € subir estas";
-   if(line==2)return "escadas e atravessar as 12";
-   if(line==3)return "casas do zod€aco...";
+   if(line==1)return "c€Šmara do Papa € subir";
+   if(line==2)return "estas escadas e atravessar";
+   if(line==3)return "as 12 casas do zod€aco...";
    return "";}
   if(n==4){
-   if(line==0)return "‚çˆû…Ì‡‰…Œ‰Ã‡‡ƒ·ä…Ö†¸…áˆæ‰ƒ‚„†“†Œ„µ";
-   if(line==1)return "‡±ˆı‰ı‰–‚ü‚€„Œ......";
+   if(line==0)return "‚çˆû…Ì‡‰…Œ‰Ã‡‡ƒ·ä…Ö†¸…áˆæ‰ƒ‚„†“†Œ";
+   if(line==1)return "„µ‡±ˆı‰ı‰–‚ü‚€„Œ......";
    return "";}
   if(n==5){
    if(line==0)return "€Ÿ€¹€½€Â€Æ€Ç€·€º€Â€Â€Ğ€¾ €Æ€Ä€Ã€Æ€Ã€¶";
    if(line==1)return "€Ä€Ã€Ä€µ€Æ€Ç€Ñ €· €Ä€Ã€¿€Ã€½ €¨€µ€Ä€Ğ €×";
-   if(line==2)return "€Ä€Ã€¹€Â€Ô€Ç€Ñ€Æ€Ô €Ä€Ã €Ò€Ç€Ã€¾ €À€º€Æ€Ç€Â€½€Ë€º €½";
-   if(line==3)return "€Ä€º€Å€º€Æ€º€Ì€Ñ 12 €¹€Ã€Á€Ã€· €¼€Ã€¹€½€µ€¿€µ...";
+   if(line==2)return "€Ä€Ã€¹€Â€Ô€Ç€Ñ€Æ€Ô €Ä€Ã €Ò€Ç€Ã€¾ €À€º€Æ€Ç€Â€½€Ë€º";
+   if(line==3)return "€½ €Ä€º€Å€º€Æ€º€Ì€Ñ 12 €¹€Ã€Á€Ã€·";
+   if(line==4)return "€¼€Ã€¹€½€µ€¿€µ...";
    return "";}
   if(n==6){
-   if(line==0)return "…Ì‡‰‡‰¡„ „ˆ™€éƒ·ä‡…Ö†¸ˆ€Ü€í‡‰Î†¤";
-   if(line==1)return "‚¨€û€ş‰ı‰–‚ü‚€„†˜‚á™€í€€ò...";
+   if(line==0)return "…Ì‡‰‡‰¡„ „ˆ™€éƒ·ä‡…Ö†¸ˆ€Ü€í‡‰Î";
+   if(line==1)return "†¤‚¨€û€ş‰ı‰–‚ü‚€„†˜‚á™€í€";
+   if(line==2)return "€ò...";
    return "";}
  }
  if(key=="dialog:65"){
   if(n==0){
    if(line==0)return "The treasure of heaven is a";
    if(line==1)return "destructive technique that I";
-   if(line==2)return "use to deprive my victim of his";
-   if(line==3)return "5 senses, one after the other!";
+   if(line==2)return "use to deprive my victim of";
+   if(line==3)return "his 5 senses, one after the";
+   if(line==4)return "other!";
    return "";}
   if(n==1){
    if(line==0)return "Le Tr€sor du Ciel est une";
@@ -5154,31 +5224,33 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    return "";}
   if(n==2){
    if(line==0)return "€El tesoro del cielo es una";
-   if(line==1)return "t€cnica destructiva que utilizo";
-   if(line==2)return "para privar a mi v€ctima de";
-   if(line==3)return "sus 5 sentidos, uno tras otro!";
+   if(line==1)return "t€cnica destructiva que";
+   if(line==2)return "utilizo para privar a mi";
+   if(line==3)return "v€ctima de sus 5 sentidos,";
+   if(line==4)return "uno tras otro!";
    return "";}
   if(n==3){
    if(line==0)return "O tesouro do c€u € uma";
-   if(line==1)return "t€cnica destrutiva que utilizo";
-   if(line==2)return "para privar minha v€tima de";
-   if(line==3)return "seus 5 sentidos, um ap€“s o";
-   if(line==4)return "outro!";
+   if(line==1)return "t€cnica destrutiva que";
+   if(line==2)return "utilizo para privar minha";
+   if(line==3)return "v€tima de seus 5 sentidos,";
+   if(line==4)return "um ap€“s o outro!";
    return "";}
   if(n==4){
-   if(line==0)return "ƒãƒÁö„‰…áä‡¦†§†Ï„æ‡‡…˜…öŠ†…„†÷„€†€‚©";
-   if(line==1)return "†™‚íƒêƒ‘„‡ë‡‡‚‚‡¦„ü„…Š…";
+   if(line==0)return "ƒãƒÁö„‰…áä‡¦†§†Ï„æ‡‡…˜…öŠ†…„†÷„€†€";
+   if(line==1)return "‚©†™‚íƒêƒ‘„‡ë‡‡‚‚‡¦„ü„…Š…";
    return "";}
   if(n==5){
    if(line==0)return "€ª€Ã€¿€Å€Ã€·€½€Î€º €Â€º€¶€º€Æ €× €Ò€Ç€Ã";
    if(line==1)return "€Å€µ€¼€Å€È€Í€½€Ç€º€À€Ñ€Â€µ€Ô €Ç€º€Ê€Â€½€¿€µ,";
-   if(line==2)return "€¿€Ã€Ç€Ã€Å€È€Ó €Ô €½€Æ€Ä€Ã€À€Ñ€¼€È€Ó, €Ì€Ç€Ã€¶€Ğ";
-   if(line==3)return "€À€½€Í€½€Ç€Ñ €Æ€·€Ã€Ó €»€º€Å€Ç€·€È €Ä€Ô€Ç€½";
-   if(line==4)return "€Ì€È€·€Æ€Ç€·, €Ã€¹€Â€Ã €¼€µ €¹€Å€È€¸€½€Á!";
+   if(line==2)return "€¿€Ã€Ç€Ã€Å€È€Ó €Ô €½€Æ€Ä€Ã€À€Ñ€¼€È€Ó,";
+   if(line==3)return "€Ì€Ç€Ã€¶€Ğ €À€½€Í€½€Ç€Ñ €Æ€·€Ã€Ó €»€º€Å€Ç€·€È";
+   if(line==4)return "€Ä€Ô€Ç€½ €Ì€È€·€Æ€Ç€·, €Ã€¹€Â€Ã €¼€µ";
+   if(line==5)return "€¹€Å€È€¸€½€Á!";
    return "";}
   if(n==6){
-   if(line==0)return "ƒãå‡‡ü„‰ˆ€Ü†™€Şˆ „‡ë‡‚‚„üƒî€ã";
-   if(line==1)return "‡›ƒÖˆšŠ…";
+   if(line==0)return "ƒãå‡‡ü„‰ˆ€Ü†™€Şˆ „‡ë‡‚‚„üƒî";
+   if(line==1)return "€ã‡›ƒÖˆšŠ…";
    return "";}
  }
  if(key=="dialog:66"){
@@ -5195,8 +5267,9 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    return "";}
   if(n==2){
    if(line==0)return "€„La t€cnica definitiva del";
-   if(line==1)return "drag€“n? Esto es rid€culo, €„vas";
-   if(line==2)return "a sacrificarte para vencerme?";
+   if(line==1)return "drag€“n? Esto es rid€culo,";
+   if(line==2)return "€„vas a sacrificarte para";
+   if(line==3)return "vencerme?";
    return "";}
   if(n==3){
    if(line==0)return "A t€cnica definitiva do";
@@ -5205,61 +5278,63 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==3)return "vencer?";
    return "";}
   if(n==4){
-   if(line==0)return "‡Ú†‚Š„…˜Š‰‰ƒƒäƒ—‡¹ûŠ†‚§ˆ¦†ß†İ‡û„«†€…ˆà";
-   if(line==1)return "…„ƒ Š‰";
+   if(line==0)return "‡Ú†‚Š„…˜Š‰‰ƒƒäƒ—‡¹ûŠ†‚§ˆ¦†ß†İ‡û„«†€…";
+   if(line==1)return "ˆà…„ƒ Š‰";
    return "";}
   if(n==5){
    if(line==0)return "€ª€Ã€·€º€Å€Í€º€Â€Â€µ€Ô €Ç€º€Ê€Â€½€¿€µ";
    if(line==1)return "€¹€Å€µ€¿€Ã€Â€µ? €³€Ç€Ã €Æ€Á€º€Í€Â€Ã, €Ç€Ğ";
    if(line==2)return "€Æ€Ã€¶€½€Å€µ€º€Í€Ñ€Æ€Ô €Ä€Ã€»€º€Å€Ç€·€Ã€·€µ€Ç€Ñ";
-   if(line==3)return "€Æ€Ã€¶€Ã€¾, €Ì€Ç€Ã€¶€Ğ €Ä€Ã€¶€º€¹€½€Ç€Ñ €Á€º€Â€Ô?";
+   if(line==3)return "€Æ€Ã€¶€Ã€¾, €Ì€Ç€Ã€¶€Ğ €Ä€Ã€¶€º€¹€½€Ç€Ñ";
+   if(line==4)return "€Á€º€Â€Ô?";
    return "";}
   if(n==6){
-   if(line==0)return "‡¯†’‡ÀÜ±â½¬Â¼¬?€“ƒ€âˆ»";
-   if(line==1)return "€ù€Ü‡û‚à†à†İ„€ğ€ş‡¥‚®€ò†®€æŠ‰";
+   if(line==0)return "‡¯†’‡ÀÜ±â½¬Â¼¬?€“ƒ€â";
+   if(line==1)return "ˆ»€ù€Ü‡û‚à†à†İ„€ğ€ş‡¥‚®€ò†®€æŠ‰";
    return "";}
  }
  if(key=="dialog:67"){
   if(n==0){
    if(line==0)return "There you are knight! Why";
-   if(line==1)return "didn't you fight us inside your";
-   if(line==2)return "temple?";
+   if(line==1)return "didn't you fight us inside";
+   if(line==2)return "your temple?";
    return "";}
   if(n==1){
-   if(line==0)return "Te voil€ˆ, Chevalier ! Pourquoi";
-   if(line==1)return "ne nous as-tu pas affront€s";
-   if(line==2)return "dans ton temple ?";
+   if(line==0)return "Te voil€ˆ, Chevalier !";
+   if(line==1)return "Pourquoi ne nous as-tu pas";
+   if(line==2)return "affront€s dans ton temple ?";
    return "";}
   if(n==2){
-   if(line==0)return "€Ah€ est€‰s caballero! €„Por qu€";
-   if(line==1)return "no luchaste contra nosotros";
-   if(line==2)return "dentro de tu templo?";
+   if(line==0)return "€Ah€ est€‰s caballero! €„Por";
+   if(line==1)return "qu€ no luchaste contra";
+   if(line==2)return "nosotros dentro de tu";
+   if(line==3)return "templo?";
    return "";}
   if(n==3){
    if(line==0)return "A€ est€‰ voc€, cavaleiro! Por";
-   if(line==1)return "que voc€ n€‹o lutou contra n€“s";
-   if(line==2)return "dentro do seu templo?";
+   if(line==1)return "que voc€ n€‹o lutou contra";
+   if(line==2)return "n€“s dentro do seu templo?";
    return "";}
   if(n==4){
-   if(line==0)return "‚§„œ…á‰ğƒ×Š…‚§ò‚‹õçƒÅ‚§‡‡‡¢„¼‰¦ƒ®…„";
-   if(line==1)return "‚”…†…ÑŠ‰";
+   if(line==0)return "‚§„œ…á‰ğƒ×Š…‚§ò‚‹õçƒÅ‚§‡‡‡¢„¼‰¦ƒ®";
+   if(line==1)return "…„‚”…†…ÑŠ‰";
    return "";}
   if(n==5){
-   if(line==0)return "€œ€Ã€Ç €Ç€Ğ €Å€Ğ€Ë€µ€Å€Ñ! €¨€Ã€Ì€º€Á€È €Ç€Ğ €Â€º";
-   if(line==1)return "€Æ€Å€µ€¼€½€À€Æ€Ô €Æ €Â€µ€Á€½ €· €Æ€·€Ã€º€Á";
+   if(line==0)return "€œ€Ã€Ç €Ç€Ğ €Å€Ğ€Ë€µ€Å€Ñ! €¨€Ã€Ì€º€Á€È €Ç€Ğ";
+   if(line==1)return "€Â€º €Æ€Å€µ€¼€½€À€Æ€Ô €Æ €Â€µ€Á€½ €· €Æ€·€Ã€º€Á";
    if(line==2)return "€Ê€Å€µ€Á€º?";
    return "";}
   if(n==6){
-   if(line==0)return "€ö€í„€áƒ€øˆ‰íƒ×€€òŠ…ƒ€õ‡¢†¦‚Ğ€‡¥€ø";
-   if(line==1)return "€ú…‡œƒ€æ€û€ø‡€€ò€æŠ‰";
+   if(line==0)return "€ö€í„€áƒ€øˆ‰íƒ×€€òŠ…ƒ€õ‡¢†¦‚Ğ€‡¥";
+   if(line==1)return "€ø€ú…‡œƒ€æ€û€ø‡€€ò€æŠ‰";
    return "";}
  }
  if(key=="dialog:68"){
   if(n==0){
    if(line==0)return "There you are, Seiya. You";
    if(line==1)return "showed courage and";
-   if(line==2)return "exceptional strenght to have";
-   if(line==3)return "reached me.";
+   if(line==2)return "exceptional strenght to";
+   if(line==3)return "have reached me.";
    return "";}
   if(n==1){
    if(line==0)return "Te voil€ˆ, Seiya. Tu as fait";
@@ -5280,18 +5355,18 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==3)return "alcan€Œado.";
    return "";}
   if(n==4){
-   if(line==0)return "ƒ‡†€‚§…á‰ƒ†Šƒ¸Š†ƒÄƒ´€İ‚§ˆ†ï‚Şû‚ö†­ƒ®‰Ú";
-   if(line==1)return "‚Ú‡‡‚î‰©†€…–‚ç…„€İ";
+   if(line==0)return "ƒ‡†€‚§…á‰ƒ†Šƒ¸Š†ƒÄƒ´€İ‚§ˆ†ï‚Şû‚ö†­ƒ®";
+   if(line==1)return "‰Ú‚Ú‡‡‚î‰©†€…–‚ç…„€İ";
    return "";}
   if(n==5){
    if(line==0)return "€œ€Ã€Ç €Ç€Ğ €¸€¹€º, €ª€º€¾€Ô. €œ€Ğ";
    if(line==1)return "€Ä€Å€Ã€Ô€·€½€À€½ €Æ€Á€º€À€Ã€Æ€Ç€Ñ €½";
-   if(line==2)return "€½€Æ€¿€À€Ó€Ì€½€Ç€º€À€Ñ€Â€È€Ó €Æ€½€À€È, €¹€Ã€¾€¹€Ô";
-   if(line==3)return "€¹€Ã €Á€º€Â€Ô.";
+   if(line==2)return "€½€Æ€¿€À€Ó€Ì€½€Ç€º€À€Ñ€Â€È€Ó €Æ€½€À€È,";
+   if(line==3)return "€¹€Ã€¾€¹€Ô €¹€Ã €Á€º€Â€Ô.";
    return "";}
   if(n==6){
-   if(line==0)return "€ö€í„€â™–€Ü‡ğƒ´€İ€áƒ€øˆ‚ö†®ïƒŞš";
-   if(line==1)return "€ø„Ë€ï‡ €ğ€ş‡¥„‰€€ı€è€ğ€ø€İ";
+   if(line==0)return "€ö€í„€â™–€Ü‡ğƒ´€İ€áƒ€øˆ‚ö†®ïƒŞ";
+   if(line==1)return "š€ø„Ë€ï‡ €ğ€ş‡¥„‰€€ı€è€ğ€ø€İ";
    return "";}
  }
  if(key=="dialog:69"){
@@ -5300,20 +5375,22 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==1)return "going to use my ultimate ice";
    if(line==2)return "technique, the one that";
    if(line==3)return "reaches the coldest";
-   if(line==4)return "temperature in the universe,";
+   if(line==4)return "temperature in the";
+   if(line==5)return "universe,";
    return "";}
   if(n==1){
    if(line==0)return "Cette fois, c€Øest la fin ! Je";
    if(line==1)return "vais utiliser mon ultime";
    if(line==2)return "technique de glace, celle qui";
-   if(line==3)return "atteint la temp€rature la plus";
-   if(line==4)return "basse de l€Øunivers :";
+   if(line==3)return "atteint la temp€rature la";
+   if(line==4)return "plus basse de l€Øunivers :";
    return "";}
   if(n==2){
-   if(line==0)return "Esta vez es el final, voy a usar";
-   if(line==1)return "mi t€cnica de hielo definitiva,";
-   if(line==2)return "la que alcanza la temperatura";
-   if(line==3)return "m€‰s fr€a del universo,";
+   if(line==0)return "Esta vez es el final, voy a";
+   if(line==1)return "usar mi t€cnica de hielo";
+   if(line==2)return "definitiva, la que alcanza la";
+   if(line==3)return "temperatura m€‰s fr€a del";
+   if(line==4)return "universo,";
    return "";}
   if(n==3){
    if(line==0)return "Desta vez € o fim, vou usar";
@@ -5323,8 +5400,8 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==4)return "universo,";
    return "";}
   if(n==4){
-   if(line==0)return "‰ƒ†™‡Ú‚‚çûŠ†…„ˆ¦†÷…„‡‡‡Ú†‚‚Ô…öŠ†ˆû‚ç„";
-   if(line==1)return "„†…í‚×‡‡†Æ„¿Š†";
+   if(line==0)return "‰ƒ†™‡Ú‚‚çûŠ†…„ˆ¦†÷…„‡‡‡Ú†‚‚Ô…öŠ†ˆû‚ç";
+   if(line==1)return "„„†…í‚×‡‡†Æ„¿Š†";
    return "";}
   if(n==5){
    if(line==0)return "€¦€µ €Ò€Ç€Ã€Ç €Å€µ€¼ €Ò€Ç€Ã €¿€Ã€Â€º€Ë, €Ô";
@@ -5335,100 +5412,104 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==5)return "€Ç€º€Á€Ä€º€Å€µ€Ç€È€Å€Ğ €·€Ã €œ€Æ€º€À€º€Â€Â€Ã€¾.";
    return "";}
   if(n==6){
-   if(line==0)return "‚„¿€í€ö…í„Ô€ù€Ü„„†…í‚×†Æ„¿„‰—€ò™‡¯";
-   if(line==1)return "†’‡†°ˆš‚¨€û€ş”™€Ü";
+   if(line==0)return "‚„¿€í€ö…í„Ô€ù€Ü„„†…í‚×†Æ„¿„‰—€ò™";
+   if(line==1)return "‡¯†’‡†°ˆš‚¨€û€ş”™€Ü";
    return "";}
  }
  if(key=="dialog:70"){
   if(n==0){
-   if(line==0)return "Those roses you're holding! It";
-   if(line==1)return "was you who murdered my";
-   if(line==2)return "master Albior on the island of";
-   if(line==3)return "Andromeda many years ago,";
-   if(line==4)return "right?";
+   if(line==0)return "Those roses you're holding!";
+   if(line==1)return "It was you who murdered my";
+   if(line==2)return "master Albior on the island";
+   if(line==3)return "of Andromeda many years";
+   if(line==4)return "ago, right?";
    return "";}
   if(n==1){
-   if(line==0)return "Ces roses€Û C€Øest donc toi qui";
-   if(line==1)return "as assassin€ mon ma€‘tre";
-   if(line==2)return "Albior sur l€Ø€‘le d€ØAndrom€de, il";
-   if(line==3)return "y a des ann€es ?";
+   if(line==0)return "Ces roses€Û C€Øest donc toi";
+   if(line==1)return "qui as assassin€ mon ma€‘tre";
+   if(line==2)return "Albior sur l€Ø€‘le d€ØAndrom€de,";
+   if(line==3)return "il y a des ann€es ?";
    return "";}
   if(n==2){
    if(line==0)return "€Esas rosas que tienes en la";
-   if(line==1)return "mano! Fuiste t€– quien asesin€“";
-   if(line==2)return "a mi maestro Albior en la isla";
-   if(line==3)return "de Andr€“meda hace muchos";
-   if(line==4)return "a€’os, €„verdad?";
+   if(line==1)return "mano! Fuiste t€– quien";
+   if(line==2)return "asesin€“ a mi maestro Albior";
+   if(line==3)return "en la isla de Andr€“meda hace";
+   if(line==4)return "muchos a€’os, €„verdad?";
    return "";}
   if(n==3){
    if(line==0)return "Essas rosas que voc€ est€‰";
    if(line==1)return "segurando! Foi voc€ quem";
-   if(line==2)return "assassinou meu mestre Albior";
-   if(line==3)return "na ilha de Andr€”meda h€‰";
-   if(line==4)return "muitos anos, certo?";
+   if(line==2)return "assassinou meu mestre";
+   if(line==3)return "Albior na ilha de Andr€”meda";
+   if(line==4)return "h€‰ muitos anos, certo?";
    return "";}
   if(n==4){
-   if(line==0)return "‚§…‰¦…®‡’‡‡†î†òˆ‡Š…ƒß„´‚ëŠ†„œ…á‚§ƒÅ‚‘";
-   if(line==1)return "ƒï„À„¥åˆÚ…ùû…„‡‡ó‚Š‰Ç„š†ªƒíƒ£Š‰";
+   if(line==0)return "‚§…‰¦…®‡’‡‡†î†òˆ‡Š…ƒß„´‚ëŠ†„œ…á‚§ƒÅ";
+   if(line==1)return "‚‘ƒï„À„¥åˆÚ…ùû…„‡‡ó‚Š‰Ç„š†ªƒíƒ£Š‰";
    return "";}
   if(n==5){
    if(line==0)return "€«€º €Å€Ã€¼€Ğ, €¿€Ã€Ç€Ã€Å€Ğ€º €Ç€Ğ";
-   if(line==1)return "€¹€º€Å€»€½€Í€Ñ! €³€Ç€Ã €Ç€Ğ €È€¶€½€À €Á€Ã€º€¸€Ã";
-   if(line==2)return "€Ê€Ã€¼€Ô€½€Â€µ €š€À€Ñ€¶€½€Ã€Å€µ €Â€µ €Ã€Æ€Ç€Å€Ã€·€º";
-   if(line==3)return "€š€Â€¹€Å€Ã€Á€º€¹€µ €Á€Â€Ã€¸€Ã €À€º€Ç €Â€µ€¼€µ€¹,";
-   if(line==4)return "€·€º€Å€Â€Ã?";
+   if(line==1)return "€¹€º€Å€»€½€Í€Ñ! €³€Ç€Ã €Ç€Ğ €È€¶€½€À";
+   if(line==2)return "€Á€Ã€º€¸€Ã €Ê€Ã€¼€Ô€½€Â€µ €š€À€Ñ€¶€½€Ã€Å€µ €Â€µ";
+   if(line==3)return "€Ã€Æ€Ç€Å€Ã€·€º €š€Â€¹€Å€Ã€Á€º€¹€µ €Á€Â€Ã€¸€Ã";
+   if(line==4)return "€À€º€Ç €Â€µ€¼€µ€¹, €·€º€Å€Â€Ã?";
    return "";}
   if(n==6){
-   if(line==0)return "€áƒ€ø€ç…¯€û€ş€â™€á‡ÆÜ–Š…‚¤„´“‚ë„";
-   if(line==1)return " âÀàÖº„¦€‡¥‡ó‚Š ŞÉ§Ş†¥";
-   if(line==2)return "„€ğ€ø‡ˆ€áƒ€ø€€ò–†Š‰";
+   if(line==0)return "€áƒ€ø€ç…¯€û€ş€â™€á‡ÆÜ–Š…‚¤„´“‚ë";
+   if(line==1)return "„ âÀàÖº„¦€‡¥‡ó‚Š ŞÉ§Ş";
+   if(line==2)return "†¥„€ğ€ø‡ˆ€áƒ€ø€€ò–†Š‰";
    return "";}
  }
  if(key=="dialog:71"){
   if(n==0){
    if(line==0)return "Very well, you have proven";
    if(line==1)return "your bravery and your honor";
-   if(line==2)return "as a knight, I agree to let you";
-   if(line==3)return "pass Hyoga, go join your";
+   if(line==2)return "as a knight, I agree to let";
+   if(line==3)return "you pass Hyoga, go join your";
    if(line==4)return "friends...";
    return "";}
   if(n==1){
    if(line==0)return "Tu as prouv€ ta bravoure et";
-   if(line==1)return "ton honneur, Hyoga. J€Øaccepte";
-   if(line==2)return "de te laisser passer. Va";
-   if(line==3)return "rejoindre tes amis€Û";
+   if(line==1)return "ton honneur, Hyoga.";
+   if(line==2)return "J€Øaccepte de te laisser";
+   if(line==3)return "passer. Va rejoindre tes";
+   if(line==4)return "amis€Û";
    return "";}
   if(n==2){
    if(line==0)return "Muy bien, has demostrado tu";
    if(line==1)return "valent€a y tu honor como";
    if(line==2)return "caballero, acepto dejarte";
-   if(line==3)return "pasar Hyoga, ve y €–nete a tus";
-   if(line==4)return "amigos...";
+   if(line==3)return "pasar Hyoga, ve y €–nete a";
+   if(line==4)return "tus amigos...";
    return "";}
   if(n==3){
    if(line==0)return "Muito bem, voc€ provou sua";
    if(line==1)return "bravura e sua honra como";
-   if(line==2)return "cavaleiro, concordo em deixar";
-   if(line==3)return "voc€ passar por Hyoga, v€‰ se";
-   if(line==4)return "juntar aos seus amigos...";
+   if(line==2)return "cavaleiro, concordo em";
+   if(line==3)return "deixar voc€ passar por";
+   if(line==4)return "Hyoga, v€‰ se juntar aos seus";
+   if(line==5)return "amigos...";
    return "";}
   if(n==4){
-   if(line==0)return "ƒñƒ£Š†‚§„¬‡ÛˆÏ…ßû‚§‡‡‚ö…Íƒ®‚¦ò‰ğƒ×‡‡";
-   if(line==1)return "ˆŒˆ½Š†…„ƒœ„úˆÉ‚§‰ˆı‚Ô†·Š†ƒ‰ƒ®‚§‡‡…ïƒ‹‚”";
-   if(line==2)return "‚˜ƒ›ƒ£€Û€Û";
+   if(line==0)return "ƒñƒ£Š†‚§„¬‡ÛˆÏ…ßû‚§‡‡‚ö…Íƒ®‚¦ò‰ğƒ×";
+   if(line==1)return "‡‡ˆŒˆ½Š†…„ƒœ„úˆÉ‚§‰ˆı‚Ô†·Š†ƒ‰ƒ®‚§‡‡…ï";
+   if(line==2)return "ƒ‹‚”‚˜ƒ›ƒ£€Û€Û";
    return "";}
   if(n==5){
    if(line==0)return "€§€Ç€À€½€Ì€Â€Ã, €Ç€Ğ €¹€Ã€¿€µ€¼€µ€À €Æ€·€Ã€Ó";
-   if(line==1)return "€Ê€Å€µ€¶€Å€Ã€Æ€Ç€Ñ €½ €Æ€·€Ã€Ó €Å€Ğ€Ë€µ€Å€Æ€¿€È€Ó";
-   if(line==2)return "€Ì€º€Æ€Ç€Ñ, €Ô €Æ€Ã€¸€À€µ€Æ€º€Â €Ä€Ã€¼€·€Ã€À€½€Ç€Ñ";
-   if(line==3)return "€Ç€º€¶€º €Ä€Å€Ã€¾€Ç€½ €®€Õ€¸€È, €½€¹€½";
-   if(line==4)return "€Ä€Å€½€Æ€Ã€º€¹€½€Â€Ô€¾€Æ€Ô €¿ €Æ€·€Ã€½€Á";
-   if(line==5)return "€¹€Å€È€¼€Ñ€Ô€Á...";
+   if(line==1)return "€Ê€Å€µ€¶€Å€Ã€Æ€Ç€Ñ €½ €Æ€·€Ã€Ó";
+   if(line==2)return "€Å€Ğ€Ë€µ€Å€Æ€¿€È€Ó €Ì€º€Æ€Ç€Ñ, €Ô";
+   if(line==3)return "€Æ€Ã€¸€À€µ€Æ€º€Â €Ä€Ã€¼€·€Ã€À€½€Ç€Ñ €Ç€º€¶€º";
+   if(line==4)return "€Ä€Å€Ã€¾€Ç€½ €®€Õ€¸€È, €½€¹€½";
+   if(line==5)return "€Ä€Å€½€Æ€Ã€º€¹€½€Â€Ô€¾€Æ€Ô €¿ €Æ€·€Ã€½€Á";
+   if(line==6)return "€¹€Å€È€¼€Ñ€Ô€Á...";
    return "";}
   if(n==6){
-   if(line==0)return "ƒ™‚€Ü€áƒ€øˆ‰íƒ×€ğ€ş‡‚ö†®ƒˆ½";
-   if(line==1)return "ˆ¸…ß€ğ€ğ€ø€İ†°†·‰‹€âˆé€ò€í„ƒœ„ú";
-   if(line==2)return "€ğ€ò€İƒ‹‰—ä‡Ñ„ˆ™€è€ğ•€ã...";
+   if(line==0)return "ƒ™‚€Ü€áƒ€øˆ‰íƒ×€ğ€ş‡‚ö†®ƒ";
+   if(line==1)return "ˆ½ˆ¸…ß€ğ€ğ€ø€İ†°†·‰‹€âˆé€ò€í„";
+   if(line==2)return "ƒœ„ú€ğ€ò€İƒ‹‰—ä‡Ñ„ˆ™€è€ğ•";
+   if(line==3)return "€ã...";
    return "";}
  }
  if(key=="dialog:72"){
@@ -5438,10 +5519,11 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==2)return "getting. through! Let's go!";
    return "";}
   if(n==1){
-   if(line==0)return "Nous n€Øavons pas le temps de";
-   if(line==1)return "r€fl€chir. Concentrons-nous";
-   if(line==2)return "sur notre travers€e du";
-   if(line==3)return "temple ! Allons-y !";
+   if(line==0)return "Nous n€Øavons pas le temps";
+   if(line==1)return "de r€fl€chir.";
+   if(line==2)return "Concentrons-nous sur notre";
+   if(line==3)return "travers€e du temple !";
+   if(line==4)return "Allons-y !";
    return "";}
   if(n==2){
    if(line==0)return "No tenemos tiempo para";
@@ -5456,19 +5538,20 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==3)return "conseguir. atrav€s! Vamos!";
    return "";}
   if(n==4){
-   if(line==0)return "…„‚”†ïƒÅ†¶…î…Ş‰Ã„ä‡êŠ†ƒ–é†»‚ˆƒ€İ‰";
-   if(line==1)return "ˆıŠ……„‚”ˆæƒ£Š…";
+   if(line==0)return "…„‚”†ïƒÅ†¶…î…Ş‰Ã„ä‡êŠ†ƒ–é†»‚ˆƒ€İ";
+   if(line==1)return "‰ˆıŠ……„‚”ˆæƒ£Š…";
    return "";}
   if(n==5){
-   if(line==0)return "€¬ €Â€µ€Æ €Â€º€Ç €·€Å€º€Á€º€Â€½ €¹€È€Á€µ€Ç€Ñ. €š";
-   if(line==1)return "€Æ€º€¾€Ì€µ€Æ €Ä€Å€Ã€Æ€Ç€Ã";
+   if(line==0)return "€¬ €Â€µ€Æ €Â€º€Ç €·€Å€º€Á€º€Â€½ €¹€È€Á€µ€Ç€Ñ.";
+   if(line==1)return "€š €Æ€º€¾€Ì€µ€Æ €Ä€Å€Ã€Æ€Ç€Ã";
    if(line==2)return "€Æ€Ã€Æ€Å€º€¹€Ã€Ç€Ã€Ì€Ñ€Ç€º€Æ€Ñ €Â€µ €Ç€Ã€Á,";
    if(line==3)return "€Ì€Ç€Ã€¶€Ğ €Ä€Ã€À€È€Ì€½€Ç€Ñ. €Ì€º€Å€º€¼!";
    if(line==4)return "€¨€Ã€¾€¹€º€Á!";
    return "";}
   if(n==6){
-   if(line==0)return "‡ê€ä™…ã‰¿ˆ€á˜€ô€İ‚ˆƒ„×€ò™€í";
-   if(line==1)return "„‰Ôñ€ğ€ş€é€ù€ï€â€İ‰€ğ€şŠ…€ï€áˆ™€í€ãŠ…";
+   if(line==0)return "‡ê€ä™…ã‰¿ˆ€á˜€ô€İ‚ˆƒ„×€ò™€í";
+   if(line==1)return "„‰Ôñ€ğ€ş€é€ù€ï€â€İ‰€ğ€şŠ…€ï€áˆ™";
+   if(line==2)return "€í€ãŠ…";
    return "";}
  }
  if(key=="dialog:73"){
@@ -5478,10 +5561,11 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==2)return "getting. through! Let's go!";
    return "";}
   if(n==1){
-   if(line==0)return "Nous n€Øavons pas le temps de";
-   if(line==1)return "r€fl€chir. Concentrons-nous";
-   if(line==2)return "sur notre travers€e du";
-   if(line==3)return "temple ! Allons-y !";
+   if(line==0)return "Nous n€Øavons pas le temps";
+   if(line==1)return "de r€fl€chir.";
+   if(line==2)return "Concentrons-nous sur notre";
+   if(line==3)return "travers€e du temple !";
+   if(line==4)return "Allons-y !";
    return "";}
   if(n==2){
    if(line==0)return "No tenemos tiempo para";
@@ -5496,27 +5580,28 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==3)return "conseguir. atrav€s! Vamos!";
    return "";}
   if(n==4){
-   if(line==0)return "…„‚”†ïƒÅ†¶…î…Ş‰Ã„ä‡êŠ†ƒ–é†»‚ˆƒ€İ‰";
-   if(line==1)return "ˆıŠ……„‚”ˆæƒ£Š…";
+   if(line==0)return "…„‚”†ïƒÅ†¶…î…Ş‰Ã„ä‡êŠ†ƒ–é†»‚ˆƒ€İ";
+   if(line==1)return "‰ˆıŠ……„‚”ˆæƒ£Š…";
    return "";}
   if(n==5){
-   if(line==0)return "€¬ €Â€µ€Æ €Â€º€Ç €·€Å€º€Á€º€Â€½ €¹€È€Á€µ€Ç€Ñ. €š";
-   if(line==1)return "€Æ€º€¾€Ì€µ€Æ €Ä€Å€Ã€Æ€Ç€Ã";
+   if(line==0)return "€¬ €Â€µ€Æ €Â€º€Ç €·€Å€º€Á€º€Â€½ €¹€È€Á€µ€Ç€Ñ.";
+   if(line==1)return "€š €Æ€º€¾€Ì€µ€Æ €Ä€Å€Ã€Æ€Ç€Ã";
    if(line==2)return "€Æ€Ã€Æ€Å€º€¹€Ã€Ç€Ã€Ì€Ñ€Ç€º€Æ€Ñ €Â€µ €Ç€Ã€Á,";
    if(line==3)return "€Ì€Ç€Ã€¶€Ğ €Ä€Ã€À€È€Ì€½€Ç€Ñ. €Ì€º€Å€º€¼!";
    if(line==4)return "€¨€Ã€¾€¹€º€Á!";
    return "";}
   if(n==6){
-   if(line==0)return "‡ê€ä™…ã‰¿ˆ€á˜€ô€İ‚ˆƒ„×€ò™€í";
-   if(line==1)return "„‰Ôñ€ğ€ş€é€ù€ï€â€İ‰€ğ€şŠ…€ï€áˆ™€í€ãŠ…";
+   if(line==0)return "‡ê€ä™…ã‰¿ˆ€á˜€ô€İ‚ˆƒ„×€ò™€í";
+   if(line==1)return "„‰Ôñ€ğ€ş€é€ù€ï€â€İ‰€ğ€şŠ…€ï€áˆ™";
+   if(line==2)return "€í€ãŠ…";
    return "";}
  }
  if(key=="dialog:74"){
   if(n==0){
    if(line==0)return "We have to meet the Great";
    if(line==1)return "Pope! I want to reason with";
-   if(line==2)return "him before it's too late and a";
-   if(line==3)return "war breaks out!";
+   if(line==2)return "him before it's too late and";
+   if(line==3)return "a war breaks out!";
    return "";}
   if(n==1){
    if(line==0)return "Nous devons rencontrer le";
@@ -5529,30 +5614,31 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==0)return "€Tenemos que encontrarnos";
    if(line==1)return "con el Gran Papa! €Quiero";
    if(line==2)return "razonar con €l antes de que";
-   if(line==3)return "sea demasiado tarde y estalle";
-   if(line==4)return "una guerra!";
+   if(line==3)return "sea demasiado tarde y";
+   if(line==4)return "estalle una guerra!";
    return "";}
   if(n==3){
-   if(line==0)return "Temos que conhecer o Grande";
-   if(line==1)return "Papa! Quero argumentar com";
-   if(line==2)return "ele antes que seja tarde";
-   if(line==3)return "demais e comece uma guerra!";
+   if(line==0)return "Temos que conhecer o";
+   if(line==1)return "Grande Papa! Quero";
+   if(line==2)return "argumentar com ele antes";
+   if(line==3)return "que seja tarde demais e";
+   if(line==4)return "comece uma guerra!";
    return "";}
   if(n==4){
-   if(line==0)return "…„‚”„Ü‰ãƒ‰ˆª‚™ƒâ‡‡…Ì‡‰Š……„ˆ¦ƒÅò…Ş„¬…å€Ü";
-   if(line==1)return "…†ı†Öƒö‚ëˆì‚ˆÌ‰–†ğŠ…";
+   if(line==0)return "…„‚”„Ü‰ãƒ‰ˆª‚™ƒâ‡‡…Ì‡‰Š……„ˆ¦ƒÅò…Ş„¬";
+   if(line==1)return "…å€Ü…†ı†Öƒö‚ëˆì‚ˆÌ‰–†ğŠ…";
    return "";}
   if(n==5){
-   if(line==0)return "€¦€µ€Á €Ä€Å€º€¹€Æ€Ç€Ã€½€Ç €·€Æ€Ç€Å€º€Ç€½€Ç€Ñ€Æ€Ô €Æ";
-   if(line==1)return "€œ€º€À€½€¿€½€Á €¨€µ€Ä€Ã€¾! €´ €Ê€Ã€Ì€È";
-   if(line==2)return "€È€Å€º€¼€Ã€Â€½€Ç€Ñ €º€¸€Ã, €Ä€Ã€¿€µ €Â€º €Æ€Ç€µ€À€Ã";
-   if(line==3)return "€Æ€À€½€Í€¿€Ã€Á €Ä€Ã€¼€¹€Â€Ã €½ €Â€º";
+   if(line==0)return "€¦€µ€Á €Ä€Å€º€¹€Æ€Ç€Ã€½€Ç €·€Æ€Ç€Å€º€Ç€½€Ç€Ñ€Æ€Ô";
+   if(line==1)return "€Æ €œ€º€À€½€¿€½€Á €¨€µ€Ä€Ã€¾! €´ €Ê€Ã€Ì€È";
+   if(line==2)return "€È€Å€º€¼€Ã€Â€½€Ç€Ñ €º€¸€Ã, €Ä€Ã€¿€µ €Â€º";
+   if(line==3)return "€Æ€Ç€µ€À€Ã €Æ€À€½€Í€¿€Ã€Á €Ä€Ã€¼€¹€Â€Ã €½ €Â€º";
    if(line==4)return "€Å€µ€¼€Å€µ€¼€½€À€µ€Æ€Ñ €·€Ã€¾€Â€µ!";
    return "";}
   if(n==6){
    if(line==0)return "‡¥€ø€úˆƒâ†¸†ë„‚˜œƒ€ëš‰ƒ˜€ô";
-   if(line==1)return "Š……‰“š„ƒ€û€ş…‡ı€çƒõ™‚ë„€Ü„Ğ";
-   if(line==2)return "ˆ¿„×€ğ€ø€â‡€€òŠ…";
+   if(line==1)return "Š……‰“š„ƒ€û€ş…‡ı€çƒõ™‚ë„€Ü„Ğ";
+   if(line==2)return "ˆ¿„×€ğ€ø€â‡€€òŠ…";
    return "";}
  }
  if(key=="dialog:75"){
@@ -5584,8 +5670,8 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
  }
  if(key=="dialog:76"){
   if(n==0){
-   if(line==0)return "Welcome knights! Welcome to";
-   if(line==1)return "the lair of death!";
+   if(line==0)return "Welcome knights! Welcome";
+   if(line==1)return "to the lair of death!";
    return "";}
   if(n==1){
    if(line==0)return "Bienvenue, Chevaliers€Û";
@@ -5594,8 +5680,8 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    return "";}
   if(n==2){
    if(line==0)return "€Bienvenidos caballeros!";
-   if(line==1)return "€Bienvenidos a la guarida de la";
-   if(line==2)return "muerte!";
+   if(line==1)return "€Bienvenidos a la guarida de";
+   if(line==2)return "la muerte!";
    return "";}
   if(n==3){
    if(line==0)return "Bem vindos cavaleiros!";
@@ -5605,25 +5691,25 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==0)return "†šˆş‰ğƒ×‚”Š…†šˆş†€‚ç†¡‚…„§‡®Š…";
    return "";}
   if(n==5){
-   if(line==0)return "€€Ã€¶€Å€Ã €Ä€Ã€»€µ€À€Ã€·€µ€Ç€Ñ, €Å€Ğ€Ë€µ€Å€½!";
-   if(line==1)return "€€Ã€¶€Å€Ã €Ä€Ã€»€µ€À€Ã€·€µ€Ç€Ñ €· €À€Ã€¸€Ã€·€Ã";
-   if(line==2)return "€Æ€Á€º€Å€Ç€½!";
+   if(line==0)return "€€Ã€¶€Å€Ã €Ä€Ã€»€µ€À€Ã€·€µ€Ç€Ñ,";
+   if(line==1)return "€Å€Ğ€Ë€µ€Å€½! €€Ã€¶€Å€Ã €Ä€Ã€»€µ€À€Ã€·€µ€Ç€Ñ";
+   if(line==2)return "€· €À€Ã€¸€Ã€·€Ã €Æ€Á€º€Å€Ç€½!";
    return "";}
   if(n==6){
-   if(line==0)return "‰íƒ×‡‡ˆ€ï€Ü–€ã€í€öŠ…†¡‡‰Ğš„Œ–€ã";
-   if(line==1)return "€í€öŠ…";
+   if(line==0)return "‰íƒ×‡‡ˆ€ï€Ü–€ã€í€öŠ…†¡‡‰Ğš„Œ–";
+   if(line==1)return "€ã€í€öŠ…";
    return "";}
  }
  if(key=="dialog:77"){
   if(n==0){
    if(line==0)return "Welcome to the sanctuary";
-   if(line==1)return "Miss Kido. We were waiting for";
-   if(line==2)return "you...";
+   if(line==1)return "Miss Kido. We were waiting";
+   if(line==2)return "for you...";
    return "";}
   if(n==1){
    if(line==0)return "Bienvenue au Sanctuaire,";
-   if(line==1)return "mademoiselle Kido. Nous vous";
-   if(line==2)return "attendions€Û";
+   if(line==1)return "mademoiselle Kido. Nous";
+   if(line==2)return "vous attendions€Û";
    return "";}
   if(n==2){
    if(line==0)return "Bienvenida al santuario";
@@ -5645,8 +5731,8 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==2)return "€»€¹€µ€À€½ €Ç€º€¶€Ô...";
    return "";}
   if(n==6){
-   if(line==0)return "‡ğƒÎŒ–€ã€í€ö€ÜƒÍ…Š€ï€İ‡¥€ø€úˆ€áƒ€ø";
-   if(line==1)return "„Ò€û€ş€â€ğ€ø...";
+   if(line==0)return "‡ğƒÎŒ–€ã€í€ö€ÜƒÍ…Š€ï€İ‡¥€ø€úˆ€áƒ";
+   if(line==1)return "€ø„Ò€û€ş€â€ğ€ø...";
    return "";}
  }
  if(key=="dialog:78"){
@@ -5675,18 +5761,20 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
  }
  if(key=="dialog:79"){
   if(n==0){
-   if(line==0)return "What are you doing? You fool!";
+   if(line==0)return "What are you doing? You";
+   if(line==1)return "fool!";
    return "";}
   if(n==1){
-   if(line==0)return "Qu€Øest-ce que tu fais ? Esp€ce";
-   if(line==1)return "d€Øidiot !";
+   if(line==0)return "Qu€Øest-ce que tu fais ?";
+   if(line==1)return "Esp€ce d€Øidiot !";
    return "";}
   if(n==2){
-   if(line==0)return "€„Qu€ est€‰s haciendo? €Tonto!";
+   if(line==0)return "€„Qu€ est€‰s haciendo?";
+   if(line==1)return "€Tonto!";
    return "";}
   if(n==3){
-   if(line==0)return "O que voc€ est€‰ fazendo? Seu";
-   if(line==1)return "idiota!";
+   if(line==0)return "O que voc€ est€‰ fazendo?";
+   if(line==1)return "Seu idiota!";
    return "";}
   if(n==4){
    if(line==0)return "‚§ƒÅ„³‚‹õŠ‰‚§‰ƒğ‚½†óŠ…";
@@ -5724,8 +5812,9 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
  if(key=="dialog:81"){
   if(n==0){
    if(line==0)return "What is going on? You do not";
-   if(line==1)return "answer? Your Eyes! You have";
-   if(line==2)return "something changed on you!";
+   if(line==1)return "answer? Your Eyes! You";
+   if(line==2)return "have something changed on";
+   if(line==3)return "you!";
    return "";}
   if(n==1){
    if(line==0)return "Que se passe-t-il ? Tu ne";
@@ -5735,18 +5824,18 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    return "";}
   if(n==2){
    if(line==0)return "€„Qu€ est€‰ pasando? €„No";
-   if(line==1)return "respondes? €Tus ojos! €Tienes";
-   if(line==2)return "algo cambiado en ti!";
+   if(line==1)return "respondes? €Tus ojos!";
+   if(line==2)return "€Tienes algo cambiado en ti!";
    return "";}
   if(n==3){
-   if(line==0)return "O que est€‰ acontecendo? Voc€";
-   if(line==1)return "n€‹o responde? Seus olhos!";
-   if(line==2)return "Voc€ tem algo mudado em";
-   if(line==3)return "voc€!";
+   if(line==0)return "O que est€‰ acontecendo?";
+   if(line==1)return "Voc€ n€‹o responde? Seus";
+   if(line==2)return "olhos! Voc€ tem algo mudado";
+   if(line==3)return "em voc€!";
    return "";}
   if(n==4){
-   if(line==0)return "‚ç„»…á„àõƒ½şŠ‰‚§çƒ½‡½ƒ Š‰‚§‡‡‡‘‡“Š…‚§";
-   if(line==1)return "ˆñå…î‚„ëˆ¥ƒ’ûŠ…";
+   if(line==0)return "‚ç„»…á„àõƒ½şŠ‰‚§çƒ½‡½ƒ Š‰‚§‡‡‡‘‡“Š…";
+   if(line==1)return "‚§ˆñå…î‚„ëˆ¥ƒ’ûŠ…";
    return "";}
   if(n==5){
    if(line==0)return "€¯€Ç€Ã €Ä€Å€Ã€½€Æ€Ê€Ã€¹€½€Ç? €œ€Ğ €Â€º";
@@ -5754,9 +5843,9 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==2)return "€Ç€º€¶€Ô €Ì€Ç€Ã-€Ç€Ã €½€¼€Á€º€Â€½€À€Ã€Æ€Ñ!";
    return "";}
   if(n==6){
-   if(line==0)return "‚¤€çˆç€í€û€ş€â™‡€æŠ‰‡½€äƒ€â€€ò€æŠ‰";
-   if(line==1)return "€áƒ€ø‡‡‹Š…€áƒ€ø„ˆ‚¤€æ€çƒÜœ€û€ø‡€";
-   if(line==2)return "€òŠ…";
+   if(line==0)return "‚¤€çˆç€í€û€ş€â™‡€æŠ‰‡½€äƒ€â€€ò";
+   if(line==1)return "€æŠ‰€áƒ€ø‡‡‹Š…€áƒ€ø„ˆ‚¤€æ€çƒÜœ€û";
+   if(line==2)return "€ø‡€€òŠ…";
    return "";}
  }
  if(key=="dialog:82"){
@@ -5766,24 +5855,26 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==2)return "covered with human faces!";
    return "";}
   if(n==1){
-   if(line==0)return "Qu€Øest-ce que c€Øest ? Le sol et";
-   if(line==1)return "les murs de ce temple sont";
-   if(line==2)return "couverts de visages humains !";
+   if(line==0)return "Qu€Øest-ce que c€Øest ? Le sol";
+   if(line==1)return "et les murs de ce temple";
+   if(line==2)return "sont couverts de visages";
+   if(line==3)return "humains !";
    return "";}
   if(n==2){
    if(line==0)return "€„Qu€ es esto? €El suelo y las";
-   if(line==1)return "paredes de este templo est€‰n";
-   if(line==2)return "cubiertos de rostros";
+   if(line==1)return "paredes de este templo";
+   if(line==2)return "est€‰n cubiertos de rostros";
    if(line==3)return "humanos!";
    return "";}
   if(n==3){
    if(line==0)return "O que € isso? O ch€‹o e as";
    if(line==1)return "paredes deste templo est€‹o";
-   if(line==2)return "cobertos de rostos humanos!";
+   if(line==2)return "cobertos de rostos";
+   if(line==3)return "humanos!";
    return "";}
   if(n==4){
-   if(line==0)return "‰ƒ…á‚‹õŠ‰‰ƒ„À„”„¼‡‡ƒÆ†ƒ®ƒÔƒÕå‰¢„­†Ë";
-   if(line==1)return "û‚Š‡ùŠ…";
+   if(line==0)return "‰ƒ…á‚‹õŠ‰‰ƒ„À„”„¼‡‡ƒÆ†ƒ®ƒÔƒÕå‰¢„­";
+   if(line==1)return "†Ëû‚Š‡ùŠ…";
    return "";}
   if(n==5){
    if(line==0)return "€¯€Ç€Ã €Ò€Ç€Ã? €¨€Ã€À €½ €Æ€Ç€º€Â€Ğ €Ò€Ç€Ã€¸€Ã";
@@ -5791,8 +5882,8 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==2)return "€Ì€º€À€Ã€·€º€Ì€º€Æ€¿€½€Á€½ €À€½€Ë€µ€Á€½!";
    return "";}
   if(n==6){
-   if(line==0)return "€íšˆ‚¤€€ò€æŠ‰€í‡„”‰É‡„¹”ƒÕˆ‚Š‰¿";
-   if(line==1)return "‡‰à€ˆ§œš€ş€â€ò€İ";
+   if(line==0)return "€íšˆ‚¤€€ò€æŠ‰€í‡„”‰É‡„¹”ƒÕˆ‚Š";
+   if(line==1)return "‰¿‡‰à€ˆ§œš€ş€â€ò€İ";
    return "";}
  }
  if(key=="dialog:83"){
@@ -5805,8 +5896,8 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==1)return "t€Øarrive-t-il ?";
    return "";}
   if(n==2){
-   if(line==0)return "€„Qu€ est€‰ sucediendo? Que te";
-   if(line==1)return "pasa??";
+   if(line==0)return "€„Qu€ est€‰ sucediendo? Que";
+   if(line==1)return "te pasa??";
    return "";}
   if(n==3){
    if(line==0)return "O que est€‰ acontecendo? O";
@@ -5817,8 +5908,8 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==0)return "‰ƒ…á„àõƒ½şŠ‰‚§„àõûŠ‰";
    return "";}
   if(n==5){
-   if(line==0)return "€¯€Ç€Ã €Ä€Å€Ã€½€Æ€Ê€Ã€¹€½€Ç? €¯€Ç€Ã €Æ €Ç€Ã€¶€Ã€¾";
-   if(line==1)return "€Ä€Å€Ã€½€Æ€Ê€Ã€¹€½€Ç??";
+   if(line==0)return "€¯€Ç€Ã €Ä€Å€Ã€½€Æ€Ê€Ã€¹€½€Ç? €¯€Ç€Ã €Æ";
+   if(line==1)return "€Ç€Ã€¶€Ã€¾ €Ä€Å€Ã€½€Æ€Ê€Ã€¹€½€Ç??";
    return "";}
   if(n==6){
    if(line==0)return "‚€ã€ğ€ø‡Š‰‚¤€çˆç€í€û€ş€â™‡€€ò€æŠ‰";
@@ -5834,8 +5925,8 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
   if(n==1){
    if(line==0)return "Quoi ? Il a touch€ tous mes";
    if(line==1)return "points vitaux ! Sans la";
-   if(line==2)return "r€sistance de mon armure, je";
-   if(line==3)return "serais mort€Û";
+   if(line==2)return "r€sistance de mon armure,";
+   if(line==3)return "je serais mort€Û";
    return "";}
   if(n==2){
    if(line==0)return "€„Qu€? €Logr€“ alcanzar todos";
@@ -5847,24 +5938,25 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==0)return "O que? Ele conseguiu acertar";
    if(line==1)return "todos os meus pontos vitais!";
    if(line==2)return "Sem a resist€ncia espec€fica";
-   if(line==3)return "da minha armadura eu estaria";
-   if(line==4)return "morto...";
+   if(line==3)return "da minha armadura eu";
+   if(line==4)return "estaria morto...";
    return "";}
   if(n==4){
-   if(line==0)return "‚‹õŠ‰‚…ƒ‚ğ‚ßñû…„……î‡‡ˆ¦„Š…ƒò†„†¶";
-   if(line==1)return "…î…„‡‡‰´†ù‡‡†Ş„‡…¢…œ‚î…„„œ‚˜†¡…·......";
+   if(line==0)return "‚‹õŠ‰‚…ƒ‚ğ‚ßñû…„……î‡‡ˆ¦„Š…ƒò†„";
+   if(line==1)return "†¶…î…„‡‡‰´†ù‡‡†Ş„‡…¢…œ‚î…„„œ‚˜†¡";
+   if(line==2)return "…·......";
    return "";}
   if(n==5){
    if(line==0)return "€¯€Ç€Ã? €Ÿ€Á€È €È€¹€µ€À€Ã€Æ€Ñ €Ä€Ã€Å€µ€¼€½€Ç€Ñ";
    if(line==1)return "€·€Æ€º €Á€Ã€½ €»€½€¼€Â€º€Â€Â€Ã €·€µ€»€Â€Ğ€º";
    if(line==2)return "€Ç€Ã€Ì€¿€½! €›€º€¼ €Ã€Æ€Ã€¶€Ã€¸€Ã";
-   if(line==3)return "€Æ€Ã€Ä€Å€Ã€Ç€½€·€À€º€Â€½€Ô €Á€Ã€º€¾ €¶€Å€Ã€Â€½ €Ô";
-   if(line==4)return "€¶€Ğ€À €¶€Ğ €Á€º€Å€Ç€·...";
+   if(line==3)return "€Æ€Ã€Ä€Å€Ã€Ç€½€·€À€º€Â€½€Ô €Á€Ã€º€¾ €¶€Å€Ã€Â€½";
+   if(line==4)return "€Ô €¶€Ğ€À €¶€Ğ €Á€º€Å€Ç€·...";
    return "";}
   if(n==6){
-   if(line==0)return "‚¤Š‰„Ğˆ‡¥‡„å…€ò€ş…Å…¿€ò™€í„";
-   if(line==1)return "…ƒ‚ğ€ğ€ğ€øŠ…‡¥‡‰¯‡†Ş‚äƒ…¢…œ€çƒ€ëš";
-   if(line==2)return "‰€Ü‡¥ˆ†¡€€â€ø€€ğ•€ã...";
+   if(line==0)return "‚¤Š‰„Ğˆ‡¥‡„å…€ò€ş…Å…¿€ò™€í";
+   if(line==1)return "„…ƒ‚ğ€ğ€ğ€øŠ…‡¥‡‰¯‡†Ş‚äƒ…¢…œ€çƒ";
+   if(line==2)return "€ëš‰€Ü‡¥ˆ†¡€€â€ø€€ğ•€ã...";
    return "";}
  }
  if(key=="dialog:85"){
@@ -5877,8 +5969,8 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==1)return "mon temple ?";
    return "";}
   if(n==2){
-   if(line==0)return "€„Qui€n te permiti€“ entrar a mi";
-   if(line==1)return "templo?";
+   if(line==0)return "€„Qui€n te permiti€“ entrar a";
+   if(line==1)return "mi templo?";
    return "";}
   if(n==3){
    if(line==0)return "Quem permitiu que voc€";
@@ -5892,8 +5984,8 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==1)return "€Á€Ã€¾ €Ê€Å€µ€Á?";
    return "";}
   if(n==6){
-   if(line==0)return "ˆÁ€ç€áƒ€ø‡¥‡„”‰É„‚Èš™€íˆ¶ƒ—";
-   if(line==1)return "€ğ€ğ€ø€æŠ‰";
+   if(line==0)return "ˆÁ€ç€áƒ€ø‡¥‡„”‰É„‚Èš™€íˆ¶";
+   if(line==1)return "ƒ—€ğ€ğ€ø€æŠ‰";
    return "";}
  }
  if(key=="dialog:86"){
@@ -5918,47 +6010,49 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==2)return "peda€Œo de carne...";
    return "";}
   if(n==4){
-   if(line==0)return "†¶…î‚§‡‡‚‚‡¦„ü„…Š†‚§‡‡ˆñ‚£†ïƒÅƒ–…áäƒÈ";
-   if(line==1)return "‡ò......";
+   if(line==0)return "†¶…î‚§‡‡‚‚‡¦„ü„…Š†‚§‡‡ˆñ‚£†ïƒÅƒ–…áä";
+   if(line==1)return "ƒÈ‡ò......";
    return "";}
   if(n==5){
    if(line==0)return "€›€º€¼ €Ä€Ô€Ç€½ €Ì€È€·€Æ€Ç€· €·€µ€Í€º €Ç€º€À€Ã";
    if(line==1)return "€Ç€º€Ä€º€Å€Ñ €Ä€Å€Ã€Æ€Ç€Ã €¿€È€Æ€Ã€¿ €Á€Ô€Æ€µ...";
    return "";}
   if(n==6){
-   if(line==0)return "‚‚„ü€çƒ€ëš‰€Ü€áƒ€ø‡‚£ˆ€ø€ù‡‡ò†Ø";
-   if(line==1)return "„ƒ€û€ş€ğ€â€ò...";
+   if(line==0)return "‚‚„ü€çƒ€ëš‰€Ü€áƒ€ø‡‚£ˆ€ø€ù‡‡ò";
+   if(line==1)return "†Ø„ƒ€û€ş€ğ€â€ò...";
    return "";}
  }
  if(key=="dialog:87"){
   if(n==0){
-   if(line==0)return "Yes I told you so... I can die in";
-   if(line==1)return "this fight... but know one";
+   if(line==0)return "Yes I told you so... I can die";
+   if(line==1)return "in this fight... but know one";
    if(line==2)return "thing... a dragon never dies";
    if(line==3)return "alone!!";
    return "";}
   if(n==1){
-   if(line==0)return "Oui, je te l€Øavais dit€Û Je peux";
-   if(line==1)return "mourir dans ce combat, mais";
-   if(line==2)return "sache une chose : un dragon";
-   if(line==3)return "ne meurt jamais seul !";
+   if(line==0)return "Oui, je te l€Øavais dit€Û Je";
+   if(line==1)return "peux mourir dans ce combat,";
+   if(line==2)return "mais sache une chose : un";
+   if(line==3)return "dragon ne meurt jamais";
+   if(line==4)return "seul !";
    return "";}
   if(n==2){
-   if(line==0)return "S€, te lo dije... Puedo morir en";
-   if(line==1)return "esta pelea... pero debes";
-   if(line==2)return "saber una cosa... €€un drag€“n";
-   if(line==3)return "nunca muere solo!!";
+   if(line==0)return "S€, te lo dije... Puedo morir";
+   if(line==1)return "en esta pelea... pero debes";
+   if(line==2)return "saber una cosa... €€un";
+   if(line==3)return "drag€“n nunca muere solo!!";
    return "";}
   if(n==3){
    if(line==0)return "Sim, eu te avisei... posso";
    if(line==1)return "morrer nessa luta... mas";
    if(line==2)return "saiba de uma coisa... um";
-   if(line==3)return "drag€‹o nunca morre sozinho!!";
+   if(line==3)return "drag€‹o nunca morre";
+   if(line==4)return "sozinho!!";
    return "";}
   if(n==4){
-   if(line==0)return "…á‡‡Š†…„ƒ©ˆĞˆı‚§û...…„ƒ—‚“ƒÅ‰ƒƒÇ…†…Ññ";
-   if(line==1)return "†¡ƒ‰...‚Ÿˆ¦‡—‰–ä‚–ş...Š„†±‰…ç‚˜†ä‡û";
-   if(line==2)return "†¡ƒ‰Š…";
+   if(line==0)return "…á‡‡Š†…„ƒ©ˆĞˆı‚§û...…„ƒ—‚“ƒÅ‰ƒƒÇ…†…Ñ";
+   if(line==1)return "ñ†¡ƒ‰...‚Ÿˆ¦‡—‰–ä‚–ş...Š„†±‰…ç‚˜";
+   if(line==2)return "†ä‡û†¡ƒ‰Š…";
    return "";}
   if(n==5){
    if(line==0)return "€€µ, €Ô €»€º €Ç€º€¶€º €¸€Ã€·€Ã€Å€½€À... €´";
@@ -5968,19 +6062,19 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==4)return "€Ã€¹€½€Â€Ã€Ì€¿€È!!";
    return "";}
   if(n==6){
-   if(line==0)return "ˆ€â€Ü€ö€ãˆ²€û€ø€€ğ•€ã...‡¥ˆ€í‡…‡€â";
-   if(line==1)return "€†¡…ƒ—‡ö„æ€ç€á˜€ò...€ğ€æ€ğä€ü€ù€ë";
-   if(line==2)return "‡—€û€ş€å€â€ş€é€ù€ï€â...ÀÜ±âˆ†´€ğ€ş";
-   if(line==3)return "ä‚Š€†¡…€íˆ€á˜€ô!!";
+   if(line==0)return "ˆ€â€Ü€ö€ãˆ²€û€ø€€ğ•€ã...‡¥ˆ€í‡…‡";
+   if(line==1)return "€â€†¡…ƒ—‡ö„æ€ç€á˜€ò...€ğ€æ€ğä€ü";
+   if(line==2)return "€ù€ë‡—€û€ş€å€â€ş€é€ù€ï€â...ÀÜ±âˆ";
+   if(line==3)return "†´€ğ€şä‚Š€†¡…€íˆ€á˜€ô!!";
    return "";}
  }
  if(key=="dialog:88"){
   if(n==0){
    if(line==0)return "You are Milo, the Golden";
-   if(line==1)return "Knight of the Scorpion aren't";
-   if(line==2)return "you? Let us pass we must";
-   if(line==3)return "reach the room of the great";
-   if(line==4)return "Pope!";
+   if(line==1)return "Knight of the Scorpion";
+   if(line==2)return "aren't you? Let us pass we";
+   if(line==3)return "must reach the room of the";
+   if(line==4)return "great Pope!";
    return "";}
   if(n==1){
    if(line==0)return "Tu es Milo, le Chevalier d€ØOr";
@@ -5990,48 +6084,48 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==4)return "du Grand Pope !";
    return "";}
   if(n==2){
-   if(line==0)return "Eres Milo, el Caballero Dorado";
-   if(line==1)return "del Escorpi€“n, €„no? €Pasemos,";
-   if(line==2)return "debemos llegar a la habitaci€“n";
-   if(line==3)return "del gran Papa!";
+   if(line==0)return "Eres Milo, el Caballero";
+   if(line==1)return "Dorado del Escorpi€“n, €„no?";
+   if(line==2)return "€Pasemos, debemos llegar a";
+   if(line==3)return "la habitaci€“n del gran Papa!";
    return "";}
   if(n==3){
    if(line==0)return "Voc€ € Milo, o Cavaleiro de";
    if(line==1)return "Ouro do Escorpi€‹o, n€‹o €?";
-   if(line==2)return "Passemos, devemos chegar €ˆ";
-   if(line==3)return "sala do grande Papa!";
+   if(line==2)return "Passemos, devemos chegar";
+   if(line==3)return "€ˆ sala do grande Papa!";
    return "";}
   if(n==4){
-   if(line==0)return "‚§…áˆ—ƒû‰ı‰ª‰ğƒ×‡Å†¼ƒ£Š‰ˆÉ…„‚”ˆıƒ‰ƒ£Š†";
-   if(line==1)return "…„‚”„Ü‰ã‚çˆû‚™ƒâ…Ì‡‰‡‡…Œ‰ÃŠ…";
+   if(line==0)return "‚§…áˆ—ƒû‰ı‰ª‰ğƒ×‡Å†¼ƒ£Š‰ˆÉ…„‚”ˆıƒ‰";
+   if(line==1)return "ƒ£Š†…„‚”„Ü‰ã‚çˆû‚™ƒâ…Ì‡‰‡‡…Œ‰ÃŠ…";
    return "";}
   if(n==5){
    if(line==0)return "€œ€Ğ €¥€µ€¾€À€Ã, €¡€Ã€À€Ã€Ç€Ã€¾ €©€Ğ€Ë€µ€Å€Ñ";
    if(line==1)return "€ª€¿€Ã€Å€Ä€½€Ã€Â€µ, €Â€º €Ç€µ€¿ €À€½?";
-   if(line==2)return "€¨€Å€Ã€¾€¹€º€Á, €Â€µ€Á €Â€µ€¹€Ã €Ä€Ã€Ä€µ€Æ€Ç€Ñ €·";
-   if(line==3)return "€¿€Ã€Á€Â€µ€Ç€È €·€º€À€½€¿€Ã€¸€Ã €¨€µ€Ä€Ğ!";
+   if(line==2)return "€¨€Å€Ã€¾€¹€º€Á, €Â€µ€Á €Â€µ€¹€Ã €Ä€Ã€Ä€µ€Æ€Ç€Ñ";
+   if(line==3)return "€· €¿€Ã€Á€Â€µ€Ç€È €·€º€À€½€¿€Ã€¸€Ã €¨€µ€Ä€Ğ!";
    return "";}
   if(n==6){
-   if(line==0)return "€áƒ€øˆµ°ãÊ§â‡‰ı‰ª‰íƒ×Ó¢à€€ò";
-   if(line==1)return "–†Š‰‚´ƒâƒ†¸†ë‡‰¡„ „‡’€æƒ€ëš‰ƒ";
-   if(line==2)return "˜€ô€İ";
+   if(line==0)return "€áƒ€øˆµ°ãÊ§â‡‰ı‰ª‰íƒ×Ó¢à";
+   if(line==1)return "€€ò–†Š‰‚´ƒâƒ†¸†ë‡‰¡„ „‡’€æƒ€ë";
+   if(line==2)return "š‰ƒ˜€ô€İ";
    return "";}
  }
  if(key=="dialog:89"){
   if(n==0){
-   if(line==0)return "You are an idiot Jaki! I'll beat";
-   if(line==1)return "you like I beat your brother";
-   if(line==2)return "Cassios before!!";
+   if(line==0)return "You are an idiot Jaki! I'll";
+   if(line==1)return "beat you like I beat your";
+   if(line==2)return "brother Cassios before!!";
    return "";}
   if(n==1){
    if(line==0)return "Tu es un idiot, Jaki ! Je te";
-   if(line==1)return "battrai comme j€Øai d€j€ˆ battu";
-   if(line==2)return "ton fr€re Cassios !";
+   if(line==1)return "battrai comme j€Øai d€j€ˆ";
+   if(line==2)return "battu ton fr€re Cassios !";
    return "";}
   if(n==2){
    if(line==0)return "Eres un idiota Jaki! €€Te";
-   if(line==1)return "vencer€ como venc€ antes a tu";
-   if(line==2)return "hermano Cassios!!";
+   if(line==1)return "vencer€ como venc€ antes a";
+   if(line==2)return "tu hermano Cassios!!";
    return "";}
   if(n==3){
    if(line==0)return "Voc€ € um idiota Jaki! Eu vou";
@@ -6039,8 +6133,8 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==2)return "irm€‹o C€‰ssio antes!!";
    return "";}
   if(n==4){
-   if(line==0)return "‚§„œ…áğ‡†‡„ˆãƒĞŠ……„‚˜‚¾‚“‚ë…ˆà‚§ƒ¶ƒ¶";
-   if(line==1)return "ƒ‚ˆ¥ƒí…Ôä†Š…ˆà‚§Š…Š…";
+   if(line==0)return "‚§„œ…áğ‡†‡„ˆãƒĞŠ……„‚˜‚¾‚“‚ë…ˆà‚§ƒ¶";
+   if(line==1)return "ƒ¶ƒ‚ˆ¥ƒí…Ôä†Š…ˆà‚§Š…Š…";
    return "";}
   if(n==5){
    if(line==0)return "€«€Ğ €½€¹€½€Ã€Ç, €€»€µ€¿€½! €´ €Ä€Ã€¶€Ñ€Ó";
@@ -6048,8 +6142,8 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==2)return "€Ç€·€Ã€º€¸€Ã €¶€Å€µ€Ç€µ €£€µ€Æ€Æ€½€Ã€Æ€µ!!";
    return "";}
   if(n==6){
-   if(line==0)return "Æ¨Ùª€ùŠ…‚“‚ëƒ¡‡‚Ã¨³§µ‚®€ğ€ø–";
-   if(line==1)return "€ã„€Ü‚¿“ƒ¡‚®€ò!!";
+   if(line==0)return "Æ¨Ùª€ùŠ…‚“‚ëƒ¡‡‚Ã¨³§µ‚®€ğ€ø";
+   if(line==1)return "–€ã„€Ü‚¿“ƒ¡‚®€ò!!";
    return "";}
  }
  if(key=="dialog:90"){
@@ -6060,9 +6154,10 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==3)return "Hyoga?";
    return "";}
   if(n==1){
-   if(line==0)return "Tu es r€sistant, Hyoga€Û Mais";
-   if(line==1)return "pourras-tu supporter les";
-   if(line==2)return "piq€—res du Scorpion €carlate ?";
+   if(line==0)return "Tu es r€sistant, Hyoga€Û";
+   if(line==1)return "Mais pourras-tu supporter";
+   if(line==2)return "les piq€—res du Scorpion";
+   if(line==3)return "€carlate ?";
    return "";}
   if(n==2){
    if(line==0)return "Eres bastante resistente;";
@@ -6079,26 +6174,27 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==4)return "Hyoga?";
    return "";}
   if(n==4){
-   if(line==0)return "‚Ô†·Š†‚§‰‚‡‰ä„ÌŠ…çˆıŠ†‚§‡ö…—ƒ‘…„‡‡†æ‡Ô";
-   if(line==1)return "†©‰°ƒ Š‰";
+   if(line==0)return "‚Ô†·Š†‚§‰‚‡‰ä„ÌŠ…çˆıŠ†‚§‡ö…—ƒ‘…„‡‡†æ";
+   if(line==1)return "‡Ô†©‰°ƒ Š‰";
    return "";}
   if(n==5){
-   if(line==0)return "€œ€Ğ €·€º€Æ€Ñ€Á€µ €È€Æ€Ç€Ã€¾€Ì€½€·€Ğ; €¦€Ã €¿€µ€¿";
-   if(line==1)return "€Ç€Ğ €¹€È€Á€µ€º€Í€Ñ, €Æ€Á€Ã€»€º€Í€Ñ €À€½ €Ç€Ğ";
-   if(line==2)return "€Ä€Å€Ã€Ç€½€·€Ã€Æ€Ç€Ã€Ô€Ç€Ñ €¿€Å€Ã€·€µ€·€Ğ€Á";
-   if(line==3)return "€È€¿€È€Æ€µ€Á €¿€Ã€Å€Ä€½€Ã€Â€µ, €®€Õ€¸€µ?";
+   if(line==0)return "€œ€Ğ €·€º€Æ€Ñ€Á€µ €È€Æ€Ç€Ã€¾€Ì€½€·€Ğ; €¦€Ã";
+   if(line==1)return "€¿€µ€¿ €Ç€Ğ €¹€È€Á€µ€º€Í€Ñ, €Æ€Á€Ã€»€º€Í€Ñ";
+   if(line==2)return "€À€½ €Ç€Ğ €Ä€Å€Ã€Ç€½€·€Ã€Æ€Ç€Ã€Ô€Ç€Ñ";
+   if(line==3)return "€¿€Å€Ã€·€µ€·€Ğ€Á €È€¿€È€Æ€µ€Á";
+   if(line==4)return "€¿€Ã€Å€Ä€½€Ã€Â€µ, €®€Õ€¸€µ?";
    return "";}
   if(n==6){
-   if(line==0)return "€ğ‹€âƒ€Ü†°†·€İ€ù€ç€Ü€í‡µ¨ãß¼¿Â";
-   if(line==1)return "ãÀŞ„‡í€ä—š™€æŠ‰";
+   if(line==0)return "€ğ‹€âƒ€Ü†°†·€İ€ù€ç€Ü€í‡µ¨ãß¼¿";
+   if(line==1)return "ÂãÀŞ„‡í€ä—š™€æŠ‰";
    return "";}
  }
  if(key=="dialog:91"){
   if(n==0){
    if(line==0)return "You are the Gemini Knight!!";
-   if(line==1)return "It's you who usurped the place";
-   if(line==2)return "of the true great pope all this";
-   if(line==3)return "time!!";
+   if(line==1)return "It's you who usurped the";
+   if(line==2)return "place of the true great pope";
+   if(line==3)return "all this time!!";
    return "";}
   if(n==1){
    if(line==0)return "Tu es le Chevalier des";
@@ -6109,42 +6205,43 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
   if(n==2){
    if(line==0)return "€€Eres el Caballero G€minis!!";
    if(line==1)return "€€Fuiste t€– quien usurp€“ el";
-   if(line==2)return "lugar del verdadero gran Papa";
-   if(line==3)return "todo este tiempo!!";
+   if(line==2)return "lugar del verdadero gran";
+   if(line==3)return "Papa todo este tiempo!!";
    return "";}
   if(n==3){
    if(line==0)return "Voc€ € o Cavaleiro de";
    if(line==1)return "G€meos!! Foi voc€ quem";
-   if(line==2)return "usurpou o lugar do verdadeiro";
-   if(line==3)return "grande papa todo esse";
-   if(line==4)return "tempo!!";
+   if(line==2)return "usurpou o lugar do";
+   if(line==3)return "verdadeiro grande papa";
+   if(line==4)return "todo esse tempo!!";
    return "";}
   if(n==4){
-   if(line==0)return "‚§„œ…áƒŒƒû„À‰ğƒ×Š…Š…ä‡Œ‚“†€‰¢…á‚§‡Âƒêû";
-   if(line==1)return "‡†‡‡ƒâ…Ì‡‰‡‡‚ ‡æŠ…Š…";
+   if(line==0)return "‚§„œ…áƒŒƒû„À‰ğƒ×Š…Š…ä‡Œ‚“†€‰¢…á‚§‡Â";
+   if(line==1)return "ƒêû‡†‡‡ƒâ…Ì‡‰‡‡‚ ‡æŠ…Š…";
    return "";}
   if(n==5){
-   if(line==0)return "€«€Ğ €©€Ğ€Ë€µ€Å€Ñ-€›€À€½€¼€Â€º€Ë€Ğ!! €³€Ç€Ã €Ç€Ğ";
-   if(line==1)return "€·€Æ€Õ €Ò€Ç€Ã €·€Å€º€Á€Ô €È€¼€È€Å€Ä€½€Å€Ã€·€µ€À";
-   if(line==2)return "€Á€º€Æ€Ç€Ã €½€Æ€Ç€½€Â€Â€Ã€¸€Ã €·€º€À€½€¿€Ã€¸€Ã";
-   if(line==3)return "€Ä€µ€Ä€Ğ!!";
+   if(line==0)return "€«€Ğ €©€Ğ€Ë€µ€Å€Ñ-€›€À€½€¼€Â€º€Ë€Ğ!! €³€Ç€Ã";
+   if(line==1)return "€Ç€Ğ €·€Æ€Õ €Ò€Ç€Ã €·€Å€º€Á€Ô";
+   if(line==2)return "€È€¼€È€Å€Ä€½€Å€Ã€·€µ€À €Á€º€Æ€Ç€Ã";
+   if(line==3)return "€½€Æ€Ç€½€Â€Â€Ã€¸€Ã €·€º€À€½€¿€Ã€¸€Ã €Ä€µ€Ä€Ğ!!";
    return "";}
   if(n==6){
-   if(line==0)return "€áƒ€øˆ´¤ÔÂÁ¢¿€€ò!!‡‡ƒâ…Ì‡‰‡";
-   if(line==1)return "„À€ó€û†˜ƒ˜€ğ€ş€è€ø‡ˆ€áƒ€ø€ù!!";
+   if(line==0)return "€áƒ€øˆ´¤ÔÂÁ¢¿€€ò!!‡‡ƒâ…Ì‡‰";
+   if(line==1)return "‡„À€ó€û†˜ƒ˜€ğ€ş€è€ø‡ˆ€áƒ€ø";
+   if(line==2)return "€ù!!";
    return "";}
  }
  if(key=="dialog:92"){
   if(n==0){
    if(line==0)return "You are the golden knight of";
-   if(line==1)return "the virgin Shaka, the one who";
-   if(line==2)return "claims to be closest to the";
-   if(line==3)return "gods?";
+   if(line==1)return "the virgin Shaka, the one";
+   if(line==2)return "who claims to be closest to";
+   if(line==3)return "the gods?";
    return "";}
   if(n==1){
-   if(line==0)return "Tu es Shaka, le Chevalier d€ØOr";
-   if(line==1)return "de la Vierge, celui qu€Øon dit le";
-   if(line==2)return "plus proche des dieux ?";
+   if(line==0)return "Tu es Shaka, le Chevalier";
+   if(line==1)return "d€ØOr de la Vierge, celui qu€Øon";
+   if(line==2)return "dit le plus proche des dieux ?";
    return "";}
   if(n==2){
    if(line==0)return "€„Eres el caballero dorado de";
@@ -6153,24 +6250,24 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==3)return "dioses?";
    return "";}
   if(n==3){
-   if(line==0)return "Voc€ € o cavaleiro de ouro da";
-   if(line==1)return "virgem Shaka, aquele que";
-   if(line==2)return "afirma ser o mais pr€“ximo dos";
-   if(line==3)return "deuses?";
+   if(line==0)return "Voc€ € o cavaleiro de ouro";
+   if(line==1)return "da virgem Shaka, aquele que";
+   if(line==2)return "afirma ser o mais pr€“ximo";
+   if(line==3)return "dos deuses?";
    return "";}
   if(n==4){
-   if(line==0)return "‚§„œ…áƒÚƒï„À‰ı‰ªƒÄ…Ñƒ×†µ‚ñŠ†‰ğˆ ‡ªò";
-   if(line==1)return "…í…¸‰€‡¢‡‡†ü‚Šƒ Š‰";
+   if(line==0)return "‚§„œ…áƒÚƒï„À‰ı‰ªƒÄ…Ñƒ×†µ‚ñŠ†‰ğˆ ‡ª";
+   if(line==1)return "ò…í…¸‰€‡¢‡‡†ü‚Šƒ Š‰";
    return "";}
   if(n==5){
    if(line==0)return "€«€Ğ €¼€Ã€À€Ã€Ç€Ã€¾ €Å€Ğ€Ë€µ€Å€Ñ";
-   if(line==1)return "€¹€º€·€Æ€Ç€·€º€Â€Â€½€Ë€Ğ €°€µ€¿€½, €Ç€Ã€Ç, €¿€Ç€Ã";
-   if(line==2)return "€È€Ç€·€º€Å€»€¹€µ€º€Ç, €Ì€Ç€Ã €Ã€Â €¶€À€½€»€º";
-   if(line==3)return "€·€Æ€º€¸€Ã €¿ €¶€Ã€¸€µ€Á?";
+   if(line==1)return "€¹€º€·€Æ€Ç€·€º€Â€Â€½€Ë€Ğ €°€µ€¿€½, €Ç€Ã€Ç,";
+   if(line==2)return "€¿€Ç€Ã €È€Ç€·€º€Å€»€¹€µ€º€Ç, €Ì€Ç€Ã €Ã€Â";
+   if(line==3)return "€¶€À€½€»€º €·€Æ€º€¸€Ã €¿ €¶€Ã€¸€µ€Á?";
    return "";}
   if(n==6){
-   if(line==0)return "€å‚ë€çùƒï„À‡‰ı‰ª‡ğ‰Àƒ×³Ø¨€Ü‡¢„…í";
-   if(line==1)return "“‰€€â€âœš™†ü€æŠ‰";
+   if(line==0)return "€å‚ë€çùƒï„À‡‰ı‰ª‡ğ‰Àƒ×³Ø¨€Ü‡¢„";
+   if(line==1)return "…í“‰€€â€âœš™†ü€æŠ‰";
    return "";}
  }
  if(key=="dialog:93"){
@@ -6187,20 +6284,20 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==3)return "tels blasph€mes !";
    return "";}
   if(n==2){
-   if(line==0)return "€Sois usurpadores con vuestra";
-   if(line==1)return "falsa Atenea! €Mereces la";
-   if(line==2)return "muerte por decir tales";
-   if(line==3)return "blasfemias!";
+   if(line==0)return "€Sois usurpadores con";
+   if(line==1)return "vuestra falsa Atenea!";
+   if(line==2)return "€Mereces la muerte por decir";
+   if(line==3)return "tales blasfemias!";
    return "";}
   if(n==3){
    if(line==0)return "Voc€s s€‹o usurpadores com";
    if(line==1)return "sua falsa Atenas! Voc€";
-   if(line==2)return "merece a morte por falar tais";
-   if(line==3)return "blasf€mias!";
+   if(line==2)return "merece a morte por falar";
+   if(line==3)return "tais blasf€mias!";
    return "";}
   if(n==4){
-   if(line==0)return "‚§‚”…á‚§‚”‡‡‚³‰Ó‚Ïƒø‡‡‡Â‚ ‡ëŠ…‚§‡¶ˆÕ‚Ş";
-   if(line==1)return "ƒò†Ÿ‚‰†Ä‡‡ˆÒŠ†ˆÓ†¡Š…";
+   if(line==0)return "‚§‚”…á‚§‚”‡‡‚³‰Ó‚Ïƒø‡‡‡Â‚ ‡ëŠ…‚§‡¶ˆÕ";
+   if(line==1)return "‚Şƒò†Ÿ‚‰†Ä‡‡ˆÒŠ†ˆÓ†¡Š…";
    return "";}
   if(n==5){
    if(line==0)return "€œ€Ğ €È€¼€È€Å€Ä€µ€Ç€Ã€Å€Ğ €Æ€Ã €Æ€·€Ã€º€¾";
@@ -6209,23 +6306,25 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==3)return "€Ç€µ€¿€½€º €¶€Ã€¸€Ã€Ê€È€À€Ñ€Æ€Ç€·€µ!";
    return "";}
   if(n==6){
-   if(line==0)return "€áƒ€ø€ø€úˆ‚º ½Á„–™‡Ãƒî‡ëƒ‡€";
-   if(line==1)return "€òŠ…€ö‡–€ãƒ‚Ò†Áˆ²€û€ø€áƒ€øˆ†¡‚â„";
-   if(line==2)return "‚±€ğ€ò!";
+   if(line==0)return "€áƒ€ø€ø€úˆ‚º ½Á„–™‡Ãƒî‡ëƒ‡";
+   if(line==1)return "€€òŠ…€ö‡–€ãƒ‚Ò†Áˆ²€û€ø€áƒ€øˆ†¡";
+   if(line==2)return "‚â„‚±€ğ€ò!";
    return "";}
  }
  if(key=="dialog:94"){
   if(n==0){
    if(line==0)return "You guys are tougher than I";
    if(line==1)return "thought! Let's continue this";
-   if(line==2)return "fight in the realm of the dead!";
-   if(line==3)return "By the waves of Hades!";
+   if(line==2)return "fight in the realm of the";
+   if(line==3)return "dead! By the waves of";
+   if(line==4)return "Hades!";
    return "";}
   if(n==1){
    if(line==0)return "Vous €tes plus coriaces que";
-   if(line==1)return "pr€vu ! Poursuivons ce combat";
-   if(line==2)return "au royaume des morts€Û Par";
-   if(line==3)return "les Vagues d€ØHad€s !";
+   if(line==1)return "pr€vu ! Poursuivons ce";
+   if(line==2)return "combat au royaume des";
+   if(line==3)return "morts€Û Par les Vagues";
+   if(line==4)return "d€ØHad€s !";
    return "";}
   if(n==2){
    if(line==0)return "€Ustedes son m€‰s duros de lo";
@@ -6235,14 +6334,16 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==4)return "Hades!";
    return "";}
   if(n==3){
-   if(line==0)return "Voc€s s€‹o mais dur€•es do que";
-   if(line==1)return "eu pensava! Vamos continuar";
-   if(line==2)return "esta luta no reino dos mortos!";
-   if(line==3)return "Pelas ondas do Hades!";
+   if(line==0)return "Voc€s s€‹o mais dur€•es do";
+   if(line==1)return "que eu pensava! Vamos";
+   if(line==2)return "continuar esta luta no reino";
+   if(line==3)return "dos mortos! Pelas ondas do";
+   if(line==4)return "Hades!";
    return "";}
   if(n==4){
-   if(line==0)return "‚§‚”†ª…„„ùˆÜ‡‡‰‚ˆ¦ƒÉ„ÌŠ…ˆÉ…„‚”ƒÅ†¡‡ë‰å";
-   if(line==1)return "ƒÎ‡à‡á‰ƒƒÇ…†…Ñƒ£Š…‚°‡’ƒ³‰‰…Ô‡‡†¹†ÀŠ…";
+   if(line==0)return "‚§‚”†ª…„„ùˆÜ‡‡‰‚ˆ¦ƒÉ„ÌŠ…ˆÉ…„‚”ƒÅ†¡‡ë";
+   if(line==1)return "‰åƒÎ‡à‡á‰ƒƒÇ…†…Ñƒ£Š…‚°‡’ƒ³‰‰…Ô‡‡†¹";
+   if(line==2)return "†ÀŠ…";
    return "";}
   if(n==5){
    if(line==0)return "€©€º€¶€Ô€Ç€µ, €·€Ğ €Æ€½€À€Ñ€Â€º€º, €Ì€º€Á €Ô";
@@ -6251,8 +6352,9 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==3)return "€Á€º€Å€Ç€·€Ğ€Ê! €œ€Ã€À€Â€µ€Á€½ €š€½€¹€µ!";
    return "";}
   if(n==6){
-   if(line==0)return "ƒ¡€ø€úˆ„ä€û€ø‚“å„¹Ë€ù–Š…†¡‡ë‡ê";
-   if(line==1)return "†ş€€í‡…‡€â‡Ï€ë€ğ•€ã!‚Ó„½‡†¹–Š…";
+   if(line==0)return "ƒ¡€ø€úˆ„ä€û€ø‚“å„¹Ë€ù–Š…†¡‡ë‡";
+   if(line==1)return "ê†ş€€í‡…‡€â‡Ï€ë€ğ•€ã!‚Ó„½‡†¹";
+   if(line==2)return "–Š…";
    return "";}
  }
  if(key=="dialog:95"){
@@ -6263,10 +6365,11 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==3)return "Dragon Technique!";
    return "";}
   if(n==1){
-   if(line==0)return "Tu ne me laisses pas le choix.";
-   if(line==1)return "Pour te vaincre, je dois";
-   if(line==2)return "utiliser la technique interdite";
-   if(line==3)return "de l€ØUltime Dragon !";
+   if(line==0)return "Tu ne me laisses pas le";
+   if(line==1)return "choix. Pour te vaincre, je";
+   if(line==2)return "dois utiliser la technique";
+   if(line==3)return "interdite de l€ØUltime";
+   if(line==4)return "Dragon !";
    return "";}
   if(n==2){
    if(line==0)return "€No me dejas otra opci€“n, la";
@@ -6275,14 +6378,15 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==3)return "Supremo Prohibido!";
    return "";}
   if(n==3){
-   if(line==0)return "Voc€ n€‹o me deixa escolha, a";
-   if(line==1)return "€–nica maneira de derrot€‰-lo €";
-   if(line==2)return "usar a T€cnica Proibida do";
-   if(line==3)return "Drag€‹o Supremo!";
+   if(line==0)return "Voc€ n€‹o me deixa escolha,";
+   if(line==1)return "a €–nica maneira de";
+   if(line==2)return "derrot€‰-lo € usar a T€cnica";
+   if(line==3)return "Proibida do Drag€‹o";
+   if(line==4)return "Supremo!";
    return "";}
   if(n==4){
-   if(line==0)return "‚§ˆÉ…„‚æ…Ú‰…ªŠ†…ˆà‚§‡‡ƒ·ä‚ï†¸„œ…á‚¨";
-   if(line==1)return "†÷‡£†‚Š„‚ğŠ…";
+   if(line==0)return "‚§ˆÉ…„‚æ…Ú‰…ªŠ†…ˆà‚§‡‡ƒ·ä‚ï†¸„œ…á";
+   if(line==1)return "‚¨†÷‡£†‚Š„‚ğŠ…";
    return "";}
   if(n==5){
    if(line==0)return "€«€Ğ €Â€º €Ã€Æ€Ç€µ€·€À€Ô€º€Í€Ñ €Á€Â€º";
@@ -6293,69 +6397,72 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==5)return "€€Å€µ€¿€Ã€Â€µ!";
    return "";}
   if(n==6){
-   if(line==0)return "€å‚ë„‰…Ÿ‡óˆƒ€â€Ü€å‚ë‚®€òƒ·ä‡…Ö†¸";
-   if(line==1)return "ˆ‡£…Ó‡‡¯†’Šƒ…˜‚¨€ã€í€ùŠ…";
+   if(line==0)return "€å‚ë„‰…Ÿ‡óˆƒ€â€Ü€å‚ë‚®€òƒ·ä‡…Ö";
+   if(line==1)return "†¸ˆ‡£…Ó‡‡¯†’Šƒ…˜‚¨€ã€í€ùŠ…";
    return "";}
  }
  if(key=="dialog:96"){
   if(n==0){
-   if(line==0)return "You were under the influence";
-   if(line==1)return "of the great pope who";
-   if(line==2)return "controlled your mind... You";
-   if(line==3)return "came to your senses after";
-   if(line==4)return "killing someone... Cassios...";
+   if(line==0)return "You were under the";
+   if(line==1)return "influence of the great pope";
+   if(line==2)return "who controlled your mind...";
+   if(line==3)return "You came to your senses";
+   if(line==4)return "after killing someone...";
+   if(line==5)return "Cassios...";
    return "";}
   if(n==1){
-   if(line==0)return "Le Grand Pope contr€”lait ton";
-   if(line==1)return "esprit€Û Tu as repris tes";
+   if(line==0)return "Le Grand Pope contr€”lait";
+   if(line==1)return "ton esprit€Û Tu as repris tes";
    if(line==2)return "esprits apr€s avoir tu€";
    if(line==3)return "quelqu€Øun€Û Cassios€Û";
    return "";}
   if(n==2){
-   if(line==0)return "Estabas bajo la influencia del";
-   if(line==1)return "gran Papa que controlaba tu";
-   if(line==2)return "mente... Volviste en s€";
-   if(line==3)return "despu€s de matar a alguien...";
-   if(line==4)return "Casios...";
+   if(line==0)return "Estabas bajo la influencia";
+   if(line==1)return "del gran Papa que";
+   if(line==2)return "controlaba tu mente...";
+   if(line==3)return "Volviste en s€ despu€s de";
+   if(line==4)return "matar a alguien... Casios...";
    return "";}
   if(n==3){
    if(line==0)return "Voc€ estava sob a influ€ncia";
    if(line==1)return "do grande papa que";
-   if(line==2)return "controlava sua mente... Voc€";
-   if(line==3)return "recuperou o ju€zo depois de";
-   if(line==4)return "matar algu€m... C€‰ssios...";
+   if(line==2)return "controlava sua mente...";
+   if(line==3)return "Voc€ recuperou o ju€zo";
+   if(line==4)return "depois de matar algu€m...";
+   if(line==5)return "C€‰ssios...";
    return "";}
   if(n==4){
-   if(line==0)return "‚§ƒ‘‚çû…¹‚è‚§„ä„ù‡‡‚™ƒâ…Ì‡‰‡‡„Ïƒµ€Û€Û";
-   if(line==1)return "‚§ƒÅ…ùûäğ‚Šƒˆˆ‰¤û€Û€Ûƒ‚ˆ¥ƒí…Ô€Û€Û";
+   if(line==0)return "‚§ƒ‘‚çû…¹‚è‚§„ä„ù‡‡‚™ƒâ…Ì‡‰‡‡„Ï";
+   if(line==1)return "ƒµ€Û€Û‚§ƒÅ…ùûäğ‚Šƒˆˆ‰¤û€Û€Ûƒ‚ˆ¥";
+   if(line==2)return "ƒí…Ô€Û€Û";
    return "";}
   if(n==5){
-   if(line==0)return "€œ€Ğ €Â€µ€Ê€Ã€¹€½€À€½€Æ€Ñ €Ä€Ã€¹ €·€À€½€Ô€Â€½€º€Á";
-   if(line==1)return "€·€º€À€½€¿€Ã€¸€Ã €Ä€µ€Ä€Ğ, €¿€Ã€Ç€Ã€Å€Ğ€¾";
-   if(line==2)return "€¿€Ã€Â€Ç€Å€Ã€À€½€Å€Ã€·€µ€À €·€µ€Í €Å€µ€¼€È€Á...";
-   if(line==3)return "€œ€Ğ €Ä€Å€½€Í€À€½ €· €Æ€º€¶€Ô €Ä€Ã€Æ€À€º";
-   if(line==4)return "€È€¶€½€¾€Æ€Ç€·€µ €¿€Ã€¸€Ã-€Ç€Ã...";
-   if(line==5)return "€£€µ€Æ€Æ€½€Ã€Æ€µ...";
+   if(line==0)return "€œ€Ğ €Â€µ€Ê€Ã€¹€½€À€½€Æ€Ñ €Ä€Ã€¹";
+   if(line==1)return "€·€À€½€Ô€Â€½€º€Á €·€º€À€½€¿€Ã€¸€Ã €Ä€µ€Ä€Ğ,";
+   if(line==2)return "€¿€Ã€Ç€Ã€Å€Ğ€¾ €¿€Ã€Â€Ç€Å€Ã€À€½€Å€Ã€·€µ€À";
+   if(line==3)return "€·€µ€Í €Å€µ€¼€È€Á... €œ€Ğ €Ä€Å€½€Í€À€½ €·";
+   if(line==4)return "€Æ€º€¶€Ô €Ä€Ã€Æ€À€º €È€¶€½€¾€Æ€Ç€·€µ";
+   if(line==5)return "€¿€Ã€¸€Ã-€Ç€Ã... €£€µ€Æ€Æ€½€Ã€Æ€µ...";
    return "";}
   if(n==6){
-   if(line==0)return "€áƒ€øˆ€áƒ€ø‡„Û…Ã‰£€ò™‚´ƒâƒ…Ì‡‰";
-   if(line==1)return "‡„Ï‰İæ„€á˜€ğ€ø...‚Š†¥€ğ€ø„Ô€Ü†";
-   if(line==2)return "†®„…‹˜€ğ€ø...¨³§µ...";
+   if(line==0)return "€áƒ€øˆ€áƒ€ø‡„Û…Ã‰£€ò™‚´ƒâƒ…Ì";
+   if(line==1)return "‡‰‡„Ï‰İæ„€á˜€ğ€ø...‚Š†¥€ğ€ø";
+   if(line==2)return "„Ô€Ü††®„…‹˜€ğ€ø...¨³§µ...";
    return "";}
  }
  if(key=="dialog:97"){
   if(n==0){
-   if(line==0)return "You will die Hyoga! No one has";
-   if(line==1)return "been able to survive multiple";
-   if(line==2)return "scorpion stings so far;";
-   if(line==3)return "receive the last one! the";
-   if(line==4)return "needle of Antares!!";
+   if(line==0)return "You will die Hyoga! No one";
+   if(line==1)return "has been able to survive";
+   if(line==2)return "multiple scorpion stings so";
+   if(line==3)return "far; receive the last one!";
+   if(line==4)return "the needle of Antares!!";
    return "";}
   if(n==1){
    if(line==0)return "Tu vas mourir, Hyoga !";
    if(line==1)return "Personne n€Øa surv€cu €ˆ tant";
-   if(line==2)return "de piq€—res du Scorpion. Re€Œois";
-   if(line==3)return "la derni€re : l€Øaiguille";
+   if(line==2)return "de piq€—res du Scorpion.";
+   if(line==3)return "Re€Œois la derni€re : l€Øaiguille";
    if(line==4)return "Antar€s !";
    return "";}
   if(n==2){
@@ -6367,36 +6474,39 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    return "";}
   if(n==3){
    if(line==0)return "Voc€ vai morrer Hyoga!";
-   if(line==1)return "Ningu€m conseguiu sobreviver";
-   if(line==2)return "a m€–ltiplas picadas de";
-   if(line==3)return "escorpi€‹o at€ agora; receba o";
-   if(line==4)return "€–ltimo! a agulha de Antares!!";
+   if(line==1)return "Ningu€m conseguiu";
+   if(line==2)return "sobreviver a m€–ltiplas";
+   if(line==3)return "picadas de escorpi€‹o at€";
+   if(line==4)return "agora; receba o €–ltimo! a";
+   if(line==5)return "agulha de Antares!!";
    return "";}
   if(n==4){
-   if(line==0)return "‚§‚˜†¡‡‡Š…‚ç‡‹‚ëò†Š†‰‚†¶…î‚Š‡öƒàƒÅƒß†™";
-   if(line==1)return "ˆ ˆ—ƒûˆ–‚›ƒ„¶ƒıæ†€€İ…Ä‚ç…íƒä„ÊŠ…„ƒ";
-   if(line==2)return "ƒÒ†ñ…Ôö‰°Š…Š…";
+   if(line==0)return "‚§‚˜†¡‡‡Š…‚ç‡‹‚ëò†Š†‰‚†¶…î‚Š‡öƒàƒÅƒß";
+   if(line==1)return "†™ˆ ˆ—ƒûˆ–‚›ƒ„¶ƒıæ†€€İ…Ä‚ç…íƒä";
+   if(line==2)return "„ÊŠ…„ƒƒÒ†ñ…Ôö‰°Š…Š…";
    return "";}
   if(n==5){
-   if(line==0)return "€«€Ğ €È€Á€Å€º€Í€Ñ, €®€Õ€¸€µ! €€Ã €Æ€½€Ê €Ä€Ã€Å";
-   if(line==1)return "€Â€½€¿€Ã€Á€È €Â€º €È€¹€µ€À€Ã€Æ€Ñ €Ä€º€Å€º€»€½€Ç€Ñ";
-   if(line==2)return "€Á€Â€Ã€»€º€Æ€Ç€·€º€Â€Â€Ğ€º €È€¿€È€Æ€Ğ";
-   if(line==3)return "€Æ€¿€Ã€Å€Ä€½€Ã€Â€µ; €Ä€Ã€À€È€Ì€½";
+   if(line==0)return "€«€Ğ €È€Á€Å€º€Í€Ñ, €®€Õ€¸€µ! €€Ã €Æ€½€Ê";
+   if(line==1)return "€Ä€Ã€Å €Â€½€¿€Ã€Á€È €Â€º €È€¹€µ€À€Ã€Æ€Ñ";
+   if(line==2)return "€Ä€º€Å€º€»€½€Ç€Ñ €Á€Â€Ã€»€º€Æ€Ç€·€º€Â€Â€Ğ€º";
+   if(line==3)return "€È€¿€È€Æ€Ğ €Æ€¿€Ã€Å€Ä€½€Ã€Â€µ; €Ä€Ã€À€È€Ì€½";
    if(line==4)return "€Ä€Ã€Æ€À€º€¹€Â€½€¾! €½€¸€À€µ €š€Â€Ç€µ€Å€º€Æ€µ!!";
    return "";}
   if(n==6){
-   if(line==0)return "†°†·†¡…–Š…€íš€‡€í›€Ü²¸İ„ˆ£";
-   if(line==1)return "…Îƒ½‚é€ïš€ş“†ö€è„ÃŠ€ø‚Šˆ€âƒ€â€İ…í";
-   if(line==2)return "„Ô‡1€üƒ‘€ëƒ˜€òŠ… â¹ßµ‡‰«Š…Š…";
+   if(line==0)return "†°†·†¡…–Š…€íš€‡€í›€Ü²¸İ„";
+   if(line==1)return "ˆ£…Îƒ½‚é€ïš€ş“†ö€è„ÃŠ€ø‚Šˆ€âƒ";
+   if(line==2)return "€â€İ…í„Ô‡1€üƒ‘€ëƒ˜€òŠ… â¹ßµ";
+   if(line==3)return "‡‰«Š…Š…";
    return "";}
  }
  if(key=="dialog:98"){
   if(n==0){
-   if(line==0)return "You will never reach the room";
-   if(line==1)return "of the Pope! The road is";
-   if(line==2)return "covered with poisonous";
-   if(line==3)return "roses... Their perfume will get";
-   if(line==4)return "the better of you quickly...";
+   if(line==0)return "You will never reach the";
+   if(line==1)return "room of the Pope! The road";
+   if(line==2)return "is covered with poisonous";
+   if(line==3)return "roses... Their perfume will";
+   if(line==4)return "get the better of you";
+   if(line==5)return "quickly...";
    return "";}
   if(n==1){
    if(line==0)return "Tu n€Øatteindras jamais la";
@@ -6407,41 +6517,43 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    return "";}
   if(n==2){
    if(line==0)return "€Nunca llegar€‰s a la";
-   if(line==1)return "habitaci€“n del Papa! El camino";
-   if(line==2)return "est€‰ cubierto de rosas";
-   if(line==3)return "venenosas... Su perfume te";
-   if(line==4)return "dominar€‰ r€‰pidamente...";
+   if(line==1)return "habitaci€“n del Papa! El";
+   if(line==2)return "camino est€‰ cubierto de";
+   if(line==3)return "rosas venenosas... Su";
+   if(line==4)return "perfume te dominar€‰";
+   if(line==5)return "r€‰pidamente...";
    return "";}
   if(n==3){
-   if(line==0)return "Voc€ nunca chegar€‰ €ˆ sala do";
-   if(line==1)return "Papa! A estrada est€‰ coberta";
-   if(line==2)return "de rosas venenosas... O";
-   if(line==3)return "perfume delas vai tomar conta";
-   if(line==4)return "de voc€ rapidamente...";
+   if(line==0)return "Voc€ nunca chegar€‰ €ˆ sala";
+   if(line==1)return "do Papa! A estrada est€‰";
+   if(line==2)return "coberta de rosas";
+   if(line==3)return "venenosas... O perfume";
+   if(line==4)return "delas vai tomar conta de";
+   if(line==5)return "voc€ rapidamente...";
    return "";}
   if(n==4){
-   if(line==0)return "‚§†±‰…ç‚˜‚çˆû…Ì‡‰‡‡…Œ‰ÃŠ…ˆîå„­†Ëû…î";
-   if(line==1)return "†©‡‡†î†ò€Û€Û„€‚”‡‡‰ë†¯ƒ¬„Ó„Ş„œ‚˜ˆÉ‚§";
-   if(line==2)return "ƒ‘çû€Û€Û";
+   if(line==0)return "‚§†±‰…ç‚˜‚çˆû…Ì‡‰‡‡…Œ‰ÃŠ…ˆîå„­†Ëû";
+   if(line==1)return "…î†©‡‡†î†ò€Û€Û„€‚”‡‡‰ë†¯ƒ¬„Ó„Ş„œ‚˜";
+   if(line==2)return "ˆÉ‚§ƒ‘çû€Û€Û";
    return "";}
   if(n==5){
-   if(line==0)return "€œ€Ğ €Â€½€¿€Ã€¸€¹€µ €Â€º €¹€Ã€¶€º€Å€º€Ç€º€Æ€Ñ €¹€Ã";
-   if(line==1)return "€¿€Ã€Á€Â€µ€Ç€Ğ €¨€µ€Ä€Ğ! €€Ã€Å€Ã€¸€µ";
-   if(line==2)return "€È€Æ€Ğ€Ä€µ€Â€µ €Ô€¹€Ã€·€½€Ç€Ğ€Á€½ €Å€Ã€¼€µ€Á€½...";
-   if(line==3)return "€¢€Ê €µ€Å€Ã€Á€µ€Ç €¶€Ğ€Æ€Ç€Å€Ã €Ã€¹€Ã€À€º€º€Ç";
-   if(line==4)return "€Ç€º€¶€Ô...";
+   if(line==0)return "€œ€Ğ €Â€½€¿€Ã€¸€¹€µ €Â€º €¹€Ã€¶€º€Å€º€Ç€º€Æ€Ñ";
+   if(line==1)return "€¹€Ã €¿€Ã€Á€Â€µ€Ç€Ğ €¨€µ€Ä€Ğ! €€Ã€Å€Ã€¸€µ";
+   if(line==2)return "€È€Æ€Ğ€Ä€µ€Â€µ €Ô€¹€Ã€·€½€Ç€Ğ€Á€½";
+   if(line==3)return "€Å€Ã€¼€µ€Á€½... €¢€Ê €µ€Å€Ã€Á€µ€Ç €¶€Ğ€Æ€Ç€Å€Ã";
+   if(line==4)return "€Ã€¹€Ã€À€º€º€Ç €Ç€º€¶€Ô...";
    return "";}
   if(n==6){
-   if(line==0)return "…Ì‡‰‡‰¡„ „ˆ†´€ğ€ş€ø‚˜‡’€ëƒ€â€€ğ";
-   if(line==1)return "•€ãŠ…‰–ˆîˆ…î†©ƒÆÜ€ˆ§œš€ş€â";
+   if(line==0)return "…Ì‡‰‡‰¡„ „ˆ†´€ğ€ş€ø‚˜‡’€ëƒ€â€";
+   if(line==1)return "€ğ•€ãŠ…‰–ˆîˆ…î†©ƒÆÜ€ˆ§œš€ş€â";
    if(line==2)return "€ò...€ö‡‰ë˜ˆ€ò€ê„€áƒ€ø‰ôû€ğ";
    if(line==3)return "€ò...";
    return "";}
  }
  if(key=="dialog:99"){
   if(n==0){
-   if(line==0)return "You won't ever reach the first";
-   if(line==1)return "house!! Ahaha!!";
+   if(line==0)return "You won't ever reach the";
+   if(line==1)return "first house!! Ahaha!!";
    return "";}
   if(n==1){
    if(line==0)return "Vous n€Øatteindrez jamais le";
@@ -6452,28 +6564,28 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==1)return "casa!! Jajaja!!";
    return "";}
   if(n==3){
-   if(line==0)return "Voc€ nunca chegar€‰ €ˆ primeira";
-   if(line==1)return "casa!! Ahaha!!";
+   if(line==0)return "Voc€ nunca chegar€‰ €ˆ";
+   if(line==1)return "primeira casa!! Ahaha!!";
    return "";}
   if(n==4){
    if(line==0)return "‚§†±‰…ç‚˜‚çˆû‡»ä†‰…ŒƒûŠ…ƒ¸ƒ³ƒ³Š…Š…";
    return "";}
   if(n==5){
-   if(line==0)return "€œ€Ğ €Â€½€¿€Ã€¸€¹€µ €Â€º €¹€Ã€¶€º€Å€º€Ç€º€Æ€Ñ €¹€Ã";
-   if(line==1)return "€Ä€º€Å€·€Ã€¸€Ã €¹€Ã€Á€µ!! €š€Ê€µ€Ê€µ!!";
+   if(line==0)return "€œ€Ğ €Â€½€¿€Ã€¸€¹€µ €Â€º €¹€Ã€¶€º€Å€º€Ç€º€Æ€Ñ";
+   if(line==1)return "€¹€Ã €Ä€º€Å€·€Ã€¸€Ã €¹€Ã€Á€µ!! €š€Ê€µ€Ê€µ!!";
    return "";}
   if(n==6){
-   if(line==0)return "…í‚ã‡„„€ø‚˜‡’€é€íˆ€á˜€ô!!";
-   if(line==1)return "€áˆˆ!!";
+   if(line==0)return "…í‚ã‡„„€ø‚˜‡’€é€íˆ€á˜€ô";
+   if(line==1)return "!!€áˆˆ!!";
    return "";}
  }
  if(key=="dialog:100"){
   if(n==0){
-   if(line==0)return "You'll never get there, I lined";
-   if(line==1)return "the road leading to the grand";
-   if(line==2)return "pope with thousands of";
-   if(line==3)return "poisonous roses, their scent";
-   if(line==4)return "is deadly!!";
+   if(line==0)return "You'll never get there, I";
+   if(line==1)return "lined the road leading to the";
+   if(line==2)return "grand pope with thousands";
+   if(line==3)return "of poisonous roses, their";
+   if(line==4)return "scent is deadly!!";
    return "";}
   if(n==1){
    if(line==0)return "Tu n€Øy arriveras pas ! J€Øai";
@@ -6497,27 +6609,28 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==4)return "perfume € mortal!!";
    return "";}
   if(n==4){
-   if(line==0)return "‚§†±‰…‚ççû‰‰¦Š†…„ƒÅ‰„Ñƒâ…Ì‡‰‡‡ˆîå";
-   if(line==1)return "‡¦û…Î‚ı…÷…î†©‡‡†î†òŠ†„€‚”‡‡†­ƒ¬…á‡ıƒ­";
-   if(line==2)return "‡‡Š…";
+   if(line==0)return "‚§†±‰…‚ççû‰‰¦Š†…„ƒÅ‰„Ñƒâ…Ì‡‰‡‡ˆî";
+   if(line==1)return "å‡¦û…Î‚ı…÷…î†©‡‡†î†òŠ†„€‚”‡‡†­ƒ¬…á";
+   if(line==2)return "‡ıƒ­‡‡Š…";
    return "";}
   if(n==5){
    if(line==0)return "€«€Ğ €Â€½€¿€Ã€¸€¹€µ €Ç€È€¹€µ €Â€º";
    if(line==1)return "€¹€Ã€¶€º€Å€º€Í€Ñ€Æ€Ô, €Ô €·€Ğ€À€Ã€»€½€À";
-   if(line==2)return "€¹€Ã€Å€Ã€¸€È, €·€º€¹€È€Î€È€Ó €¿ €·€º€À€½€¿€Ã€Á€È";
-   if(line==3)return "€Ä€µ€Ä€º, €Ç€Ğ€Æ€Ô€Ì€µ€Á€½ €Ô€¹€Ã€·€½€Ç€Ğ€Ê";
-   if(line==4)return "€Å€Ã€¼, €½€Ê €¼€µ€Ä€µ€Ê €Æ€Á€º€Å€Ç€º€À€º€Â!!";
+   if(line==2)return "€¹€Ã€Å€Ã€¸€È, €·€º€¹€È€Î€È€Ó €¿";
+   if(line==3)return "€·€º€À€½€¿€Ã€Á€È €Ä€µ€Ä€º, €Ç€Ğ€Æ€Ô€Ì€µ€Á€½";
+   if(line==4)return "€Ô€¹€Ã€·€½€Ç€Ğ€Ê €Å€Ã€¼, €½€Ê €¼€µ€Ä€µ€Ê";
+   if(line==5)return "€Æ€Á€º€Å€Ç€º€À€º€Â!!";
    return "";}
   if(n==6){
-   if(line==0)return "†´€ğ€ş€ö€í„ˆˆü˜‡’€ëƒ€â–€Ü‡¥ˆƒâ…Ì‡‰";
-   if(line==1)return "„‡Ï€é‰–„‚¤‚ı…õ“‡…î†©ƒÆÜï€ø€Ü";
-   if(line==2)return "€ö‡‰ë˜ˆ‡ıƒ­‡‡€ù!!";
+   if(line==0)return "†´€ğ€ş€ö€í„ˆˆü˜‡’€ëƒ€â–€Ü‡¥ˆƒâ…Ì";
+   if(line==1)return "‡‰„‡Ï€é‰–„‚¤‚ı…õ“‡…î†©ƒÆÜï";
+   if(line==2)return "€ø€Ü€ö‡‰ë˜ˆ‡ıƒ­‡‡€ù!!";
    return "";}
  }
  if(key=="dialog:101"){
   if(n==0){
-   if(line==0)return "Your sweet faces will soon be";
-   if(line==1)return "part of my walls!";
+   if(line==0)return "Your sweet faces will soon";
+   if(line==1)return "be part of my walls!";
    return "";}
   if(n==1){
    if(line==0)return "Vos jolis visages orneront";
@@ -6533,15 +6646,16 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==2)return "paredes!";
    return "";}
   if(n==4){
-   if(line==0)return "‚§ƒ—†×‡‡‡ù„Ó„Ş„œ‚˜…ƒò…„ƒÔƒÕ‡‡ä‰¡‚àŠ…";
+   if(line==0)return "‚§ƒ—†×‡‡‡ù„Ó„Ş„œ‚˜…ƒò…„ƒÔƒÕ‡‡ä‰¡";
+   if(line==1)return "‚àŠ…";
    return "";}
   if(n==5){
    if(line==0)return "€œ€µ€Í€½ €Á€½€À€Ğ€º €À€½€Ë€µ €Æ€¿€Ã€Å€Ã";
    if(line==1)return "€Æ€Ç€µ€Â€È€Ç €Ì€µ€Æ€Ç€Ñ€Ó €Á€Ã€½€Ê €Æ€Ç€º€Â!";
    return "";}
   if(n==6){
-   if(line==0)return "€áƒ€ø‡‚À€ğ€â‰à€ç€ò€ê„‡¥‡ƒÕ‡ä‰¡„";
-   if(line==1)return "ƒ™€€ğ•€ãŠ…";
+   if(line==0)return "€áƒ€ø‡‚À€ğ€â‰à€ç€ò€ê„‡¥‡ƒÕ‡ä‰¡";
+   if(line==1)return "„ƒ™€€ğ•€ãŠ…";
    return "";}
  }
  if(key=="dialog:102"){
@@ -6592,8 +6706,8 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==0)return "ƒÅ…„‚”ö‚ë‡‡…†…Ññ€İ";
    return "";}
   if(n==5){
-   if(line==0)return "€·€Ã €·€Å€º€Á€Ô €Â€µ€Í€½€Ê €Ä€Å€º€¹€Ğ€¹€È€Î€½€Ê";
-   if(line==1)return "€¶€Ã€º€·.";
+   if(line==0)return "€·€Ã €·€Å€º€Á€Ô €Â€µ€Í€½€Ê";
+   if(line==1)return "€Ä€Å€º€¹€Ğ€¹€È€Î€½€Ê €¶€Ã€º€·.";
    return "";}
   if(n==6){
    if(line==0)return "‚“‚ë‡…‡€â‡€è€İ";
@@ -6602,31 +6716,34 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
  if(key=="dialog:104"){
   if(n==0){
    if(line==0)return "her shield towards your";
-   if(line==1)return "Princess's heart to save her.";
+   if(line==1)return "Princess's heart to save";
+   if(line==2)return "her.";
    return "";}
   if(n==1){
-   if(line==0)return "son bouclier vers le c€™ur de ta";
-   if(line==1)return "princesse pour la sauver.";
+   if(line==0)return "son bouclier vers le c€™ur de";
+   if(line==1)return "ta princesse pour la sauver.";
    return "";}
   if(n==2){
-   if(line==0)return "su escudo hacia el coraz€“n de";
-   if(line==1)return "su princesa para salvarla.";
+   if(line==0)return "su escudo hacia el coraz€“n";
+   if(line==1)return "de su princesa para";
+   if(line==2)return "salvarla.";
    return "";}
   if(n==3){
    if(line==0)return "seu escudo em dire€Œ€‹o ao";
-   if(line==1)return "cora€Œ€‹o de sua princesa para";
-   if(line==2)return "salv€‰-la.";
+   if(line==1)return "cora€Œ€‹o de sua princesa";
+   if(line==2)return "para salv€‰-la.";
    return "";}
   if(n==4){
    if(line==0)return "ƒğ†÷‡†Ù…¢‚¢‚Êó‡‡„Û†€…«…Êƒğ€İ";
    return "";}
   if(n==5){
    if(line==0)return "€º€º €Î€½€Ç €¿ €Æ€º€Å€¹€Ë€È €·€µ€Í€º€¾";
-   if(line==1)return "€Ä€Å€½€Â€Ë€º€Æ€Æ€Ğ, €Ì€Ç€Ã€¶€Ğ €Æ€Ä€µ€Æ€Ç€½ €º€º.";
+   if(line==1)return "€Ä€Å€½€Â€Ë€º€Æ€Æ€Ğ, €Ì€Ç€Ã€¶€Ğ €Æ€Ä€µ€Æ€Ç€½";
+   if(line==2)return "€º€º.";
    return "";}
   if(n==6){
-   if(line==0)return "„Ğƒï…Ê€ã€ø’„€áƒ€ø‡Íİâ·µ‡„Û";
-   if(line==1)return "‡ú„„Ğƒï‡‡ƒŸ€ë€ş€é€ù€ï€â€İ";
+   if(line==0)return "„Ğƒï…Ê€ã€ø’„€áƒ€ø‡Íİâ·µ‡";
+   if(line==1)return "„Û‡ú„„Ğƒï‡‡ƒŸ€ë€ş€é€ù€ï€â€İ";
    return "";}
  }
  if(key=="dialog:105"){
@@ -6639,12 +6756,12 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==1)return "pour nous€Û";
    return "";}
   if(n==2){
-   if(line==0)return "hermano m€o, te sacrificaste";
-   if(line==1)return "por nosotros...";
+   if(line==0)return "hermano m€o, te";
+   if(line==1)return "sacrificaste por nosotros...";
    return "";}
   if(n==3){
-   if(line==0)return "meu irm€‹o, voc€ se sacrificou";
-   if(line==1)return "por n€“s...";
+   if(line==0)return "meu irm€‹o, voc€ se";
+   if(line==1)return "sacrificou por n€“s...";
    return "";}
   if(n==4){
    if(line==0)return "‚Ã„ÉŠ†‚§òû…„‚”†ß†İû‡û„«€Û€Û";
@@ -6654,8 +6771,8 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==1)return "€Æ€Ã€¶€Ã€¾ €Å€µ€¹€½ €Â€µ€Æ...";
    return "";}
   if(n==6){
-   if(line==0)return "‚Ã–€Ü€áƒ€øˆ‡¥€ø€ú‡€ø’„‡û‚à†à†İ„";
-   if(line==1)return "€ğ€ğ€ø...";
+   if(line==0)return "‚Ã–€Ü€áƒ€øˆ‡¥€ø€ú‡€ø’„‡û‚à†à†İ";
+   if(line==1)return "„€ğ€ğ€ø...";
    return "";}
  }
  if(key=="dialog:106"){
@@ -6684,19 +6801,19 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    return "";}
   if(n==5){
    if(line==0)return "€¶€È€¹€Ñ€Ç€º €È€·€º€Å€º€Â€Ğ, €Á€Ğ";
-   if(line==1)return "€Ä€Å€Ã€¹€Ã€À€»€½€Á €¶€½€Ç€·€È €¼€µ €·€µ€Æ €½ €¼€µ";
-   if(line==2)return "€š€É€½€Â€È!";
+   if(line==1)return "€Ä€Å€Ã€¹€Ã€À€»€½€Á €¶€½€Ç€·€È €¼€µ €·€µ€Æ €½";
+   if(line==2)return "€¼€µ €š€É€½€Â€È!";
    return "";}
   if(n==6){
-   if(line==0)return "‡¥€ø€úˆ€áƒ€ø ½Á‡€ø’„…‡€â‡Ï";
-   if(line==1)return "€ë€ò‡€€Ü€î„ƒ„Û€é€ù€ï€â!";
+   if(line==0)return "‡¥€ø€úˆ€áƒ€ø ½Á‡€ø’„…‡€â";
+   if(line==1)return "‡Ï€ë€ò‡€€Ü€î„ƒ„Û€é€ù€ï€â!";
    return "";}
  }
  if(key=="mu:combo"){
   if(n==0){
    if(line==0)return "Repeatedly press Attack to";
-   if(line==1)return "perform a combo. Now it's your";
-   if(line==2)return "turn!";
+   if(line==1)return "perform a combo. Now it's";
+   if(line==2)return "your turn!";
    return "";}
   if(n==1){
    if(line==0)return "Appuyez plusieurs fois sur";
@@ -6705,25 +6822,27 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    return "";}
   if(n==2){
    if(line==0)return "Presiona repetidamente";
-   if(line==1)return "Ataque para realizar un combo.";
-   if(line==2)return "€Ahora es tu turno!";
+   if(line==1)return "Ataque para realizar un";
+   if(line==2)return "combo. €Ahora es tu turno!";
    return "";}
   if(n==3){
    if(line==0)return "Pressione Attack";
-   if(line==1)return "repetidamente para realizar um";
-   if(line==2)return "combo. Agora € a sua vez!";
+   if(line==1)return "repetidamente para realizar";
+   if(line==2)return "um combo. Agora € a sua vez!";
    return "";}
   if(n==4){
-   if(line==0)return "‰§ƒİ…±€Ù…Å‚ß€Ú‚“…“ˆ™‰‡‚ß€İ†ïƒÅˆõ‚ç‚§ûŠ…";
+   if(line==0)return "‰§ƒİ…±€Ù…Å‚ß€Ú‚“…“ˆ™‰‡‚ß€İ†ïƒÅˆõ‚ç‚§";
+   if(line==1)return "ûŠ…";
    return "";}
   if(n==5){
    if(line==0)return "€¦€º€Æ€¿€Ã€À€Ñ€¿€Ã €Å€µ€¼ €Â€µ€»€Á€½€Ç€º";
    if(line==1)return "€‚€š€Ç€µ€¿€µ€ƒ, €Ì€Ç€Ã€¶€Ğ €·€Ğ€Ä€Ã€À€Â€½€Ç€Ñ";
-   if(line==2)return "€¿€Ã€Á€¶€Ã. €«€º€Ä€º€Å€Ñ €·€µ€Í€µ €Ã€Ì€º€Å€º€¹€Ñ!";
+   if(line==2)return "€¿€Ã€Á€¶€Ã. €«€º€Ä€º€Å€Ñ €·€µ€Í€µ";
+   if(line==3)return "€Ã€Ì€º€Å€º€¹€Ñ!";
    return "";}
   if(n==6){
-   if(line==0)return "…Å…¿‡Ó˜‰€ğ…£€ğ€ş°âÑ„‹ˆ™€ğ€ò€İ‚";
-   if(line==1)return "„¿ˆ€áƒ€ø‡‡€€òŠ…";
+   if(line==0)return "…Å…¿‡Ó˜‰€ğ…£€ğ€ş°âÑ„‹ˆ™€ğ";
+   if(line==1)return "€ò€İ‚„¿ˆ€áƒ€ø‡‡€€òŠ…";
    return "";}
  }
  if(key=="mu:down"){
@@ -6733,9 +6852,10 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==2)return "your enemy.";
    return "";}
   if(n==1){
-   if(line==0)return "Appuyez sur Bas + Attaque pour";
-   if(line==1)return "effectuer un coup de pied bas et";
-   if(line==2)return "€tourdir votre ennemi.";
+   if(line==0)return "Appuyez sur Bas + Attaque";
+   if(line==1)return "pour effectuer un coup de";
+   if(line==2)return "pied bas et €tourdir votre";
+   if(line==3)return "ennemi.";
    return "";}
   if(n==2){
    if(line==0)return "Pulsa Abajo + Ataque para";
@@ -6743,9 +6863,10 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==2)return "aturdir a tu enemigo.";
    return "";}
   if(n==3){
-   if(line==0)return "Pressione Baixo + Ataque para";
-   if(line==1)return "executar um chute baixo e";
-   if(line==2)return "atordoar seu inimigo.";
+   if(line==0)return "Pressione Baixo + Ataque";
+   if(line==1)return "para executar um chute";
+   if(line==2)return "baixo e atordoar seu";
+   if(line==3)return "inimigo.";
    return "";}
   if(n==4){
    if(line==0)return "…±ƒŸæ+…Å‚ß…“ˆ™‚¡ˆğ„µ‚ß…ä…É‚Š€İ";
@@ -6756,21 +6877,22 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==2)return "€Ã€¸€À€È€Í€½€Ç€Ñ €·€Å€µ€¸€µ.";
    return "";}
   if(n==6){
-   if(line==0)return "æ+…Å…¿…£€ğ€şàãª¼¬„‹ˆ™€ğ€Ü…Ï†®";
-   if(line==1)return "‡Î€ï€ô€ò€İ";
+   if(line==0)return "æ+…Å…¿…£€ğ€şàãª¼¬„‹ˆ™€ğ€Ü…Ï";
+   if(line==1)return "†®‡Î€ï€ô€ò€İ";
    return "";}
  }
  if(key=="mu:up"){
   if(n==0){
-   if(line==0)return "Press Up + Attack to perform a";
-   if(line==1)return "high kick and launch your enemy";
-   if(line==2)return "into the air.";
+   if(line==0)return "Press Up + Attack to";
+   if(line==1)return "perform a high kick and";
+   if(line==2)return "launch your enemy into the";
+   if(line==3)return "air.";
    return "";}
   if(n==1){
    if(line==0)return "Appuyez sur Haut + Attaque";
-   if(line==1)return "pour effectuer un coup de pied";
-   if(line==2)return "haut et lancer votre ennemi";
-   if(line==3)return "dans les airs.";
+   if(line==1)return "pour effectuer un coup de";
+   if(line==2)return "pied haut et lancer votre";
+   if(line==3)return "ennemi dans les airs.";
    return "";}
   if(n==2){
    if(line==0)return "Pulsa Arriba + Ataque para";
@@ -6778,93 +6900,98 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==2)return "lanzar a tu enemigo al aire.";
    return "";}
   if(n==3){
-   if(line==0)return "Pressione Cima + Ataque para";
-   if(line==1)return "dar um chute alto e lan€Œar seu";
-   if(line==2)return "inimigo no ar.";
+   if(line==0)return "Pressione Cima + Ataque";
+   if(line==1)return "para dar um chute alto e";
+   if(line==2)return "lan€Œar seu inimigo no ar.";
    return "";}
   if(n==4){
-   if(line==0)return "…±ƒŸå+…Å‚ß…“ˆ™‰òˆğ„µ„—…É‚Šƒ„–‚ç‡°ñ€İ";
+   if(line==0)return "…±ƒŸå+…Å‚ß…“ˆ™‰òˆğ„µ„—…É‚Šƒ„–‚ç‡°";
+   if(line==1)return "ñ€İ";
    return "";}
   if(n==5){
-   if(line==0)return "€¦€µ€»€Á€½€Ç€º €‚€œ€·€º€Å€Ê€ƒ + €‚€š€Ç€µ€¿€µ€ƒ,";
-   if(line==1)return "€Ì€Ç€Ã€¶€Ğ €·€Ğ€Ä€Ã€À€Â€½€Ç€Ñ €·€Ğ€Æ€Ã€¿€½€¾ €È€¹€µ€Å";
-   if(line==2)return "€½ €Ä€Ã€¹€¶€Å€Ã€Æ€½€Ç€Ñ €·€Å€µ€¸€µ €· €·€Ã€¼€¹€È€Ê.";
+   if(line==0)return "€¦€µ€»€Á€½€Ç€º €‚€œ€·€º€Å€Ê€ƒ +";
+   if(line==1)return "€‚€š€Ç€µ€¿€µ€ƒ, €Ì€Ç€Ã€¶€Ğ €·€Ğ€Ä€Ã€À€Â€½€Ç€Ñ";
+   if(line==2)return "€·€Ğ€Æ€Ã€¿€½€¾ €È€¹€µ€Å €½ €Ä€Ã€¹€¶€Å€Ã€Æ€½€Ç€Ñ";
+   if(line==3)return "€·€Å€µ€¸€µ €· €·€Ã€¼€¹€È€Ê.";
    return "";}
   if(n==6){
-   if(line==0)return "å+…Å…¿…£€ğ€şÅ¢ª¼¬„‹ˆ™€ğ€Ü…Ï‡°";
-   if(line==1)return "ñ„…€úå€ì€ò€İ";
+   if(line==0)return "å+…Å…¿…£€ğ€şÅ¢ª¼¬„‹ˆ™€ğ€Ü…Ï";
+   if(line==1)return "‡°ñ„…€úå€ì€ò€İ";
    return "";}
  }
  if(key=="mu:special"){
   if(n==0){
    if(line==0)return "Press Forward + Special to";
-   if(line==1)return "unleash your special attack. It";
-   if(line==2)return "consumes Cosmos, so use it";
-   if(line==3)return "carefully!";
+   if(line==1)return "unleash your special attack.";
+   if(line==2)return "It consumes Cosmos, so use";
+   if(line==3)return "it carefully!";
    return "";}
   if(n==1){
    if(line==0)return "Appuyez sur Avant + Sp€cial";
-   if(line==1)return "pour d€clencher votre attaque";
-   if(line==2)return "sp€ciale. Elle consomme du";
-   if(line==3)return "Cosmos : utilisez-la avec";
-   if(line==4)return "pr€caution !";
+   if(line==1)return "pour d€clencher votre";
+   if(line==2)return "attaque sp€ciale. Elle";
+   if(line==3)return "consomme du Cosmos :";
+   if(line==4)return "utilisez-la avec pr€caution !";
    return "";}
   if(n==2){
-   if(line==0)return "Pulsa Adelante + Especial para";
-   if(line==1)return "desatar tu ataque especial.";
-   if(line==2)return "Consume Cosmos, €as€ que";
-   if(line==3)return "€–salo con cuidado!";
+   if(line==0)return "Pulsa Adelante + Especial";
+   if(line==1)return "para desatar tu ataque";
+   if(line==2)return "especial. Consume Cosmos,";
+   if(line==3)return "€as€ que €–salo con cuidado!";
    return "";}
   if(n==3){
-   if(line==0)return "Pressione Avan€Œar + Especial";
-   if(line==1)return "para liberar seu ataque";
-   if(line==2)return "especial. Consome Cosmos,";
-   if(line==3)return "ent€‹o use-o com cuidado!";
+   if(line==0)return "Pressione Avan€Œar +";
+   if(line==1)return "Especial para liberar seu";
+   if(line==2)return "ataque especial. Consome";
+   if(line==3)return "Cosmos, ent€‹o use-o com";
+   if(line==4)return "cuidado!";
    return "";}
   if(n==4){
-   if(line==0)return "…±‚ë‰„+†Ş†¢‰º‰¥…Æ†Ş†¢…Å‚ß€İ„€‚˜†¿‡îCos";
-   if(line==1)return "mosŠ†…‚“ˆ¦„˜„Û‚¨†÷Š…";
+   if(line==0)return "…±‚ë‰„+†Ş†¢‰º‰¥…Æ†Ş†¢…Å‚ß€İ„€‚˜†¿‡î";
+   if(line==1)return "CosmosŠ†…‚“ˆ¦„˜„Û‚¨†÷Š…";
    return "";}
   if(n==5){
    if(line==0)return "€¦€µ€»€Á€½€Ç€º €‚€œ€Ä€º€Å€º€¹€ƒ +";
    if(line==1)return "€‚€ª€Ä€º€Ë€½€µ€À€Ñ€Â€Ğ€¾€ƒ, €Ì€Ç€Ã€¶€Ğ";
    if(line==2)return "€Ä€Å€½€Á€º€Â€½€Ç€Ñ €Æ€Ä€º€Ë€½€µ€À€Ñ€Â€È€Ó";
-   if(line==3)return "€µ€Ç€µ€¿€È. €§€Â €Ä€Ã€¸€À€Ã€Î€µ€º€Ç €£€Ã€Æ€Á€Ã€Æ,";
-   if(line==4)return "€Ä€Ã€Ò€Ç€Ã€Á€È €½€Æ€Ä€Ã€À€Ñ€¼€È€¾€Ç€º €º€¸€Ã";
-   if(line==5)return "€Ã€Æ€Ç€Ã€Å€Ã€»€Â€Ã!";
+   if(line==3)return "€µ€Ç€µ€¿€È. €§€Â €Ä€Ã€¸€À€Ã€Î€µ€º€Ç";
+   if(line==4)return "€£€Ã€Æ€Á€Ã€Æ, €Ä€Ã€Ò€Ç€Ã€Á€È";
+   if(line==5)return "€½€Æ€Ä€Ã€À€Ñ€¼€È€¾€Ç€º €º€¸€Ã";
+   if(line==6)return "€Ã€Æ€Ç€Ã€Å€Ã€»€Â€Ã!";
    return "";}
   if(n==6){
-   if(line==0)return "Forward + Special …£€ğ€ş†Ş‚äƒ…Å";
-   if(line==1)return "…¿…Æ€ú€ò€İ°µ×µ†¿ˆŞ€ò™‡€„ı‰§„";
-   if(line==2)return "‚¨€â€ğ•€ãŠ…";
+   if(line==0)return "Forward + Special …£€ğ€ş†Ş‚ä";
+   if(line==1)return "ƒ…Å…¿…Æ€ú€ò€İ°µ×µ†¿ˆŞ€ò™‡";
+   if(line==2)return "€„ı‰§„‚¨€â€ğ•€ãŠ…";
    return "";}
  }
  if(key=="mu:dash"){
   if(n==0){
-   if(line==0)return "Quickly press Forward twice,";
-   if(line==1)return "then Attack to perform a dash";
-   if(line==2)return "attack!";
+   if(line==0)return "Quickly press Forward";
+   if(line==1)return "twice, then Attack to";
+   if(line==2)return "perform a dash attack!";
    return "";}
   if(n==1){
-   if(line==0)return "Appuyez rapidement deux fois";
-   if(line==1)return "sur Avant, puis sur Attaque";
-   if(line==2)return "pour frapper en courant !";
+   if(line==0)return "Appuyez rapidement deux";
+   if(line==1)return "fois sur Avant, puis sur";
+   if(line==2)return "Attaque pour frapper en";
+   if(line==3)return "courant !";
    return "";}
   if(n==2){
    if(line==0)return "€Presiona r€‰pidamente";
    if(line==1)return "Adelante dos veces y luego";
-   if(line==2)return "Ataque para realizar un ataque";
-   if(line==3)return "r€‰pido!";
+   if(line==2)return "Ataque para realizar un";
+   if(line==3)return "ataque r€‰pido!";
    return "";}
   if(n==3){
    if(line==0)return "Pressione rapidamente";
    if(line==1)return "Avan€Œar duas vezes e depois";
-   if(line==2)return "Atacar para realizar um ataque";
-   if(line==3)return "r€‰pido!";
+   if(line==2)return "Atacar para realizar um";
+   if(line==3)return "ataque r€‰pido!";
    return "";}
   if(n==4){
-   if(line==0)return "„Ş‰‘…±î†™€Ù‚ë‰„€ÚŠ††Ôƒ…±€Ù…Å‚ß€Ú‰„ˆ™‚Õ‚é";
-   if(line==1)return "…Å‚ßŠ…";
+   if(line==0)return "„Ş‰‘…±î†™€Ù‚ë‰„€ÚŠ††Ôƒ…±€Ù…Å‚ß€Ú‰„ˆ™‚Õ";
+   if(line==1)return "‚é…Å‚ßŠ…";
    return "";}
   if(n==5){
    if(line==0)return "€›€Ğ€Æ€Ç€Å€Ã €¹€·€µ€»€¹€Ğ €Â€µ€»€Á€½€Ç€º";
@@ -6872,57 +6999,59 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==2)return "€Ì€Ç€Ã€¶€Ğ €·€Ğ€Ä€Ã€À€Â€½€Ç€Ñ €Å€Ğ€·€Ã€¿!";
    return "";}
   if(n==6){
-   if(line==0)return "€ß‚ë‰’€à‡É…İ€é2ƒ½…£€ğ€ş€æ—€ß…Å…¿€à…£€ò";
-   if(line==1)return "º¼³Ú…Å…¿„‹ˆ™€€è€ò€İ";
+   if(line==0)return "€ß‚ë‰’€à‡É…İ€é2ƒ½…£€ğ€ş€æ—€ß…Å…¿€à";
+   if(line==1)return "…£€òº¼³Ú…Å…¿„‹ˆ™€€è€ò€İ";
    return "";}
  }
  if(key=="mu:charge"){
   if(n==0){
-   if(line==0)return "Hold Attack for five seconds,";
-   if(line==1)return "then release it to unleash a";
-   if(line==2)return "charged attack.";
+   if(line==0)return "Hold Attack for five";
+   if(line==1)return "seconds, then release it to";
+   if(line==2)return "unleash a charged attack.";
    return "";}
   if(n==1){
    if(line==0)return "Maintenez l'attaque pendant";
-   if(line==1)return "cinq secondes, puis rel€Šchez-la";
-   if(line==2)return "pour d€clencher une attaque";
-   if(line==3)return "charg€e.";
+   if(line==1)return "cinq secondes, puis";
+   if(line==2)return "rel€Šchez-la pour d€clencher";
+   if(line==3)return "une attaque charg€e.";
    return "";}
   if(n==2){
    if(line==0)return "Mant€n presionado Ataque";
-   if(line==1)return "durante cinco segundos, luego";
-   if(line==2)return "su€ltalo para desatar un";
-   if(line==3)return "ataque cargado.";
+   if(line==1)return "durante cinco segundos,";
+   if(line==2)return "luego su€ltalo para desatar";
+   if(line==3)return "un ataque cargado.";
    return "";}
   if(n==3){
    if(line==0)return "Segure Attack por cinco";
-   if(line==1)return "segundos e depois solte para";
-   if(line==2)return "desencadear um ataque";
+   if(line==1)return "segundos e depois solte";
+   if(line==2)return "para desencadear um ataque";
    if(line==3)return "carregado.";
    return "";}
   if(n==4){
-   if(line==0)return "…±‚¢…Å‚ß‚‚‡§‰±Š††Ôƒ‰¥…Æ‚“ƒ‚òˆ‚î…Å‚ß€İ";
+   if(line==0)return "…±‚¢…Å‚ß‚‚‡§‰±Š††Ôƒ‰¥…Æ‚“ƒ‚òˆ‚î…Å";
+   if(line==1)return "‚ß€İ";
    return "";}
   if(n==5){
-   if(line==0)return "€¬€¹€º€Å€»€½€·€µ€¾€Ç€º Attack €· €Ç€º€Ì€º€Â€½€º";
-   if(line==1)return "€Ä€Ô€Ç€½ €Æ€º€¿€È€Â€¹, €¼€µ€Ç€º€Á €Ã€Ç€Ä€È€Æ€Ç€½€Ç€º";
-   if(line==2)return "€º€º, €Ì€Ç€Ã€¶€Ğ €Â€µ€Ì€µ€Ç€Ñ €¼€µ€Å€Ô€»€º€Â€Â€È€Ó";
-   if(line==3)return "€µ€Ç€µ€¿€È.";
+   if(line==0)return "€¬€¹€º€Å€»€½€·€µ€¾€Ç€º Attack €·";
+   if(line==1)return "€Ç€º€Ì€º€Â€½€º €Ä€Ô€Ç€½ €Æ€º€¿€È€Â€¹, €¼€µ€Ç€º€Á";
+   if(line==2)return "€Ã€Ç€Ä€È€Æ€Ç€½€Ç€º €º€º, €Ì€Ç€Ã€¶€Ğ €Â€µ€Ì€µ€Ç€Ñ";
+   if(line==3)return "€¼€µ€Å€Ô€»€º€Â€Â€È€Ó €µ€Ç€µ€¿€È.";
    return "";}
   if(n==6){
-   if(line==0)return "€ß…Å…¿€à 5 ‡§‰¿…£€ğ‡Ï€ë€ş€æ—…Æ€ò€Ü†Ê’";
-   if(line==1)return "…Å…¿‡Ó˜‚Ş€ğ€ò€İ";
+   if(line==0)return "€ß…Å…¿€à 5 ‡§‰¿…£€ğ‡Ï€ë€ş€æ—…Æ€ò€Ü";
+   if(line==1)return "†Ê’…Å…¿‡Ó˜‚Ş€ğ€ò€İ";
    return "";}
  }
  if(key=="mu:backattack"){
   if(n==0){
-   if(line==0)return "Press Back + Attack to perform";
-   if(line==1)return "a back attack. Try it!";
+   if(line==0)return "Press Back + Attack to";
+   if(line==1)return "perform a back attack. Try";
+   if(line==2)return "it!";
    return "";}
   if(n==1){
-   if(line==0)return "Appuyez sur Arri€re + Attaque";
-   if(line==1)return "pour frapper derri€re vous.";
-   if(line==2)return "Essayez !";
+   if(line==0)return "Appuyez sur Arri€re +";
+   if(line==1)return "Attaque pour frapper";
+   if(line==2)return "derri€re vous. Essayez !";
    return "";}
   if(n==2){
    if(line==0)return "Pulsa Atr€‰s + Ataque para";
@@ -6930,85 +7059,92 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==2)return "espalda. €Pru€balo!";
    return "";}
   if(n==3){
-   if(line==0)return "Pressione Voltar + Ataque para";
-   if(line==1)return "realizar um ataque pelas";
-   if(line==2)return "costas. Experimente!";
+   if(line==0)return "Pressione Voltar + Ataque";
+   if(line==1)return "para realizar um ataque";
+   if(line==2)return "pelas costas. Experimente!";
    return "";}
   if(n==4){
-   if(line==0)return "…±€Ùƒ‰Œ€Ú+€Ù…Å‚ß€Úƒ—‰„ˆ™ƒ‰Œ…Å‚ß€İˆÑˆÑƒ£Š…";
+   if(line==0)return "…±€Ùƒ‰Œ€Ú+€Ù…Å‚ß€Úƒ—‰„ˆ™ƒ‰Œ…Å‚ß€İˆÑˆÑ";
+   if(line==1)return "ƒ£Š…";
    return "";}
   if(n==5){
-   if(line==0)return "€¦€µ€»€Á€½€Ç€º Back + Attack, €Ì€Ç€Ã€¶€Ğ";
-   if(line==1)return "€·€Ğ€Ä€Ã€À€Â€½€Ç€Ñ €µ€Ç€µ€¿€È €Æ€¼€µ€¹€½.";
-   if(line==2)return "€¨€Ã€Ä€Å€Ã€¶€È€¾€Ç€º!";
+   if(line==0)return "€¦€µ€»€Á€½€Ç€º Back + Attack,";
+   if(line==1)return "€Ì€Ç€Ã€¶€Ğ €·€Ğ€Ä€Ã€À€Â€½€Ç€Ñ €µ€Ç€µ€¿€È";
+   if(line==2)return "€Æ€¼€µ€¹€½. €¨€Ã€Ä€Å€Ã€¶€È€¾€Ç€º!";
    return "";}
   if(n==6){
-   if(line==0)return "Æ¼¬ +  ¹¼¬…£€ğ€şÆ¼¬ ¹¼¬„‹";
-   if(line==1)return "ˆ™€ğ€ò€İˆº€ğ€ş€ş€é€ù€ï€âŠ…";
+   if(line==0)return "Æ¼¬ +  ¹¼¬…£€ğ€şÆ¼¬ ¹¼¬";
+   if(line==1)return "„‹ˆ™€ğ€ò€İˆº€ğ€ş€ş€é€ù€ï€âŠ…";
    return "";}
  }
  if(key=="mu:uppercut"){
   if(n==0){
-   if(line==0)return "Press Up + Special to perform a";
-   if(line==1)return "powerful uppercut and launch";
-   if(line==2)return "your enemies into the air!";
+   if(line==0)return "Press Up + Special to";
+   if(line==1)return "perform a powerful uppercut";
+   if(line==2)return "and launch your enemies";
+   if(line==3)return "into the air!";
    return "";}
   if(n==1){
-   if(line==0)return "Appuyez sur Haut + Sp€cial pour";
-   if(line==1)return "effectuer un uppercut puissant";
-   if(line==2)return "et lancer vos ennemis dans les";
-   if(line==3)return "airs !";
+   if(line==0)return "Appuyez sur Haut + Sp€cial";
+   if(line==1)return "pour effectuer un uppercut";
+   if(line==2)return "puissant et lancer vos";
+   if(line==3)return "ennemis dans les airs !";
    return "";}
   if(n==2){
    if(line==0)return "€Presiona Arriba + Especial";
    if(line==1)return "para realizar un poderoso";
-   if(line==2)return "gancho y lanzar a tus enemigos";
-   if(line==3)return "al aire!";
+   if(line==2)return "gancho y lanzar a tus";
+   if(line==3)return "enemigos al aire!";
    return "";}
   if(n==3){
-   if(line==0)return "Pressione Cima + Especial para";
-   if(line==1)return "executar um gancho poderoso e";
-   if(line==2)return "lan€Œar seus inimigos no ar!";
+   if(line==0)return "Pressione Cima + Especial";
+   if(line==1)return "para executar um gancho";
+   if(line==2)return "poderoso e lan€Œar seus";
+   if(line==3)return "inimigos no ar!";
    return "";}
   if(n==4){
-   if(line==0)return "…±ƒŸå + †Ş‚æ‰ºƒ…ƒ—…×„¢„Ì‚îå‚ù…¬Š†„—…É‚Š";
-   if(line==1)return "ƒ„–‚ç‡°ñŠ…";
+   if(line==0)return "…±ƒŸå + †Ş‚æ‰ºƒ…ƒ—…×„¢„Ì‚îå‚ù…¬Š†„—";
+   if(line==1)return "…É‚Šƒ„–‚ç‡°ñŠ…";
    return "";}
   if(n==5){
    if(line==0)return "€¦€µ€»€Á€½€Ç€º €‚€œ€·€º€Å€Ê€ƒ +";
    if(line==1)return "€‚€ª€Ä€º€Ë€½€µ€À€Ñ€Â€Ğ€¾€ƒ, €Ì€Ç€Ã€¶€Ğ";
-   if(line==2)return "€·€Ğ€Ä€Ã€À€Â€½€Ç€Ñ €Á€Ã€Î€Â€Ğ€¾ €µ€Ä€Ä€º€Å€¿€Ã€Ç €½";
-   if(line==3)return "€Ä€Ã€¹€¶€Å€Ã€Æ€½€Ç€Ñ €·€Å€µ€¸€Ã€· €· €·€Ã€¼€¹€È€Ê!";
+   if(line==2)return "€·€Ğ€Ä€Ã€À€Â€½€Ç€Ñ €Á€Ã€Î€Â€Ğ€¾";
+   if(line==3)return "€µ€Ä€Ä€º€Å€¿€Ã€Ç €½ €Ä€Ã€¹€¶€Å€Ã€Æ€½€Ç€Ñ";
+   if(line==4)return "€·€Å€µ€¸€Ã€· €· €·€Ã€¼€¹€È€Ê!";
    return "";}
   if(n==6){
-   if(line==0)return "å + µĞ³ØŞ…£€ğ€ş„Ë‚îƒ ¼Çã¨¼";
-   if(line==1)return "¿„‹ˆ™€ğ€Ü…Ï‡°ñ„…€úå€ì€ğ•€ã!";
+   if(line==0)return "å + µĞ³ØŞ…£€ğ€ş„Ë‚îƒ ¼Çã";
+   if(line==1)return "¨¼¿„‹ˆ™€ğ€Ü…Ï‡°ñ„…€úå€ì€ğ";
+   if(line==2)return "•€ã!";
    return "";}
  }
  if(key=="mu:ultra"){
   if(n==0){
    if(line==0)return "Press Down + Special to";
-   if(line==1)return "unleash your ultimate attack.";
-   if(line==2)return "Burn your Cosmos!";
+   if(line==1)return "unleash your ultimate";
+   if(line==2)return "attack. Burn your Cosmos!";
    return "";}
   if(n==1){
-   if(line==0)return "Appuyez sur Bas + Sp€cial pour";
-   if(line==1)return "d€clencher votre attaque";
-   if(line==2)return "ultime. Br€—lez votre Cosmos !";
+   if(line==0)return "Appuyez sur Bas + Sp€cial";
+   if(line==1)return "pour d€clencher votre";
+   if(line==2)return "attaque ultime. Br€—lez votre";
+   if(line==3)return "Cosmos !";
    return "";}
   if(n==2){
    if(line==0)return "Pulsa Abajo + Especial para";
-   if(line==1)return "desatar tu ataque definitivo.";
-   if(line==2)return "€Quema tu Cosmos!";
+   if(line==1)return "desatar tu ataque";
+   if(line==2)return "definitivo. €Quema tu";
+   if(line==3)return "Cosmos!";
    return "";}
   if(n==3){
    if(line==0)return "Pressione Baixo + Especial";
-   if(line==1)return "para liberar seu ataque final.";
-   if(line==2)return "Queime seu cosmos!";
+   if(line==1)return "para liberar seu ataque";
+   if(line==2)return "final. Queime seu cosmos!";
    return "";}
   if(n==4){
-   if(line==0)return "…±ƒŸæ‰º + Special †€‰¥…Æ‚§‡‡‡Ú†‚…Å‚ß€İ";
-   if(line==1)return "†Õ†Ò‚§‡‡„„†Š…";
+   if(line==0)return "…±ƒŸæ‰º + Special †€‰¥…Æ‚§‡‡‡Ú†‚";
+   if(line==1)return "…Å‚ß€İ†Õ†Ò‚§‡‡„„†Š…";
    return "";}
   if(n==5){
    if(line==0)return "€¦€µ€»€Á€½€Ç€º €‚€œ€Â€½€¼€ƒ +";
@@ -7017,34 +7153,35 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==3)return "€µ€Ç€µ€¿€È. €ª€Ã€»€¸€½ €Æ€·€Ã€¾ €£€Ã€Æ€Á€Ã€Æ!";
    return "";}
   if(n==6){
-   if(line==0)return "æ + µĞ³ØŞ…£€ğ€ş‡¯†’‡…Å…¿…Æ€ú";
-   if(line==1)return "€ò€İ°µ×µ†Õ”€ôŠ…";
+   if(line==0)return "æ + µĞ³ØŞ…£€ğ€ş‡¯†’‡…Å…¿…Æ";
+   if(line==1)return "€ú€ò€İ°µ×µ†Õ”€ôŠ…";
    return "";}
  }
  if(key=="mu:jump"){
   if(n==0){
    if(line==0)return "Press Jump, then Attack to";
-   if(line==1)return "perform an aerial attack. Now";
-   if(line==2)return "it's your turn!";
+   if(line==1)return "perform an aerial attack.";
+   if(line==2)return "Now it's your turn!";
    return "";}
   if(n==1){
    if(line==0)return "Appuyez sur Saut, puis sur";
-   if(line==1)return "Attaque pour frapper en l€Øair. €…";
-   if(line==2)return "vous de jouer !";
+   if(line==1)return "Attaque pour frapper en";
+   if(line==2)return "l€Øair. €… vous de jouer !";
    return "";}
   if(n==2){
    if(line==0)return "Pulsa Saltar y luego Atacar";
-   if(line==1)return "para realizar un ataque a€reo.";
-   if(line==2)return "€Ahora es tu turno!";
+   if(line==1)return "para realizar un ataque";
+   if(line==2)return "a€reo. €Ahora es tu turno!";
    return "";}
   if(n==3){
-   if(line==0)return "Pressione Jump e depois Attack";
-   if(line==1)return "para realizar um ataque a€reo.";
-   if(line==2)return "Agora € a sua vez!";
+   if(line==0)return "Pressione Jump e depois";
+   if(line==1)return "Attack para realizar um";
+   if(line==2)return "ataque a€reo. Agora € a sua";
+   if(line==3)return "vez!";
    return "";}
   if(n==4){
-   if(line==0)return "…±€Ùˆïˆë€ÚŠ††Ôƒ…±€Ù…Å‚ß€Ú‰„ˆ™‡°ñ…Å‚ß€İ†ïƒÅ";
-   if(line==1)return "ˆõ‚ç‚§ûŠ…";
+   if(line==0)return "…±€Ùˆïˆë€ÚŠ††Ôƒ…±€Ù…Å‚ß€Ú‰„ˆ™‡°ñ…Å‚ß€İ";
+   if(line==1)return "†ïƒÅˆõ‚ç‚§ûŠ…";
    return "";}
   if(n==5){
    if(line==0)return "€¦€µ€»€Á€½€Ç€º €‚€¨€Å€Ğ€»€Ã€¿€ƒ, €¼€µ€Ç€º€Á";
@@ -7053,76 +7190,82 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==3)return "€·€µ€Í€µ €Ã€Ì€º€Å€º€¹€Ñ!";
    return "";}
   if(n==6){
-   if(line==0)return "´ØâÍ…£€ğ€ş€æ—…Å…¿…£€ğ€ş‡°ñ…Å…¿";
-   if(line==1)return "„‹ˆ™€ğ€ò€İ‚„¿ˆ€áƒ€ø‡‡€€òŠ…";
+   if(line==0)return "´ØâÍ…£€ğ€ş€æ—…Å…¿…£€ğ€ş‡°ñ";
+   if(line==1)return "…Å…¿„‹ˆ™€ğ€ò€İ‚„¿ˆ€áƒ€ø‡‡€";
+   if(line==2)return "€òŠ…";
    return "";}
  }
  if(key=="mu:end"){
   if(n==0){
-   if(line==0)return "Training is complete! It is time";
-   if(line==1)return "to repair your Cloths: difficult";
-   if(line==2)return "battles await you!";
+   if(line==0)return "Training is complete! It is";
+   if(line==1)return "time to repair your Cloths:";
+   if(line==2)return "difficult battles await you!";
    return "";}
   if(n==1){
-   if(line==0)return "L€Øentra€‘nement est termin€ ! Il";
-   if(line==1)return "est temps de r€parer vos";
-   if(line==2)return "armures : de rudes combats";
-   if(line==3)return "vous attendent !";
+   if(line==0)return "L€Øentra€‘nement est";
+   if(line==1)return "termin€ ! Il est temps de";
+   if(line==2)return "r€parer vos armures : de";
+   if(line==3)return "rudes combats vous";
+   if(line==4)return "attendent !";
    return "";}
   if(n==2){
    if(line==0)return "€El entrenamiento ha";
-   if(line==1)return "terminado! Es hora de reparar";
-   if(line==2)return "sus armaduras: €les esperan";
-   if(line==3)return "duros combates!";
+   if(line==1)return "terminado! Es hora de";
+   if(line==2)return "reparar sus armaduras: €les";
+   if(line==3)return "esperan duros combates!";
    return "";}
   if(n==3){
-   if(line==0)return "O treinamento terminou! €‡ hora";
-   if(line==1)return "de reparar suas armaduras:";
-   if(line==2)return "batalhas dif€ceis esperam por";
-   if(line==3)return "voc€s!";
+   if(line==0)return "O treinamento terminou! €‡";
+   if(line==1)return "hora de reparar suas";
+   if(line==2)return "armaduras: batalhas dif€ceis";
+   if(line==3)return "esperam por voc€s!";
    return "";}
   if(n==4){
-   if(line==0)return "ˆÊ‡Ø‡Ü…ıûŠ…ˆÓ‚­ƒİ‚§‚”‡‡ƒÄˆûŠ†ˆƒˆ‰‡‡…†…Ñ";
-   if(line==1)return "‰‚ƒÅ‚ë…Ö‡¼„Ò‡’‚§‚”Š…";
+   if(line==0)return "ˆÊ‡Ø‡Ü…ıûŠ…ˆÓ‚­ƒİ‚§‚”‡‡ƒÄˆûŠ†ˆƒˆ‰‡‡";
+   if(line==1)return "…†…Ñ‰‚ƒÅ‚ë…Ö‡¼„Ò‡’‚§‚”Š…";
    return "";}
   if(n==5){
    if(line==0)return "€«€Å€º€Â€½€Å€Ã€·€¿€µ €Ã€¿€Ã€Â€Ì€º€Â€µ! €¨€Ã€Å€µ";
    if(line==1)return "€Ä€Ã€Ì€½€Â€½€Ç€Ñ €¹€Ã€Æ€Ä€º€Ê€½: €·€Ä€º€Å€º€¹€½";
-   if(line==2)return "€·€µ€Æ €»€¹€È€Ç €Ç€Ô€»€Õ€À€Ğ€º €Æ€Å€µ€»€º€Â€½€Ô!";
+   if(line==2)return "€·€µ€Æ €»€¹€È€Ç €Ç€Ô€»€Õ€À€Ğ€º";
+   if(line==3)return "€Æ€Å€µ€»€º€Â€½€Ô!";
    return "";}
   if(n==6){
-   if(line==0)return "‚­ˆ™ˆ‡Íœ˜€ùŠ…‡ğˆ‚­„Ù€ğ–€ã€İ€í‡‚Å„";
-   if(line==1)return "ˆƒˆ€ğ€â…‡€â€ç„Ò€û€ş€â™Š…";
+   if(line==0)return "‚­ˆ™ˆ‡Íœ˜€ùŠ…‡ğˆ‚­„Ù€ğ–€ã€İ€í‡";
+   if(line==1)return "‚Å„ˆƒˆ€ğ€â…‡€â€ç„Ò€û€ş€â™Š…";
    return "";}
  }
  if(key=="mu:throw"){
   if(n==0){
    if(line==0)return "Grab an enemy, then press";
    if(line==1)return "Attack to strike. Finish by";
-   if(line==2)return "pressing Forward + Attack to";
-   if(line==3)return "throw them!";
+   if(line==2)return "pressing Forward + Attack";
+   if(line==3)return "to throw them!";
    return "";}
   if(n==1){
-   if(line==0)return "Saisissez un ennemi et appuyez";
-   if(line==1)return "sur Attaque pour le frapper.";
-   if(line==2)return "Terminez avec Avant + Attaque";
-   if(line==3)return "pour le projeter !";
+   if(line==0)return "Saisissez un ennemi et";
+   if(line==1)return "appuyez sur Attaque pour le";
+   if(line==2)return "frapper. Terminez avec";
+   if(line==3)return "Avant + Attaque pour le";
+   if(line==4)return "projeter !";
    return "";}
   if(n==2){
    if(line==0)return "Agarra a un enemigo y luego";
-   if(line==1)return "presiona Atacar para atacar.";
-   if(line==2)return "€Termina presionando Adelante";
-   if(line==3)return "+ Ataque para lanzarlos!";
+   if(line==1)return "presiona Atacar para";
+   if(line==2)return "atacar. €Termina";
+   if(line==3)return "presionando Adelante +";
+   if(line==4)return "Ataque para lanzarlos!";
    return "";}
   if(n==3){
-   if(line==0)return "Agarre um inimigo e pressione";
-   if(line==1)return "Ataque para atacar. Termine";
-   if(line==2)return "pressionando Avan€Œar + Ataque";
-   if(line==3)return "para jog€‰-los!";
+   if(line==0)return "Agarre um inimigo e";
+   if(line==1)return "pressione Ataque para";
+   if(line==2)return "atacar. Termine";
+   if(line==3)return "pressionando Avan€Œar +";
+   if(line==4)return "Ataque para jog€‰-los!";
    return "";}
   if(n==4){
-   if(line==0)return "…š‚¢äğ…É‚ŠŠ††Ôƒ…±…Å‚ß‰º‰„ˆ™…Å‚ß€İ…±‚ë";
-   if(line==1)return "‰„+…Å‚ß†€…‘…·„€‚”ƒ…ƒ—„„…ƒŠ…";
+   if(line==0)return "…š‚¢äğ…É‚ŠŠ††Ôƒ…±…Å‚ß‰º‰„ˆ™…Å‚ß€İ";
+   if(line==1)return "…±‚ë‰„+…Å‚ß†€…‘…·„€‚”ƒ…ƒ—„„…ƒŠ…";
    return "";}
   if(n==5){
    if(line==0)return "€ª€Ê€·€µ€Ç€½€Ç€º €·€Å€µ€¸€µ, €¼€µ€Ç€º€Á";
@@ -7132,8 +7275,8 @@ void nativeParagraphLine(void key,int line){int n=getglobalvar("ui_lang");if(n==
    if(line==4)return "€Ì€Ç€Ã€¶€Ğ €¶€Å€Ã€Æ€½€Ç€Ñ €½€Ê!";
    return "";}
   if(n==6){
-   if(line==0)return "…Ï…º€€Ü€ß…Å…¿€à…£€ğ€ş…Å…¿€ğ€ò€İ‚ë‰’";
-   if(line==1)return "+…Å…¿…£€ğ€ş…›€ì€ş‡Íû€€òŠ…";
+   if(line==0)return "…Ï…º€€Ü€ß…Å…¿€à…£€ğ€ş…Å…¿€ğ€ò€İ";
+   if(line==1)return "‚ë‰’+…Å…¿…£€ğ€ş…›€ì€ş‡Íû€€òŠ…";
    return "";}
  }
  return "";}
@@ -7160,37 +7303,37 @@ int nativeParagraphMetric(void key,int field){int n=getglobalvar("ui_lang");if(n
   if(n==0){if(field==0)return 201;return 2;}
   if(n==1){if(field==0)return 232;return 1;}
   if(n==2){if(field==0)return 193;return 2;}
-  if(n==3){if(field==0)return 240;return 1;}
+  if(n==3){if(field==0)return 209;return 2;}
   if(n==4){if(field==0)return 169;return 1;}
   if(n==5){if(field==0)return 141;return 2;}
   if(n==6){if(field==0)return 215;return 1;}
  }
  if(key=="dialog:3"){
   if(n==0){if(field==0)return 228;return 3;}
-  if(n==1){if(field==0)return 245;return 4;}
-  if(n==2){if(field==0)return 236;return 3;}
+  if(n==1){if(field==0)return 228;return 4;}
+  if(n==2){if(field==0)return 197;return 4;}
   if(n==3){if(field==0)return 232;return 3;}
-  if(n==4){if(field==0)return 234;return 2;}
+  if(n==4){if(field==0)return 221;return 2;}
   if(n==5){if(field==0)return 224;return 3;}
-  if(n==6){if(field==0)return 239;return 3;}
+  if(n==6){if(field==0)return 226;return 3;}
  }
  if(key=="dialog:4"){
   if(n==0){if(field==0)return 223;return 3;}
-  if(n==1){if(field==0)return 238;return 3;}
-  if(n==2){if(field==0)return 239;return 3;}
-  if(n==3){if(field==0)return 244;return 3;}
-  if(n==4){if(field==0)return 235;return 1;}
-  if(n==5){if(field==0)return 241;return 3;}
-  if(n==6){if(field==0)return 242;return 2;}
+  if(n==1){if(field==0)return 232;return 3;}
+  if(n==2){if(field==0)return 211;return 3;}
+  if(n==3){if(field==0)return 224;return 3;}
+  if(n==4){if(field==0)return 208;return 2;}
+  if(n==5){if(field==0)return 216;return 3;}
+  if(n==6){if(field==0)return 230;return 2;}
  }
  if(key=="dialog:5"){
   if(n==0){if(field==0)return 210;return 2;}
   if(n==1){if(field==0)return 205;return 2;}
   if(n==2){if(field==0)return 225;return 2;}
   if(n==3){if(field==0)return 214;return 2;}
-  if(n==4){if(field==0)return 234;return 2;}
+  if(n==4){if(field==0)return 221;return 2;}
   if(n==5){if(field==0)return 198;return 2;}
-  if(n==6){if(field==0)return 243;return 2;}
+  if(n==6){if(field==0)return 230;return 2;}
  }
  if(key=="dialog:6"){
   if(n==0){if(field==0)return 224;return 2;}
@@ -7204,33 +7347,33 @@ int nativeParagraphMetric(void key,int field){int n=getglobalvar("ui_lang");if(n
  if(key=="dialog:7"){
   if(n==0){if(field==0)return 224;return 2;}
   if(n==1){if(field==0)return 230;return 2;}
-  if(n==2){if(field==0)return 241;return 2;}
+  if(n==2){if(field==0)return 222;return 2;}
   if(n==3){if(field==0)return 223;return 2;}
-  if(n==4){if(field==0)return 235;return 2;}
+  if(n==4){if(field==0)return 222;return 2;}
   if(n==5){if(field==0)return 202;return 3;}
-  if(n==6){if(field==0)return 243;return 2;}
+  if(n==6){if(field==0)return 230;return 2;}
  }
  if(key=="dialog:8"){
-  if(n==0){if(field==0)return 246;return 5;}
-  if(n==1){if(field==0)return 240;return 4;}
-  if(n==2){if(field==0)return 238;return 5;}
+  if(n==0){if(field==0)return 229;return 5;}
+  if(n==1){if(field==0)return 231;return 4;}
+  if(n==2){if(field==0)return 223;return 5;}
   if(n==3){if(field==0)return 217;return 5;}
-  if(n==4){if(field==0)return 245;return 2;}
+  if(n==4){if(field==0)return 232;return 2;}
   if(n==5){if(field==0)return 226;return 6;}
-  if(n==6){if(field==0)return 245;return 3;}
+  if(n==6){if(field==0)return 232;return 3;}
  }
  if(key=="dialog:9"){
-  if(n==0){if(field==0)return 238;return 3;}
-  if(n==1){if(field==0)return 246;return 3;}
-  if(n==2){if(field==0)return 237;return 3;}
+  if(n==0){if(field==0)return 224;return 4;}
+  if(n==1){if(field==0)return 216;return 4;}
+  if(n==2){if(field==0)return 203;return 4;}
   if(n==3){if(field==0)return 229;return 4;}
-  if(n==4){if(field==0)return 239;return 2;}
-  if(n==5){if(field==0)return 243;return 3;}
-  if(n==6){if(field==0)return 243;return 2;}
+  if(n==4){if(field==0)return 226;return 2;}
+  if(n==5){if(field==0)return 208;return 3;}
+  if(n==6){if(field==0)return 230;return 2;}
  }
  if(key=="dialog:10"){
-  if(n==0){if(field==0)return 241;return 1;}
-  if(n==1){if(field==0)return 245;return 2;}
+  if(n==0){if(field==0)return 162;return 2;}
+  if(n==1){if(field==0)return 165;return 2;}
   if(n==2){if(field==0)return 173;return 2;}
   if(n==3){if(field==0)return 165;return 2;}
   if(n==4){if(field==0)return 115;return 1;}
@@ -7238,49 +7381,49 @@ int nativeParagraphMetric(void key,int field){int n=getglobalvar("ui_lang");if(n
   if(n==6){if(field==0)return 192;return 1;}
  }
  if(key=="dialog:11"){
-  if(n==0){if(field==0)return 238;return 4;}
-  if(n==1){if(field==0)return 241;return 4;}
-  if(n==2){if(field==0)return 234;return 4;}
-  if(n==3){if(field==0)return 244;return 4;}
-  if(n==4){if(field==0)return 246;return 2;}
-  if(n==5){if(field==0)return 244;return 3;}
-  if(n==6){if(field==0)return 237;return 2;}
+  if(n==0){if(field==0)return 214;return 4;}
+  if(n==1){if(field==0)return 216;return 4;}
+  if(n==2){if(field==0)return 232;return 4;}
+  if(n==3){if(field==0)return 230;return 4;}
+  if(n==4){if(field==0)return 233;return 2;}
+  if(n==5){if(field==0)return 232;return 4;}
+  if(n==6){if(field==0)return 224;return 2;}
  }
  if(key=="dialog:12"){
-  if(n==0){if(field==0)return 238;return 2;}
-  if(n==1){if(field==0)return 246;return 2;}
+  if(n==0){if(field==0)return 220;return 2;}
+  if(n==1){if(field==0)return 186;return 2;}
   if(n==2){if(field==0)return 221;return 2;}
   if(n==3){if(field==0)return 212;return 2;}
   if(n==4){if(field==0)return 162;return 1;}
   if(n==5){if(field==0)return 217;return 2;}
-  if(n==6){if(field==0)return 236;return 2;}
+  if(n==6){if(field==0)return 224;return 2;}
  }
  if(key=="dialog:13"){
-  if(n==0){if(field==0)return 238;return 5;}
-  if(n==1){if(field==0)return 241;return 4;}
-  if(n==2){if(field==0)return 246;return 5;}
+  if(n==0){if(field==0)return 227;return 5;}
+  if(n==1){if(field==0)return 219;return 5;}
+  if(n==2){if(field==0)return 222;return 5;}
   if(n==3){if(field==0)return 230;return 5;}
-  if(n==4){if(field==0)return 245;return 3;}
+  if(n==4){if(field==0)return 227;return 3;}
   if(n==5){if(field==0)return 228;return 5;}
-  if(n==6){if(field==0)return 244;return 3;}
+  if(n==6){if(field==0)return 231;return 3;}
  }
  if(key=="dialog:14"){
   if(n==0){if(field==0)return 227;return 3;}
   if(n==1){if(field==0)return 209;return 4;}
   if(n==2){if(field==0)return 223;return 4;}
   if(n==3){if(field==0)return 229;return 4;}
-  if(n==4){if(field==0)return 234;return 2;}
+  if(n==4){if(field==0)return 221;return 2;}
   if(n==5){if(field==0)return 222;return 4;}
-  if(n==6){if(field==0)return 235;return 2;}
+  if(n==6){if(field==0)return 222;return 2;}
  }
  if(key=="dialog:15"){
-  if(n==0){if(field==0)return 244;return 5;}
-  if(n==1){if(field==0)return 241;return 5;}
+  if(n==0){if(field==0)return 223;return 5;}
+  if(n==1){if(field==0)return 222;return 5;}
   if(n==2){if(field==0)return 228;return 5;}
-  if(n==3){if(field==0)return 243;return 5;}
-  if(n==4){if(field==0)return 246;return 2;}
-  if(n==5){if(field==0)return 243;return 6;}
-  if(n==6){if(field==0)return 240;return 4;}
+  if(n==3){if(field==0)return 220;return 5;}
+  if(n==4){if(field==0)return 227;return 3;}
+  if(n==5){if(field==0)return 230;return 6;}
+  if(n==6){if(field==0)return 231;return 4;}
  }
  if(key=="dialog:16"){
   if(n==0){if(field==0)return 63;return 1;}
@@ -7301,49 +7444,49 @@ int nativeParagraphMetric(void key,int field){int n=getglobalvar("ui_lang");if(n
   if(n==6){if(field==0)return 44;return 1;}
  }
  if(key=="dialog:18"){
-  if(n==0){if(field==0)return 241;return 4;}
-  if(n==1){if(field==0)return 245;return 4;}
-  if(n==2){if(field==0)return 243;return 4;}
+  if(n==0){if(field==0)return 216;return 4;}
+  if(n==1){if(field==0)return 229;return 5;}
+  if(n==2){if(field==0)return 232;return 4;}
   if(n==3){if(field==0)return 233;return 4;}
-  if(n==4){if(field==0)return 241;return 2;}
-  if(n==5){if(field==0)return 246;return 4;}
-  if(n==6){if(field==0)return 237;return 3;}
+  if(n==4){if(field==0)return 228;return 2;}
+  if(n==5){if(field==0)return 188;return 5;}
+  if(n==6){if(field==0)return 229;return 3;}
  }
  if(key=="dialog:19"){
-  if(n==0){if(field==0)return 237;return 3;}
-  if(n==1){if(field==0)return 246;return 3;}
+  if(n==0){if(field==0)return 208;return 4;}
+  if(n==1){if(field==0)return 207;return 4;}
   if(n==2){if(field==0)return 219;return 5;}
   if(n==3){if(field==0)return 221;return 4;}
-  if(n==4){if(field==0)return 239;return 2;}
+  if(n==4){if(field==0)return 226;return 2;}
   if(n==5){if(field==0)return 223;return 3;}
   if(n==6){if(field==0)return 230;return 2;}
  }
  if(key=="dialog:20"){
-  if(n==0){if(field==0)return 236;return 5;}
-  if(n==1){if(field==0)return 245;return 5;}
-  if(n==2){if(field==0)return 246;return 6;}
-  if(n==3){if(field==0)return 244;return 5;}
-  if(n==4){if(field==0)return 246;return 3;}
+  if(n==0){if(field==0)return 223;return 5;}
+  if(n==1){if(field==0)return 228;return 5;}
+  if(n==2){if(field==0)return 209;return 7;}
+  if(n==3){if(field==0)return 224;return 5;}
+  if(n==4){if(field==0)return 233;return 3;}
   if(n==5){if(field==0)return 232;return 5;}
-  if(n==6){if(field==0)return 245;return 4;}
+  if(n==6){if(field==0)return 231;return 4;}
  }
  if(key=="dialog:21"){
-  if(n==0){if(field==0)return 243;return 5;}
+  if(n==0){if(field==0)return 233;return 6;}
   if(n==1){if(field==0)return 220;return 5;}
-  if(n==2){if(field==0)return 244;return 6;}
-  if(n==3){if(field==0)return 246;return 5;}
-  if(n==4){if(field==0)return 242;return 2;}
-  if(n==5){if(field==0)return 245;return 5;}
-  if(n==6){if(field==0)return 245;return 4;}
+  if(n==2){if(field==0)return 216;return 6;}
+  if(n==3){if(field==0)return 198;return 6;}
+  if(n==4){if(field==0)return 229;return 2;}
+  if(n==5){if(field==0)return 231;return 5;}
+  if(n==6){if(field==0)return 233;return 4;}
  }
  if(key=="dialog:22"){
   if(n==0){if(field==0)return 197;return 2;}
-  if(n==1){if(field==0)return 240;return 2;}
-  if(n==2){if(field==0)return 243;return 2;}
+  if(n==1){if(field==0)return 213;return 2;}
+  if(n==2){if(field==0)return 204;return 2;}
   if(n==3){if(field==0)return 223;return 2;}
   if(n==4){if(field==0)return 125;return 1;}
   if(n==5){if(field==0)return 233;return 2;}
-  if(n==6){if(field==0)return 239;return 2;}
+  if(n==6){if(field==0)return 227;return 2;}
  }
  if(key=="dialog:23"){
   if(n==0){if(field==0)return 90;return 1;}
@@ -7355,22 +7498,22 @@ int nativeParagraphMetric(void key,int field){int n=getglobalvar("ui_lang");if(n
   if(n==6){if(field==0)return 53;return 1;}
  }
  if(key=="dialog:24"){
-  if(n==0){if(field==0)return 244;return 3;}
-  if(n==1){if(field==0)return 235;return 3;}
-  if(n==2){if(field==0)return 240;return 4;}
+  if(n==0){if(field==0)return 227;return 3;}
+  if(n==1){if(field==0)return 232;return 4;}
+  if(n==2){if(field==0)return 232;return 4;}
   if(n==3){if(field==0)return 219;return 4;}
-  if(n==4){if(field==0)return 241;return 2;}
+  if(n==4){if(field==0)return 228;return 2;}
   if(n==5){if(field==0)return 215;return 3;}
-  if(n==6){if(field==0)return 245;return 2;}
+  if(n==6){if(field==0)return 233;return 2;}
  }
  if(key=="dialog:25"){
-  if(n==0){if(field==0)return 240;return 3;}
-  if(n==1){if(field==0)return 241;return 3;}
-  if(n==2){if(field==0)return 244;return 3;}
+  if(n==0){if(field==0)return 201;return 3;}
+  if(n==1){if(field==0)return 182;return 3;}
+  if(n==2){if(field==0)return 222;return 3;}
   if(n==3){if(field==0)return 233;return 3;}
-  if(n==4){if(field==0)return 246;return 2;}
+  if(n==4){if(field==0)return 233;return 2;}
   if(n==5){if(field==0)return 204;return 4;}
-  if(n==6){if(field==0)return 246;return 2;}
+  if(n==6){if(field==0)return 221;return 2;}
  }
  if(key=="dialog:26"){
   if(n==0){if(field==0)return 152;return 1;}
@@ -7382,163 +7525,163 @@ int nativeParagraphMetric(void key,int field){int n=getglobalvar("ui_lang");if(n
   if(n==6){if(field==0)return 154;return 1;}
  }
  if(key=="dialog:27"){
-  if(n==0){if(field==0)return 245;return 5;}
-  if(n==1){if(field==0)return 239;return 4;}
-  if(n==2){if(field==0)return 245;return 5;}
-  if(n==3){if(field==0)return 243;return 5;}
-  if(n==4){if(field==0)return 241;return 2;}
-  if(n==5){if(field==0)return 243;return 5;}
-  if(n==6){if(field==0)return 243;return 3;}
+  if(n==0){if(field==0)return 218;return 5;}
+  if(n==1){if(field==0)return 230;return 5;}
+  if(n==2){if(field==0)return 231;return 6;}
+  if(n==3){if(field==0)return 220;return 5;}
+  if(n==4){if(field==0)return 233;return 2;}
+  if(n==5){if(field==0)return 208;return 5;}
+  if(n==6){if(field==0)return 225;return 3;}
  }
  if(key=="dialog:28"){
-  if(n==0){if(field==0)return 238;return 5;}
+  if(n==0){if(field==0)return 214;return 5;}
   if(n==1){if(field==0)return 231;return 4;}
-  if(n==2){if(field==0)return 241;return 5;}
-  if(n==3){if(field==0)return 234;return 4;}
-  if(n==4){if(field==0)return 246;return 2;}
-  if(n==5){if(field==0)return 241;return 6;}
-  if(n==6){if(field==0)return 245;return 4;}
+  if(n==2){if(field==0)return 224;return 5;}
+  if(n==3){if(field==0)return 229;return 5;}
+  if(n==4){if(field==0)return 233;return 2;}
+  if(n==5){if(field==0)return 227;return 6;}
+  if(n==6){if(field==0)return 226;return 4;}
  }
  if(key=="dialog:29"){
   if(n==0){if(field==0)return 233;return 5;}
-  if(n==1){if(field==0)return 244;return 5;}
-  if(n==2){if(field==0)return 240;return 5;}
-  if(n==3){if(field==0)return 240;return 5;}
-  if(n==4){if(field==0)return 240;return 2;}
-  if(n==5){if(field==0)return 234;return 5;}
-  if(n==6){if(field==0)return 241;return 4;}
+  if(n==1){if(field==0)return 209;return 5;}
+  if(n==2){if(field==0)return 219;return 5;}
+  if(n==3){if(field==0)return 226;return 5;}
+  if(n==4){if(field==0)return 227;return 3;}
+  if(n==5){if(field==0)return 221;return 6;}
+  if(n==6){if(field==0)return 227;return 4;}
  }
  if(key=="dialog:30"){
-  if(n==0){if(field==0)return 234;return 3;}
-  if(n==1){if(field==0)return 240;return 3;}
+  if(n==0){if(field==0)return 211;return 3;}
+  if(n==1){if(field==0)return 216;return 3;}
   if(n==2){if(field==0)return 211;return 3;}
-  if(n==3){if(field==0)return 240;return 3;}
-  if(n==4){if(field==0)return 239;return 2;}
-  if(n==5){if(field==0)return 235;return 3;}
-  if(n==6){if(field==0)return 243;return 2;}
+  if(n==3){if(field==0)return 217;return 3;}
+  if(n==4){if(field==0)return 220;return 2;}
+  if(n==5){if(field==0)return 216;return 3;}
+  if(n==6){if(field==0)return 230;return 2;}
  }
  if(key=="dialog:31"){
   if(n==0){if(field==0)return 229;return 3;}
   if(n==1){if(field==0)return 231;return 2;}
-  if(n==2){if(field==0)return 235;return 2;}
+  if(n==2){if(field==0)return 194;return 3;}
   if(n==3){if(field==0)return 213;return 2;}
   if(n==4){if(field==0)return 221;return 1;}
   if(n==5){if(field==0)return 210;return 3;}
-  if(n==6){if(field==0)return 243;return 2;}
+  if(n==6){if(field==0)return 231;return 2;}
  }
  if(key=="dialog:32"){
   if(n==0){if(field==0)return 225;return 4;}
   if(n==1){if(field==0)return 215;return 6;}
-  if(n==2){if(field==0)return 235;return 4;}
-  if(n==3){if(field==0)return 246;return 5;}
-  if(n==4){if(field==0)return 239;return 2;}
-  if(n==5){if(field==0)return 245;return 5;}
-  if(n==6){if(field==0)return 241;return 3;}
+  if(n==2){if(field==0)return 215;return 5;}
+  if(n==3){if(field==0)return 231;return 5;}
+  if(n==4){if(field==0)return 226;return 2;}
+  if(n==5){if(field==0)return 233;return 6;}
+  if(n==6){if(field==0)return 228;return 3;}
  }
  if(key=="dialog:33"){
-  if(n==0){if(field==0)return 245;return 4;}
+  if(n==0){if(field==0)return 232;return 4;}
   if(n==1){if(field==0)return 218;return 4;}
   if(n==2){if(field==0)return 230;return 4;}
-  if(n==3){if(field==0)return 238;return 4;}
-  if(n==4){if(field==0)return 246;return 2;}
-  if(n==5){if(field==0)return 236;return 4;}
-  if(n==6){if(field==0)return 246;return 3;}
+  if(n==3){if(field==0)return 225;return 5;}
+  if(n==4){if(field==0)return 233;return 2;}
+  if(n==5){if(field==0)return 224;return 4;}
+  if(n==6){if(field==0)return 232;return 3;}
  }
  if(key=="dialog:34"){
-  if(n==0){if(field==0)return 243;return 4;}
+  if(n==0){if(field==0)return 233;return 4;}
   if(n==1){if(field==0)return 227;return 4;}
-  if(n==2){if(field==0)return 240;return 4;}
+  if(n==2){if(field==0)return 230;return 4;}
   if(n==3){if(field==0)return 225;return 4;}
-  if(n==4){if(field==0)return 241;return 2;}
-  if(n==5){if(field==0)return 242;return 4;}
-  if(n==6){if(field==0)return 244;return 2;}
+  if(n==4){if(field==0)return 228;return 2;}
+  if(n==5){if(field==0)return 228;return 4;}
+  if(n==6){if(field==0)return 232;return 3;}
  }
  if(key=="dialog:35"){
-  if(n==0){if(field==0)return 238;return 3;}
+  if(n==0){if(field==0)return 208;return 3;}
   if(n==1){if(field==0)return 225;return 3;}
-  if(n==2){if(field==0)return 244;return 3;}
-  if(n==3){if(field==0)return 238;return 3;}
+  if(n==2){if(field==0)return 213;return 3;}
+  if(n==3){if(field==0)return 225;return 3;}
   if(n==4){if(field==0)return 222;return 1;}
-  if(n==5){if(field==0)return 240;return 3;}
-  if(n==6){if(field==0)return 246;return 2;}
+  if(n==5){if(field==0)return 218;return 3;}
+  if(n==6){if(field==0)return 233;return 3;}
  }
  if(key=="dialog:36"){
-  if(n==0){if(field==0)return 239;return 3;}
-  if(n==1){if(field==0)return 237;return 4;}
-  if(n==2){if(field==0)return 243;return 3;}
+  if(n==0){if(field==0)return 218;return 3;}
+  if(n==1){if(field==0)return 209;return 4;}
+  if(n==2){if(field==0)return 217;return 3;}
   if(n==3){if(field==0)return 228;return 4;}
-  if(n==4){if(field==0)return 239;return 2;}
-  if(n==5){if(field==0)return 244;return 3;}
-  if(n==6){if(field==0)return 242;return 2;}
+  if(n==4){if(field==0)return 226;return 2;}
+  if(n==5){if(field==0)return 214;return 4;}
+  if(n==6){if(field==0)return 229;return 2;}
  }
  if(key=="dialog:37"){
   if(n==0){if(field==0)return 226;return 5;}
   if(n==1){if(field==0)return 233;return 4;}
-  if(n==2){if(field==0)return 244;return 5;}
-  if(n==3){if(field==0)return 241;return 5;}
-  if(n==4){if(field==0)return 240;return 2;}
+  if(n==2){if(field==0)return 230;return 5;}
+  if(n==3){if(field==0)return 227;return 5;}
+  if(n==4){if(field==0)return 227;return 3;}
   if(n==5){if(field==0)return 212;return 6;}
-  if(n==6){if(field==0)return 244;return 3;}
+  if(n==6){if(field==0)return 231;return 3;}
  }
  if(key=="dialog:38"){
-  if(n==0){if(field==0)return 244;return 5;}
-  if(n==1){if(field==0)return 243;return 5;}
-  if(n==2){if(field==0)return 241;return 6;}
-  if(n==3){if(field==0)return 246;return 6;}
-  if(n==4){if(field==0)return 246;return 3;}
-  if(n==5){if(field==0)return 242;return 6;}
-  if(n==6){if(field==0)return 241;return 4;}
+  if(n==0){if(field==0)return 229;return 6;}
+  if(n==1){if(field==0)return 224;return 6;}
+  if(n==2){if(field==0)return 233;return 6;}
+  if(n==3){if(field==0)return 219;return 7;}
+  if(n==4){if(field==0)return 233;return 3;}
+  if(n==5){if(field==0)return 215;return 6;}
+  if(n==6){if(field==0)return 229;return 4;}
  }
  if(key=="dialog:39"){
   if(n==0){if(field==0)return 232;return 5;}
-  if(n==1){if(field==0)return 243;return 4;}
-  if(n==2){if(field==0)return 246;return 5;}
-  if(n==3){if(field==0)return 246;return 5;}
-  if(n==4){if(field==0)return 240;return 3;}
-  if(n==5){if(field==0)return 240;return 6;}
-  if(n==6){if(field==0)return 245;return 4;}
+  if(n==1){if(field==0)return 229;return 5;}
+  if(n==2){if(field==0)return 221;return 5;}
+  if(n==3){if(field==0)return 214;return 5;}
+  if(n==4){if(field==0)return 227;return 3;}
+  if(n==5){if(field==0)return 218;return 7;}
+  if(n==6){if(field==0)return 232;return 4;}
  }
  if(key=="dialog:40"){
   if(n==0){if(field==0)return 233;return 3;}
-  if(n==1){if(field==0)return 235;return 3;}
+  if(n==1){if(field==0)return 214;return 4;}
   if(n==2){if(field==0)return 224;return 3;}
-  if(n==3){if(field==0)return 242;return 4;}
-  if(n==4){if(field==0)return 234;return 2;}
-  if(n==5){if(field==0)return 241;return 3;}
+  if(n==3){if(field==0)return 229;return 4;}
+  if(n==4){if(field==0)return 221;return 2;}
+  if(n==5){if(field==0)return 208;return 4;}
   if(n==6){if(field==0)return 227;return 2;}
  }
  if(key=="dialog:41"){
-  if(n==0){if(field==0)return 245;return 3;}
-  if(n==1){if(field==0)return 237;return 3;}
+  if(n==0){if(field==0)return 216;return 4;}
+  if(n==1){if(field==0)return 218;return 3;}
   if(n==2){if(field==0)return 224;return 3;}
   if(n==3){if(field==0)return 219;return 3;}
-  if(n==4){if(field==0)return 240;return 2;}
+  if(n==4){if(field==0)return 227;return 2;}
   if(n==5){if(field==0)return 202;return 4;}
-  if(n==6){if(field==0)return 238;return 3;}
+  if(n==6){if(field==0)return 233;return 3;}
  }
  if(key=="dialog:42"){
-  if(n==0){if(field==0)return 246;return 5;}
-  if(n==1){if(field==0)return 242;return 5;}
-  if(n==2){if(field==0)return 239;return 6;}
+  if(n==0){if(field==0)return 228;return 5;}
+  if(n==1){if(field==0)return 232;return 6;}
+  if(n==2){if(field==0)return 226;return 6;}
   if(n==3){if(field==0)return 229;return 5;}
-  if(n==4){if(field==0)return 246;return 3;}
-  if(n==5){if(field==0)return 245;return 5;}
-  if(n==6){if(field==0)return 245;return 4;}
+  if(n==4){if(field==0)return 230;return 3;}
+  if(n==5){if(field==0)return 224;return 5;}
+  if(n==6){if(field==0)return 232;return 4;}
  }
  if(key=="dialog:43"){
-  if(n==0){if(field==0)return 242;return 5;}
+  if(n==0){if(field==0)return 216;return 5;}
   if(n==1){if(field==0)return 228;return 5;}
-  if(n==2){if(field==0)return 243;return 4;}
-  if(n==3){if(field==0)return 246;return 5;}
-  if(n==4){if(field==0)return 240;return 2;}
-  if(n==5){if(field==0)return 240;return 5;}
-  if(n==6){if(field==0)return 242;return 4;}
+  if(n==2){if(field==0)return 225;return 5;}
+  if(n==3){if(field==0)return 223;return 5;}
+  if(n==4){if(field==0)return 227;return 2;}
+  if(n==5){if(field==0)return 223;return 5;}
+  if(n==6){if(field==0)return 230;return 4;}
  }
  if(key=="dialog:44"){
   if(n==0){if(field==0)return 232;return 2;}
-  if(n==1){if(field==0)return 240;return 2;}
+  if(n==1){if(field==0)return 186;return 2;}
   if(n==2){if(field==0)return 204;return 2;}
-  if(n==3){if(field==0)return 246;return 2;}
+  if(n==3){if(field==0)return 220;return 2;}
   if(n==4){if(field==0)return 170;return 1;}
   if(n==5){if(field==0)return 212;return 2;}
   if(n==6){if(field==0)return 200;return 1;}
@@ -7546,70 +7689,70 @@ int nativeParagraphMetric(void key,int field){int n=getglobalvar("ui_lang");if(n
  if(key=="dialog:45"){
   if(n==0){if(field==0)return 232;return 4;}
   if(n==1){if(field==0)return 230;return 3;}
-  if(n==2){if(field==0)return 241;return 4;}
+  if(n==2){if(field==0)return 224;return 4;}
   if(n==3){if(field==0)return 208;return 5;}
-  if(n==4){if(field==0)return 240;return 2;}
-  if(n==5){if(field==0)return 240;return 4;}
-  if(n==6){if(field==0)return 240;return 2;}
+  if(n==4){if(field==0)return 227;return 2;}
+  if(n==5){if(field==0)return 225;return 5;}
+  if(n==6){if(field==0)return 228;return 2;}
  }
  if(key=="dialog:46"){
-  if(n==0){if(field==0)return 238;return 3;}
+  if(n==0){if(field==0)return 190;return 3;}
   if(n==1){if(field==0)return 230;return 3;}
   if(n==2){if(field==0)return 220;return 3;}
-  if(n==3){if(field==0)return 240;return 3;}
-  if(n==4){if(field==0)return 236;return 2;}
-  if(n==5){if(field==0)return 237;return 3;}
-  if(n==6){if(field==0)return 236;return 2;}
+  if(n==3){if(field==0)return 205;return 4;}
+  if(n==4){if(field==0)return 223;return 2;}
+  if(n==5){if(field==0)return 197;return 4;}
+  if(n==6){if(field==0)return 223;return 2;}
  }
  if(key=="dialog:47"){
   if(n==0){if(field==0)return 219;return 3;}
-  if(n==1){if(field==0)return 246;return 4;}
-  if(n==2){if(field==0)return 246;return 3;}
-  if(n==3){if(field==0)return 234;return 4;}
+  if(n==1){if(field==0)return 211;return 4;}
+  if(n==2){if(field==0)return 225;return 4;}
+  if(n==3){if(field==0)return 198;return 4;}
   if(n==4){if(field==0)return 228;return 2;}
   if(n==5){if(field==0)return 223;return 4;}
-  if(n==6){if(field==0)return 240;return 2;}
+  if(n==6){if(field==0)return 230;return 3;}
  }
  if(key=="dialog:48"){
-  if(n==0){if(field==0)return 243;return 6;}
-  if(n==1){if(field==0)return 239;return 5;}
-  if(n==2){if(field==0)return 243;return 5;}
-  if(n==3){if(field==0)return 238;return 6;}
-  if(n==4){if(field==0)return 241;return 3;}
-  if(n==5){if(field==0)return 246;return 6;}
-  if(n==6){if(field==0)return 243;return 3;}
+  if(n==0){if(field==0)return 229;return 6;}
+  if(n==1){if(field==0)return 220;return 5;}
+  if(n==2){if(field==0)return 230;return 6;}
+  if(n==3){if(field==0)return 231;return 6;}
+  if(n==4){if(field==0)return 228;return 3;}
+  if(n==5){if(field==0)return 221;return 6;}
+  if(n==6){if(field==0)return 230;return 3;}
  }
  if(key=="dialog:49"){
   if(n==0){if(field==0)return 225;return 3;}
   if(n==1){if(field==0)return 227;return 3;}
-  if(n==2){if(field==0)return 237;return 3;}
-  if(n==3){if(field==0)return 234;return 3;}
-  if(n==4){if(field==0)return 234;return 2;}
+  if(n==2){if(field==0)return 218;return 3;}
+  if(n==3){if(field==0)return 222;return 3;}
+  if(n==4){if(field==0)return 221;return 2;}
   if(n==5){if(field==0)return 224;return 3;}
-  if(n==6){if(field==0)return 245;return 2;}
+  if(n==6){if(field==0)return 232;return 2;}
  }
  if(key=="dialog:50"){
   if(n==0){if(field==0)return 231;return 4;}
-  if(n==1){if(field==0)return 241;return 4;}
+  if(n==1){if(field==0)return 218;return 4;}
   if(n==2){if(field==0)return 233;return 4;}
-  if(n==3){if(field==0)return 246;return 4;}
-  if(n==4){if(field==0)return 240;return 2;}
+  if(n==3){if(field==0)return 225;return 4;}
+  if(n==4){if(field==0)return 227;return 2;}
   if(n==5){if(field==0)return 226;return 5;}
-  if(n==6){if(field==0)return 246;return 3;}
+  if(n==6){if(field==0)return 233;return 3;}
  }
  if(key=="dialog:51"){
   if(n==0){if(field==0)return 233;return 2;}
   if(n==1){if(field==0)return 217;return 3;}
-  if(n==2){if(field==0)return 239;return 3;}
-  if(n==3){if(field==0)return 244;return 3;}
+  if(n==2){if(field==0)return 218;return 3;}
+  if(n==3){if(field==0)return 214;return 3;}
   if(n==4){if(field==0)return 182;return 1;}
   if(n==5){if(field==0)return 180;return 3;}
-  if(n==6){if(field==0)return 246;return 2;}
+  if(n==6){if(field==0)return 233;return 2;}
  }
  if(key=="dialog:52"){
   if(n==0){if(field==0)return 172;return 1;}
   if(n==1){if(field==0)return 233;return 1;}
-  if(n==2){if(field==0)return 237;return 1;}
+  if(n==2){if(field==0)return 182;return 2;}
   if(n==3){if(field==0)return 196;return 2;}
   if(n==4){if(field==0)return 98;return 1;}
   if(n==5){if(field==0)return 233;return 1;}
@@ -7617,57 +7760,57 @@ int nativeParagraphMetric(void key,int field){int n=getglobalvar("ui_lang");if(n
  }
  if(key=="dialog:53"){
   if(n==0){if(field==0)return 222;return 4;}
-  if(n==1){if(field==0)return 241;return 4;}
-  if(n==2){if(field==0)return 236;return 4;}
-  if(n==3){if(field==0)return 244;return 4;}
-  if(n==4){if(field==0)return 240;return 2;}
+  if(n==1){if(field==0)return 223;return 5;}
+  if(n==2){if(field==0)return 214;return 4;}
+  if(n==3){if(field==0)return 228;return 4;}
+  if(n==4){if(field==0)return 227;return 2;}
   if(n==5){if(field==0)return 232;return 4;}
-  if(n==6){if(field==0)return 241;return 3;}
+  if(n==6){if(field==0)return 224;return 3;}
  }
  if(key=="dialog:54"){
-  if(n==0){if(field==0)return 244;return 5;}
-  if(n==1){if(field==0)return 234;return 3;}
+  if(n==0){if(field==0)return 231;return 5;}
+  if(n==1){if(field==0)return 211;return 4;}
   if(n==2){if(field==0)return 217;return 5;}
-  if(n==3){if(field==0)return 239;return 5;}
-  if(n==4){if(field==0)return 241;return 2;}
-  if(n==5){if(field==0)return 240;return 4;}
-  if(n==6){if(field==0)return 244;return 3;}
+  if(n==3){if(field==0)return 233;return 5;}
+  if(n==4){if(field==0)return 228;return 2;}
+  if(n==5){if(field==0)return 211;return 5;}
+  if(n==6){if(field==0)return 231;return 4;}
  }
  if(key=="dialog:55"){
   if(n==0){if(field==0)return 232;return 4;}
-  if(n==1){if(field==0)return 246;return 3;}
+  if(n==1){if(field==0)return 217;return 4;}
   if(n==2){if(field==0)return 227;return 4;}
   if(n==3){if(field==0)return 222;return 4;}
-  if(n==4){if(field==0)return 245;return 2;}
-  if(n==5){if(field==0)return 242;return 3;}
-  if(n==6){if(field==0)return 244;return 2;}
+  if(n==4){if(field==0)return 232;return 2;}
+  if(n==5){if(field==0)return 209;return 4;}
+  if(n==6){if(field==0)return 231;return 2;}
  }
  if(key=="dialog:56"){
   if(n==0){if(field==0)return 223;return 4;}
   if(n==1){if(field==0)return 223;return 4;}
   if(n==2){if(field==0)return 213;return 5;}
-  if(n==3){if(field==0)return 240;return 4;}
-  if(n==4){if(field==0)return 239;return 2;}
-  if(n==5){if(field==0)return 241;return 5;}
-  if(n==6){if(field==0)return 236;return 2;}
+  if(n==3){if(field==0)return 230;return 5;}
+  if(n==4){if(field==0)return 226;return 2;}
+  if(n==5){if(field==0)return 213;return 5;}
+  if(n==6){if(field==0)return 228;return 3;}
  }
  if(key=="dialog:57"){
-  if(n==0){if(field==0)return 243;return 2;}
+  if(n==0){if(field==0)return 219;return 2;}
   if(n==1){if(field==0)return 232;return 2;}
-  if(n==2){if(field==0)return 246;return 2;}
+  if(n==2){if(field==0)return 205;return 3;}
   if(n==3){if(field==0)return 224;return 2;}
-  if(n==4){if(field==0)return 240;return 2;}
+  if(n==4){if(field==0)return 227;return 2;}
   if(n==5){if(field==0)return 230;return 3;}
-  if(n==6){if(field==0)return 237;return 2;}
+  if(n==6){if(field==0)return 224;return 2;}
  }
  if(key=="dialog:58"){
-  if(n==0){if(field==0)return 246;return 4;}
-  if(n==1){if(field==0)return 241;return 4;}
-  if(n==2){if(field==0)return 240;return 4;}
-  if(n==3){if(field==0)return 242;return 4;}
-  if(n==4){if(field==0)return 246;return 2;}
-  if(n==5){if(field==0)return 246;return 5;}
-  if(n==6){if(field==0)return 243;return 4;}
+  if(n==0){if(field==0)return 230;return 5;}
+  if(n==1){if(field==0)return 213;return 5;}
+  if(n==2){if(field==0)return 229;return 4;}
+  if(n==3){if(field==0)return 217;return 5;}
+  if(n==4){if(field==0)return 233;return 2;}
+  if(n==5){if(field==0)return 222;return 5;}
+  if(n==6){if(field==0)return 230;return 4;}
  }
  if(key=="dialog:59"){
   if(n==0){if(field==0)return 201;return 2;}
@@ -7676,25 +7819,25 @@ int nativeParagraphMetric(void key,int field){int n=getglobalvar("ui_lang");if(n
   if(n==3){if(field==0)return 196;return 2;}
   if(n==4){if(field==0)return 202;return 1;}
   if(n==5){if(field==0)return 209;return 2;}
-  if(n==6){if(field==0)return 237;return 2;}
+  if(n==6){if(field==0)return 224;return 2;}
  }
  if(key=="dialog:60"){
   if(n==0){if(field==0)return 233;return 2;}
-  if(n==1){if(field==0)return 246;return 2;}
-  if(n==2){if(field==0)return 236;return 2;}
+  if(n==1){if(field==0)return 187;return 2;}
+  if(n==2){if(field==0)return 221;return 3;}
   if(n==3){if(field==0)return 216;return 2;}
-  if(n==4){if(field==0)return 234;return 1;}
+  if(n==4){if(field==0)return 214;return 2;}
   if(n==5){if(field==0)return 228;return 3;}
-  if(n==6){if(field==0)return 236;return 2;}
+  if(n==6){if(field==0)return 223;return 2;}
  }
  if(key=="dialog:61"){
   if(n==0){if(field==0)return 229;return 2;}
-  if(n==1){if(field==0)return 240;return 2;}
-  if(n==2){if(field==0)return 237;return 2;}
+  if(n==1){if(field==0)return 206;return 3;}
+  if(n==2){if(field==0)return 218;return 3;}
   if(n==3){if(field==0)return 210;return 2;}
   if(n==4){if(field==0)return 222;return 1;}
-  if(n==5){if(field==0)return 235;return 3;}
-  if(n==6){if(field==0)return 236;return 2;}
+  if(n==5){if(field==0)return 187;return 3;}
+  if(n==6){if(field==0)return 223;return 2;}
  }
  if(key=="dialog:62"){
   if(n==0){if(field==0)return 192;return 3;}
@@ -7703,115 +7846,115 @@ int nativeParagraphMetric(void key,int field){int n=getglobalvar("ui_lang");if(n
   if(n==3){if(field==0)return 196;return 3;}
   if(n==4){if(field==0)return 208;return 1;}
   if(n==5){if(field==0)return 233;return 3;}
-  if(n==6){if(field==0)return 245;return 2;}
+  if(n==6){if(field==0)return 233;return 2;}
  }
  if(key=="dialog:63"){
-  if(n==0){if(field==0)return 234;return 4;}
-  if(n==1){if(field==0)return 235;return 4;}
+  if(n==0){if(field==0)return 221;return 4;}
+  if(n==1){if(field==0)return 215;return 5;}
   if(n==2){if(field==0)return 223;return 4;}
-  if(n==3){if(field==0)return 241;return 4;}
-  if(n==4){if(field==0)return 238;return 2;}
-  if(n==5){if(field==0)return 243;return 4;}
-  if(n==6){if(field==0)return 246;return 3;}
+  if(n==3){if(field==0)return 231;return 5;}
+  if(n==4){if(field==0)return 225;return 2;}
+  if(n==5){if(field==0)return 219;return 4;}
+  if(n==6){if(field==0)return 228;return 3;}
  }
  if(key=="dialog:64"){
-  if(n==0){if(field==0)return 235;return 4;}
-  if(n==1){if(field==0)return 236;return 4;}
+  if(n==0){if(field==0)return 213;return 4;}
+  if(n==1){if(field==0)return 227;return 5;}
   if(n==2){if(field==0)return 226;return 4;}
-  if(n==3){if(field==0)return 236;return 4;}
-  if(n==4){if(field==0)return 234;return 2;}
-  if(n==5){if(field==0)return 246;return 4;}
-  if(n==6){if(field==0)return 236;return 2;}
+  if(n==3){if(field==0)return 225;return 4;}
+  if(n==4){if(field==0)return 221;return 2;}
+  if(n==5){if(field==0)return 232;return 5;}
+  if(n==6){if(field==0)return 223;return 3;}
  }
  if(key=="dialog:65"){
-  if(n==0){if(field==0)return 246;return 4;}
+  if(n==0){if(field==0)return 227;return 5;}
   if(n==1){if(field==0)return 224;return 4;}
-  if(n==2){if(field==0)return 243;return 4;}
-  if(n==3){if(field==0)return 235;return 5;}
-  if(n==4){if(field==0)return 240;return 2;}
-  if(n==5){if(field==0)return 237;return 5;}
-  if(n==6){if(field==0)return 236;return 2;}
+  if(n==2){if(field==0)return 209;return 5;}
+  if(n==3){if(field==0)return 211;return 5;}
+  if(n==4){if(field==0)return 227;return 2;}
+  if(n==5){if(field==0)return 224;return 6;}
+  if(n==6){if(field==0)return 224;return 2;}
  }
  if(key=="dialog:66"){
   if(n==0){if(field==0)return 231;return 4;}
   if(n==1){if(field==0)return 226;return 3;}
-  if(n==2){if(field==0)return 244;return 3;}
+  if(n==2){if(field==0)return 203;return 4;}
   if(n==3){if(field==0)return 230;return 4;}
-  if(n==4){if(field==0)return 245;return 2;}
-  if(n==5){if(field==0)return 242;return 4;}
-  if(n==6){if(field==0)return 244;return 2;}
+  if(n==4){if(field==0)return 232;return 2;}
+  if(n==5){if(field==0)return 232;return 5;}
+  if(n==6){if(field==0)return 231;return 2;}
  }
  if(key=="dialog:67"){
-  if(n==0){if(field==0)return 237;return 3;}
-  if(n==1){if(field==0)return 238;return 3;}
-  if(n==2){if(field==0)return 245;return 3;}
-  if(n==3){if(field==0)return 240;return 3;}
-  if(n==4){if(field==0)return 241;return 2;}
-  if(n==5){if(field==0)return 239;return 3;}
-  if(n==6){if(field==0)return 245;return 2;}
+  if(n==0){if(field==0)return 212;return 3;}
+  if(n==1){if(field==0)return 226;return 3;}
+  if(n==2){if(field==0)return 213;return 4;}
+  if(n==3){if(field==0)return 226;return 3;}
+  if(n==4){if(field==0)return 228;return 2;}
+  if(n==5){if(field==0)return 220;return 3;}
+  if(n==6){if(field==0)return 232;return 2;}
  }
  if(key=="dialog:68"){
-  if(n==0){if(field==0)return 238;return 4;}
+  if(n==0){if(field==0)return 208;return 4;}
   if(n==1){if(field==0)return 233;return 4;}
   if(n==2){if(field==0)return 227;return 4;}
   if(n==3){if(field==0)return 205;return 4;}
-  if(n==4){if(field==0)return 245;return 2;}
-  if(n==5){if(field==0)return 241;return 4;}
-  if(n==6){if(field==0)return 238;return 2;}
+  if(n==4){if(field==0)return 232;return 2;}
+  if(n==5){if(field==0)return 187;return 4;}
+  if(n==6){if(field==0)return 225;return 2;}
  }
  if(key=="dialog:69"){
-  if(n==0){if(field==0)return 236;return 5;}
-  if(n==1){if(field==0)return 242;return 5;}
-  if(n==2){if(field==0)return 246;return 4;}
+  if(n==0){if(field==0)return 223;return 6;}
+  if(n==1){if(field==0)return 223;return 5;}
+  if(n==2){if(field==0)return 220;return 5;}
   if(n==3){if(field==0)return 232;return 5;}
-  if(n==4){if(field==0)return 245;return 2;}
+  if(n==4){if(field==0)return 232;return 2;}
   if(n==5){if(field==0)return 232;return 6;}
-  if(n==6){if(field==0)return 235;return 2;}
+  if(n==6){if(field==0)return 222;return 2;}
  }
  if(key=="dialog:70"){
-  if(n==0){if(field==0)return 241;return 5;}
-  if(n==1){if(field==0)return 245;return 4;}
-  if(n==2){if(field==0)return 239;return 5;}
-  if(n==3){if(field==0)return 241;return 5;}
-  if(n==4){if(field==0)return 234;return 2;}
-  if(n==5){if(field==0)return 246;return 5;}
-  if(n==6){if(field==0)return 244;return 3;}
+  if(n==0){if(field==0)return 227;return 5;}
+  if(n==1){if(field==0)return 231;return 4;}
+  if(n==2){if(field==0)return 231;return 5;}
+  if(n==3){if(field==0)return 224;return 5;}
+  if(n==4){if(field==0)return 226;return 2;}
+  if(n==5){if(field==0)return 228;return 5;}
+  if(n==6){if(field==0)return 232;return 3;}
  }
  if(key=="dialog:71"){
-  if(n==0){if(field==0)return 238;return 5;}
-  if(n==1){if(field==0)return 246;return 4;}
-  if(n==2){if(field==0)return 240;return 5;}
-  if(n==3){if(field==0)return 242;return 5;}
-  if(n==4){if(field==0)return 246;return 3;}
-  if(n==5){if(field==0)return 242;return 6;}
-  if(n==6){if(field==0)return 245;return 3;}
+  if(n==0){if(field==0)return 233;return 5;}
+  if(n==1){if(field==0)return 226;return 5;}
+  if(n==2){if(field==0)return 230;return 5;}
+  if(n==3){if(field==0)return 232;return 6;}
+  if(n==4){if(field==0)return 233;return 3;}
+  if(n==5){if(field==0)return 218;return 7;}
+  if(n==6){if(field==0)return 232;return 4;}
  }
  if(key=="dialog:72"){
   if(n==0){if(field==0)return 222;return 3;}
-  if(n==1){if(field==0)return 237;return 4;}
+  if(n==1){if(field==0)return 229;return 5;}
   if(n==2){if(field==0)return 233;return 4;}
   if(n==3){if(field==0)return 222;return 4;}
-  if(n==4){if(field==0)return 234;return 2;}
-  if(n==5){if(field==0)return 236;return 5;}
-  if(n==6){if(field==0)return 244;return 2;}
+  if(n==4){if(field==0)return 221;return 2;}
+  if(n==5){if(field==0)return 221;return 5;}
+  if(n==6){if(field==0)return 231;return 3;}
  }
  if(key=="dialog:73"){
   if(n==0){if(field==0)return 222;return 3;}
-  if(n==1){if(field==0)return 237;return 4;}
+  if(n==1){if(field==0)return 229;return 5;}
   if(n==2){if(field==0)return 233;return 4;}
   if(n==3){if(field==0)return 222;return 4;}
-  if(n==4){if(field==0)return 234;return 2;}
-  if(n==5){if(field==0)return 236;return 5;}
-  if(n==6){if(field==0)return 244;return 2;}
+  if(n==4){if(field==0)return 221;return 2;}
+  if(n==5){if(field==0)return 221;return 5;}
+  if(n==6){if(field==0)return 231;return 3;}
  }
  if(key=="dialog:74"){
-  if(n==0){if(field==0)return 234;return 4;}
+  if(n==0){if(field==0)return 225;return 4;}
   if(n==1){if(field==0)return 230;return 5;}
-  if(n==2){if(field==0)return 242;return 5;}
-  if(n==3){if(field==0)return 238;return 4;}
-  if(n==4){if(field==0)return 246;return 2;}
-  if(n==5){if(field==0)return 244;return 5;}
-  if(n==6){if(field==0)return 240;return 3;}
+  if(n==2){if(field==0)return 226;return 5;}
+  if(n==3){if(field==0)return 210;return 5;}
+  if(n==4){if(field==0)return 227;return 2;}
+  if(n==5){if(field==0)return 227;return 5;}
+  if(n==6){if(field==0)return 227;return 3;}
  }
  if(key=="dialog:75"){
   if(n==0){if(field==0)return 193;return 1;}
@@ -7823,22 +7966,22 @@ int nativeParagraphMetric(void key,int field){int n=getglobalvar("ui_lang");if(n
   if(n==6){if(field==0)return 120;return 1;}
  }
  if(key=="dialog:76"){
-  if(n==0){if(field==0)return 235;return 2;}
+  if(n==0){if(field==0)return 213;return 2;}
   if(n==1){if(field==0)return 230;return 3;}
-  if(n==2){if(field==0)return 245;return 3;}
+  if(n==2){if(field==0)return 226;return 3;}
   if(n==3){if(field==0)return 233;return 2;}
   if(n==4){if(field==0)return 183;return 1;}
-  if(n==5){if(field==0)return 235;return 3;}
-  if(n==6){if(field==0)return 239;return 2;}
+  if(n==5){if(field==0)return 229;return 3;}
+  if(n==6){if(field==0)return 227;return 2;}
  }
  if(key=="dialog:77"){
-  if(n==0){if(field==0)return 245;return 3;}
-  if(n==1){if(field==0)return 239;return 3;}
+  if(n==0){if(field==0)return 216;return 3;}
+  if(n==1){if(field==0)return 206;return 3;}
   if(n==2){if(field==0)return 232;return 3;}
   if(n==3){if(field==0)return 218;return 3;}
   if(n==4){if(field==0)return 228;return 2;}
   if(n==5){if(field==0)return 200;return 3;}
-  if(n==6){if(field==0)return 239;return 2;}
+  if(n==6){if(field==0)return 226;return 2;}
  }
  if(key=="dialog:78"){
   if(n==0){if(field==0)return 228;return 1;}
@@ -7850,10 +7993,10 @@ int nativeParagraphMetric(void key,int field){int n=getglobalvar("ui_lang");if(n
   if(n==6){if(field==0)return 100;return 1;}
  }
  if(key=="dialog:79"){
-  if(n==0){if(field==0)return 238;return 1;}
-  if(n==1){if(field==0)return 241;return 2;}
-  if(n==2){if(field==0)return 240;return 1;}
-  if(n==3){if(field==0)return 237;return 2;}
+  if(n==0){if(field==0)return 196;return 2;}
+  if(n==1){if(field==0)return 180;return 2;}
+  if(n==2){if(field==0)return 175;return 2;}
+  if(n==3){if(field==0)return 204;return 2;}
   if(n==4){if(field==0)return 145;return 1;}
   if(n==5){if(field==0)return 226;return 1;}
   if(n==6){if(field==0)return 129;return 1;}
@@ -7868,193 +8011,193 @@ int nativeParagraphMetric(void key,int field){int n=getglobalvar("ui_lang");if(n
   if(n==6){if(field==0)return 70;return 1;}
  }
  if(key=="dialog:81"){
-  if(n==0){if(field==0)return 238;return 3;}
+  if(n==0){if(field==0)return 228;return 4;}
   if(n==1){if(field==0)return 214;return 4;}
-  if(n==2){if(field==0)return 243;return 3;}
-  if(n==3){if(field==0)return 244;return 4;}
-  if(n==4){if(field==0)return 244;return 2;}
+  if(n==2){if(field==0)return 225;return 3;}
+  if(n==3){if(field==0)return 230;return 4;}
+  if(n==4){if(field==0)return 231;return 2;}
   if(n==5){if(field==0)return 211;return 3;}
-  if(n==6){if(field==0)return 246;return 3;}
+  if(n==6){if(field==0)return 228;return 3;}
  }
  if(key=="dialog:82"){
   if(n==0){if(field==0)return 215;return 3;}
-  if(n==1){if(field==0)return 243;return 3;}
-  if(n==2){if(field==0)return 241;return 4;}
-  if(n==3){if(field==0)return 235;return 3;}
-  if(n==4){if(field==0)return 242;return 2;}
+  if(n==1){if(field==0)return 221;return 4;}
+  if(n==2){if(field==0)return 228;return 4;}
+  if(n==3){if(field==0)return 227;return 4;}
+  if(n==4){if(field==0)return 229;return 2;}
   if(n==5){if(field==0)return 220;return 3;}
-  if(n==6){if(field==0)return 237;return 2;}
+  if(n==6){if(field==0)return 224;return 2;}
  }
  if(key=="dialog:83"){
   if(n==0){if(field==0)return 194;return 2;}
   if(n==1){if(field==0)return 186;return 2;}
-  if(n==2){if(field==0)return 240;return 2;}
+  if(n==2){if(field==0)return 218;return 2;}
   if(n==3){if(field==0)return 217;return 3;}
   if(n==4){if(field==0)return 145;return 1;}
-  if(n==5){if(field==0)return 235;return 2;}
+  if(n==5){if(field==0)return 183;return 2;}
   if(n==6){if(field==0)return 229;return 1;}
  }
  if(key=="dialog:84"){
   if(n==0){if(field==0)return 226;return 4;}
-  if(n==1){if(field==0)return 235;return 4;}
+  if(n==1){if(field==0)return 215;return 4;}
   if(n==2){if(field==0)return 230;return 4;}
-  if(n==3){if(field==0)return 239;return 5;}
-  if(n==4){if(field==0)return 243;return 2;}
-  if(n==5){if(field==0)return 234;return 5;}
-  if(n==6){if(field==0)return 245;return 3;}
+  if(n==3){if(field==0)return 232;return 5;}
+  if(n==4){if(field==0)return 221;return 3;}
+  if(n==5){if(field==0)return 227;return 5;}
+  if(n==6){if(field==0)return 232;return 3;}
  }
  if(key=="dialog:85"){
   if(n==0){if(field==0)return 231;return 2;}
   if(n==1){if(field==0)return 228;return 2;}
-  if(n==2){if(field==0)return 244;return 2;}
+  if(n==2){if(field==0)return 222;return 2;}
   if(n==3){if(field==0)return 203;return 2;}
   if(n==4){if(field==0)return 112;return 1;}
   if(n==5){if(field==0)return 221;return 2;}
-  if(n==6){if(field==0)return 240;return 2;}
+  if(n==6){if(field==0)return 227;return 2;}
  }
  if(key=="dialog:86"){
   if(n==0){if(field==0)return 226;return 3;}
   if(n==1){if(field==0)return 214;return 3;}
   if(n==2){if(field==0)return 229;return 3;}
   if(n==3){if(field==0)return 223;return 3;}
-  if(n==4){if(field==0)return 240;return 2;}
+  if(n==4){if(field==0)return 227;return 2;}
   if(n==5){if(field==0)return 232;return 2;}
-  if(n==6){if(field==0)return 235;return 2;}
+  if(n==6){if(field==0)return 222;return 2;}
  }
  if(key=="dialog:87"){
-  if(n==0){if(field==0)return 239;return 4;}
-  if(n==1){if(field==0)return 236;return 4;}
-  if(n==2){if(field==0)return 241;return 4;}
-  if(n==3){if(field==0)return 238;return 4;}
-  if(n==4){if(field==0)return 243;return 3;}
+  if(n==0){if(field==0)return 224;return 4;}
+  if(n==1){if(field==0)return 229;return 5;}
+  if(n==2){if(field==0)return 222;return 4;}
+  if(n==3){if(field==0)return 202;return 5;}
+  if(n==4){if(field==0)return 230;return 3;}
   if(n==5){if(field==0)return 225;return 5;}
-  if(n==6){if(field==0)return 243;return 4;}
+  if(n==6){if(field==0)return 230;return 4;}
  }
  if(key=="dialog:88"){
-  if(n==0){if(field==0)return 236;return 5;}
+  if(n==0){if(field==0)return 219;return 5;}
   if(n==1){if(field==0)return 232;return 5;}
-  if(n==2){if(field==0)return 245;return 4;}
-  if(n==3){if(field==0)return 235;return 4;}
-  if(n==4){if(field==0)return 235;return 2;}
-  if(n==5){if(field==0)return 243;return 4;}
-  if(n==6){if(field==0)return 246;return 3;}
+  if(n==2){if(field==0)return 225;return 4;}
+  if(n==3){if(field==0)return 221;return 4;}
+  if(n==4){if(field==0)return 216;return 2;}
+  if(n==5){if(field==0)return 229;return 4;}
+  if(n==6){if(field==0)return 223;return 3;}
  }
  if(key=="dialog:89"){
-  if(n==0){if(field==0)return 236;return 3;}
-  if(n==1){if(field==0)return 236;return 3;}
-  if(n==2){if(field==0)return 246;return 3;}
+  if(n==0){if(field==0)return 202;return 3;}
+  if(n==1){if(field==0)return 201;return 3;}
+  if(n==2){if(field==0)return 225;return 3;}
   if(n==3){if(field==0)return 228;return 3;}
-  if(n==4){if(field==0)return 239;return 2;}
+  if(n==4){if(field==0)return 226;return 2;}
   if(n==5){if(field==0)return 214;return 3;}
-  if(n==6){if(field==0)return 243;return 2;}
+  if(n==6){if(field==0)return 231;return 2;}
  }
  if(key=="dialog:90"){
   if(n==0){if(field==0)return 231;return 4;}
-  if(n==1){if(field==0)return 243;return 3;}
+  if(n==1){if(field==0)return 214;return 4;}
   if(n==2){if(field==0)return 213;return 5;}
   if(n==3){if(field==0)return 229;return 5;}
-  if(n==4){if(field==0)return 240;return 2;}
-  if(n==5){if(field==0)return 239;return 4;}
-  if(n==6){if(field==0)return 238;return 2;}
+  if(n==4){if(field==0)return 227;return 2;}
+  if(n==5){if(field==0)return 218;return 5;}
+  if(n==6){if(field==0)return 225;return 2;}
  }
  if(key=="dialog:91"){
-  if(n==0){if(field==0)return 245;return 4;}
+  if(n==0){if(field==0)return 228;return 4;}
   if(n==1){if(field==0)return 223;return 4;}
-  if(n==2){if(field==0)return 243;return 4;}
-  if(n==3){if(field==0)return 239;return 5;}
-  if(n==4){if(field==0)return 246;return 2;}
-  if(n==5){if(field==0)return 246;return 4;}
-  if(n==6){if(field==0)return 246;return 2;}
+  if(n==2){if(field==0)return 232;return 4;}
+  if(n==3){if(field==0)return 193;return 5;}
+  if(n==4){if(field==0)return 221;return 2;}
+  if(n==5){if(field==0)return 222;return 4;}
+  if(n==6){if(field==0)return 233;return 3;}
  }
  if(key=="dialog:92"){
-  if(n==0){if(field==0)return 242;return 4;}
-  if(n==1){if(field==0)return 243;return 3;}
+  if(n==0){if(field==0)return 228;return 4;}
+  if(n==1){if(field==0)return 230;return 3;}
   if(n==2){if(field==0)return 228;return 4;}
-  if(n==3){if(field==0)return 241;return 4;}
-  if(n==4){if(field==0)return 240;return 2;}
-  if(n==5){if(field==0)return 242;return 4;}
-  if(n==6){if(field==0)return 235;return 2;}
+  if(n==3){if(field==0)return 227;return 4;}
+  if(n==4){if(field==0)return 227;return 2;}
+  if(n==5){if(field==0)return 209;return 4;}
+  if(n==6){if(field==0)return 222;return 2;}
  }
  if(key=="dialog:93"){
   if(n==0){if(field==0)return 219;return 4;}
   if(n==1){if(field==0)return 231;return 4;}
-  if(n==2){if(field==0)return 246;return 4;}
-  if(n==3){if(field==0)return 238;return 4;}
-  if(n==4){if(field==0)return 240;return 2;}
+  if(n==2){if(field==0)return 231;return 4;}
+  if(n==3){if(field==0)return 221;return 4;}
+  if(n==4){if(field==0)return 228;return 2;}
   if(n==5){if(field==0)return 202;return 4;}
-  if(n==6){if(field==0)return 242;return 3;}
+  if(n==6){if(field==0)return 230;return 3;}
  }
  if(key=="dialog:94"){
-  if(n==0){if(field==0)return 241;return 4;}
-  if(n==1){if(field==0)return 246;return 4;}
+  if(n==0){if(field==0)return 226;return 5;}
+  if(n==1){if(field==0)return 221;return 5;}
   if(n==2){if(field==0)return 233;return 5;}
-  if(n==3){if(field==0)return 244;return 4;}
-  if(n==4){if(field==0)return 240;return 2;}
+  if(n==3){if(field==0)return 226;return 5;}
+  if(n==4){if(field==0)return 227;return 3;}
   if(n==5){if(field==0)return 230;return 4;}
-  if(n==6){if(field==0)return 237;return 2;}
+  if(n==6){if(field==0)return 231;return 3;}
  }
  if(key=="dialog:95"){
   if(n==0){if(field==0)return 225;return 4;}
-  if(n==1){if(field==0)return 238;return 4;}
+  if(n==1){if(field==0)return 204;return 5;}
   if(n==2){if(field==0)return 233;return 4;}
-  if(n==3){if(field==0)return 238;return 4;}
-  if(n==4){if(field==0)return 240;return 2;}
+  if(n==3){if(field==0)return 220;return 5;}
+  if(n==4){if(field==0)return 227;return 2;}
   if(n==5){if(field==0)return 210;return 6;}
-  if(n==6){if(field==0)return 245;return 2;}
+  if(n==6){if(field==0)return 232;return 2;}
  }
  if(key=="dialog:96"){
-  if(n==0){if(field==0)return 235;return 5;}
-  if(n==1){if(field==0)return 235;return 4;}
-  if(n==2){if(field==0)return 236;return 5;}
-  if(n==3){if(field==0)return 237;return 5;}
-  if(n==4){if(field==0)return 246;return 2;}
-  if(n==5){if(field==0)return 240;return 6;}
-  if(n==6){if(field==0)return 238;return 3;}
+  if(n==0){if(field==0)return 220;return 6;}
+  if(n==1){if(field==0)return 226;return 4;}
+  if(n==2){if(field==0)return 219;return 5;}
+  if(n==3){if(field==0)return 230;return 6;}
+  if(n==4){if(field==0)return 232;return 3;}
+  if(n==5){if(field==0)return 210;return 6;}
+  if(n==6){if(field==0)return 225;return 3;}
  }
  if(key=="dialog:97"){
-  if(n==0){if(field==0)return 242;return 5;}
-  if(n==1){if(field==0)return 243;return 5;}
+  if(n==0){if(field==0)return 216;return 5;}
+  if(n==1){if(field==0)return 229;return 5;}
   if(n==2){if(field==0)return 233;return 5;}
-  if(n==3){if(field==0)return 244;return 5;}
-  if(n==4){if(field==0)return 246;return 3;}
-  if(n==5){if(field==0)return 242;return 5;}
-  if(n==6){if(field==0)return 239;return 3;}
+  if(n==3){if(field==0)return 201;return 6;}
+  if(n==4){if(field==0)return 233;return 3;}
+  if(n==5){if(field==0)return 228;return 5;}
+  if(n==6){if(field==0)return 231;return 4;}
  }
  if(key=="dialog:98"){
-  if(n==0){if(field==0)return 245;return 5;}
+  if(n==0){if(field==0)return 220;return 6;}
   if(n==1){if(field==0)return 226;return 5;}
-  if(n==2){if(field==0)return 244;return 5;}
-  if(n==3){if(field==0)return 246;return 5;}
-  if(n==4){if(field==0)return 240;return 3;}
-  if(n==5){if(field==0)return 245;return 5;}
-  if(n==6){if(field==0)return 238;return 4;}
+  if(n==2){if(field==0)return 192;return 6;}
+  if(n==3){if(field==0)return 211;return 6;}
+  if(n==4){if(field==0)return 227;return 3;}
+  if(n==5){if(field==0)return 228;return 5;}
+  if(n==6){if(field==0)return 232;return 4;}
  }
  if(key=="dialog:99"){
-  if(n==0){if(field==0)return 245;return 2;}
+  if(n==0){if(field==0)return 204;return 2;}
   if(n==1){if(field==0)return 221;return 2;}
   if(n==2){if(field==0)return 233;return 2;}
-  if(n==3){if(field==0)return 246;return 2;}
+  if(n==3){if(field==0)return 189;return 2;}
   if(n==4){if(field==0)return 216;return 1;}
-  if(n==5){if(field==0)return 245;return 2;}
-  if(n==6){if(field==0)return 239;return 2;}
+  if(n==5){if(field==0)return 220;return 2;}
+  if(n==6){if(field==0)return 214;return 2;}
  }
  if(key=="dialog:100"){
-  if(n==0){if(field==0)return 237;return 5;}
+  if(n==0){if(field==0)return 228;return 5;}
   if(n==1){if(field==0)return 224;return 5;}
   if(n==2){if(field==0)return 213;return 5;}
   if(n==3){if(field==0)return 232;return 5;}
-  if(n==4){if(field==0)return 239;return 3;}
-  if(n==5){if(field==0)return 244;return 5;}
-  if(n==6){if(field==0)return 246;return 3;}
+  if(n==4){if(field==0)return 226;return 3;}
+  if(n==5){if(field==0)return 210;return 6;}
+  if(n==6){if(field==0)return 229;return 3;}
  }
  if(key=="dialog:101"){
-  if(n==0){if(field==0)return 239;return 2;}
+  if(n==0){if(field==0)return 215;return 2;}
   if(n==1){if(field==0)return 213;return 2;}
   if(n==2){if(field==0)return 227;return 2;}
   if(n==3){if(field==0)return 227;return 3;}
-  if(n==4){if(field==0)return 241;return 1;}
+  if(n==4){if(field==0)return 221;return 2;}
   if(n==5){if(field==0)return 210;return 2;}
-  if(n==6){if(field==0)return 239;return 2;}
+  if(n==6){if(field==0)return 227;return 2;}
  }
  if(key=="dialog:102"){
   if(n==0){if(field==0)return 201;return 2;}
@@ -8071,26 +8214,26 @@ int nativeParagraphMetric(void key,int field){int n=getglobalvar("ui_lang");if(n
   if(n==2){if(field==0)return 199;return 2;}
   if(n==3){if(field==0)return 170;return 2;}
   if(n==4){if(field==0)return 123;return 1;}
-  if(n==5){if(field==0)return 239;return 2;}
+  if(n==5){if(field==0)return 155;return 2;}
   if(n==6){if(field==0)return 109;return 1;}
  }
  if(key=="dialog:104"){
-  if(n==0){if(field==0)return 237;return 2;}
-  if(n==1){if(field==0)return 245;return 2;}
-  if(n==2){if(field==0)return 234;return 2;}
-  if(n==3){if(field==0)return 235;return 3;}
+  if(n==0){if(field==0)return 199;return 3;}
+  if(n==1){if(field==0)return 227;return 2;}
+  if(n==2){if(field==0)return 211;return 3;}
+  if(n==3){if(field==0)return 202;return 3;}
   if(n==4){if(field==0)return 189;return 1;}
-  if(n==5){if(field==0)return 234;return 2;}
-  if(n==6){if(field==0)return 238;return 2;}
+  if(n==5){if(field==0)return 204;return 3;}
+  if(n==6){if(field==0)return 225;return 2;}
  }
  if(key=="dialog:105"){
   if(n==0){if(field==0)return 213;return 2;}
   if(n==1){if(field==0)return 216;return 2;}
-  if(n==2){if(field==0)return 234;return 2;}
-  if(n==3){if(field==0)return 236;return 2;}
+  if(n==2){if(field==0)return 225;return 2;}
+  if(n==3){if(field==0)return 162;return 2;}
   if(n==4){if(field==0)return 184;return 1;}
   if(n==5){if(field==0)return 219;return 2;}
-  if(n==6){if(field==0)return 245;return 2;}
+  if(n==6){if(field==0)return 233;return 2;}
  }
  if(key=="dialog:106"){
   if(n==0){if(field==0)return 225;return 3;}
@@ -8098,116 +8241,116 @@ int nativeParagraphMetric(void key,int field){int n=getglobalvar("ui_lang");if(n
   if(n==2){if(field==0)return 233;return 3;}
   if(n==3){if(field==0)return 233;return 3;}
   if(n==4){if(field==0)return 221;return 1;}
-  if(n==5){if(field==0)return 237;return 3;}
-  if(n==6){if(field==0)return 238;return 2;}
+  if(n==5){if(field==0)return 214;return 3;}
+  if(n==6){if(field==0)return 225;return 2;}
  }
  if(key=="mu:combo"){
-  if(n==0){if(field==0)return 251;return 3;}
+  if(n==0){if(field==0)return 224;return 3;}
   if(n==1){if(field==0)return 221;return 3;}
-  if(n==2){if(field==0)return 251;return 3;}
-  if(n==3){if(field==0)return 257;return 3;}
-  if(n==4){if(field==0)return 236;return 1;}
-  if(n==5){if(field==0)return 248;return 3;}
-  if(n==6){if(field==0)return 254;return 2;}
+  if(n==2){if(field==0)return 216;return 3;}
+  if(n==3){if(field==0)return 233;return 3;}
+  if(n==4){if(field==0)return 217;return 2;}
+  if(n==5){if(field==0)return 220;return 4;}
+  if(n==6){if(field==0)return 222;return 2;}
  }
  if(key=="mu:down"){
   if(n==0){if(field==0)return 222;return 3;}
-  if(n==1){if(field==0)return 257;return 3;}
+  if(n==1){if(field==0)return 215;return 4;}
   if(n==2){if(field==0)return 212;return 3;}
-  if(n==3){if(field==0)return 249;return 3;}
+  if(n==3){if(field==0)return 207;return 4;}
   if(n==4){if(field==0)return 198;return 1;}
   if(n==5){if(field==0)return 225;return 3;}
-  if(n==6){if(field==0)return 250;return 2;}
+  if(n==6){if(field==0)return 225;return 2;}
  }
  if(key=="mu:up"){
-  if(n==0){if(field==0)return 258;return 3;}
-  if(n==1){if(field==0)return 243;return 4;}
+  if(n==0){if(field==0)return 219;return 4;}
+  if(n==1){if(field==0)return 223;return 4;}
   if(n==2){if(field==0)return 219;return 3;}
-  if(n==3){if(field==0)return 242;return 3;}
-  if(n==4){if(field==0)return 249;return 1;}
-  if(n==5){if(field==0)return 258;return 3;}
-  if(n==6){if(field==0)return 251;return 2;}
+  if(n==3){if(field==0)return 200;return 3;}
+  if(n==4){if(field==0)return 230;return 2;}
+  if(n==5){if(field==0)return 226;return 4;}
+  if(n==6){if(field==0)return 226;return 2;}
  }
  if(key=="mu:special"){
-  if(n==0){if(field==0)return 247;return 4;}
-  if(n==1){if(field==0)return 247;return 5;}
-  if(n==2){if(field==0)return 248;return 4;}
-  if(n==3){if(field==0)return 238;return 4;}
-  if(n==4){if(field==0)return 255;return 2;}
-  if(n==5){if(field==0)return 244;return 6;}
-  if(n==6){if(field==0)return 255;return 3;}
+  if(n==0){if(field==0)return 229;return 4;}
+  if(n==1){if(field==0)return 227;return 5;}
+  if(n==2){if(field==0)return 221;return 4;}
+  if(n==3){if(field==0)return 210;return 5;}
+  if(n==4){if(field==0)return 225;return 2;}
+  if(n==5){if(field==0)return 203;return 7;}
+  if(n==6){if(field==0)return 229;return 3;}
  }
  if(key=="mu:dash"){
-  if(n==0){if(field==0)return 245;return 3;}
-  if(n==1){if(field==0)return 242;return 3;}
-  if(n==2){if(field==0)return 250;return 4;}
-  if(n==3){if(field==0)return 251;return 4;}
-  if(n==4){if(field==0)return 246;return 2;}
+  if(n==0){if(field==0)return 186;return 3;}
+  if(n==1){if(field==0)return 207;return 4;}
+  if(n==2){if(field==0)return 217;return 4;}
+  if(n==3){if(field==0)return 230;return 4;}
+  if(n==4){if(field==0)return 233;return 2;}
   if(n==5){if(field==0)return 231;return 3;}
-  if(n==6){if(field==0)return 251;return 2;}
+  if(n==6){if(field==0)return 226;return 2;}
  }
  if(key=="mu:charge"){
-  if(n==0){if(field==0)return 234;return 3;}
-  if(n==1){if(field==0)return 249;return 4;}
-  if(n==2){if(field==0)return 241;return 4;}
-  if(n==3){if(field==0)return 234;return 4;}
-  if(n==4){if(field==0)return 246;return 1;}
-  if(n==5){if(field==0)return 256;return 4;}
-  if(n==6){if(field==0)return 253;return 2;}
+  if(n==0){if(field==0)return 218;return 3;}
+  if(n==1){if(field==0)return 232;return 4;}
+  if(n==2){if(field==0)return 223;return 4;}
+  if(n==3){if(field==0)return 231;return 4;}
+  if(n==4){if(field==0)return 226;return 2;}
+  if(n==5){if(field==0)return 230;return 4;}
+  if(n==6){if(field==0)return 227;return 2;}
  }
  if(key=="mu:backattack"){
-  if(n==0){if(field==0)return 255;return 2;}
-  if(n==1){if(field==0)return 245;return 3;}
+  if(n==0){if(field==0)return 218;return 3;}
+  if(n==1){if(field==0)return 196;return 3;}
   if(n==2){if(field==0)return 211;return 3;}
-  if(n==3){if(field==0)return 255;return 3;}
-  if(n==4){if(field==0)return 251;return 1;}
-  if(n==5){if(field==0)return 248;return 3;}
-  if(n==6){if(field==0)return 258;return 2;}
+  if(n==3){if(field==0)return 222;return 3;}
+  if(n==4){if(field==0)return 231;return 2;}
+  if(n==5){if(field==0)return 195;return 3;}
+  if(n==6){if(field==0)return 233;return 2;}
  }
  if(key=="mu:uppercut"){
-  if(n==0){if(field==0)return 254;return 3;}
-  if(n==1){if(field==0)return 257;return 4;}
-  if(n==2){if(field==0)return 250;return 4;}
-  if(n==3){if(field==0)return 254;return 3;}
-  if(n==4){if(field==0)return 257;return 2;}
-  if(n==5){if(field==0)return 253;return 4;}
-  if(n==6){if(field==0)return 251;return 2;}
+  if(n==0){if(field==0)return 232;return 4;}
+  if(n==1){if(field==0)return 217;return 4;}
+  if(n==2){if(field==0)return 221;return 4;}
+  if(n==3){if(field==0)return 210;return 4;}
+  if(n==4){if(field==0)return 231;return 2;}
+  if(n==5){if(field==0)return 193;return 5;}
+  if(n==6){if(field==0)return 228;return 3;}
  }
  if(key=="mu:ultra"){
-  if(n==0){if(field==0)return 240;return 3;}
-  if(n==1){if(field==0)return 249;return 3;}
-  if(n==2){if(field==0)return 234;return 3;}
-  if(n==3){if(field==0)return 237;return 3;}
-  if(n==4){if(field==0)return 255;return 2;}
+  if(n==0){if(field==0)return 215;return 3;}
+  if(n==1){if(field==0)return 229;return 4;}
+  if(n==2){if(field==0)return 222;return 4;}
+  if(n==3){if(field==0)return 217;return 3;}
+  if(n==4){if(field==0)return 222;return 2;}
   if(n==5){if(field==0)return 220;return 4;}
-  if(n==6){if(field==0)return 256;return 2;}
+  if(n==6){if(field==0)return 232;return 2;}
  }
  if(key=="mu:jump"){
-  if(n==0){if(field==0)return 244;return 3;}
-  if(n==1){if(field==0)return 256;return 3;}
-  if(n==2){if(field==0)return 247;return 3;}
-  if(n==3){if(field==0)return 255;return 3;}
-  if(n==4){if(field==0)return 252;return 2;}
+  if(n==0){if(field==0)return 219;return 3;}
+  if(n==1){if(field==0)return 212;return 3;}
+  if(n==2){if(field==0)return 219;return 3;}
+  if(n==3){if(field==0)return 226;return 4;}
+  if(n==4){if(field==0)return 226;return 2;}
   if(n==5){if(field==0)return 220;return 4;}
-  if(n==6){if(field==0)return 249;return 2;}
+  if(n==6){if(field==0)return 223;return 3;}
  }
  if(key=="mu:end"){
-  if(n==0){if(field==0)return 245;return 3;}
-  if(n==1){if(field==0)return 254;return 4;}
-  if(n==2){if(field==0)return 245;return 4;}
-  if(n==3){if(field==0)return 257;return 4;}
-  if(n==4){if(field==0)return 258;return 2;}
-  if(n==5){if(field==0)return 240;return 3;}
-  if(n==6){if(field==0)return 253;return 2;}
+  if(n==0){if(field==0)return 216;return 3;}
+  if(n==1){if(field==0)return 200;return 5;}
+  if(n==2){if(field==0)return 225;return 4;}
+  if(n==3){if(field==0)return 231;return 4;}
+  if(n==4){if(field==0)return 232;return 2;}
+  if(n==5){if(field==0)return 233;return 4;}
+  if(n==6){if(field==0)return 228;return 2;}
  }
  if(key=="mu:throw"){
-  if(n==0){if(field==0)return 237;return 4;}
-  if(n==1){if(field==0)return 253;return 4;}
-  if(n==2){if(field==0)return 255;return 4;}
-  if(n==3){if(field==0)return 256;return 4;}
-  if(n==4){if(field==0)return 247;return 2;}
+  if(n==0){if(field==0)return 218;return 4;}
+  if(n==1){if(field==0)return 226;return 5;}
+  if(n==2){if(field==0)return 225;return 5;}
+  if(n==3){if(field==0)return 195;return 5;}
+  if(n==4){if(field==0)return 221;return 2;}
   if(n==5){if(field==0)return 214;return 5;}
-  if(n==6){if(field==0)return 251;return 2;}
+  if(n==6){if(field==0)return 225;return 2;}
  }
  return 0;}
 #endif

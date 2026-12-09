@@ -4,13 +4,14 @@ subtype			noskip
 setlayer		100000001
 shadow			0
 ondrawscript	data/scripts/dialogs/dialog.c
-animationscript	data/scripts/dialogs/animation.c
+animationscript	data/chars/dialogs/temple11D/camus_final.c
 
 anim idle
 	loop	0
 	delay	2
 	offset	0 -15
 	@cmd setVar "lockButton" 1
+	@cmd stageCamusFinal
 	frame	data/chars/dialogs/empty.png
 
 		delay	50
@@ -41,22 +42,28 @@ anim idle
 	@cmd setVar "portraitSide" "left"
 	frame	data/chars/dialogs/textbox.png
 
-		delay	250
+	delay	96
 	@cmd setVar "line1" NULL()
 	@cmd setVar "line2" NULL()
 	@cmd setVar "line3" NULL()
 	@cmd setVar "line4" NULL()
 	@cmd setVar "portraitName" "empty"
 	@cmd setVar "portraitSide" "right"
+	@cmd prepareCamusAurora
+	frame	data/chars/dialogs/empty.png
+
+	delay	250
 	@cmd spawnFade "out" 0 0 0 10000000001 0.5
 	frame	data/chars/dialogs/empty.png
 	
-	@cmd playwebm "data/bgs/temple11D-boss/scene1.webm" 1
-	@cmd playwebm "data/bgs/temple11D-boss/scene2.webm" 0
-	@cmd spawnFade "in" 0 0 0 10000000001 0.5
+	@cmd playCamusOpeningVideo
+	@cmd playCamusDuelVideo
+	@cmd stageCamusFinalReturn
+	@cmd spawnFade "in" 0 0 0 10000000001 8
+	delay	50
 	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "dialog_entity" NULL()
-	@cmd spawnDialog "dialog_camus3" 200 100
+	@cmd startCamusFinalDialogue
 	@cmd suicide
 	frame	data/chars/dialogs/textbox.png

@@ -85,6 +85,8 @@ know shura_idle        data/chars/dialogs/temple10D/00_shura_idle.txt
 know dialog_camus1 data/chars/dialogs/temple11D/dialog_camus1.txt
 know dialog_camus2 data/chars/dialogs/temple11D/dialog_camus2.txt
 know dialog_camus3 data/chars/dialogs/temple11D/dialog_camus3.txt
+know camus_final_actor data/chars/dialogs/temple11D/camus_final_actor.txt
+know hyoga_final_fall data/chars/dialogs/temple11D/hyoga_final_fall.txt
 know camus_idle        data/chars/dialogs/temple11D/00_camus_idle.txt
 
 #temple12D#

@@ -16,5 +16,5 @@ void main()
     if(animation==openborconstant("ANI_FOLLOW8"))key="ultra";
     if(animation==openborconstant("ANI_FOLLOW9"))key="end";
     if(animation==openborconstant("ANI_FOLLOW10"))key="jump";
-    drawDialoguePanel("mu:" + key, "mu_tutorial", 0, "", "", "", "");
+    drawDialoguePanel("mu:" + key, "mu_tutorial", 0, 0, "mu-" + key, "", "", "", "");
 }
