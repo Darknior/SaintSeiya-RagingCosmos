@@ -1,0 +1,12 @@
+name        shiryu_shura_grab
+type        text
+
+anim idle
+    @script
+    changeentityproperty(getlocalvar("self"), "z", 423);
+    @end_script
+    loop     1
+    delay    30
+    offset   88 170
+    frame    data/chars/dialogs/temple10D/shiryu-shura-grab-1.png
+    frame    data/chars/dialogs/temple10D/shiryu-shura-grab-2.png

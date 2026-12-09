@@ -75,6 +75,7 @@ know milo_idle        data/chars/dialogs/temple8D/00_milo_idle.txt
 know dialog_shura1 data/chars/dialogs/temple10D/dialog_shura1.txt
 know dialog_shura2 data/chars/dialogs/temple10D/dialog_shura2.txt
 know dialog_shura3 data/chars/dialogs/temple10D/dialog_shura3.txt
+know shiryu_shura_grab data/chars/dialogs/temple10D/00_shiryu_shura_grab.txt
 know dialog_shura4 data/chars/dialogs/temple10D/dialog_shura4.txt
 know shura_idle        data/chars/dialogs/temple10D/00_shura_idle.txt
 

@@ -87,6 +87,7 @@ load shura_slashB
 load dialog_shura1
 load dialog_shura2
 load dialog_shura3
+load shiryu_shura_grab
 load dialog_shura4
 load shura_idle
 
@@ -387,15 +388,12 @@ anim    pain2
 
 anim    fall
     bouncefactor 1.9
-    landframe 3
-    delay    15
+    landframe 2
+    delay -1000
     offset    75 157
     bbox 22 57 100 100
     @cmd     spawnbind "dash_dustB" "ANI_IDLE" 0 1 1 1 1 10
     frame    data/chars/shura/fall1.png
-    offset    71 160
-    delay -1000
-    frame    data/chars/shura/fall2.png
     offset    71 151
     bbox 25 122 120 35
     @cmd     spawnbind "blood_ground_medium" "ANI_IDLE" 0 0 0 0 1
@@ -405,15 +403,12 @@ anim    fall
     
 anim fall7 # chutte apres etre Grab
     bouncefactor 1.9
-    landframe 3
-    delay    15
+    landframe 2
+    delay -1000
     offset    75 157
     bbox 22 57 100 100
     @cmd     spawnbind "dash_dustB" "ANI_IDLE" 0 1 1 1 1 10
     frame    data/chars/shura/fall1.png
-    offset    71 160
-    delay -1000
-    frame    data/chars/shura/fall2.png
     offset    71 151
     bbox 25 122 120 35
     @cmd     spawnbind "blood_ground_medium" "ANI_IDLE" 0 0 0 0 1
@@ -429,8 +424,17 @@ anim death
     frame    data/chars/shura/fall2.png
     offset    71 151
     frame    data/chars/shura/fall3.png
-    @cmd spawnDialog "dialog_shura2" 200 100
+    delay    30
     frame    data/chars/shura/fall3.png
+    delay    25
+    offset   79 154
+    sound    data/chars/shura/sounds/rise1.wav
+    frame    data/chars/shura/get2.png
+    frame    data/chars/shura/get1.png
+    offset   35 143
+    frame    data/chars/shura/idle1.png
+    @cmd spawnDialog "dialog_shura2" 200 100
+    frame    data/chars/shura/idle1.png
 
 anim rise # Se releve avec compteur de chuttes
     offset    79 154

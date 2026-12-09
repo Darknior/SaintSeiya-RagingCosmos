@@ -11,6 +11,7 @@ anim idle
 	delay	2
 	offset	0 -15
 	@cmd setVar "lockButton" 1
+	@cmd spawnScreen "shiryu_shura_grab" 459 0 323 1 "ANI_IDLE"
 	frame	data/chars/dialogs/empty.png
 
 		delay	50
@@ -60,12 +61,10 @@ anim idle
 	@cmd spawnFade "out" 0 0 0 10000000001 0.5
 	frame	data/chars/dialogs/empty.png
 	
-	@cmd playwebm "data/bgs/temple10D-boss/scene3.webm" 1
+	@cmd removEntity "shiryu_shura_grab"
+	@cmd playwebm "data/bgs/temple10D-boss/shiryu-shura-cosmos.webm" 1
 	@cmd playwebm "data/bgs/temple10D-boss/scene4.webm" 0
-	@cmd spawnFade "in" 0 0 0 10000000001 0.5
-	frame	data/chars/dialogs/empty.png
-
 	@cmd setVar "dialog_entity" NULL()
-	@cmd spawnDialog "dialog_shura4" 200 100
+	@cmd finishlevel
 	@cmd suicide
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
