@@ -69,6 +69,8 @@ know dialog_milo1 data/chars/dialogs/temple8D/dialog_milo1.txt
 know dialog_milo2 data/chars/dialogs/temple8D/dialog_milo2.txt
 know dialog_milo3 data/chars/dialogs/temple8D/dialog_milo3.txt
 know dialog_milo4 data/chars/dialogs/temple8D/dialog_milo4.txt
+know hyoga_milo_rise data/chars/dialogs/temple8D/00_hyoga_milo_rise.txt
+know hyoga_milo_blood data/chars/dialogs/temple8D/00_hyoga_milo_blood.txt
 know milo_idle        data/chars/dialogs/temple8D/00_milo_idle.txt
 
 #temple10D#

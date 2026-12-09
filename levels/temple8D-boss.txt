@@ -1,9 +1,10 @@
 noslow 1
+updatedscript data/bgs/temple8D-boss/door-braziers/render.c
 loadingbg		data/sprites/loading/loading_temple8.png 1 -51 405 460 999 999 0
 
 music		data/music/Stringer-Requiem.ogg
-background	data/bgs/temple8D-boss/layer2.png
-panel		data/bgs/temple8D-boss/layer2.png
+background	data/bgs/temple8D-boss/scorpio-hall-pixel.png
+panel		data/bgs/temple8D-boss/scorpio-hall-pixel.png
 
 
 order	    a

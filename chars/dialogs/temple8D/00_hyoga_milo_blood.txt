@@ -1,0 +1,24 @@
+name hyoga_milo_blood
+type text
+shadow 0
+palette none
+
+anim idle
+    loop 0
+    delay -1000
+    offset 113 139
+    frame data/chars/dialogs/temple8D/hyoga-rise-blood/marks-0.png
+    frame data/chars/dialogs/temple8D/hyoga-rise-blood/marks-1.png
+    frame data/chars/dialogs/temple8D/hyoga-rise-blood/marks-2.png
+    frame data/chars/dialogs/temple8D/hyoga-rise-blood/marks-3.png
+    frame data/chars/dialogs/temple8D/hyoga-rise-blood/marks-4.png
+
+anim follow1
+    loop 0
+    delay -1000
+    offset 113 139
+    frame data/chars/dialogs/temple8D/hyoga-rise-blood/light-0.png
+    frame data/chars/dialogs/temple8D/hyoga-rise-blood/light-1.png
+    frame data/chars/dialogs/temple8D/hyoga-rise-blood/light-2.png
+    frame data/chars/dialogs/temple8D/hyoga-rise-blood/light-3.png
+    frame data/chars/dialogs/temple8D/hyoga-rise-blood/light-4.png

@@ -947,18 +947,23 @@ anim death # Animation de mort
     delay    300
     frame    data/chars/shun/death6.png
     drawmethod remap 2
+    @cmd applyCorpsePalette 2
     delay    10
     frame    data/chars/shun/death6.png
     drawmethod remap 3
+    @cmd applyCorpsePalette 3
     delay    10
     frame    data/chars/shun/death6.png
     drawmethod remap 4
+    @cmd applyCorpsePalette 4
     delay    10
     frame    data/chars/shun/death6.png
     drawmethod remap 5
+    @cmd applyCorpsePalette 5
     delay    10
     frame    data/chars/shun/death6.png
     drawmethod remap 1
+    @cmd applyCorpsePalette 1
     delay    200
     frame    data/chars/shun/death6.png
     delay    10

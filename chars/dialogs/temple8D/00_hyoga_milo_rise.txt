@@ -1,0 +1,14 @@
+name hyoga_milo_rise
+type text
+gfxshadow 1 4
+palette data/chars/hyoga/palettes/palette1.png
+
+anim idle
+    loop 0
+    delay -1000
+    offset 113 139
+    frame data/chars/hyoga/rise1.png
+    frame data/chars/hyoga/rise2.png
+    frame data/chars/hyoga/rise3.png
+    frame data/chars/hyoga/rise4.png
+    frame data/chars/hyoga/rise5.png

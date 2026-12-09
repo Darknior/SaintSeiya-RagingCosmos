@@ -4,9 +4,14 @@ subtype			noskip
 setlayer		100000001
 shadow			0
 ondrawscript	data/scripts/dialogs/dialog.c
-animationscript	data/scripts/dialogs/animation.c
+animationscript	data/chars/dialogs/temple8D/milo_hyoga_rise.c
 
 anim idle
+    @script
+    if(frame == 0){
+        setentityvar(getlocalvar("self"), "keep_dialog_combatants", 1);
+    }
+    @end_script
 	loop	0
 	delay	2
 	offset	0 -15
@@ -45,7 +50,21 @@ anim idle
 	
 	@cmd playwebm "data/bgs/temple8D-boss/scene3.webm" 1
 	@cmd playwebm "data/bgs/temple8D-boss/scene4.webm" 0
-	@cmd spawnFade "in" 0 0 0 10000000001 0.5
+	@cmd startMiloHyogaRise 2
+	@cmd spawnFade "in" 0 0 0 10000000001 8
+	delay 38
+	frame	data/chars/dialogs/empty.png
+	@cmd setMiloHyogaRiseFrame 1
+	delay 13
+	frame	data/chars/dialogs/empty.png
+	@cmd setMiloHyogaRiseFrame 2
+	delay 13
+	frame	data/chars/dialogs/empty.png
+	@cmd setMiloHyogaRiseFrame 3
+	delay 13
+	frame	data/chars/dialogs/empty.png
+	@cmd setMiloHyogaRiseFrame 4
+	delay 40
 	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "dialog_entity" NULL()

@@ -97,6 +97,8 @@ load dialog_milo1
 load dialog_milo2
 load dialog_milo3
 load dialog_milo4
+load hyoga_milo_rise
+load hyoga_milo_blood
 load milo_idle
 
 #-- PALETTES --------------------------------------------------------
@@ -425,8 +427,11 @@ anim death
     frame    data/chars/milo/rise3.png
     frame    data/chars/milo/rise4.png
     frame    data/chars/milo/rise5.png
+    offset    44 126
+    frame    data/chars/milo/idle1.png
     @cmd spawnDialog "dialog_milo2" 200 100
-    frame    data/chars/milo/rise5.png
+    frame    data/chars/milo/idle1.png
+    offset    95 130
     frame    data/chars/milo/rise5.png
     offset    47 127
     frame    data/chars/milo/death1.png
