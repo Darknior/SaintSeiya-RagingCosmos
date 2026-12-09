@@ -13,6 +13,16 @@ void main()
         int hp=getentityproperty(candidate,"health");
         int maximum=getentityproperty(candidate,"maxhealth");
         if(hp<=0 || maximum<=0 || getentityproperty(candidate,"invincible"))continue;
+        // Save the reprieve until the player has recovered from the hit.
+        if(getentityproperty(candidate,"a") > getentityproperty(candidate,"base") ||
+           getentityproperty(candidate,"aiflag","jumping") ||
+           getentityproperty(candidate,"aiflag","drop") ||
+           getentityproperty(candidate,"aiflag","inpain"))continue;
+
+        int animation=getentityproperty(candidate,"animationID");
+        if(animation==openborconstant("ANI_FALL") ||
+           animation==openborconstant("ANI_RISE"))continue;
+
         float ratio=hp*1.0/maximum;
         if(ratio<=0.25 && ratio<weakest){
             weakest=ratio;
