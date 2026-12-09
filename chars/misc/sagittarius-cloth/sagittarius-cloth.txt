@@ -18,6 +18,7 @@ load    arma0-2
 load    cosmo
 
 icon    data/chars/misc/sagittarius-cloth/icon.png
+icondie      data/chars/misc/sagittarius-cloth/icon-ko-gray.png
 
 
 anim    DEATH

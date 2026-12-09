@@ -1,8 +1,11 @@
+#import "data/scripts/library/ground_pebbles.c"
+
 void main()
 {
     if(openborvariant("game_paused")) return;
 
     int now = openborvariant("elapsed_time");
+    drawGroundPebbles(now, 380, 473, 60, "data/bgs/temple5D-boss/ground-pebbles", rgbcolor(86, 42, 36));
     void start = getlocalvar("lion_torch_start");
     if(start == NULL() || start > now){
         start = now;
@@ -46,6 +49,7 @@ void drawTorchFrame(void prefix, int frame, int x, int y, int layer)
 
 void ondestroy()
 {
+    freeGroundPebbles();
     int frame;
     for(frame = 0; frame < 12; frame++){
         void halo = getlocalvar("halo-" + frame);

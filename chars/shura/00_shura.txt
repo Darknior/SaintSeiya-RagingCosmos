@@ -396,7 +396,6 @@ anim    fall
     frame    data/chars/shura/fall1.png
     offset    71 151
     bbox 25 122 120 35
-    @cmd     spawnbind "blood_ground_medium" "ANI_IDLE" 0 0 0 0 1
     delay 10
     frame    data/chars/shura/fall3.png
     frame    data/chars/shura/fall3.png
@@ -411,7 +410,6 @@ anim fall7 # chutte apres etre Grab
     frame    data/chars/shura/fall1.png
     offset    71 151
     bbox 25 122 120 35
-    @cmd     spawnbind "blood_ground_medium" "ANI_IDLE" 0 0 0 0 1
     delay 10
     frame    data/chars/shura/fall3.png
     frame    data/chars/shura/fall3.png

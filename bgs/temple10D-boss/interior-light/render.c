@@ -1,3 +1,5 @@
+#import "data/scripts/library/ground_pebbles.c"
+
 void drawCapricornSun(int now)
 {
     void sky = openborvariant("background");
@@ -18,62 +20,6 @@ void drawCapricornSun(int now)
     changedrawmethod(NULL(), "wavetime", now);
     drawscreen(sky, x, y, z);
     changedrawmethod(NULL(), "reset", 1);
-}
-
-void drawCapricornPebbles(int now)
-{
-    int shakeX = openborvariant("gfx_x_offset");
-    int shakeY = openborvariant("gfx_y_offset");
-    void lastY = getlocalvar("pebble_shake_y");
-    int lastX = getlocalvar("pebble_shake_x");
-    void start = getlocalvar("pebble_bounce_start");
-    float seconds = 1.0;
-    float ticksPerSecond = openborvariant("game_speed");
-
-    if(start != NULL()) seconds = (now - start) * 1.0 / ticksPerSecond;
-    int shaken = lastY != NULL() &&
-        (shakeY - lastY >= 2 || lastY - shakeY >= 2 ||
-         shakeX - lastX >= 2 || lastX - shakeX >= 2);
-    if(shaken && seconds >= 0.48){
-        setlocalvar("pebble_bounce_start", now);
-        seconds = 0.0;
-    }
-    setlocalvar("pebble_shake_x", shakeX);
-    setlocalvar("pebble_shake_y", shakeY);
-
-    int cameraX = trunc(openborvariant("xpos"));
-    int cameraY = trunc(openborvariant("ypos"));
-    int screenWidth = openborvariant("hresolution");
-    int layer = openborvariant("hole_z") + 1;
-    int shadow = rgbcolor(48, 25, 34);
-    int i;
-    for(i = 0; i < 60; i++){
-        // Keep the scatter fixed in world coordinates between impacts.
-        int x = 14 + (i*173 + i*i*31) % 1172 - cameraX + shakeX;
-        if(x < -8 || x > screenWidth + 8) continue;
-
-        int depth = 368 + (i*67 + i*i*19) % 105;
-        int y = depth - cameraY + shakeY;
-        int shape = i%2 + 2*(depth > 423);
-        float flight = (seconds - (i%7)*0.012) / (0.25 + (i%4)*0.032);
-        int height = 0;
-        int sideways = 0;
-        if(flight > 0.0 && flight < 1.0 && i%5 != 0){
-            float arc = 4.0 * flight * (1.0 - flight);
-            height = trunc(arc * (5 + i%8));
-            sideways = trunc(arc * ((i%5)-2));
-        }
-
-        void stone = getlocalvar("capricorn_pebble_" + shape);
-        if(stone == NULL()){
-            stone = loadsprite("data/bgs/temple10D-boss/interior-light/pebble-" + shape + ".png");
-            if(stone == NULL()) continue;
-            setlocalvar("capricorn_pebble_" + shape, stone);
-        }
-
-        drawbox(x+1, y+1, 5+shape, 1, layer, shadow, 6);
-        drawsprite(stone, x+sideways, y-height-5, layer+1);
-    }
 }
 
 // Temporary trace for the intermittent Temple 10D hit issue.
@@ -126,7 +72,7 @@ void main()
 
     int now = openborvariant("elapsed_time");
     drawCapricornSun(now);
-    drawCapricornPebbles(now);
+    drawGroundPebbles(now, 368, 473, 60, "data/bgs/temple10D-boss/interior-light", rgbcolor(48, 25, 34));
     traceCapricornCombat(now);
     int frame = trunc(now * 8.0 / openborvariant("game_speed")) % 16;
     void sprite = getlocalvar("capricorn_beam_" + frame);
@@ -148,11 +94,7 @@ void main()
 
 void ondestroy()
 {
-    int shape;
-    for(shape = 0; shape < 4; shape++){
-        void stone = getlocalvar("capricorn_pebble_" + shape);
-        if(stone != NULL()) free(stone);
-    }
+    freeGroundPebbles();
     int frame;
     for(frame = 0; frame < 16; frame++){
         void sprite = getlocalvar("capricorn_beam_" + frame);

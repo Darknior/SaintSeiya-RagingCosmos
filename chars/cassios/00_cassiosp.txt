@@ -16,7 +16,7 @@ hitenemy    1 0
 blockodds 	1
 noquake 	1 1
 escapehits  1
-nodieblink 	3
+nodieblink 	2 # Clignotement gere par les images de mort
 death 		1
 
 ## CUSTOM BOSS LIFEBAR
@@ -29,6 +29,14 @@ atchain 1 2 3 4 5 6
 animationscript	data/scripts/player.c
 
 #----------------------------------------------------------
+
+alternatepal data/chars/cassios/corpse-gray-spawn1.act
+alternatepal data/chars/cassios/corpse-gray20-spawn1.act
+alternatepal data/chars/cassios/corpse-gray40-spawn1.act
+alternatepal data/chars/cassios/corpse-gray60-spawn1.act
+alternatepal data/chars/cassios/corpse-gray80-spawn1.act
+hmap 1 5
+
 anim spawn
 	delay	40
 	offset	53 207
@@ -154,7 +162,32 @@ anim death
 	frame	data/chars/cassios/death5.png
 	frame	data/chars/cassios/death6.png
 	frame	data/chars/cassios/death7.png
-	frame	data/chars/cassios/death8.png	
+    offset   146 199
+    delay    300
+	frame	data/chars/cassios/fall6.png
+    drawmethod remap 2
+    delay    10
+    frame    data/chars/cassios/fall6.png
+    drawmethod remap 3
+    delay    10
+    frame    data/chars/cassios/fall6.png
+    drawmethod remap 4
+    delay    10
+    frame    data/chars/cassios/fall6.png
+    drawmethod remap 5
+    delay    10
+    frame    data/chars/cassios/fall6.png
+    drawmethod remap 1
+    delay    200
+    frame    data/chars/cassios/fall6.png
+    delay    10
+    frame    data/chars/dialogs/empty.png
+    frame    data/chars/cassios/fall6.png
+    frame    data/chars/dialogs/empty.png
+    frame    data/chars/cassios/fall6.png
+    frame    data/chars/dialogs/empty.png
+    frame    data/chars/cassios/fall6.png
+    frame    data/chars/dialogs/empty.png
 
 anim rise
 	offset	146 190

@@ -1,3 +1,4 @@
+#import "data/scripts/library/ground_blood.c"
 #import "data/scripts/library/safe_expire.c"
 #import "data/scripts/updatelevel/temple11_water.c"
 
@@ -29,6 +30,7 @@ int isRepeatFallDust(void dust)
 
         if(getentityvar(fighter, "fall_dust_shown")) return 1;
         setentityvar(fighter, "fall_dust_shown", 1);
+        spawnRandomGroundBlood(fighter);
         return 0;
     }
     return 0;

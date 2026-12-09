@@ -23,7 +23,7 @@ mprate      1           # Nombre de MP gagné (Réglé dans "level.txt" si on fr
 
 defense     all 1 0 0 0 0 0.25 0    # La valeur 0.25 correspond à 1/4 des dommages totaux (le 0 à la fin permet de réduire directement la vie sans drainer la magie)
 holdblock   1           # Permet de pouvoir maintenir la parade
-nodieblink  1           # Ne clignote pas quand tu meurs
+nodieblink  2 # Clignotement gere par les images de mort
 weaploss    2           # On ne perd son arme qu' à notre mort
 modelflag   3           # L'animation et la liste d'armes sont copiées (obligatoire pour le "custom select screen")
 death       1           # Active l'animation de mort
@@ -73,6 +73,7 @@ load blood_ground_big
 #-- PALETTES --------------------------------------------------------
 
 icon         data/chars/soldier_blue/palettes/icon1.png 0
+icondie      data/chars/soldier_blue/palettes/icon1-ko-gray.png
 palette      data/chars/soldier_blue/palettes/palette1.png
 #remap       data/chars/soldier_blue/palettes/palette1.png  # 14 Possible MAX
 
@@ -80,6 +81,12 @@ palette      data/chars/soldier_blue/palettes/palette1.png
 #-- ANIMATIONS -------------------------------------------------------
 
 #// Select animations /////////////////////////////////////////////////
+
+alternatepal data/chars/soldier_blue/corpse-gray-palette1.act
+alternatepal data/chars/soldier_blue/corpse-gray20-palette1.act
+alternatepal data/chars/soldier_blue/corpse-gray40-palette1.act
+alternatepal data/chars/soldier_blue/corpse-gray60-palette1.act
+alternatepal data/chars/soldier_blue/corpse-gray80-palette1.act
 
 anim    waiting # Animation d'attente dans l'écran de sélection
     loop     1
@@ -173,10 +180,39 @@ anim death
     frame    data/chars/soldier_blue/fall4.png
     frame    data/chars/soldier_blue/fall5.png
     frame    data/chars/soldier_blue/fall6.png
-    @cmd     spawnbind "blood_ground_big" "ANI_IDLE" 0 0 0 0 0
+    @cmd dropRandomGroundBlood
     frame    data/chars/soldier_blue/fall7.png
     frame    data/chars/soldier_blue/fall7.png
+    delay    300
     frame    data/chars/soldier_blue/fall7.png
+    drawmethod remap 2
+    @cmd applyCorpsePalette 2
+    delay    10
+    frame    data/chars/soldier_blue/fall7.png
+    drawmethod remap 3
+    @cmd applyCorpsePalette 3
+    delay    10
+    frame    data/chars/soldier_blue/fall7.png
+    drawmethod remap 4
+    @cmd applyCorpsePalette 4
+    delay    10
+    frame    data/chars/soldier_blue/fall7.png
+    drawmethod remap 5
+    @cmd applyCorpsePalette 5
+    delay    10
+    frame    data/chars/soldier_blue/fall7.png
+    drawmethod remap 1
+    @cmd applyCorpsePalette 1
+    delay    200
+    frame    data/chars/soldier_blue/fall7.png
+    delay    10
+    frame    data/chars/dialogs/empty.png
+    frame    data/chars/soldier_blue/fall7.png
+    frame    data/chars/dialogs/empty.png
+    frame    data/chars/soldier_blue/fall7.png
+    frame    data/chars/dialogs/empty.png
+    frame    data/chars/soldier_blue/fall7.png
+    frame    data/chars/dialogs/empty.png
 
 anim rise
     offset    118 125

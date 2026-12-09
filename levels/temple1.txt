@@ -1,4 +1,5 @@
 noslow 1
+updatedscript data/bgs/temple1/ground-pebbles/render.c
 #-------- Level Layers (Ordre: Calque de fond en Haut, Calque de Devant en bas)-----------------
 
 background  	data/bgs/temple1/temple1_back.png

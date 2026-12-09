@@ -81,6 +81,7 @@ load dialog_great_pope4
 #-- PALETTES --------------------------------------------------------
 
 icon        data/chars/great_pope/palettes/icon1.png 0
+icondie      data/chars/great_pope/palettes/icon1-ko-gray.png
 palette     data/chars/great_pope/palettes/palette1.png
 #remap      data/chars/great_pope/palettes/palettes/palette1.png  # 14 Possible MAX
 

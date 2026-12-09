@@ -78,6 +78,7 @@ load aldebaran_block
 #-- PALETTES --------------------------------------------------------
 
 icon         data/chars/saga/palettes/icon.png 0
+icondie      data/chars/saga/palettes/icon-ko-gray.png
 palette      data/chars/saga/palettes/palette1.png
 #remap       data/chars/saga/palettes/palettes/palette1.png  # 14 Possible MAX
 

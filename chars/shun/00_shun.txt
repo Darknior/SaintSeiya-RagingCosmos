@@ -28,7 +28,7 @@ defense     all 1 0 1 0 0 0 0    # La valeur 0.25 correspond à 1/4 des dommages
 blockback   1           # Permet de bloquer les attaques qui arrivent derrière : SPÉCIAL !!
 blockodds   1           # Permet de pouvoir bloquer les attaques
 holdblock   2           # Permet de pouvoir maintenir la parade
-nodieblink  1           # Ne clignote pas quand tu meurs
+nodieblink  2 # Clignotement gere par les images de mort
 weaploss    2           # On ne perd son arme qu' à notre mort
 modelflag   3           # Masque la petite barre de vie si on frappe un autre joueur
 death       1           # Active l'animation de mort
@@ -101,6 +101,13 @@ com  a2 a2       freespecial     # Attaque de melée (coute 12 Mp)
 #-- ANIMATIONS -------------------------------------------------------
 
 #// Select animations /////////////////////////////////////////////////
+
+alternatepal data/chars/shun/corpse-gray-palette1.act
+alternatepal data/chars/shun/corpse-gray20-palette1.act
+alternatepal data/chars/shun/corpse-gray40-palette1.act
+alternatepal data/chars/shun/corpse-gray60-palette1.act
+alternatepal data/chars/shun/corpse-gray80-palette1.act
+hmap 1 5
 
 anim waiting # Animation d'attente dans l'écran de sélection
     loop     1
@@ -872,7 +879,7 @@ anim fall
     delay 15
     frame    data/chars/shun/fall6.png
     sound data/chars/shun/sounds/fall2.wav
-    @cmd     spawnbind "blood_ground_medium" "ANI_IDLE" 0 0 0 0 1
+    @cmd dropRandomGroundBlood
     frame    data/chars/shun/fall7.png
 
 anim fall7 # chutte apres etre Grab
@@ -891,7 +898,7 @@ anim fall7 # chutte apres etre Grab
     delay 15
     frame    data/chars/shun/fall6.png
     sound data/chars/shun/sounds/fall2.wav
-    @cmd     spawnbind "blood_ground_medium" "ANI_IDLE" 0 0 0 0 1
+    @cmd dropRandomGroundBlood
     frame    data/chars/shun/fall7.png
 
 anim rise # Se releve avec compteur de chuttes
@@ -936,8 +943,32 @@ anim death # Animation de mort
     delay 200
     offset    69 129
     sound data/chars/shun/sounds/die2.wav
-    @cmd     spawnbind "blood_ground_medium" "ANI_IDLE" 0 0 0 0 1
+    @cmd dropRandomGroundBlood
+    delay    300
     frame    data/chars/shun/death6.png
+    drawmethod remap 2
+    delay    10
+    frame    data/chars/shun/death6.png
+    drawmethod remap 3
+    delay    10
+    frame    data/chars/shun/death6.png
+    drawmethod remap 4
+    delay    10
+    frame    data/chars/shun/death6.png
+    drawmethod remap 5
+    delay    10
+    frame    data/chars/shun/death6.png
+    drawmethod remap 1
+    delay    200
+    frame    data/chars/shun/death6.png
+    delay    10
+    frame    data/chars/dialogs/empty.png
+    frame    data/chars/shun/death6.png
+    frame    data/chars/dialogs/empty.png
+    frame    data/chars/shun/death6.png
+    frame    data/chars/dialogs/empty.png
+    frame    data/chars/shun/death6.png
+    frame    data/chars/dialogs/empty.png
 
 #// BLOOD / FIRE / ICE / SHOCK animations /////////////////////////////////////////////////
 
@@ -982,7 +1013,7 @@ anim fall20 # blood fall
     frame    data/chars/shun/fall5.png
     delay 15
     frame    data/chars/shun/fall6.png
-    @cmd     spawnbind "blood_ground_medium" "ANI_IDLE" 0 0 0 0 1
+    @cmd dropRandomGroundBlood
     sound data/chars/shun/sounds/fall2.wav
     frame    data/chars/shun/fall7.png
 

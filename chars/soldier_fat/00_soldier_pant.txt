@@ -312,7 +312,7 @@ anim death
    delay    10
    offset    98 125
    frame    data/chars/soldier_basic/death1.png
-   @cmd     spawnbind "blood_ground_medium" "ANI_IDLE" 0 0 0 0 0
+   @cmd dropRandomGroundBlood
    frame    data/chars/soldier_basic/death1.png
 
 anim pain

@@ -1,3 +1,4 @@
+#import "data/scripts/library/corpse_palette.c"
 #import "data/scripts/library/spawn.h"
 
 void launchCatapultRock()

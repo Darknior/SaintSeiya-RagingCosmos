@@ -12,10 +12,17 @@ subject_to_screen 0
 gfxshadow 1 4
 notgrab 1
 death 1
-nodieblink 1
+nodieblink 2 # Clignotement gere par les images de mort
 load sanctuary_catapult_rock
 icon data/chars/sanctuary_catapult/icon.png
+icondie      data/chars/sanctuary_catapult/icon-ko-gray.png
 animationscript data/chars/sanctuary_catapult/launch.c
+
+alternatepal data/chars/sanctuary_catapult/corpse-gray-ready.act
+alternatepal data/chars/sanctuary_catapult/corpse-gray20-ready.act
+alternatepal data/chars/sanctuary_catapult/corpse-gray40-ready.act
+alternatepal data/chars/sanctuary_catapult/corpse-gray60-ready.act
+alternatepal data/chars/sanctuary_catapult/corpse-gray80-ready.act
 
 anim spawn
     loop 0
@@ -87,4 +94,33 @@ anim death
     delay 18
     offset 100 216
     frame data/chars/sanctuary_catapult/wreck.png
+    delay    300
     frame data/chars/sanctuary_catapult/down.png
+    drawmethod remap 2
+    @cmd applyCorpsePalette 2
+    delay    10
+    frame    data/chars/sanctuary_catapult/down.png
+    drawmethod remap 3
+    @cmd applyCorpsePalette 3
+    delay    10
+    frame    data/chars/sanctuary_catapult/down.png
+    drawmethod remap 4
+    @cmd applyCorpsePalette 4
+    delay    10
+    frame    data/chars/sanctuary_catapult/down.png
+    drawmethod remap 5
+    @cmd applyCorpsePalette 5
+    delay    10
+    frame    data/chars/sanctuary_catapult/down.png
+    drawmethod remap 1
+    @cmd applyCorpsePalette 1
+    delay    200
+    frame    data/chars/sanctuary_catapult/down.png
+    delay    10
+    frame    data/chars/dialogs/empty.png
+    frame    data/chars/sanctuary_catapult/down.png
+    frame    data/chars/dialogs/empty.png
+    frame    data/chars/sanctuary_catapult/down.png
+    frame    data/chars/dialogs/empty.png
+    frame    data/chars/sanctuary_catapult/down.png
+    frame    data/chars/dialogs/empty.png

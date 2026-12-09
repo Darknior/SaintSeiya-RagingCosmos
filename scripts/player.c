@@ -1,3 +1,5 @@
+#import "data/scripts/library/corpse_palette.c"
+#import "data/scripts/library/ground_blood.c"
 #import "data/scripts/library/spawn.h"
 #import "data/scripts/library/basic.h"
 #import "data/scripts/dialogs/animation.c"

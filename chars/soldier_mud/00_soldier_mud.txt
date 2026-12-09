@@ -26,7 +26,7 @@ grabdistance 36         # Distance à partir de laquelle on peut chopper l ennem
 offense all 1           # puissance d attaque du perso, 2 signifie 200% de degats en plus
 defense     all 1 0 1 0 0 0.25 0    # La valeur 0.25 correspond à 1/4 des dommages totaux (le 0 à la fin permet de réduire directement la vie sans drainer la magie)
 holdblock   1           # Permet de pouvoir maintenir la parade
-nodieblink  1           # Ne clignote pas quand tu meurs
+nodieblink  2 # Clignotement gere par les images de mort
 weaploss    2           # On ne perd son arme qu' à notre mort
 modelflag   3           # L'animation et la liste d'armes sont copiées (obligatoire pour le "custom select screen")
 death       1           # Active l'animation de mort
@@ -67,6 +67,7 @@ ondeathscript       data/scripts/timer_reset.c          # Mort du Timer à zéro
 #-- PALETTES --------------------------------------------------------
 
 icon data/chars/soldier_mud/icon.gif
+icondie      data/chars/soldier_mud/icon-ko-gray.png
 palette      data/chars/soldier_mud/testpal.gif
 #remap       data/chars/soldier_basic/palettes/palette1.png  # 14 Possible MAX
 
@@ -79,6 +80,12 @@ palette      data/chars/soldier_mud/testpal.gif
 
 
 #// Static animations /////////////////////////////////////////////////
+
+alternatepal data/chars/soldier_mud/corpse-gray-testpal.act
+alternatepal data/chars/soldier_mud/corpse-gray20-testpal.act
+alternatepal data/chars/soldier_mud/corpse-gray40-testpal.act
+alternatepal data/chars/soldier_mud/corpse-gray60-testpal.act
+alternatepal data/chars/soldier_mud/corpse-gray80-testpal.act
 
 anim spawn
 	loop	0
@@ -186,7 +193,36 @@ anim death
 	frame	data/chars/soldier_mud/death13.gif
 	frame	data/chars/soldier_mud/death14.gif
 	frame	data/chars/soldier_mud/death15.gif
+    delay    300
 	frame	data/chars/soldier_mud/death16.gif
+    drawmethod remap 2
+    @cmd applyCorpsePalette 2
+    delay    10
+    frame    data/chars/soldier_mud/death16.gif
+    drawmethod remap 3
+    @cmd applyCorpsePalette 3
+    delay    10
+    frame    data/chars/soldier_mud/death16.gif
+    drawmethod remap 4
+    @cmd applyCorpsePalette 4
+    delay    10
+    frame    data/chars/soldier_mud/death16.gif
+    drawmethod remap 5
+    @cmd applyCorpsePalette 5
+    delay    10
+    frame    data/chars/soldier_mud/death16.gif
+    drawmethod remap 1
+    @cmd applyCorpsePalette 1
+    delay    200
+    frame    data/chars/soldier_mud/death16.gif
+    delay    10
+    frame    data/chars/dialogs/empty.png
+    frame    data/chars/soldier_mud/death16.gif
+    frame    data/chars/dialogs/empty.png
+    frame    data/chars/soldier_mud/death16.gif
+    frame    data/chars/dialogs/empty.png
+    frame    data/chars/soldier_mud/death16.gif
+    frame    data/chars/dialogs/empty.png
 
 anim  pain
 	loop  0

@@ -1,3 +1,4 @@
+#import "data/scripts/library/ground_pebbles.c"
 #import "data/bgs/temple6D-boss/shaka-aftermath.c"
 #import "data/bgs/temple6D-boss/ikki-after-vision/render.c"
 #import "data/bgs/temple6D-boss/lotus-light/render.c"
@@ -7,6 +8,7 @@ void main()
     if(openborvariant("game_paused")) return;
 
     drawLotusLight();
+    drawGroundPebbles(openborvariant("elapsed_time"), 392, 473, 24, "data/bgs/temple6D-boss/ground-pebbles", rgbcolor(13, 38, 57));
 
     int showIkki = 0;
     int showAftermath = 0;
@@ -79,6 +81,7 @@ void drawShakaIntro(void dialogue, int page)
 
 void ondestroy()
 {
+    freeGroundPebbles();
     freeLotusLight();
     freeIkkiAfterVision();
     drawShakaAftermath(0);

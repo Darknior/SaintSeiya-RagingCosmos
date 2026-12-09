@@ -11,14 +11,21 @@ subject_to_screen 0
 gfxshadow 1 4
 bounce 1
 death 1
-nodieblink 1
+nodieblink 2 # Clignotement gere par les images de mort
 dust bomber_fall_dust
 ondrawscript data/chars/sanctuary_bomber/ground_shadow.c
 load sanctuary_bomb
 icon data/chars/sanctuary_bomber/icon.png
+icondie      data/chars/sanctuary_bomber/icon-ko-gray.png
 palette data/chars/sanctuary_bomber/idle.png
 animationscript data/chars/sanctuary_bomber/launch.c
 thinkscript data/chars/sanctuary_bomber/landing.c
+
+alternatepal data/chars/sanctuary_bomber/corpse-gray-idle.act
+alternatepal data/chars/sanctuary_bomber/corpse-gray20-idle.act
+alternatepal data/chars/sanctuary_bomber/corpse-gray40-idle.act
+alternatepal data/chars/sanctuary_bomber/corpse-gray60-idle.act
+alternatepal data/chars/sanctuary_bomber/corpse-gray80-idle.act
 
 anim spawn
     loop 0
@@ -101,10 +108,39 @@ anim rise
 
 anim death
     loop 0
-    delay -1000
+    delay 16
     offset 123 190
     frame data/chars/sanctuary_bomber/fall.png
     delay 16
     offset 123 186
     fshadow 0
+    delay    300
     frame data/chars/sanctuary_bomber/down.png
+    drawmethod remap 2
+    @cmd applyCorpsePalette 2
+    delay    10
+    frame    data/chars/sanctuary_bomber/down.png
+    drawmethod remap 3
+    @cmd applyCorpsePalette 3
+    delay    10
+    frame    data/chars/sanctuary_bomber/down.png
+    drawmethod remap 4
+    @cmd applyCorpsePalette 4
+    delay    10
+    frame    data/chars/sanctuary_bomber/down.png
+    drawmethod remap 5
+    @cmd applyCorpsePalette 5
+    delay    10
+    frame    data/chars/sanctuary_bomber/down.png
+    drawmethod remap 1
+    @cmd applyCorpsePalette 1
+    delay    200
+    frame    data/chars/sanctuary_bomber/down.png
+    delay    10
+    frame    data/chars/dialogs/empty.png
+    frame    data/chars/sanctuary_bomber/down.png
+    frame    data/chars/dialogs/empty.png
+    frame    data/chars/sanctuary_bomber/down.png
+    frame    data/chars/dialogs/empty.png
+    frame    data/chars/sanctuary_bomber/down.png
+    frame    data/chars/dialogs/empty.png

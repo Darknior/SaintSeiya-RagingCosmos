@@ -26,7 +26,7 @@ grabdistance 36         # Distance à partir de laquelle on peut chopper l ennem
 offense all 1.5           # puissance d attaque du perso, 2 signifie 200% de degats en plus
 defense     all 1 0 1 0 0 0.25 0    # La valeur 0.25 correspond à 1/4 des dommages totaux (le 0 à la fin permet de réduire directement la vie sans drainer la magie)
 holdblock   1           # Permet de pouvoir maintenir la parade
-nodieblink  3           # Ne clignote pas quand tu meurs
+nodieblink  2 # Clignotement gere par les images de mort
 weaploss    2           # On ne perd son arme qu' à notre mort
 modelflag   3           # L'animation et la liste d'armes sont copiées (obligatoire pour le "custom select screen")
 death       1           # Active l'animation de mort
@@ -95,6 +95,12 @@ palette      data/chars/tremi/palettes/palette1.png
 #-- ANIMATIONS -------------------------------------------------------
 
 #// Select animations /////////////////////////////////////////////////
+
+alternatepal data/chars/tremi/corpse-gray-palette1.act
+alternatepal data/chars/tremi/corpse-gray20-palette1.act
+alternatepal data/chars/tremi/corpse-gray40-palette1.act
+alternatepal data/chars/tremi/corpse-gray60-palette1.act
+alternatepal data/chars/tremi/corpse-gray80-palette1.act
 
 anim    waiting # Animation d'attente dans l'écran de sélection
      loop 1
@@ -437,7 +443,36 @@ anim death
      frame     data/chars/tremi/death12.png
      frame     data/chars/tremi/death13.png
      offset     84 126
+    delay    300
      frame     data/chars/tremi/death14.png
+    drawmethod remap 2
+    @cmd applyCorpsePalette 2
+    delay    10
+    frame    data/chars/tremi/death14.png
+    drawmethod remap 3
+    @cmd applyCorpsePalette 3
+    delay    10
+    frame    data/chars/tremi/death14.png
+    drawmethod remap 4
+    @cmd applyCorpsePalette 4
+    delay    10
+    frame    data/chars/tremi/death14.png
+    drawmethod remap 5
+    @cmd applyCorpsePalette 5
+    delay    10
+    frame    data/chars/tremi/death14.png
+    drawmethod remap 1
+    @cmd applyCorpsePalette 1
+    delay    200
+    frame    data/chars/tremi/death14.png
+    delay    10
+    frame    data/chars/dialogs/empty.png
+    frame    data/chars/tremi/death14.png
+    frame    data/chars/dialogs/empty.png
+    frame    data/chars/tremi/death14.png
+    frame    data/chars/dialogs/empty.png
+    frame    data/chars/tremi/death14.png
+    frame    data/chars/dialogs/empty.png
      
 #// BLOOD / FIRE / ICE / SHOCK animations /////////////////////////////////////////////////
 

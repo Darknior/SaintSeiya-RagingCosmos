@@ -12,7 +12,7 @@ int isDialogueCombatEffect(void effect)
 
     void name = getentityproperty(effect, "defaultname");
     // Blood pools placed by a dialogue, including the Lion finale, are scenery.
-    if(name == "blood_ground_big" || name == "blood_ground_medium") return 0;
+    if(name == "blood_ground_big" || name == "blood_ground_medium" || name == "blood_ground_small") return 0;
     if(getentityproperty(effect, "projectile")) return 1;
 
     if(name == "sanctuary_arrow" || name == "sanctuary_catapult_rock" ||

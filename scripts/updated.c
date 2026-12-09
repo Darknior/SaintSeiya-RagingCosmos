@@ -602,11 +602,15 @@ void tintEntities()
         void entity = getentity(i);
         effect_tint(entity);
 
-        if(entity && getentityvar(entity, "fall_dust_shown") &&
+        if(entity && (getentityvar(entity, "fall_dust_shown") ||
+                      getentityvar(entity, "ground_blood_shown")) &&
            !getentityproperty(entity, "aiflag", "falling") &&
            getentityproperty(entity, "tossv") == 0 &&
            getentityproperty(entity, "y") <= getentityproperty(entity, "base")){
             setentityvar(entity, "fall_dust_shown", NULL());
+            if(!getentityproperty(entity, "dead")){
+                setentityvar(entity, "ground_blood_shown", NULL());
+            }
         }
     }
 }

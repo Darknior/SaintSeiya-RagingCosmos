@@ -83,6 +83,7 @@ anim    select  # Personnage sélectionné
 #-- PALETTES --------------------------------------------------------
 
 icon        data/chars/kiki/palettes/icon1.png 0
+icondie      data/chars/kiki/palettes/icon1-ko-gray.png
 palette     data/chars/kiki/palettes/palette2.png
 #remap      data/chars/kiki/palettes/palettes/palette1.png  # 14 Possible MAX
 

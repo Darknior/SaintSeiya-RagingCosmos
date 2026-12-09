@@ -45,6 +45,7 @@ takedamagescript    data/scripts/cube/cube_takedamage.c  # Gestion des dégâts 
 #-- PALETTES --------------------------------------------------------
 
 icon         data/chars/cube/palettes/icon.png 0
+icondie      data/chars/cube/palettes/icon-ko-gray.png
 palette      data/chars/cube/palettes/palette.png
 
 
