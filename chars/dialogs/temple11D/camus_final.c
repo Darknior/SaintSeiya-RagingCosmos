@@ -117,20 +117,9 @@ void collapseHyogaFinal()
     if(hyoga != NULL()) changeentityproperty(hyoga, "animation", openborconstant("ANI_IDLE"));
 }
 
-void playCamusOpeningVideo()
+void playCamusVideo(int scene, int noSkip)
 {
-    if(getglobalvar("ui_lang") == 1){
-        if(playwebm("data/bgs/temple11D-boss/scene1-vf.webm", 1) != 0) return;
-    }
-    playwebm("data/bgs/temple11D-boss/scene1.webm", 1);
-}
-
-void playCamusDuelVideo()
-{
-    if(getglobalvar("ui_lang") == 1){
-        if(playwebm("data/bgs/temple11D-boss/scene2-vf.webm", 0) != 0) return;
-    }
-    if(playwebm("data/bgs/temple11D-boss/scene2-fr.webm", 0) != 0) return;
-    if(playwebm("data/bgs/temple11D-boss/scene2-hq.webm", 0) != 0) return;
-    playwebm("data/bgs/temple11D-boss/scene2.webm", 0);
+    void suffix = "-en.webm";
+    if(getglobalvar("ui_lang") == 1) suffix = "-vf.webm";
+    playwebm("data/bgs/temple11D-boss/scene" + scene + suffix, noSkip);
 }

@@ -10,10 +10,6 @@ void uiInit()
     if(file>=0){lang=getfilestreamargument(file,0,"int");closefilestream(file);}
     if(lang<0 || lang>6)lang=0;
 
-    int subtitles=0;
-    file=openfilestream("ragingcosmos-vf-subtitles.txt",1);
-    if(file>=0){subtitles=getfilestreamargument(file,0,"int");closefilestream(file);}
-    setglobalvar("ui_vf_subtitles",subtitles==1);
     setglobalvar("ui_lang",lang);setglobalvar("ui_confirmed",1);setglobalvar("ui_selector",0);
     setglobalvar("ui_menu",-1);setglobalvar("ui_view",0);setglobalvar("ui_ready",1);
     localizationExport();
@@ -83,47 +79,10 @@ void uiRepeatMenuDirection(int player)
     }
 }
 
-int uiCinemaOptionsOpen()
-{
-    return openborvariant("in_options") && !openborvariant("in_level") &&
-           !openborvariant("in_video_options") && !openborvariant("in_sound_options") &&
-           !openborvariant("in_control_options") && !openborvariant("in_system_options");
-}
-
-void uiToggleCinemaSubtitles()
-{
-    int enabled=getglobalvar("ui_vf_subtitles")!=1;
-    setglobalvar("ui_vf_subtitles",enabled);
-    int file=createfilestream();
-    filestreamappend(file,enabled,2);
-    savefilestream(file,"ragingcosmos-vf-subtitles.txt");
-    closefilestream(file);
-}
-
-void uiDrawCinemaOptions()
-{
-    int enabled=getglobalvar("ui_vf_subtitles")==1;
-    void label="Special: Leo French dub subtitles - OFF";
-    if(enabled)label="Special: Leo French dub subtitles - ON";
-    if(getglobalvar("ui_lang")==1){
-        label="Special : sous-titres VF du Lion - NON";
-        if(enabled)label="Special : sous-titres VF du Lion - OUI";
-    }
-    int x=(openborvariant("hresolution")-strwidth(label,5))/2;
-    int y=openborvariant("vresolution")-48;
-    setdrawmethod(NULL(),0,256,256,0,0,0,0);
-    drawstring(x,y,5,label,1000000202);
-}
-
 void uiInput(int player)
 {
     uiInit();
     uiRepeatMenuDirection(player);
-    if(uiCinemaOptionsOpen() && playerkeys(player,1,"special")){
-        if(player==0)uiToggleCinemaSubtitles();
-        changeplayerproperty(player,"newkeys",0);
-        return;
-    }
     if(getglobalvar("ui_main_guide")){
         if(playerkeys(player,1,"moveleft"))setglobalvar("ui_key_moveleft",getglobalvar("ui_key_moveleft")+1);if(playerkeys(player,1,"moveright"))setglobalvar("ui_key_moveright",getglobalvar("ui_key_moveright")+1);
         if(playerkeys(player,1,"moveup"))setglobalvar("ui_key_moveup",getglobalvar("ui_key_moveup")+1);if(playerkeys(player,1,"movedown"))setglobalvar("ui_key_movedown",getglobalvar("ui_key_movedown")+1);
@@ -170,7 +129,6 @@ void uiGuide()
 int interfaceDraw()
 {
     uiInit();
-    if(uiCinemaOptionsOpen())uiDrawCinemaOptions();
     if(!openborvariant("in_titlescreen") && getglobalvar("title_text_screen")!=NULL()){free(getglobalvar("title_text_screen"));setglobalvar("title_text_screen",NULL());}
     if(getglobalvar("ui_main_guide")){
         uiGuide();
