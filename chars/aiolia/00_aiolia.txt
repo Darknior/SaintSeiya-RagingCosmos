@@ -96,7 +96,7 @@ load aiolia_idle
 
 icon        data/chars/aiolia/palettes/icon1.png
 iconpain        data/chars/aiolia/palettes/iconpain.png
-icondie        data/chars/aiolia/palettes/icondie.png
+icondie        data/chars/aiolia/palettes/icon1.png
 palette     data/chars/aiolia/palettes/palette1.png
 #remap      data/chars/aiolia/palettes/palette1.png  # 14 Possible MAX
 

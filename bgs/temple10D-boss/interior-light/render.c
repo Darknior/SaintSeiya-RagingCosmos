@@ -66,12 +66,33 @@ void traceCapricornCombat(int now)
     }
 }
 
+void drawCapricornFissure(int now)
+{
+    int frame = trunc(now * 5.3125 / openborvariant("game_speed")) % 14;
+    void key = "capricorn_lava_glow_" + frame;
+    void sprite = getlocalvar(key);
+    if(sprite == NULL()){
+        sprite = loadsprite("data/bgs/temple10D-boss/lava-fissure/glow-" + frame + ".png");
+        if(sprite == NULL()) return;
+        setlocalvar(key, sprite);
+    }
+
+    int x = trunc(-openborvariant("xpos") + openborvariant("gfx_x_offset"));
+    int y = 300 + trunc(-openborvariant("ypos") + openborvariant("gfx_y_offset"));
+    changedrawmethod(NULL(), "reset", 1);
+    changedrawmethod(NULL(), "enabled", 1);
+    changedrawmethod(NULL(), "alpha", 1);
+    drawsprite(sprite, x, y, openborvariant("panel_z") + 1);
+    changedrawmethod(NULL(), "reset", 1);
+}
+
 void main()
 {
     if(openborvariant("game_paused")) return;
 
     int now = openborvariant("elapsed_time");
     drawCapricornSun(now);
+    drawCapricornFissure(now);
     drawGroundPebbles(now, 368, 473, 60, "data/bgs/temple10D-boss/interior-light", rgbcolor(48, 25, 34));
     traceCapricornCombat(now);
     int frame = trunc(now * 8.0 / openborvariant("game_speed")) % 16;
@@ -96,6 +117,10 @@ void ondestroy()
 {
     freeGroundPebbles();
     int frame;
+    for(frame = 0; frame < 14; frame++){
+        void glow = getlocalvar("capricorn_lava_glow_" + frame);
+        if(glow != NULL()) free(glow);
+    }
     for(frame = 0; frame < 16; frame++){
         void sprite = getlocalvar("capricorn_beam_" + frame);
         if(sprite != NULL()) free(sprite);

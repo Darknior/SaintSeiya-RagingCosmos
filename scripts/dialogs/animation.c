@@ -58,6 +58,7 @@ void spawnDialog(void entity, float fX, float fY)
 	changeentityproperty(vSpawn, "position", fX, fY, 0);
 	changeentityproperty(vSpawn, "direction", iDir);
     idlePlayersAtDialogueStart(vSpawn);
+    faceDefeatedDialogueBoss(self);
     clearDialogueCombatEffects();
 
 	return vSpawn;

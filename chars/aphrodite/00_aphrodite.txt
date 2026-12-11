@@ -96,7 +96,7 @@ load aphrodite_idle
 
 icon         data/chars/aphrodite/palettes/icon1.png
 iconpain         data/chars/aphrodite/palettes/iconpain.png
-icondie         data/chars/aphrodite/palettes/icondie.png
+icondie         data/chars/aphrodite/palettes/icon1.png
 palette      data/chars/aphrodite/palettes/palette1.png
 #remap       data/chars/aphrodite/palettes/palettes/palette1.png  # 14 Possible MAX
 

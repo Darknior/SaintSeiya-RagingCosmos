@@ -4,14 +4,14 @@ subtype			noskip
 setlayer		100000001
 shadow			0
 ondrawscript	data/scripts/dialogs/dialog.c
-animationscript	data/scripts/dialogs/animation.c
+animationscript	data/chars/dialogs/temple10D/shura_grab_transition.c
 
 anim idle
 	loop	0
 	delay	2
 	offset	0 -15
 	@cmd setVar "lockButton" 1
-	@cmd spawnScreen "shiryu_shura_grab" 459 0 323 1 "ANI_IDLE"
+    @cmd showShuraGrabActor
 	frame	data/chars/dialogs/empty.png
 
 		delay	50
@@ -61,9 +61,9 @@ anim idle
 	@cmd spawnFade "out" 0 0 0 10000000001 0.5
 	frame	data/chars/dialogs/empty.png
 	
-	@cmd removEntity "shiryu_shura_grab"
+    @cmd hideShuraGrabActor
 	@cmd playwebm "data/bgs/temple10D-boss/shiryu-shura-cosmos.webm" 1
-	@cmd playwebm "data/bgs/temple10D-boss/scene4.webm" 0
+	@cmd playShuraVideo 4 0
 	@cmd setVar "dialog_entity" NULL()
 	@cmd finishlevel
 	@cmd suicide

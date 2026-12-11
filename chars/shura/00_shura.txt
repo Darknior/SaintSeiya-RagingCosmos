@@ -95,7 +95,7 @@ load shura_idle
 
 icon         data/chars/shura/palettes/icon1.png
 iconpain         data/chars/shura/palettes/iconpain.png
-icondie         data/chars/shura/palettes/icondie.png
+icondie         data/chars/shura/palettes/icon1.png
 palette      data/chars/shura/palettes/palette1.png
 #remap       data/chars/shura/palettes/palette1.png  # 14 Possible MAX
 

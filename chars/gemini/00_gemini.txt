@@ -97,7 +97,7 @@ load gemini_idle
 
 icon         data/chars/gemini/palettes/icon1.png
 iconpain         data/chars/gemini/palettes/iconpain.png
-icondie         data/chars/gemini/palettes/icondie.png
+icondie         data/chars/gemini/palettes/icon1.png
 palette      data/chars/gemini/palettes/palette1.png
 #remap       data/chars/gemini/palettes/palettes/palette1.png  # 14 Possible MAX
 

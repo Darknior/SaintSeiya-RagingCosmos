@@ -95,7 +95,7 @@ load hyoga_final_fall
 
 icon         data/chars/camus/palettes/icon1.png
 iconpain         data/chars/camus/palettes/iconpain.png
-icondie         data/chars/camus/palettes/icondie.png
+icondie         data/chars/camus/palettes/icon1.png
 palette      data/chars/camus/palettes/palette1.png
 #remap       data/chars/camus/palettes/palettes/palette1.png  # 14 Possible MAX
 

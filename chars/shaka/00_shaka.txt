@@ -107,7 +107,7 @@ load shaka_idle
 
 icon         data/chars/shaka/palettes/icon1.png
 iconpain         data/chars/shaka/palettes/iconpain.png
-icondie         data/chars/shaka/palettes/icondie.png
+icondie         data/chars/shaka/palettes/icon1.png
 palette      data/chars/shaka/palettes/palette1.png
 #remap       data/chars/shaka/palettes/palette1.png  # 14 Possible MAX
 

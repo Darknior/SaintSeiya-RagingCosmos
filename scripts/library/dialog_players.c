@@ -40,6 +40,42 @@ void faceDialogueBoss(void player)
     if(offset < 0) changeentityproperty(player, "direction", 0);
 }
 
+void faceDefeatedDialogueBoss(void boss)
+{
+    if(boss == NULL() || !getentityproperty(boss, "exists")) return;
+    if(getentityproperty(boss, "type") != openborconstant("TYPE_ENEMY")) return;
+    if(!getentityproperty(boss, "dead") && getentityproperty(boss, "health") > 0) return;
+    if(getentityvar(boss, "defeat_dialogue_facing")) return;
+
+    float bossX = getentityproperty(boss, "x");
+    float bossZ = getentityproperty(boss, "z");
+    float nearest = -1;
+    int bossDirection = getentityproperty(boss, "direction");
+    int nearestDirection = bossDirection;
+    int i;
+    for(i = 0; i < openborvariant("maxplayers"); i++){
+        void player = getplayerproperty(i, "entity");
+        if(player == NULL() || !getentityproperty(player, "exists") || getentityproperty(player, "dead")) continue;
+
+        float dx = bossX - getentityproperty(player, "x");
+        float dz = bossZ - getentityproperty(player, "z");
+        int playerDirection = 1 - bossDirection;
+        if(dx != 0) playerDirection = dx > 0;
+        changeentityproperty(player, "direction", playerDirection);
+
+        float distance = dx * dx + dz * dz;
+        if(nearest < 0 || distance < nearest){
+            nearest = distance;
+            nearestDirection = 1 - playerDirection;
+        }
+    }
+
+    if(nearest >= 0){
+        changeentityproperty(boss, "direction", nearestDirection);
+        setentityvar(boss, "defeat_dialogue_facing", 1);
+    }
+}
+
 void idlePlayersAtDialogueStart(void dialogue)
 {
     if(!openborvariant("in_level") || openborvariant("game_paused") || !dialogue) return;

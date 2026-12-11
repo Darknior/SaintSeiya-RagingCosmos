@@ -99,7 +99,7 @@ load aldebaran_idle
 
 icon         data/chars/aldebaran/palettes/icon1.png
 iconpain         data/chars/aldebaran/palettes/iconpain.png
-icondie         data/chars/aldebaran/palettes/icondie.png
+icondie         data/chars/aldebaran/palettes/icon1.png
 palette      data/chars/aldebaran/palettes/palette1.png
 #remap       data/chars/aldebaran/palettes/palettes/palette1.png  # 14 Possible MAX
 

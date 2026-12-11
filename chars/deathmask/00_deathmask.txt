@@ -94,7 +94,7 @@ load deathmask_idle
 
 icon         data/chars/deathmask/palettes/icon1.png
 iconpain         data/chars/deathmask/palettes/iconpain.png
-icondie         data/chars/deathmask/palettes/icondie.png
+icondie         data/chars/deathmask/palettes/icon1.png
 palette      data/chars/deathmask/palettes/palette1.png
 #remap       data/chars/deathmask/palettes/palettes/palette1.png  # 14 Possible MAX
 
