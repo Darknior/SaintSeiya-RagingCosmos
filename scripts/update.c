@@ -58,11 +58,11 @@ void ondestroy(){
     void Loading4 = getglobalvar("Loading4");
     void Loading5 = getglobalvar("Loading5");
 
-    free(Loading1);
-    free(Loading2);
-    free(Loading3);
-    free(Loading4);
-    free(Loading5);
+    if(typeof(Loading1) == openborconstant("VT_PTR") && Loading1 != NULL())free(Loading1);
+    if(typeof(Loading2) == openborconstant("VT_PTR") && Loading2 != NULL())free(Loading2);
+    if(typeof(Loading3) == openborconstant("VT_PTR") && Loading3 != NULL())free(Loading3);
+    if(typeof(Loading4) == openborconstant("VT_PTR") && Loading4 != NULL())free(Loading4);
+    if(typeof(Loading5) == openborconstant("VT_PTR") && Loading5 != NULL())free(Loading5);
 
     setglobalvar("Loading1", NULL());
     setglobalvar("Loading2", NULL());

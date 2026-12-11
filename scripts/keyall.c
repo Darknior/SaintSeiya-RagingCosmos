@@ -17,10 +17,10 @@ void menuSelect(int player)
 		void preview=liveEntity(getglobalvar("previewEntity"+player));
         if(preview==NULL())return;
         if(getentityvar(preview,"selection_preview")==player+1){
-			void ani = getentityproperty(preview, "animationID");
+
 
 			//THE CURRENT HIGHLIGHTED CHARACTER IS NOT CONFIRMED YET?? EXECUTE ALL TASKS BELOW
-			if(ani != openborconstant("ANI_PICK")){
+			if(!getentityvar(preview, "selection_confirmed")){
 				float time	= openborvariant("elapsed_time"); //CURRENT TIME
 				int column	= getglobalvar("previewCol"+player); //DEFAULT COLUMN VALUE
 				int line	= getglobalvar("previewLine"+player); //DEFAULT LINE VALUE
@@ -71,9 +71,9 @@ void changeModel(int player, void preview)
 {//Change model preview according to player changes
 	
 	if(preview != NULL()){
-		void ani = getentityproperty(preview, "animationID");
+
 		
-		if(ani != openborconstant("ANI_PICK")){ //THE CURRENT HIGHLIGHTED CHARACTER IS NOT CONFIRMED YET?? EXECUTE ALL TASKS BELOW
+		if(!getentityvar(preview, "selection_confirmed")){ //THE CURRENT HIGHLIGHTED CHARACTER IS NOT CONFIRMED YET?? EXECUTE ALL TASKS BELOW
 
 			//USED TO TRANSLATE MODELS - STORY MODE
 			if(openborvariant("current_set") <= 2){
@@ -96,7 +96,8 @@ void changeModel(int player, void preview)
 				playerkeys(player, 1, "movedown")	){
 
 				changeentityproperty(preview, "model", getglobalvar("previewModel"+player), 1);
-				changeentityproperty(preview, "animation", openborconstant("ANI_SELECT"));
+				changeentityproperty(preview, "map", 0);
+				changeentityproperty(preview, "animation", openborconstant("ANI_IDLE"));
 			}
 		}
 	}

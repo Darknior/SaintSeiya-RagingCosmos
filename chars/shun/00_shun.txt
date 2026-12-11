@@ -113,55 +113,67 @@ anim waiting # Animation d'attente dans l'écran de sélection
     loop     1
     delay 40
     offset   35 229
-    frame    data/chars/shun/waiting1.png
-    frame    data/chars/shun/waiting2.png
-    frame    data/chars/shun/waiting3.png
-    frame    data/chars/shun/waiting2.png
+    frame    data/chars/shun/select-centered/waiting1.png
+    frame    data/chars/shun/select-centered/waiting2.png
+    frame    data/chars/shun/select-centered/waiting3.png
+    frame    data/chars/shun/select-centered/waiting2.png
 
 anim select # Personnage sélectionné
     delay 12
-    offset   35 229
-    sound    data/sounds/silence.wav
+    offset   61 229
     frame    data/chars/shun/select/select1.png
+    offset   64 229
     frame    data/chars/shun/select/select2.png
+    offset   77 229
     frame    data/chars/shun/select/select3.png
-    frame    data/chars/shun/select/select4.png
-    frame    data/chars/shun/select/select5.png
-    frame    data/chars/shun/select/select6.png
-    frame    data/chars/shun/select/select7.png
-    frame    data/chars/shun/select/select8.png
-    frame    data/chars/shun/select/select9.png
-    frame    data/chars/shun/select/select10.png
-    frame    data/chars/shun/select/select11.png
-    frame    data/chars/shun/select/select12.png
-    frame    data/chars/shun/select/select13.png
-    frame    data/chars/shun/select/select14.png
-    frame    data/chars/shun/select/select15.png
-    frame    data/chars/shun/select/select16.png
-    frame    data/chars/shun/select/select17.png
-    frame    data/chars/shun/select/select18.png
-    frame    data/chars/shun/select/select19.png
-    frame    data/chars/shun/select/select20.png
-    frame    data/chars/shun/select/select21.png
-    frame    data/chars/shun/select/select22.png
-    frame    data/chars/shun/select/select23.png
-    frame    data/chars/shun/select/select24.png
-    frame    data/chars/shun/select/select25.png
-    frame    data/chars/shun/select/select26.png
-    frame    data/chars/shun/select/select27.png
-    frame    data/chars/shun/select/select28.png
-    frame    data/chars/shun/select/select29.png
-    frame    data/chars/shun/select/select30.png
-    frame    data/chars/shun/select/select31.png
-    frame    data/chars/shun/select/select32.png
-    frame    data/chars/shun/select/select33.png
-    frame    data/chars/shun/select/select34.png
+    offset   35 229
+    frame    data/chars/shun/select-centered/select4.png
+    frame    data/chars/shun/select-centered/select5.png
+    frame    data/chars/shun/select-centered/select6.png
+    frame    data/chars/shun/select-centered/select7.png
+    offset   37 229
+    frame    data/chars/shun/select-stable/select8.png
+    offset   38 229
+    frame    data/chars/shun/select-stable/select9.png
+    offset   35 229
+    frame    data/chars/shun/select-stable/select10.png
+    frame    data/chars/shun/select-stable/select11.png
+    offset   37 229
+    frame    data/chars/shun/select-stable/select12.png
+    frame    data/chars/shun/select-stable/select13.png
+    frame    data/chars/shun/select-stable/select14.png
+    sound    data/chars/shun/sounds/select-armor-4-1.wav
+    frame    data/chars/shun/select-stable/select15.png
+    frame    data/chars/shun/select-stable/select16.png
+    frame    data/chars/shun/select-stable/select17.png
+    sound    data/chars/shun/sounds/select-armor-4-3.wav
+    frame    data/chars/shun/select-stable/select18.png
+    frame    data/chars/shun/select-stable/select19.png
+    frame    data/chars/shun/select-stable/select20.png
+    sound    data/chars/shun/sounds/select-armor-4-2.wav
+    frame    data/chars/shun/select-stable/select21.png
+    frame    data/chars/shun/select-stable/select22.png
+    frame    data/chars/shun/select-stable/select23.png
+    frame    data/chars/shun/select-stable/select24.png
+    frame    data/chars/shun/select-stable/select25.png
+    frame    data/chars/shun/select-stable/select26.png
+    sound    data/chars/shun/sounds/select-armor-4-3.wav
+    frame    data/chars/shun/select-stable/select27.png
+    frame    data/chars/shun/select-stable/select28.png
+    frame    data/chars/shun/select-stable/select29.png
+    frame    data/chars/shun/select-stable/select30.png
+    frame    data/chars/shun/select-stable/select31.png
+    frame    data/chars/shun/select-stable/select32.png
+    frame    data/chars/shun/select-stable/select33.png
+    frame    data/chars/shun/select-stable/select34.png
     frame    data/chars/shun/select/select35.png
     frame    data/chars/shun/select/select36.png
+    sound    data/chars/shun/sounds/select-armor-4-5.wav
     frame    data/chars/shun/select/select37.png
     frame    data/chars/shun/select/select38.png
     frame    data/chars/shun/select/select39.png
     frame    data/chars/shun/select/select40.png
+    offset   38 229
     frame    data/chars/shun/select/select41.png
     frame    data/chars/shun/select/select42.png
     frame    data/chars/shun/select/select42.png

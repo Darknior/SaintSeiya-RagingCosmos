@@ -115,46 +115,58 @@ anim waiting # Animation d'attente dans l'écran de sélection
     loop     1
     delay    60
     offset   36 211
-    frame    data/chars/shiryu/waiting1.png
-    frame    data/chars/shiryu/waiting2.png
+    frame    data/chars/shiryu/select-centered/waiting1.png
+    frame    data/chars/shiryu/select-centered/waiting2.png
 
 anim select  # Personnage sélectionné
     delay    12
     offset   36 211
-    sound    data/sounds/silence.wav
-    frame    data/chars/shiryu/select/select1.png
-    frame    data/chars/shiryu/select/select2.png
-    frame    data/chars/shiryu/select/select3.png
+    frame    data/chars/shiryu/select-centered/select1.png
+    frame    data/chars/shiryu/select-centered/select2.png
+    frame    data/chars/shiryu/select-centered/select3.png
+    offset   38 211
     frame    data/chars/shiryu/select/select4.png
+    offset   39 211
     frame    data/chars/shiryu/select/select5.png
+    offset   38 211
     frame    data/chars/shiryu/select/select6.png
     frame    data/chars/shiryu/select/select7.png
     frame    data/chars/shiryu/select/select8.png
-    frame    data/chars/shiryu/select/select9.png
-    frame    data/chars/shiryu/select/select10.png
-    frame    data/chars/shiryu/select/select11.png
-    frame    data/chars/shiryu/select/select12.png
-    frame    data/chars/shiryu/select/select13.png
-    frame    data/chars/shiryu/select/select14.png
-    frame    data/chars/shiryu/select/select15.png
-    frame    data/chars/shiryu/select/select16.png
-    frame    data/chars/shiryu/select/select17.png
-    frame    data/chars/shiryu/select/select18.png
-    frame    data/chars/shiryu/select/select19.png
-    frame    data/chars/shiryu/select/select20.png
-    frame    data/chars/shiryu/select/select21.png
-    frame    data/chars/shiryu/select/select22.png
+    frame    data/chars/shiryu/select-stable/select9.png
+    frame    data/chars/shiryu/select-stable/select10.png
+    frame    data/chars/shiryu/select-stable/select11.png
+    frame    data/chars/shiryu/select-stable/select12.png
+    frame    data/chars/shiryu/select-stable/select13.png
+    frame    data/chars/shiryu/select-stable/select14.png
+    frame    data/chars/shiryu/select-stable/select15.png
+    frame    data/chars/shiryu/select-stable/select16.png
+    offset   59 211
+    frame    data/chars/shiryu/select-stable/select17.png
+    offset   40 211
+    sound    data/chars/shiryu/sounds/select-armor-4-1.wav
+    frame    data/chars/shiryu/select-stable/select18.png
+    offset   39 211
+    frame    data/chars/shiryu/select-stable/select19.png
+    frame    data/chars/shiryu/select-stable/select20.png
+    sound    data/chars/shiryu/sounds/select-armor-4-4.wav
+    frame    data/chars/shiryu/select-stable/select21.png
+    frame    data/chars/shiryu/select-stable/select22.png
     frame    data/chars/shiryu/select/select23.png
+    sound    data/chars/shiryu/sounds/select-armor-4-3.wav
     frame    data/chars/shiryu/select/select24.png
     frame    data/chars/shiryu/select/select25.png
     frame    data/chars/shiryu/select/select26.png
+    sound    data/chars/shiryu/sounds/select-armor-4-5.wav
     frame    data/chars/shiryu/select/select27.png
     frame    data/chars/shiryu/select/select28.png
     frame    data/chars/shiryu/select/select29.png
     frame    data/chars/shiryu/select/select30.png
+    sound    data/chars/shiryu/sounds/select-armor-4-6.wav
     frame    data/chars/shiryu/select/select31.png
     frame    data/chars/shiryu/select/select32.png
+    offset   69 211
     frame    data/chars/shiryu/select/select33.png
+    offset   55 211
     frame    data/chars/shiryu/select/select34.png
     frame    data/chars/shiryu/select/select35.png
     frame    data/chars/shiryu/select/select35.png

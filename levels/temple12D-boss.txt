@@ -3,18 +3,11 @@ loadingbg		data/sprites/loading/loading_temple12.png 1 -51 405 460 999 999 0
 
 music           data/music/cancer.ogg
 
-# Shorter 1200x484
-background      data/bgs/temple12D-boss/temple12_back.png      0.4 1 0 0 0 0 1 1 1 0
-
-panel           data/bgs/temple12D-boss/temple12_ground.png
-
-# 1400x484
-fglayer         data/bgs/temple12D-boss/fogYellow.png         100  0.1 0 -20 0 0 0  1  1 0 1   1 5 30 0.7 0 
-fglayer         data/bgs/temple12D-boss/RosesPetals.png         100  0.1 0 -20 0 0 0  1  1 0 1   1 5 30 0.7 0 
-fglayer         data/bgs/temple12D-boss/fogOrange.png       -150 -0.4 0   0 0 0 0 -1 -1 1 1   1 5 30 0.5 0
-fglayer         data/bgs/temple12D-boss/fogOrange.png        -25 -0.4 0   0 0 0 0 -1 -1 1 1   1 5 30 0.5 0
-
-#frontpanel      data/bgs/temple12D-boss/columns/temple12_columns.png
+background      data/bgs/temple12D-boss/pisces-carved-gallery.png 0.0 1 0 0 0 0 1 1 1 0 0 0 0 0 0 0
+bglayer         data/bgs/temple12D-boss/pisces-petals-far.png 0.58 1 -350 0 0 0 -1 1 1 0 0 0 0 0 0.8 0
+panel           data/bgs/temple12D-boss/pisces-marble-floor.png
+fglayer         data/bgs/temple12D-boss/pisces-petals-near.png 110 0.12 0 0 0 0 0 -1 1 1 1 0 0 0 0 1.6 0
+bgspeed         -1 0
 
 order           a
 direction       both
@@ -64,16 +57,6 @@ coords          0 0
 at              0
 spawn           temple12_Roses03
 flip            1
-coords          0 0
-at              0
-
-
-
-#-- LEVEL ANIMATIONS -----------------------
-
-load temple12_columns 3
-
-spawn           temple12_columns
 coords          0 0
 at              0
 

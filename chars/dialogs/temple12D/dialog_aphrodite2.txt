@@ -25,7 +25,7 @@ anim idle
 	@cmd setVar "line4" "heart's blood and kill you!"
 	@cmd setVar "portraitName" "aphrodite1"
 	@cmd setVar "portraitSide" "right"
-	delay 500
+	delay 100
 	sound	data/chars/dialogs/temple12D/voices-ja/aphrodite2-01-aphrodite.wav
 	frame	data/chars/dialogs/textbox.png
 

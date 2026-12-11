@@ -118,64 +118,152 @@ anim waiting # Animation d'attente dans l'écran de sélection
     loop     1
     delay    40
     offset   35 226
-    frame    data/chars/seiya/waiting1.png
-    frame    data/chars/seiya/waiting2.png
+    frame    data/chars/seiya/select-centered/waiting1.png
+    frame    data/chars/seiya/select-centered/waiting2.png
 
 anim select  # Personnage sélectionné
-    delay    12
     offset   35 226
-    sound    data/chars/seiya/sounds/select-long.wav
-    frame    data/chars/seiya/select/select1.png
-    frame    data/chars/seiya/select/select2.png
-    frame    data/chars/seiya/select/select3.png
-    frame    data/chars/seiya/select/select4.png
-    frame    data/chars/seiya/select/select5.png
-    frame    data/chars/seiya/select/select6.png
-    frame    data/chars/seiya/select/select7.png
-    frame    data/chars/seiya/select/select8.png
-    frame    data/chars/seiya/select/select9.png
-    frame    data/chars/seiya/select/select10.png
-    frame    data/chars/seiya/select/select11.png
-    frame    data/chars/seiya/select/select12.png
-    frame    data/chars/seiya/select/select13.png
-    frame    data/chars/seiya/select/select14.png
-    frame    data/chars/seiya/select/select15.png
+    delay    13
+    offset   36 226
+    frame    data/chars/seiya/select-centered/select1.png
+    delay    14
+    offset   80 226
+    frame    data/chars/seiya/select-stable/select2.png
+    delay    13
+    offset   65 226
+    frame    data/chars/seiya/select-stable/select3.png
+    offset   57 226
+    frame    data/chars/seiya/select-stable/select4.png
+    delay    14
+    offset   57 226
+    frame    data/chars/seiya/select-stable/select5.png
+    delay    13
+    offset   32 226
+    frame    data/chars/seiya/select-centered/select6.png
+    offset   37 226
+    frame    data/chars/seiya/select-centered/select7.png
+    delay    14
+    offset   37 226
+    frame    data/chars/seiya/select-centered/select8.png
+    delay    13
+    offset   37 226
+    frame    data/chars/seiya/select-centered/select9.png
+    offset   37 226
+    frame    data/chars/seiya/select-centered/select10.png
+    delay    14
+    offset   37 226
+    frame    data/chars/seiya/select-centered/select11.png
+    delay    13
+    offset   37 226
+    frame    data/chars/seiya/select-centered/select12.png
+    offset   37 226
+    frame    data/chars/seiya/select-centered/select13.png
+    delay    14
+    offset   37 226
+    frame    data/chars/seiya/select-centered/select14.png
+    delay    13
+    offset   37 226
+    frame    data/chars/seiya/select-centered/select15.png
+    sound    data/chars/seiya/sounds/select-box-open.wav
+    offset   65 226
     frame    data/chars/seiya/select/select16.png
+    delay    14
+    offset   66 226
     frame    data/chars/seiya/select/select17.png
+    delay    13
+    offset   67 226
     frame    data/chars/seiya/select/select18.png
+    delay    50
+    offset   67 226
     frame    data/chars/seiya/select/select19.png
+    delay    13
+    offset   67 226
     frame    data/chars/seiya/select/select20.png
-    frame    data/chars/seiya/select/select21.png
-    frame    data/chars/seiya/select/select22.png
-    frame    data/chars/seiya/select/select23.png
-    frame    data/chars/seiya/select/select24.png
-    frame    data/chars/seiya/select/select25.png
-    frame    data/chars/seiya/select/select26.png
-    frame    data/chars/seiya/select/select27.png
-    frame    data/chars/seiya/select/select28.png
-    frame    data/chars/seiya/select/select29.png
+    delay    14
+    offset   66 226
+    frame    data/chars/seiya/select-stable/select21.png
+    delay    13
+    offset   65 226
+    frame    data/chars/seiya/select-stable/select22.png
+    offset   65 226
+    frame    data/chars/seiya/select-stable/select23.png
+    delay    14
+    offset   65 226
+    frame    data/chars/seiya/select-stable/select24.png
+    delay    50
+    sound    data/chars/seiya/sounds/select-armor-split.wav
+    offset   65 226
+    frame    data/chars/seiya/select-stable/select25.png
+    delay    15
+    offset   65 226
+    frame    data/chars/seiya/select-stable/select26.png
+    offset   65 226
+    frame    data/chars/seiya/select-stable/select27.png
+    offset   66 226
+    frame    data/chars/seiya/select-stable/select28.png
+    offset   68 226
+    frame    data/chars/seiya/select-stable/select29.png
+    offset   66 226
     frame    data/chars/seiya/select/select30.png
+    offset   71 226
     frame    data/chars/seiya/select/select31.png
+    offset   74 226
     frame    data/chars/seiya/select/select32.png
+    delay    25
+    sound    data/chars/seiya/sounds/select-armor-lock.wav
+    offset   72 226
     frame    data/chars/seiya/select/select33.png
+    delay    33
+    offset   71 226
     frame    data/chars/seiya/select/select34.png
+    offset   72 226
     frame    data/chars/seiya/select/select35.png
+    delay    25
+    sound    data/chars/seiya/sounds/select-armor-lock.wav
+    offset   69 226
     frame    data/chars/seiya/select/select36.png
+    offset   71 226
     frame    data/chars/seiya/select/select37.png
+    offset   74 226
     frame    data/chars/seiya/select/select38.png
+    delay    34
+    offset   71 226
     frame    data/chars/seiya/select/select39.png
+    delay    33
+    sound    data/chars/seiya/sounds/select-armor-lock.wav
+    offset   69 226
     frame    data/chars/seiya/select/select40.png
+    offset   71 226
     frame    data/chars/seiya/select/select41.png
+    delay    25
+    offset   68 226
     frame    data/chars/seiya/select/select42.png
+    delay    34
+    sound    data/chars/seiya/sounds/select-armor-lock.wav
+    offset   69 226
     frame    data/chars/seiya/select/select43.png
+    delay    33
+    offset   74 226
     frame    data/chars/seiya/select/select44.png
+    delay    30
+    sound    data/chars/seiya/sounds/select-armor-lock.wav
+    offset   69 226
     frame    data/chars/seiya/select/select45.png
+    delay    10
+    offset   69 226
     frame    data/chars/seiya/select/select46.png
+    offset   70 226
     frame    data/chars/seiya/select/select47.png
+    offset   67 226
     frame    data/chars/seiya/select/select48.png
+    offset   70 226
     frame    data/chars/seiya/select/select49.png
+    offset   73 226
     frame    data/chars/seiya/select/select50.png
+    delay    25
+    offset   70 226
     frame    data/chars/seiya/select/select51.png
+    offset   70 226
     frame    data/chars/seiya/select/select51.png
 
 

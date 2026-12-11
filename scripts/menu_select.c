@@ -10,12 +10,58 @@ void main()
             int clock = 0;
             if(getglobalvar("ss_cursor_clock") != NULL()){clock = getglobalvar("ss_cursor_clock");}
             setglobalvar("ss_cursor_clock", (clock + 1) % 96);
+            drawBlueSelectionFrames(self);
             drawStory();
         }
 	}
 	
 	if(!openborvariant("in_selectscreen")){expireEntity(self);}
 
+}
+
+void drawBlueSelectionStrip(void sprite, int dx, int dy,
+                            int left, int top, int right, int bottom)
+{
+    changedrawmethod(NULL(), "clip", left + dx, top + dy, right - left, bottom - top);
+    drawsprite(sprite, dx, dy, -1999);
+}
+
+void drawBlueSelectionFrames(void self)
+{
+    void sprite = getentityproperty(self, "sprite");
+    if(sprite == NULL())return;
+
+    // Reuse the animated sky inside 2P, keeping each slot's gold trim and badge.
+    changedrawmethod(NULL(), "reset", 1);
+    changedrawmethod(NULL(), "enabled", 1);
+    int slot;
+    for(slot = 0; slot < 4; slot++){
+        if(slot == 1)continue;
+        int dx = 0;
+        int dy = 0;
+        if(slot >= 2)dx = 648;
+        if(!(slot % 2))dy = -208;
+
+        drawBlueSelectionStrip(sprite, dx, dy, 58, 256, 80, 259);
+        drawBlueSelectionStrip(sprite, dx, dy, 143, 256, 160, 259);
+        drawBlueSelectionStrip(sprite, dx, dy, 52, 259, 84, 264);
+        drawBlueSelectionStrip(sprite, dx, dy, 136, 259, 165, 264);
+        drawBlueSelectionStrip(sprite, dx, dy, 46, 264, 94, 268);
+        drawBlueSelectionStrip(sprite, dx, dy, 126, 264, 170, 268);
+        drawBlueSelectionStrip(sprite, dx, dy, 44, 268, 104, 272);
+        drawBlueSelectionStrip(sprite, dx, dy, 116, 268, 175, 272);
+        drawBlueSelectionStrip(sprite, dx, dy, 41, 272, 177, 276);
+        drawBlueSelectionStrip(sprite, dx, dy, 38, 276, 179, 392);
+        drawBlueSelectionStrip(sprite, dx, dy, 39, 392, 177, 398);
+        drawBlueSelectionStrip(sprite, dx, dy, 43, 398, 173, 404);
+        drawBlueSelectionStrip(sprite, dx, dy, 47, 404, 169, 411);
+        drawBlueSelectionStrip(sprite, dx, dy, 51, 411, 165, 419);
+        drawBlueSelectionStrip(sprite, dx, dy, 54, 419, 102, 423);
+        drawBlueSelectionStrip(sprite, dx, dy, 116, 419, 160, 423);
+        drawBlueSelectionStrip(sprite, dx, dy, 60, 423, 99, 427);
+        drawBlueSelectionStrip(sprite, dx, dy, 119, 423, 155, 427);
+    }
+    changedrawmethod(NULL(), "reset", 1);
 }
 
 void drawStory()
@@ -45,6 +91,67 @@ void drawStory()
 	}
 }
 
+void placeSelectionPreview(void preview, int slot, void hero)
+{
+    int x = 106;
+    int y = 146;
+    if(slot >= 2)x = 757;
+    if(slot % 2)y = 355;
+
+    // Center the idle silhouette, then match the victory feet to it.
+    int victory = getentityproperty(preview, "animationID") == openborconstant("ANI_VICTORY");
+    int dx = 0;
+    int dy = 56;
+    if(hero == "seiya"){
+        dx = -1; dy = 54;
+        if(victory){dx = 18; dy = 48;}
+    }else if(hero == "shiryu"){
+        dx = -5; dy = 59;
+        if(victory){dx = 1; dy = 58;}
+    }else if(hero == "hyoga"){
+        dx = 0; dy = 55;
+        if(victory){dx = -6; dy = 56;}
+    }else if(hero == "shun"){
+        dx = -7; dy = 51;
+        if(victory)dy = 55;
+    }else if(hero == "ikki"){
+        dx = -1; dy = 62;
+        if(victory)dx = 0;
+    }
+    if(slot >= 2)dx = -dx;
+    x += dx;
+    y += dy;
+    changeentityproperty(preview, "position", x, y, 0);
+}
+
+void flashConfirmedPreview(void preview, int start)
+{
+    int now = openborvariant("ticks");
+    if(start){
+        setentityvar(preview, "selection_flash_until", now + 110);
+        setentityvar(preview, "selection_flash_draw_enabled", getdrawmethod(preview, "enabled"));
+        changedrawmethod(preview, "enabled", 1);
+        changedrawmethod(preview, "fillcolor", rgbcolor(255, 255, 255));
+        return;
+    }
+    void until = getentityvar(preview, "selection_flash_until");
+    if(until == NULL() || now < until)return;
+    changedrawmethod(preview, "fillcolor", 0);
+    changedrawmethod(preview, "enabled", getentityvar(preview, "selection_flash_draw_enabled"));
+    setentityvar(preview, "selection_flash_until", NULL());
+    setentityvar(preview, "selection_flash_draw_enabled", NULL());
+}
+
+void playSelectionVictorySound(void hero)
+{
+    void filename = "select-victory.wav";
+    int sample = loadsample("data/chars/" + hero + "/sounds/" + filename);
+    if(sample >= 0){
+        int volume = openborvariant("effectvol");
+        playsample(sample, 0, volume, volume, 100, 0);
+    }
+}
+
 void storyInfo(void vName, int pIndex)
 {//Script used to reduce code size
 
@@ -59,15 +166,12 @@ void storyInfo(void vName, int pIndex)
             if(getentityvar(previewEntity,"selection_preview")!=pIndex+1)previewEntity=NULL();
         }
         if(previewEntity==NULL())setglobalvar("previewEntity"+pIndex,NULL());
-		void str;
-		float hRes	= openborvariant("hresolution")+1;
 		int xCol	= 719;	//X DIFERRENCE BETWEEN PLAYERS COLUMNS
 		int yLine	= 182;	//X DIFERRENCE BETWEEN PLAYERS LINES
 		int aniDif	= 4;	//DIFFERENCE BETWEEN "FOLLOW" ANIMATIONS (EX: FOLLOW1, FOLLOW2, FOLLOW3, ETC...)
 
 		//GET THE CURRENT ANIMATION OF THE HIGHLIGHTED/SELECTED CHARACTER
-		void aniPrev	= getentityproperty(previewEntity, "animationID");
-		void aniDef		= getentityproperty(getglobalvar("defaultEntity"+pIndex), "animationID");
+        void nativePreview = liveEntity(getglobalvar("defaultEntity"+pIndex));
 		int pNumber		= pIndex+1;
 
 		//CALCULATE LINES AND COLUMNS FOR MODEL PREVIEW POSITION
@@ -88,12 +192,14 @@ void storyInfo(void vName, int pIndex)
 			changeentityproperty(previewEntity, "type", openborconstant("TYPE_NPC"));
 			changeentityproperty(previewEntity, "position", xPrev, yPrev, 0);
 			changeentityproperty(previewEntity, "direction", facing);
-			changeentityproperty(previewEntity, "animation", openborconstant("ANI_SELECT"));
-			changeentityproperty(previewEntity, "map", pIndex);
-			setglobalvar("previewMap"+pIndex, pIndex);
+			changeentityproperty(previewEntity, "animation", openborconstant("ANI_IDLE"));
+			changeentityproperty(previewEntity, "map", 0);
 			setentityvar(previewEntity, "selection_preview", pIndex+1);
 			setglobalvar("previewEntity"+pIndex, previewEntity);
 		}
+
+        placeSelectionPreview(previewEntity, pIndex, vName);
+        flashConfirmedPreview(previewEntity, 0);
 
 		//SPAWN CURSOR BY THE FIRST TIME
 		if(getlocalvar("cursor"+pNumber) == NULL()){
@@ -117,43 +223,43 @@ void storyInfo(void vName, int pIndex)
 			if(vName == "ikki"){	changeentityproperty(getlocalvar("cursor"+pNumber), "position", 513, 318, 0);}
 		}
 
-		//CALCULATE LINES AND COLUMNS FOR CHARACTER'S INFO POSITION
-		int xName	= 80;			//X POSITION FOR THE MODEL NAME
-		int yName	= 215;			//Y POSITION FOR THE MODEL NAME
-		int xDif	= 160;			//DIFFERENCE BETWEEN COLUMNS
-		int yDif	= 37;			//Y DIFFERENCE FROM PLAYER NUMBER TO PLAYER NAME
-		int font0	= 0;			//ATTRIBUTES NAME FONT
+        int nameCenterX = 106;
+        int nameY = 64;
+        if(pIndex >= 2)nameCenterX = 757;
+        if(pIndex % 2)nameY = 273;
+        int nameFont = 1;
+        void label = nativeDisplayName(vName);
+        drawstring(nameCenterX - strwidth(label, nameFont) / 2, nameY, nameFont, label);
 
-		//SMALL LEFT ALIGNMENT FOR PLAYERS 3 AND 4
-		if(pNumber == 3 || pNumber == 4){xName = xName+1;}
-		
-		//DRAW CHARACTER'S INFO
-		str = nativeDisplayName(vName);
-		if(pNumber == 1){drawstring(xName-(strwidth(str, font0)/2), yName, font0, str);}
-		if(pNumber == 2){drawstring(xName-(strwidth(str, font0)/2), yName+yDif, font0, str);}
-		if(pNumber == 3){drawstring(hRes-xName-(strwidth(str, font0)/2), yName, font0, str);}
-		if(pNumber == 4){drawstring(hRes-xName-(strwidth(str, font0)/2), yName+yDif, font0, str);}
-		
-		//THE CURRENT HIGHLIGHTED CHARACTER IS NOT CONFIRMED YET?? EXECUTE ALL TASKS BELOW
-		if(aniPrev != openborconstant("ANI_PICK")){
+        if(nativePreview == NULL() ||
+           getentityproperty(nativePreview, "animationID") != openborconstant("ANI_PICK")){
+            drawCursorPulse(vName, pNumber);
+            return;
+        }
 
-			// Draw the highlighted cursor directly, independently of entity animation.
-            if(aniDef != openborconstant("ANI_PICK")){
-                drawCursorPulse(vName, pNumber);
+        int state = getentityvar(previewEntity, "selection_confirmed");
+        if(!state){
+            void selectedCursor = getlocalvar("cursor"+pNumber);
+            if(selectedCursor != NULL()){
+                changeentityproperty(selectedCursor, "animation", openborconstant("ANI_FOLLOW"+(pNumber+aniDif)));
             }
+            changeplayerproperty(pIndex, "name", vName);
+            setentityvar(previewEntity, "selection_confirmed", 1);
+            changeentityproperty(previewEntity, "animation", openborconstant("ANI_VICTORY"));
+            placeSelectionPreview(previewEntity, pIndex, vName);
+            flashConfirmedPreview(previewEntity, 1);
+            playSelectionVictorySound(vName);
+        }else if(state == 2){
+            return;
+        }else if(!getentityproperty(previewEntity, "animating")){
+            changeentityproperty(nativePreview, "aiflag", "animating", 0);
+            setentityvar(previewEntity, "selection_confirmed", 2);
+            return;
+        }
 
-            //MAKE CHOSEN EFFECT WHEN THE HERO IS SELECTED
-			if(aniDef == openborconstant("ANI_PICK")){
-				if(getentityproperty(getlocalvar("cursor"+pNumber), "animationID") != openborconstant("ANI_FOLLOW"+(pNumber+aniDif))){
-					changeentityproperty(getlocalvar("cursor"+pNumber), "animation", openborconstant("ANI_FOLLOW"+(pNumber+aniDif)));
-				}
-
-				//USED TO CONFIRM THE SELECTED CHARACTER AND CHANGE YOUR DEFAULT NAME/MODEL
-				//CHANGE ANIMATION AND PLAYER NAME IF THE HIGHLIGHTED CHARACTER IS CHOSEN
-				changeplayerproperty(pIndex, "name", getglobalvar("previewModel"+pIndex));
-				changeentityproperty(getglobalvar("previewEntity"+pIndex), "animation", openborconstant("ANI_PICK"));
-			}
-		}
+        // Hold the native confirmation while the visible victory finishes.
+        int now = openborvariant("elapsed_time");
+        changeentityproperty(nativePreview, "nextanim", now + 100);
 	}
 }
 

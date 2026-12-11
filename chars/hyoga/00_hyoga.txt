@@ -122,63 +122,95 @@ anim waiting # Animation d'attente dans l'écran de sélection
     loop 1
     delay    40
     offset   35 226
-    frame    data/chars/hyoga/waiting1.png
-    frame    data/chars/hyoga/waiting2.png
-    frame    data/chars/hyoga/waiting3.png
-    frame    data/chars/hyoga/waiting4.png
+    frame    data/chars/hyoga/select-centered/waiting1.png
+    frame    data/chars/hyoga/select-centered/waiting2.png
+    frame    data/chars/hyoga/select-centered/waiting3.png
+    frame    data/chars/hyoga/select-centered/waiting4.png
 
 anim select  # Personnage sélectionné
     delay    12
     offset   35 226
-    sound    data/sounds/silence.wav
-    frame    data/chars/hyoga/select/select1.png
-    frame    data/chars/hyoga/select/select2.png
-    frame    data/chars/hyoga/select/select3.png
-    frame    data/chars/hyoga/select/select4.png
+    frame    data/chars/hyoga/select-centered/select1.png
+    frame    data/chars/hyoga/select-centered/select2.png
+    frame    data/chars/hyoga/select-centered/select3.png
+    frame    data/chars/hyoga/select-centered/select4.png
+    offset   44 226
     frame    data/chars/hyoga/select/select5.png
+    offset   67 226
     frame    data/chars/hyoga/select/select6.png
+    offset   76 226
     frame    data/chars/hyoga/select/select7.png
-    frame    data/chars/hyoga/select/select8.png
-    frame    data/chars/hyoga/select/select9.png
-    frame    data/chars/hyoga/select/select10.png
-    frame    data/chars/hyoga/select/select11.png
-    frame    data/chars/hyoga/select/select12.png
-    frame    data/chars/hyoga/select/select13.png
-    frame    data/chars/hyoga/select/select14.png
-    frame    data/chars/hyoga/select/select15.png
-    frame    data/chars/hyoga/select/select16.png
-    frame    data/chars/hyoga/select/select17.png
-    frame    data/chars/hyoga/select/select18.png
-    frame    data/chars/hyoga/select/select19.png
-    frame    data/chars/hyoga/select/select20.png
-    frame    data/chars/hyoga/select/select21.png
-    frame    data/chars/hyoga/select/select22.png
-    frame    data/chars/hyoga/select/select23.png
-    frame    data/chars/hyoga/select/select24.png
-    frame    data/chars/hyoga/select/select25.png
-    frame    data/chars/hyoga/select/select26.png
-    frame    data/chars/hyoga/select/select27.png
-    frame    data/chars/hyoga/select/select28.png
-    frame    data/chars/hyoga/select/select29.png
-    frame    data/chars/hyoga/select/select30.png
-    frame    data/chars/hyoga/select/select31.png
-    frame    data/chars/hyoga/select/select32.png
-    frame    data/chars/hyoga/select/select33.png
-    frame    data/chars/hyoga/select/select34.png
-    frame    data/chars/hyoga/select/select35.png
-    frame    data/chars/hyoga/select/select36.png
-    frame    data/chars/hyoga/select/select37.png
-    frame    data/chars/hyoga/select/select38.png
-    frame    data/chars/hyoga/select/select39.png
-    frame    data/chars/hyoga/select/select40.png
-    frame    data/chars/hyoga/select/select41.png
-    frame    data/chars/hyoga/select/select42.png
-    frame    data/chars/hyoga/select/select43.png
-    frame    data/chars/hyoga/select/select44.png
+    offset   35 226
+    frame    data/chars/hyoga/select-centered/select8.png
+    frame    data/chars/hyoga/select-centered/select9.png
+    frame    data/chars/hyoga/select-centered/select10.png
+    offset   64 226
+    frame    data/chars/hyoga/select-stable/select11.png
+    offset   46 226
+    frame    data/chars/hyoga/select-stable/select12.png
+    offset   43 226
+    frame    data/chars/hyoga/select-stable/select13.png
+    offset   65 226
+    frame    data/chars/hyoga/select-stable/select14.png
+    offset   45 226
+    frame    data/chars/hyoga/select-stable/select15.png
+    frame    data/chars/hyoga/select-stable/select16.png
+    frame    data/chars/hyoga/select-stable/select17.png
+    offset   38 226
+    sound    data/chars/hyoga/sounds/select-armor-4-1.wav
+    frame    data/chars/hyoga/select-stable/select18.png
+    offset   39 226
+    frame    data/chars/hyoga/select-stable/select19.png
+    frame    data/chars/hyoga/select-stable/select20.png
+    frame    data/chars/hyoga/select-stable/select21.png
+    offset   62 226
+    frame    data/chars/hyoga/select-stable/select22.png
+    sound    data/chars/hyoga/sounds/select-armor-4-3.wav
+    frame    data/chars/hyoga/select-stable/select23.png
+    frame    data/chars/hyoga/select-stable/select24.png
+    frame    data/chars/hyoga/select-stable/select25.png
+    frame    data/chars/hyoga/select-stable/select26.png
+    offset   42 226
+    sound    data/chars/hyoga/sounds/select-armor-4-3.wav
+    frame    data/chars/hyoga/select-stable/select27.png
+    frame    data/chars/hyoga/select-stable/select28.png
+    offset   43 226
+    frame    data/chars/hyoga/select-stable/select29.png
+    offset   39 226
+    frame    data/chars/hyoga/select-stable/select30.png
+    offset   60 226
+    sound    data/chars/hyoga/sounds/select-armor-4-4.wav
+    frame    data/chars/hyoga/select-stable/select31.png
+    offset   43 226
+    frame    data/chars/hyoga/select-stable/select32.png
+    offset   66 226
+    frame    data/chars/hyoga/select-stable/select33.png
+    frame    data/chars/hyoga/select-stable/select34.png
+    offset   45 226
+    frame    data/chars/hyoga/select-stable/select35.png
+    frame    data/chars/hyoga/select-stable/select36.png
+    offset   46 226
+    frame    data/chars/hyoga/select-stable/select37.png
+    frame    data/chars/hyoga/select-stable/select38.png
+    offset   42 226
+    sound    data/chars/hyoga/sounds/select-armor-4-5.wav
+    frame    data/chars/hyoga/select-stable/select39.png
+    frame    data/chars/hyoga/select-stable/select40.png
+    frame    data/chars/hyoga/select-stable/select41.png
+    offset   60 226
+    frame    data/chars/hyoga/select-stable/select42.png
+    offset   61 226
+    frame    data/chars/hyoga/select-stable/select43.png
+    offset   43 226
+    frame    data/chars/hyoga/select-stable/select44.png
+    sound    data/chars/hyoga/sounds/select-armor-4-6.wav
     frame    data/chars/hyoga/select/select45.png
     frame    data/chars/hyoga/select/select46.png
+    offset   38 226
     frame    data/chars/hyoga/select/select47.png
+    offset   83 226
     frame    data/chars/hyoga/select/select48.png
+    offset   60 226
     frame    data/chars/hyoga/select/select49.png
     frame    data/chars/hyoga/select/select50.png
     frame    data/chars/hyoga/select/select51.png

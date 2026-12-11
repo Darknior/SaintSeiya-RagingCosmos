@@ -116,58 +116,90 @@ anim waiting # Animation d'attente dans l'écran de sélection
     loop 1
     delay    40
     offset   60 226
-    frame    data/chars/ikki/waiting.png
+    frame    data/chars/ikki/select-centered/waiting.png
 
 anim select  # Personnage sélectionné
     delay    12
     offset   60 226
-    sound    data/sounds/silence.wav
-    frame    data/chars/ikki/select/select1.png
-    frame    data/chars/ikki/select/select2.png
+    frame    data/chars/ikki/select-centered/select1.png
+    frame    data/chars/ikki/select-centered/select2.png
+    offset   89 226
     frame    data/chars/ikki/select/select3.png
-    frame    data/chars/ikki/select/select4.png
-    frame    data/chars/ikki/select/select5.png
-    frame    data/chars/ikki/select/select6.png
-    frame    data/chars/ikki/select/select7.png
-    frame    data/chars/ikki/select/select8.png
-    frame    data/chars/ikki/select/select9.png
-    frame    data/chars/ikki/select/select10.png
-    frame    data/chars/ikki/select/select11.png
-    frame    data/chars/ikki/select/select12.png
-    frame    data/chars/ikki/select/select13.png
-    frame    data/chars/ikki/select/select14.png
-    frame    data/chars/ikki/select/select15.png
-    frame    data/chars/ikki/select/select16.png
-    frame    data/chars/ikki/select/select17.png
-    frame    data/chars/ikki/select/select18.png
-    frame    data/chars/ikki/select/select19.png
-    frame    data/chars/ikki/select/select20.png
-    frame    data/chars/ikki/select/select21.png
-    frame    data/chars/ikki/select/select22.png
-    frame    data/chars/ikki/select/select23.png
-    frame    data/chars/ikki/select/select24.png
-    frame    data/chars/ikki/select/select25.png
-    frame    data/chars/ikki/select/select26.png
-    frame    data/chars/ikki/select/select27.png
-    frame    data/chars/ikki/select/select28.png
-    frame    data/chars/ikki/select/select29.png
-    frame    data/chars/ikki/select/select30.png
-    frame    data/chars/ikki/select/select31.png
+    offset   60 226
+    frame    data/chars/ikki/select-centered/select4.png
+    frame    data/chars/ikki/select-centered/select5.png
+    frame    data/chars/ikki/select-centered/select6.png
+    frame    data/chars/ikki/select-stable/select7.png
+    offset   68 226
+    sound    data/chars/ikki/sounds/select-armor-190-3.wav
+    frame    data/chars/ikki/select-stable/select8.png
+    offset   69 226
+    frame    data/chars/ikki/select-stable/select9.png
+    offset   68 226
+    frame    data/chars/ikki/select-stable/select10.png
+    offset   66 226
+    frame    data/chars/ikki/select-stable/select11.png
+    frame    data/chars/ikki/select-stable/select12.png
+    frame    data/chars/ikki/select-stable/select13.png
+    offset   89 226
+    sound    data/chars/ikki/sounds/select-armor-190-3.wav
+    frame    data/chars/ikki/select-stable/select14.png
+    frame    data/chars/ikki/select-stable/select15.png
+    offset   69 226
+    frame    data/chars/ikki/select-stable/select16.png
+    offset   66 226
+    frame    data/chars/ikki/select-stable/select17.png
+    offset   87 226
+    frame    data/chars/ikki/select-stable/select18.png
+    offset   67 226
+    frame    data/chars/ikki/select-stable/select19.png
+    offset   65 226
+    frame    data/chars/ikki/select-stable/select20.png
+    frame    data/chars/ikki/select-stable/select21.png
+    offset   88 226
+    sound    data/chars/ikki/sounds/select-armor-190-4.wav
+    frame    data/chars/ikki/select-stable/select22.png
+    frame    data/chars/ikki/select-stable/select23.png
+    offset   68 226
+    frame    data/chars/ikki/select-stable/select24.png
+    frame    data/chars/ikki/select-stable/select25.png
+    offset   63 226
+    frame    data/chars/ikki/select-stable/select26.png
+    sound    data/chars/ikki/sounds/select-armor-190-3.wav
+    frame    data/chars/ikki/select-stable/select27.png
+    frame    data/chars/ikki/select-stable/select28.png
+    offset   84 226
+    frame    data/chars/ikki/select-stable/select29.png
+    frame    data/chars/ikki/select-stable/select30.png
+    offset   64 226
+    frame    data/chars/ikki/select-stable/select31.png
+    sound    data/chars/ikki/sounds/select-armor-190-3.wav
     frame    data/chars/ikki/select/select32.png
     frame    data/chars/ikki/select/select33.png
+    offset   62 226
     frame    data/chars/ikki/select/select34.png
+    offset   65 226
     frame    data/chars/ikki/select/select35.png
+    offset   61 226
     frame    data/chars/ikki/select/select36.png
+    offset   82 226
     frame    data/chars/ikki/select/select37.png
+    offset   63 226
     frame    data/chars/ikki/select/select38.png
+    offset   76 226
     frame    data/chars/ikki/select/select39.png
     frame    data/chars/ikki/select/select40.png
+    offset   67 226
     frame    data/chars/ikki/select/select41.png
     frame    data/chars/ikki/select/select42.png
     frame    data/chars/ikki/select/select43.png
+    offset   73 226
     frame    data/chars/ikki/select/select44.png
+    offset   74 226
     frame    data/chars/ikki/select/select45.png
+    offset   98 226
     frame    data/chars/ikki/select/select46.png
+    offset   73 226
     frame    data/chars/ikki/select/select47.png
     frame    data/chars/ikki/select/select48.png
     frame    data/chars/ikki/select/select49.png
@@ -179,6 +211,7 @@ anim select  # Personnage sélectionné
     frame    data/chars/ikki/select/select49.png
     frame    data/chars/ikki/select/select48.png
     frame    data/chars/ikki/select/select47.png
+    offset   98 226
     frame    data/chars/ikki/select/select46.png
 
 #// Static animations /////////////////////////////////////////////////

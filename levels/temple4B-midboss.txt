@@ -1,4 +1,5 @@
 noslow 1
+updatedscript data/bgs/temple4B-midboss/dialog_animations.c
 loadingbg		data/sprites/loading/loading_temple4.png 1 -51 405 460 999 999 0
 
 music           data/music/cancer.ogg
