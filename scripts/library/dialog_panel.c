@@ -88,7 +88,8 @@ void drawDialoguePanel(void key, void portraitName, int portraitOnLeft, int time
     if(paragraph == NULL())paragraph = a + "|" + b + "|" + c + "|" + d;
     paragraph = portraitName + "|" + paragraph;
     int now = openborvariant("elapsed_time");
-    int pageTime = openborvariant("game_speed") * 5;
+    int pageTime = openborvariant("game_speed");
+    if(getentityvar(self, "dialog_test_fast") != 1)pageTime *= 5;
     int pages = (count + 2) / 3;
     if(getentityvar(self, "dialog_paged_text") != paragraph){
         setentityvar(self, "dialog_paged_text", paragraph);

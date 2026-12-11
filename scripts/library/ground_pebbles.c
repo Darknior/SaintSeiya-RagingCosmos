@@ -1,4 +1,4 @@
-void drawGroundPebbles(int now, int top, int bottom, int count, void directory, int shadow)
+void drawGroundScatter(int now, int top, int bottom, int count, void directory, int shadow, void spritePrefix, float bounceScale, int followShake)
 {
     int shakeX = openborvariant("gfx_x_offset");
     int shakeY = openborvariant("gfx_y_offset");
@@ -28,11 +28,11 @@ void drawGroundPebbles(int now, int top, int bottom, int count, void directory, 
     int i;
     for(i = 0; i < count; i++){
         // Keep the scatter fixed in world coordinates between impacts.
-        int x = 14 + (i*173 + i*i*31) % 1172 - cameraX + shakeX;
+        int x = 14 + (i*173 + i*i*31) % 1172 - cameraX + shakeX * followShake;
         if(x < -11 || x > screenWidth + 11) continue;
 
         int depth = top + (i*67 + i*i*19) % (bottom-top);
-        int y = depth - cameraY + shakeY;
+        int y = depth - cameraY + shakeY * followShake;
         int near = depth > (top+bottom)/2;
         int shape = (i+trunc(i/11))%4 + 4*near;
         float flight = (seconds - (i%7)*0.012) / (0.25 + (i%4)*0.032);
@@ -40,13 +40,13 @@ void drawGroundPebbles(int now, int top, int bottom, int count, void directory, 
         int sideways = 0;
         if(flight > 0.0 && flight < 1.0 && i%5 != 0){
             float arc = 4.0 * flight * (1.0 - flight);
-            height = trunc(arc * (5 + i%8));
+            height = trunc(arc * (5 + i%8) * bounceScale);
             sideways = trunc(arc * ((i%5)-2));
         }
 
         void stone = getlocalvar("ground_pebble_" + shape);
         if(stone == NULL()){
-            stone = loadsprite(directory + "/pebble-" + shape + ".png");
+            stone = loadsprite(directory + "/" + spritePrefix + shape + ".png");
             if(stone == NULL()) continue;
             setlocalvar("ground_pebble_" + shape, stone);
         }
@@ -54,6 +54,11 @@ void drawGroundPebbles(int now, int top, int bottom, int count, void directory, 
         drawbox(x-2-near, y+1, 5+2*near, 1, layer, shadow, 6);
         drawsprite(stone, x-5+sideways, y-height-7, layer+1);
     }
+}
+
+void drawGroundPebbles(int now, int top, int bottom, int count, void directory, int shadow)
+{
+    drawGroundScatter(now, top, bottom, count, directory, shadow, "pebble-", 1.0, 1);
 }
 
 void freeGroundPebbles()

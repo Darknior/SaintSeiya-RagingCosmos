@@ -10,6 +10,7 @@ anim idle
     @script
     if(frame == 0){
         setentityvar(getlocalvar("self"), "keep_dialog_combatants", 1);
+        setentityvar(getlocalvar("self"), "dialog_test_fast", 1);
     }
     @end_script
 	loop	0

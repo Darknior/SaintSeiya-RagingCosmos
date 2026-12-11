@@ -7,6 +7,11 @@ ondrawscript	data/scripts/dialogs/dialog.c
 animationscript	data/scripts/dialogs/animation.c
 
 anim idle
+    @script
+    if(frame == 0){
+        setentityvar(getlocalvar("self"), "dialog_test_fast", 1);
+    }
+    @end_script
 	loop	0
 	delay	400
 	offset	0 -15

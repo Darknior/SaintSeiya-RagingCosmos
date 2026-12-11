@@ -185,6 +185,7 @@ anim spawn # anim debut de niveau
     delay 18
     offset   32 131
     bbox     15 28 51 107
+    sound    data/chars/shun/sounds/level-entry.wav
     frame    data/chars/shun/idle1.png
     frame    data/chars/shun/idle2.png
     frame    data/chars/shun/idle3.png
@@ -1158,7 +1159,7 @@ anim fall30# Shock PAIN Ground
 anim    block
     offset    56 148
     bbox     26 44 51 107
-    loop     1 14
+    loop     0
     delay 4
     sound data/chars/shun/sounds/rolling_defense.wav
     frame    data/chars/shun/sleep19.png
