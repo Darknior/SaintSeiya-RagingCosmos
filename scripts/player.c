@@ -221,10 +221,16 @@ void stunCounter(int Px, int Py, int Pz, int countLimit)
     clearspawnentry();
     setspawnentry("name", "stun");
     vSpawn = spawn();
-    changeentityproperty(vSpawn, "position", x+Px, z+Pz, y+Py);
-    changeentityproperty(vSpawn, "direction", d);
-    changeentityproperty(vSpawn, "parent", self);
+    if(vSpawn != NULL()){
+      changeentityproperty(vSpawn, "position", x+Px, z+Pz, y+Py);
+      changeentityproperty(vSpawn, "direction", d);
+      changeentityproperty(vSpawn, "parent", self);
+    }
     setentityvar(self, "stunCount", 1);
+    // Stun interrupts recovery and must accept hits right away.
+    changeentityproperty(self, "invincible", 0);
+    changeentityproperty(self, "invinctime", 0);
+    changeentityproperty(self, "aiflag", "blink", 0);
     changeentityproperty(self, "animation", openborconstant("ANI_FOLLOW1"));
   }
 }

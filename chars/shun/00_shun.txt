@@ -931,6 +931,7 @@ anim follow1 # Stun aprés X chuttes
     offset    68 139
     sound    data/chars/shun/sounds/stun.wav
     delay 50
+    bbox     48 50 52 90
     frame    data/chars/shun/stun1.png
     frame    data/chars/shun/stun2.png
     frame    data/chars/shun/stun1.png
