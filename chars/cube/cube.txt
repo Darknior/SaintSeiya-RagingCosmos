@@ -36,6 +36,7 @@ nolife  1                                       # On ne vois pas la barre de Vie
 #-- SCRIPTS ---------------------------------------------------------
 
 ondrawscript        data/scripts/cube/cube_ondraw.c      # Dessine le cube
+load                libra_shiryu_finisher
 takedamagescript    data/scripts/cube/cube_takedamage.c  # Gestion des dégâts de zone
 
 
@@ -57,7 +58,7 @@ anim    spawn
     loop     0
     offset   232 325
     delay    1
-    platform 232 362 -98 -98 110 110 100 1000
+    platform 232 362 -98 -98 110 110 44 1000
     frame    data/chars/cube/null.png
 
 anim    death
@@ -108,34 +109,34 @@ anim    block
     offset   232 325
     delay    10
     bbox     154 94 168 268 30
-    frame    data/chars/cube/01.png
-    frame    data/chars/cube/05.png
-    frame    data/chars/cube/01.png
+    frame    data/chars/cube/null.png
+    frame    data/chars/cube/null.png
+    frame    data/chars/cube/null.png
 
 anim    idle
     loop     1
     delay    10
     offset   232 325
     bbox     154 94 168 268 30
-    platform 232 362 -98 -98 110 110 100 1000
-    frame    data/chars/cube/01.png
+    platform 232 362 -98 -98 110 110 44 1000
+    frame    data/chars/cube/null.png
 
 anim    walk
     loop     1
     delay    10
     offset   232 325
     bbox     154 94 168 268 30
-    platform 232 362 -98 -98 110 110 100 1000
-    frame    data/chars/cube/01.png
+    platform 232 362 -98 -98 110 110 44 1000
+    frame    data/chars/cube/null.png
 
 anim    pain
     loop     0
     delay    3
     offset   232 325
     dropv    4 1 0
-    platform 232 362 -98 -98 110 110 100 1000
-    frame    data/chars/cube/01.png
-    frame    data/chars/cube/01.png
+    platform 232 362 -98 -98 110 110 44 1000
+    frame    data/chars/cube/null.png
+    frame    data/chars/cube/null.png
 
 anim    fall    # Can't fall
 
@@ -144,8 +145,8 @@ anim    rise
     offset   232 325
     delay    10
     dropv    4 1 0
-    frame    data/chars/cube/01.png
-    frame    data/chars/cube/01.png
+    frame    data/chars/cube/null.png
+    frame    data/chars/cube/null.png
 
 anim    attack1 # Can't attack
 

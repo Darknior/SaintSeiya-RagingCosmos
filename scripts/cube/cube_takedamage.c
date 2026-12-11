@@ -3,14 +3,16 @@ void main()
     void self = getlocalvar("self");
     void attacker = getlocalvar("attacker");
     if(getlocalvar("attacktype") == openborconstant("ATK_TIMEOVER"))return;
-    if(typeof(attacker) != openborconstant("VT_PTR") || attacker == NULL()){
-        if(getentityproperty(self, "health") <= 0)changeentityproperty(self, "health", 1);
+    if(getentityvar(self, "libra_finish_impact") == 1){
+        changeentityproperty(self, "health", 0);
         return;
     }
-
-    if(getentityvar(attacker, "libra_sword_equipped") == 1 &&
-       getentityproperty(attacker, "animationID") == openborconstant("ANI_FOLLOW2")){
-        changeentityproperty(self, "health", 0);
+    if(getentityvar(self, "libra_finish_pending") == 1){
+        changeentityproperty(self, "health", 1);
+        return;
+    }
+    if(typeof(attacker) != openborconstant("VT_PTR") || attacker == NULL()){
+        if(getentityproperty(self, "health") <= 0)changeentityproperty(self, "health", 1);
         return;
     }
 
@@ -34,4 +36,18 @@ void main()
     if(health < 1)health = 1;
     changeentityproperty(self, "health", health);
     setentityvar(self, "cube_health_after_hit", health);
+    if(health == 1){
+        clearspawnentry();
+        setspawnentry("name", "libra_shiryu_finisher");
+        void scene = spawn();
+        if(scene == NULL()){
+            changeentityproperty(self, "health", 0);
+            return;
+        }
+
+        setentityvar(self, "libra_finish_pending", 1);
+        setentityvar(scene, "libra_coffin", self);
+        setentityvar(scene, "libra_finisher_start", openborvariant("elapsed_time"));
+        setglobalvar("lockButton", 1);
+    }
 }

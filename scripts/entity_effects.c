@@ -1,9 +1,21 @@
 #import "data/scripts/library/safe_expire.c"
 #import "data/scripts/library/spawn.h"
 #import "data/scripts/player.c"
+#import "data/scripts/library/live_entity.c"
 
 void main()
-{//Turn on/off generic effects according to global variables
+{
+    void self = getlocalvar("self");
+    void scene = getentityvar(self, "libra_hidden_by");
+    if(scene != NULL()){
+        if(liveEntity(scene) != NULL()){
+            changedrawmethod(self, "enabled", 1);
+            changedrawmethod(self, "scalex", 0);
+            return;
+        }
+        setentityvar(self, "libra_hidden_by", NULL());
+        changedrawmethod(self, "reset", 1);
+    }
 	
 	if(openborvariant("in_selectscreen")){
 		blinkSelect();

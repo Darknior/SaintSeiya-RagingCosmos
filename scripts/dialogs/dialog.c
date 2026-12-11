@@ -49,5 +49,9 @@ void main()
         c = nativeText(c);
         d = nativeText(d);
     }
+    void frenchPrefix = getentityvar(self, "dialog_fr_sprite_prefix");
+    if(getglobalvar("ui_lang") == 1 && frenchPrefix != NULL()){
+        frenchSprite = frenchPrefix + getentityproperty(self, "animpos");
+    }
     drawDialoguePanel(key, portraitName, getglobalvar("portraitSide") == "left", 1, frenchSprite, a, b, c, d);
 }

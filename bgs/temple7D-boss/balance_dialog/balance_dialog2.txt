@@ -10,13 +10,15 @@ anim idle
     void self = getlocalvar("self");
     if(frame == 0){
         setentityvar(self, "keep_dialog_combatants", 1);
+        setentityvar(self, "dialog_test_fast", 1);
+        setentityvar(self, "dialog_fr_sprite_prefix", "libra-fin-");
         setglobalvar("lockButton", 0);
         setglobalvar("portraitName", "hyoga1");
         setglobalvar("portraitSide", "right");
     }
     if(frame == 0){
         if(getglobalvar("ui_lang") == 1){
-            setglobalvar("line1", "Ghhh... Vous m'avez sauv€Ž...");
+            setglobalvar("line1", "Vous m'avez sauv€Ž...");
             setglobalvar("line2", "Merci...");
             setglobalvar("line3", "");
             setglobalvar("line4", "");
@@ -39,7 +41,7 @@ anim idle
         changeentityproperty(self, "lifespancountdown", -1);
     }
     @end_script
-    delay 500
+    delay 100
     frame data/chars/dialogs/empty.png
     delay 1
     frame data/chars/dialogs/empty.png

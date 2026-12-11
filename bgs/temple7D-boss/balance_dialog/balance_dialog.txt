@@ -10,16 +10,18 @@ anim idle
     void self = getlocalvar("self");
     if(frame == 0){
         setentityvar(self, "keep_dialog_combatants", 1);
+        setentityvar(self, "dialog_test_fast", 1);
+        setentityvar(self, "dialog_fr_sprite_prefix", "libra-intro-");
         setglobalvar("lockButton", 0);
         setglobalvar("portraitName", "shiryu1");
         setglobalvar("portraitSide", "left");
     }
     if(frame == 0){
         if(getglobalvar("ui_lang") == 1){
-            setglobalvar("line1", "Nous voici dans la maison de la");
-            setglobalvar("line2", "balance, le temple de mon");
-            setglobalvar("line3", "vieux ma€‘tre Dohko; mais");
-            setglobalvar("line4", "que?");
+            setglobalvar("line1", "Voil€ˆ la maison de la");
+            setglobalvar("line2", "Balance, le temple de mon");
+            setglobalvar("line3", "ma€‘tre Dohko. Mais...");
+            setglobalvar("line4", "");
         }else{
             setglobalvar("line1", "Here we are in the house of");
             setglobalvar("line2", "the balance, the temple of my");
@@ -29,9 +31,9 @@ anim idle
     }
     if(frame == 1){
         if(getglobalvar("ui_lang") == 1){
-            setglobalvar("line1", "C'est un cerceuil de glace!");
-            setglobalvar("line2", "Regardez, Hyoga est €ˆ");
-            setglobalvar("line3", "l'int€Žrieur; il est vivant je");
+            setglobalvar("line1", "Un cercueil de glace !");
+            setglobalvar("line2", "Hy€”ga est €ˆ l'int€Žrieur !");
+            setglobalvar("line3", "");
             setglobalvar("line4", "");
         }else{
             setglobalvar("line1", "It's a coffin of ice! Look,");
@@ -42,8 +44,8 @@ anim idle
     }
     if(frame == 2){
         if(getglobalvar("ui_lang") == 1){
-            setglobalvar("line1", "per€Œois encore faiblement son");
-            setglobalvar("line2", "cosmos!!");
+            setglobalvar("line1", "Il est vivant !");
+            setglobalvar("line2", "Je sens encore son cosmos.");
             setglobalvar("line3", "");
             setglobalvar("line4", "");
         }else{
@@ -55,9 +57,9 @@ anim idle
     }
     if(frame == 3){
         if(getglobalvar("ui_lang") == 1){
-            setglobalvar("line1", "Je comprends, Hyoga a perdu");
-            setglobalvar("line2", "son combat, contre son");
-            setglobalvar("line3", "ma€‘tre Camus, le chevalier");
+            setglobalvar("line1", "Hy€”ga a perdu son combat");
+            setglobalvar("line2", "contre son ma€‘tre Camus,");
+            setglobalvar("line3", "le Chevalier du Verseau.");
             setglobalvar("line4", "");
         }else{
             setglobalvar("line1", "I understand, Hyoga lost his");
@@ -68,8 +70,8 @@ anim idle
     }
     if(frame == 4){
         if(getglobalvar("ui_lang") == 1){
-            setglobalvar("line1", "d'or du verseau qui l'a");
-            setglobalvar("line2", "enferm€Ž €ˆ l'int€Žrieur");
+            setglobalvar("line1", "C'est lui qui l'a enferm€Ž");
+            setglobalvar("line2", "dans ce cercueil de glace.");
             setglobalvar("line3", "");
             setglobalvar("line4", "");
         }else{
@@ -81,9 +83,9 @@ anim idle
     }
     if(frame == 5){
         if(getglobalvar("ui_lang") == 1){
-            setglobalvar("line1", "Nous devons r€Žussir €ˆ briser");
-            setglobalvar("line2", "cette glace en moins de 60");
-            setglobalvar("line3", "secondes si nous voulons");
+            setglobalvar("line1", "Il faut briser la glace");
+            setglobalvar("line2", "en moins de 60 secondes.");
+            setglobalvar("line3", "");
             setglobalvar("line4", "");
         }else{
             setglobalvar("line1", "We must successfully break");
@@ -94,8 +96,8 @@ anim idle
     }
     if(frame == 6){
         if(getglobalvar("ui_lang") == 1){
-            setglobalvar("line1", "sauver Hyoga avant qu'il ne");
-            setglobalvar("line2", "meure!");
+            setglobalvar("line1", "Sinon, Hy€”ga va mourir !");
+            setglobalvar("line2", "");
             setglobalvar("line3", "");
             setglobalvar("line4", "");
         }else{
@@ -107,15 +109,15 @@ anim idle
     }
     if(frame == 7){
         if(getglobalvar("ui_lang") == 1){
-            setglobalvar("line1", "Fissure la glace des deux c€”t€Žs.");
-            setglobalvar("line2", "Quand il reste un seul coup,");
-            setglobalvar("line3", "ramasse l'€Žp€Že de la Balance");
-            setglobalvar("line4", "et frappe le cercueil.");
+            setglobalvar("line1", "Fissurez les deux c€”t€Žs.");
+            setglobalvar("line2", "Je porterai le coup final");
+            setglobalvar("line3", "avec l'€Žp€Že de la Balance.");
+            setglobalvar("line4", "");
         }else{
-            setglobalvar("line1", "Crack both sides of the ice.");
-            setglobalvar("line2", "When one hit remains,");
-            setglobalvar("line3", "pick up the Libra sword");
-            setglobalvar("line4", "and strike the coffin.");
+            setglobalvar("line1", "Crack both sides of the coffin.");
+            setglobalvar("line2", "I'll finish it with Libra's sword.");
+            setglobalvar("line3", "");
+            setglobalvar("line4", "");
         }
     }
     if(frame == 8){
@@ -129,21 +131,21 @@ anim idle
         changeentityproperty(self, "lifespancountdown", -1);
     }
     @end_script
-    delay 500
+    delay 100
     frame data/chars/dialogs/empty.png
-    delay 500
+    delay 100
     frame data/chars/dialogs/empty.png
-    delay 500
+    delay 100
     frame data/chars/dialogs/empty.png
-    delay 500
+    delay 100
     frame data/chars/dialogs/empty.png
-    delay 500
+    delay 100
     frame data/chars/dialogs/empty.png
-    delay 500
+    delay 100
     frame data/chars/dialogs/empty.png
-    delay 500
+    delay 100
     frame data/chars/dialogs/empty.png
-    delay 500
+    delay 100
     frame data/chars/dialogs/empty.png
     delay 1
     frame data/chars/dialogs/empty.png

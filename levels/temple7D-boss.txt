@@ -1,12 +1,11 @@
 noslow 1
+updatedscript data/bgs/temple7D-boss/ceiling-light/render.c
 loadingbg		data/sprites/loading/loading_temple7.png 1 -51 405 460 999 999 0
 
 loadingbg		data/sprites/loading/loading_temple7.png 1 -51 405 460 999 999 0
 
-background      data/bgs/temple7D-boss/temple7_back.png      0.4 1 0 0 0 0 1 1 1 0
-panel           data/bgs/temple7D-boss/temple7_ground.png
-#frontpanel     data/bgs/temple7D-boss/temple7_columns.png
-
+background      data/bgs/temple7D-boss/libra-cold-colonnade.png 0.0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 1
+panel           data/bgs/temple7D-boss/libra-stone-floor.png
 
 order           a
 direction       both
@@ -43,10 +42,6 @@ spawn       horloge-flame
 coords      430 44
 at          0
 
-
-spawn       temple7columns
-coords      0 0
-at          0
 
 #-------------------------------------
 

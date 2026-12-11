@@ -1,0 +1,110 @@
+name libra_shiryu_finisher
+type none
+remove 0
+shadow 0
+setlayer 500
+noquake 1 1
+subject_to_gravity 0
+palette data/bgs/temple7D-boss/shiryu-finisher/sh_3000-1.png
+animationscript data/scripts/cube/libra_finisher.c
+ondrawscript data/scripts/cube/libra_fade.c
+
+anim idle
+    loop 0
+    delay 38
+    offset 0 0
+    frame data/chars/dialogs/empty.png
+    @cmd revealLibraFinisher
+    delay 22
+    offset 46 115
+    frame data/bgs/temple7D-boss/shiryu-finisher/sh_3000-1.png
+    delay 5
+    offset 39 120
+    frame data/bgs/temple7D-boss/shiryu-finisher/sh_3000-2.png
+    delay 5
+    offset 41 118
+    frame data/bgs/temple7D-boss/shiryu-finisher/sh_3000-3.png
+    delay 5
+    offset 39 110
+    frame data/bgs/temple7D-boss/shiryu-finisher/sh_3000-4.png
+    delay 5
+    offset 40 114
+    frame data/bgs/temple7D-boss/shiryu-finisher/sh_3000-5.png
+    delay 5
+    offset 40 116
+    frame data/bgs/temple7D-boss/shiryu-finisher/sh_3000-6.png
+    delay 5
+    offset 38 115
+    frame data/bgs/temple7D-boss/shiryu-finisher/sh_3000-7.png
+    delay 5
+    offset 38 115
+    frame data/bgs/temple7D-boss/shiryu-finisher/sh_3000-8.png
+    delay 9
+    offset 38 119
+    frame data/bgs/temple7D-boss/shiryu-finisher/sh_3000-9.png
+    delay 5
+    offset 32 141
+    frame data/bgs/temple7D-boss/shiryu-finisher/sh_3000-10.png
+    delay 5
+    offset 31 154
+    frame data/bgs/temple7D-boss/shiryu-finisher/sh_3000-11.png
+    delay 5
+    offset 31 154
+    frame data/bgs/temple7D-boss/shiryu-finisher/sh_3000-12.png
+    delay 5
+    offset 43 154
+    frame data/bgs/temple7D-boss/shiryu-finisher/sh_3000-13.png
+    delay 5
+    offset 49 154
+    frame data/bgs/temple7D-boss/shiryu-finisher/sh_3000-14.png
+    delay 5
+    offset 57 153
+    frame data/bgs/temple7D-boss/shiryu-finisher/sh_3000-15.png
+    delay 5
+    offset 72 154
+    frame data/bgs/temple7D-boss/shiryu-finisher/sh_3000-16.png
+    delay 4
+    offset 41 130
+    frame data/bgs/temple7D-boss/shiryu-finisher/sh_3000-17.png
+    delay 4
+    offset 50 119
+    frame data/bgs/temple7D-boss/shiryu-finisher/sh_3000-18.png
+    delay 4
+    offset 57 130
+    frame data/bgs/temple7D-boss/shiryu-finisher/sh_3000-19.png
+    delay 31
+    offset 48 169
+    frame data/bgs/temple7D-boss/shiryu-finisher/sh_3000-20.png
+    delay 4
+    offset 46 157
+    frame data/bgs/temple7D-boss/shiryu-finisher/sh_3000-21.png
+    delay 4
+    offset 46 152
+    frame data/bgs/temple7D-boss/shiryu-finisher/sh_3000-22.png
+    delay 7
+    offset 53 167
+    frame data/bgs/temple7D-boss/shiryu-finisher/sh_3000-23.png
+    delay 7
+    offset 53 167
+    frame data/bgs/temple7D-boss/shiryu-finisher/sh_3000-24.png
+    delay 7
+    offset 53 167
+    frame data/bgs/temple7D-boss/shiryu-finisher/sh_3000-25.png
+    sound data/chars/hyoga/sounds/ice-break.wav
+    @cmd shatterLibraCoffin
+    delay 4
+    offset 69 91
+    frame data/bgs/temple7D-boss/shiryu-finisher/sh_3000-26.png
+    delay 4
+    offset 77 92
+    frame data/bgs/temple7D-boss/shiryu-finisher/sh_3000-27.png
+    delay 4
+    offset 77 93
+    frame data/bgs/temple7D-boss/shiryu-finisher/sh_3000-28.png
+    delay 4
+    offset 77 94
+    frame data/bgs/temple7D-boss/shiryu-finisher/sh_3000-29.png
+    @cmd holdLibraFinisherPose
+    delay -1000
+    offset 53 116
+    frame data/bgs/temple7D-boss/shiryu-finisher/sh_3000-30.png
