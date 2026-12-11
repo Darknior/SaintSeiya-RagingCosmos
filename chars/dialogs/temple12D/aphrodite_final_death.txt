@@ -1,0 +1,20 @@
+name aphrodite_final_death
+type text
+shadow 0
+subject_to_gravity 0
+remove 0
+
+anim idle
+    loop 0
+    delay 15
+    offset 78 48
+    frame data/chars/dialogs/temple12D/final/afrodite_6040-0.png
+    offset 61 41
+    frame data/chars/dialogs/temple12D/final/afrodite_6040-1.png
+    offset 62 41
+    frame data/chars/dialogs/temple12D/final/afrodite_6040-2.png
+    offset 69 41
+    frame data/chars/dialogs/temple12D/final/afrodite_6040-3.png
+    offset 72 41
+    delay -1000
+    frame data/chars/dialogs/temple12D/final/afrodite_6040-4.png

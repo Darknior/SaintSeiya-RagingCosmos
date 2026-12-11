@@ -8,6 +8,8 @@ noquake        1 1
 subject_to_gravity 0
 subject_to_obstacle 0
 subject_to_platform 0
+load horloge-fond
+onspawnscript data/scripts/horloge-segment.c
 
 anim	idle
 	loop	1

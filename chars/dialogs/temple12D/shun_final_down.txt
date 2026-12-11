@@ -1,0 +1,11 @@
+name shun_final_down
+type none
+shadow 0
+subject_to_gravity 0
+remove 0
+
+anim idle
+    loop 0
+    delay -1000
+    offset 53 24
+    frame data/chars/dialogs/temple12D/final/shun-down.png

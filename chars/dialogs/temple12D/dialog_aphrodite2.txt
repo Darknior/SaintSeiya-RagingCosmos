@@ -4,7 +4,9 @@ subtype			noskip
 setlayer		100000001
 shadow			0
 ondrawscript	data/scripts/dialogs/dialog.c
-animationscript	data/scripts/dialogs/animation.c
+animationscript	data/chars/dialogs/temple12D/final.c
+load shun_final_down
+load aphrodite_final_death
 
 anim idle
     @script
@@ -17,6 +19,7 @@ anim idle
 	delay	2
 	offset	0 -15
 	@cmd setVar "lockButton" 1
+    @cmd rememberPiscesBoss
 	frame	data/chars/dialogs/empty.png
 
 		delay	50
@@ -51,9 +54,14 @@ anim idle
 	
 	@cmd playwebm "data/bgs/temple12D-boss/scene1.webm" 1
 	@cmd playwebm "data/bgs/temple12D-boss/scene2.webm" 0
+    @cmd showPiscesAftermath
+    delay 230
 	@cmd spawnFade "in" 0 0 0 10000000001 0.5
 	frame	data/chars/dialogs/empty.png
 
+    delay 65
+    @cmd spawnFade "out" 0 0 0 10000000001 0.5
+    frame data/chars/dialogs/empty.png
 	@cmd setVar "dialog_entity" NULL()
 	@cmd setVar "lockButton" 0
 	@cmd finishlevel

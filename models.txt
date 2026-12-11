@@ -92,6 +92,8 @@ know camus_idle        data/chars/dialogs/temple11D/00_camus_idle.txt
 #temple12D#
 know dialog_aphrodite1 data/chars/dialogs/temple12D/dialog_aphrodite1.txt
 know dialog_aphrodite2 data/chars/dialogs/temple12D/dialog_aphrodite2.txt
+know shun_final_down data/chars/dialogs/temple12D/shun_final_down.txt
+know aphrodite_final_death data/chars/dialogs/temple12D/aphrodite_final_death.txt
 know aphrodite_idle        data/chars/dialogs/temple12D/00_aphrodite_idle.txt
 
 #temple13D#
@@ -498,6 +500,7 @@ know geyser         data/chars/misc/traps/geyser.txt
 
 know horloge-flame       data/chars/misc/timer/horloge-flame.txt
 load horloge-flameB      data/chars/misc/timer/horloge-flameB.txt
+know horloge-fond        data/chars/misc/timer/horloge-segment/horloge-fond.txt
 know horloge-segment     data/chars/misc/timer/horloge-segment.txt
 know horloge-belier      data/chars/misc/timer/horloge-belier.txt
 know horloge-taureau     data/chars/misc/timer/horloge-taureau.txt
