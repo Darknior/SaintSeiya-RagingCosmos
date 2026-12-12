@@ -1,0 +1,28 @@
+name temple6_shaka_intro_actor
+type none
+facing 1
+gfxshadow 1 4
+offscreenkill 10000
+noquake 0 1
+subject_to_gravity 0
+
+anim idle
+    loop 0
+    delay infinite
+    offset 100 127
+    frame data/bgs/temple6D-boss/shaka-intro/pose-0.png
+    frame data/bgs/temple6D-boss/shaka-intro/pose-1.png
+    frame data/bgs/temple6D-boss/shaka-intro/pose-2.png
+    frame data/bgs/temple6D-boss/shaka-intro/pose-3.png
+    frame data/bgs/temple6D-boss/shaka-intro/pose-4.png
+    frame data/bgs/temple6D-boss/shaka-intro/pose-5.png
+    frame data/bgs/temple6D-boss/shaka-intro/pose-6.png
+    frame data/bgs/temple6D-boss/shaka-intro/pose-7.png
+    frame data/bgs/temple6D-boss/shaka-intro/pose-8.png
+    frame data/bgs/temple6D-boss/shaka-intro/pose-9.png
+    frame data/bgs/temple6D-boss/shaka-intro/pose-10.png
+    frame data/bgs/temple6D-boss/shaka-intro/pose-11.png
+    frame data/bgs/temple6D-boss/shaka-intro/pose-12.png
+    frame data/bgs/temple6D-boss/shaka-intro/pose-13.png
+    frame data/bgs/temple6D-boss/shaka-intro/pose-14.png
+    frame data/bgs/temple6D-boss/shaka-intro/pose-15.png

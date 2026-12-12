@@ -10,6 +10,7 @@ anim idle
     @script
     if(frame == 0){
         setentityvar(getlocalvar("self"), "keep_dialog_combatants", 1);
+        setentityvar(getlocalvar("self"), "dialog_test_fast", 1);
     }
     @end_script
 	loop	0
@@ -70,6 +71,13 @@ anim idle
 	@cmd setVar "portraitSide" "left"
 	frame	data/chars/dialogs/textbox.png
 
+	@cmd setVar "pope_intro_walk" 1
+	@cmd setVar "line1" NULL()
+	@cmd setVar "portraitName" NULL()
+	delay 128
+	frame	data/chars/dialogs/empty.png
+
+	delay 500
 	@cmd setVar "line1" "....."
 	@cmd setVar "line2" ""
 	@cmd setVar "line3" ""

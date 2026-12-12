@@ -1,3 +1,4 @@
+#import "data/scripts/library/floor_reflections.c"
 void drawAquariusFrostGlint(int x, int y, int layer, int phase)
 {
     if(phase >= 7) return;
@@ -27,6 +28,7 @@ void drawAquariusStarGlint(int x, int y, int layer, int phase)
 void main()
 {
     if(openborvariant("game_paused")) return;
+    drawFloorReflections();
 
     int tick = trunc(openborvariant("elapsed_time") * 12.0 / openborvariant("game_speed"));
     int x = trunc(-openborvariant("xpos") + openborvariant("gfx_x_offset"));
@@ -120,4 +122,9 @@ void main()
     drawAquariusFrostGlint(1141 + x, 389 + y, frostLayer, (tick + 10) % 26);
     drawAquariusFrostGlint(1119 + x, 429 + y, frostLayer, (tick + 29) % 23);
     drawAquariusFrostGlint(1189 + x, 439 + y, frostLayer, (tick + 6) % 23);
+}
+
+void ondestroy()
+{
+    freeFloorReflections();
 }

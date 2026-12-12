@@ -1,0 +1,19 @@
+name pope_entrance_pose
+type none
+facing 1
+gfxshadow 1 4
+offscreenkill 10000
+noquake 0 1
+subject_to_gravity 0
+
+anim idle
+    loop 0
+    delay infinite
+    offset 36 79
+    frame data/bgs/temple13D-boss/throne-room/pope-seated.png
+    offset 81 136
+    frame data/chars/great_pope/spawn9.png
+    offset 80 140
+    frame data/chars/great_pope/walk1.png
+    frame data/chars/great_pope/walk2.png
+    frame data/chars/great_pope/walk3.png

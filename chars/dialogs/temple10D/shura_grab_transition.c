@@ -32,7 +32,7 @@ void hideShuraGrabActor()
 
 void playShuraVideo(int scene, int noSkip)
 {
-    void suffix = "-vostfr.webm";
+    void suffix = "-vosten.webm";
     if(getglobalvar("ui_lang") == 1) suffix = "-vf.webm";
     playwebm("data/bgs/temple10D-boss/scene" + scene + suffix, noSkip);
 }

@@ -23,9 +23,9 @@ noreset 2
 cameratype 0
 light           100 -100
 at              0
-shadowcolor     -2  # Mirror effect
+shadowcolor     -1  # Floor reflections are drawn by the level script
 at              0
-shadowalpha     3   # Mirror transparency
+shadowalpha     1   # Enable the blend used by the floor reflections
 at              0
 
 #-------- Players spawn position -----------------------------------------------

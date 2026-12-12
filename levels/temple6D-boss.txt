@@ -7,6 +7,7 @@ bglayer         data/bgs/temple6D-boss/storm/sanctuary-ridges.png     0.32 1 0 -
 panel           data/bgs/temple6D-boss/virgo-open-hall.png
 updatedscript data/bgs/temple6D-boss/shaka-intro/render.c
 load temple6_scene_actor
+load temple6_shaka_intro_actor
 load temple6_scene_shun
 load temple6_scene_armor
 
@@ -17,9 +18,12 @@ noreset 2
 cameratype 0
 light        256 -44
 at        0
+shadowcolor 14_19_27
+at          0
 shadowalpha 6
-shadowopacity 0
-at        0
+at          0
+shadowopacity 140
+at          0
 
 #-------- Players spawn position -----------------------------------------------
 spawn1 50 25 0 # position du joueur1 (x, z, Y)

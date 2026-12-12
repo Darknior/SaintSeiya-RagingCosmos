@@ -5,9 +5,11 @@ loadingbg		data/sprites/loading/loading_temple10.png 1 -51 405 460 999 999 0
 music       data/music/MSC-tragic.ogg
 
 panel       data/bgs/temple10D-boss/temple10_floor-pixel.png
-background     data/bgs/temple10D-boss/temple10_sunset-sun.png 1 1 -4 0 0 0 1 1 1 0 1 4 15 0.5 0
-bglayer     data/bgs/temple10D-boss/temple10_sunset-clouds-far.png 0.88 1 0 0 0 0 -1 1 1 0 0 0 0 0 0.8 0
-bglayer  	data/bgs/temple10D-boss/temple10_sunset-clouds.png 0.86 1 0 0 0 0 -1 1 1 0 0 0 0 0 1.8 0
+background     data/bgs/temple10D-boss/temple10_sunset-sun-wide.png 1 1 -54 0 0 0 1 1 1 0 1 2 15 0.5 0
+alphamask   data/bgs/temple10D-boss/temple10_clouds-natural-far-alpha.png
+bglayer     data/bgs/temple10D-boss/temple10_clouds-natural-far.png 0.88 1 0 0 0 0 -1 1 1 0 0 0 0 0 0.8 0
+alphamask   data/bgs/temple10D-boss/temple10_clouds-natural-near-alpha.png
+bglayer  	data/bgs/temple10D-boss/temple10_clouds-natural-near.png 0.86 1 0 0 0 0 -1 1 1 0 0 0 0 0 1.8 0
 bglayer     data/bgs/temple10D-boss/temple10-mountains-pixel.png   	0.8 1 0 0 0 0 1 1 1
 bglayer     data/bgs/temple10D-boss/temple10_capricorn-interior.png 0.04 0 -7 0 0 0 1 1 1 0 0 0 0 0 0 1
 bglayer     data/bgs/temple10D-boss/temple10_capricorn-exit.png 0 0 0 0 0 0 1 1 1 0 0 0 0 0 0 1
@@ -22,9 +24,12 @@ noreset 2
 cameratype  0
 light        256 -44
 at        0
+shadowcolor 22_13_16
+at          0
 shadowalpha 6
-shadowopacity 0
-at        0
+at          0
+shadowopacity 140
+at          0
 
 #-------- Players spawn position -----------------------------------------------
 spawn1 50 25 0 # position du joueur1 (x, z, Y)

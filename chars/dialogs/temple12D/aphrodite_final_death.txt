@@ -1,6 +1,6 @@
 name aphrodite_final_death
 type text
-shadow 0
+gfxshadow 1 4
 subject_to_gravity 0
 remove 0
 
@@ -8,6 +8,7 @@ anim idle
     loop 0
     delay 15
     offset 78 48
+    sound data/sounds/fall.wav
     frame data/chars/dialogs/temple12D/final/afrodite_6040-0.png
     offset 61 41
     frame data/chars/dialogs/temple12D/final/afrodite_6040-1.png

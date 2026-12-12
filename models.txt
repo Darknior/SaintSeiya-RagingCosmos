@@ -616,6 +616,7 @@ know saga            data/chars/saga/00_saga.txt
 know SHAKA           data/chars/shaka/00_shaka.txt
 know SHURA           data/chars/shura/00_shura.txt
 know great_pope      data/chars/great_pope/00_great_pope.txt
+know pope_entrance_pose data/bgs/temple13D-boss/throne-room/pope-entrance-pose.txt
 
 ## ANIMALS ##
 
@@ -684,6 +685,7 @@ know temple6raindrop4      data/bgs/temple6C-road/temple6raindrop4.txt
 
 ## TEMPLE 6D BOSS: SHAKA
 know temple6_scene_actor data/bgs/temple6D-boss/scene-actor.txt
+know temple6_shaka_intro_actor data/bgs/temple6D-boss/shaka-intro/scene-shaka.txt
 know temple6_scene_shun  data/bgs/temple6D-boss/scene-shun.txt
 know temple6_scene_armor data/bgs/temple6D-boss/scene-armor.txt
 know temple6columns      data/bgs/temple6D-boss/temple6columns.txt

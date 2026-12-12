@@ -1,6 +1,6 @@
 name shun_final_down
 type none
-shadow 0
+gfxshadow 1 4
 subject_to_gravity 0
 remove 0
 

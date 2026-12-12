@@ -16,7 +16,11 @@ noreset 2
 cameratype      0
 light           256 -44
 at              0
+shadowcolor     11_18_24
+at              0
 shadowalpha     6
+at              0
+shadowopacity   140
 at              0
 
 #-------- Players spawn position -----------------------------------------------

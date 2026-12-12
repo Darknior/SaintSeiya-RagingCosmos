@@ -1,3 +1,4 @@
+#import "data/scripts/library/cinematic_gfx_actor.c"
 #import "data/bgs/temple6D-boss/storm/render.c"
 #import "data/scripts/library/ground_pebbles.c"
 #import "data/bgs/temple6D-boss/shaka-aftermath.c"
@@ -12,6 +13,7 @@ void main()
     drawLotusLight();
     drawGroundPebbles(openborvariant("elapsed_time"), 392, 473, 24, "data/bgs/temple6D-boss/ground-pebbles", rgbcolor(13, 38, 57));
 
+    int showShaka = 0;
     int showIkki = 0;
     int showAftermath = 0;
     int i;
@@ -23,10 +25,14 @@ void main()
            name != "dialog_shaka3" && name != "dialog_shaka4") continue;
 
         int page = getentityproperty(dialogue, "animpos");
-        if(name == "dialog_shaka1" && page < 7) drawShakaIntro(dialogue, page);
+        if(name == "dialog_shaka1" && page < 7){
+            showShaka = 1;
+            drawShakaIntro(dialogue,page);
+        }
         if((name == "dialog_shaka2" && page >= 4) || (name == "dialog_shaka3" && page < 4)) showIkki = 1;
         if((name == "dialog_shaka3" && page >= 4) || name == "dialog_shaka4") showAftermath = 1;
     }
+    if(!showShaka)hideCinematicGfxActor("temple6_shaka_intro");
     drawIkkiAfterVision(showIkki && !showAftermath, showAftermath);
     drawShakaAftermath(showAftermath);
     drawVirgoEntranceFade();
@@ -88,18 +94,8 @@ void drawShakaIntro(void dialogue, int page)
         }
     }
 
-    void key = "shaka_intro_" + frame;
-    void sprite = getlocalvar(key);
-    if(sprite == NULL()){
-        sprite = loadsprite("data/bgs/temple6D-boss/shaka-intro/pose-" + frame + ".png");
-        if(sprite == NULL()) return;
-        setlocalvar(key, sprite);
-    }
-
-    int sx = trunc(x - 100 - openborvariant("xpos") + openborvariant("gfx_x_offset"));
-    int sy = trunc(foot - 127 - openborvariant("ypos") + openborvariant("gfx_y_offset"));
-    changedrawmethod(NULL(), "reset", 1);
-    drawsprite(sprite, sx, sy, openborvariant("hole_z") + 20);
+    showCinematicGfxActor("temple6_shaka_intro","temple6_shaka_intro_actor",
+                          frame,x,380,380-foot,256);
 }
 
 void ondestroy()
@@ -110,9 +106,5 @@ void ondestroy()
     freeIkkiAfterVision();
     drawShakaAftermath(0);
 
-    int i;
-    for(i = 0; i < 16; i++){
-        void sprite = getlocalvar("shaka_intro_" + i);
-        if(sprite != NULL()) free(sprite);
-    }
+    hideCinematicGfxActor("temple6_shaka_intro");
 }

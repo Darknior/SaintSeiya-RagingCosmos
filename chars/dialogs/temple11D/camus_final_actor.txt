@@ -39,4 +39,5 @@ anim follow2
     frame data/chars/camus/fall3.png
     frame data/chars/camus/fall4.png
     delay -1000
+    sound data/sounds/fall.wav
     frame data/chars/camus/fall5.png

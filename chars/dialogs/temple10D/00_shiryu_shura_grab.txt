@@ -1,5 +1,6 @@
 name        shiryu_shura_grab
 type        text
+gfxshadow   1 4
 
 anim idle
     @script

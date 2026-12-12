@@ -1,3 +1,4 @@
+#import "data/scripts/library/floor_reflections.c"
 #import "data/scripts/library/live_entity.c"
 #import "data/scripts/library/ground_pebbles.c"
 
@@ -52,6 +53,7 @@ void drawScorpioPillarLight(int frame, int x, int y, int layer)
 void main()
 {
     if(openborvariant("game_paused")) return;
+    drawFloorReflections();
 
     int now = openborvariant("elapsed_time");
     int frame = trunc(now * 12.0 / openborvariant("game_speed")) % 8;
@@ -68,6 +70,7 @@ void main()
 
 void ondestroy()
 {
+    freeFloorReflections();
     // Keep the rise pose through the last rendered frame, then restore the real player.
     void player = liveEntity(getglobalvar("milo_rise_player"));
     if(player != NULL() && getentityproperty(player, "z") == -999){

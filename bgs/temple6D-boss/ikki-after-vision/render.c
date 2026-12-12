@@ -41,6 +41,8 @@ void drawIkkiAfterVision(int active, int keepHidden)
         setlocalvar("ikki_vision_x", x);
         setlocalvar("ikki_vision_z", z);
         setlocalvar("ikki_vision_start", now);
+        int volume = openborvariant("effectvol");
+        playsample(openborvariant("global_sample_fall"), 0, volume, volume, 100, 0);
         start = now;
     }
 

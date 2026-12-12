@@ -14,7 +14,7 @@ void drawCapricornSun(int now)
     changedrawmethod(NULL(), "reset", 1);
     changedrawmethod(NULL(), "enabled", 1);
     changedrawmethod(NULL(), "watermode", 1);
-    changedrawmethod(NULL(), "amplitude", 4);
+    changedrawmethod(NULL(), "amplitude", 2);
     changedrawmethod(NULL(), "wavelength", 15);
     changedrawmethod(NULL(), "wavespeed", 0.5);
     changedrawmethod(NULL(), "wavetime", now);

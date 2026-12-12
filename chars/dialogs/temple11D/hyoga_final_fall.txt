@@ -22,6 +22,7 @@ anim idle
     frame data/chars/dialogs/temple11D/hyoga-final-fall/hyo_3301-2.png
     delay -1000
     offset 26 12
+    sound data/sounds/fall.wav
     frame data/chars/dialogs/temple11D/hyoga-final-fall/hyo_3301-3.png
 
 anim follow1
