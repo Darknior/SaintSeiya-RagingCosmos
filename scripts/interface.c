@@ -126,9 +126,36 @@ void uiGuide()
     uiSprite(guideFrame(page,openborvariant("ticks")-getglobalvar("ui_clock")),35,125,z+2);
     uiText("guide-cosmos-"+page,0,0,z+3);uiClearKeys();
 }
+void uiPlayLocalizedOpening()
+{
+    int version = 1;
+    if(getglobalvar("ui_lang") == 1) version = 2;
+    void played = getglobalvar("ui_opening_played");
+    if(played == version) return;
+
+    int atTitle = openborvariant("in_titlescreen");
+    int atMenu = openborvariant("in_menuscreen") && !openborvariant("in_level") &&
+        !openborvariant("in_new_game") && !openborvariant("in_load_game") &&
+        !openborvariant("in_start_game");
+    if(played == NULL()){
+        if(!atTitle) return;
+    }else if(atTitle || !atMenu){
+        return;
+    }
+
+    setglobalvar("ui_opening_played", version);
+    if(version == 2){
+        playwebm("data/scenes/opening-fr.webm", 0);
+    }else{
+        playwebm("data/scenes/opening.webm", 0);
+    }
+    playmusic("data/music/remix", 1, 0);
+}
+
 int interfaceDraw()
 {
     uiInit();
+    uiPlayLocalizedOpening();
     if(!openborvariant("in_titlescreen") && getglobalvar("title_text_screen")!=NULL()){free(getglobalvar("title_text_screen"));setglobalvar("title_text_screen",NULL());}
     if(getglobalvar("ui_main_guide")){
         uiGuide();

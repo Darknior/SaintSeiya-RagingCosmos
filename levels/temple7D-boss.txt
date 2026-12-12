@@ -4,6 +4,8 @@ loadingbg		data/sprites/loading/loading_temple7.png 1 -51 405 460 999 999 0
 
 loadingbg		data/sprites/loading/loading_temple7.png 1 -51 405 460 999 999 0
 
+music           data/music/MSC-tragic.ogg
+
 background      data/bgs/temple7D-boss/libra-cold-colonnade.png 0.0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 1
 panel           data/bgs/temple7D-boss/libra-stone-floor.png
 

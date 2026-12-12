@@ -73,7 +73,9 @@ void main(){//MAIN START
         setglobalvar("versus_winner",NULL());
     }
     if(openborvariant("in_titlescreen") && !openborvariant("in_level") && getglobalvar("clearAll")!=NULL()){
+        void openingPlayed = getglobalvar("ui_opening_played");
         uiRelease();clearlocalvar();clearglobalvar();
+        if(openingPlayed != NULL())setglobalvar("ui_opening_played", openingPlayed);
     }
     // Hall of Fame: retain native scores, replace only the background.
     if(openborvariant("in_halloffamescreen")){

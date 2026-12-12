@@ -13,23 +13,23 @@ Style: Romaji,Trebuchet MS,31,&H006B6BFF,&H00FFF7FF,&H00230E20,&H00000000,-1,-1,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:12.00,0:00:17.40,English,,0,0,0,,Hold the Cosmo in your heart close.
-Dialogue: 0,0:00:17.85,0:00:23.75,English,,0,0,0,,Set it ablaze and make a miracle happen!
-Dialogue: 0,0:00:24.00,0:00:32.00,English,,0,0,0,,We swore we would never stay broken.
-Dialogue: 0,0:00:32.00,0:00:36.90,English,,0,0,0,,Beyond, in the distant galaxy...
-Dialogue: 0,0:00:37.05,0:00:42.65,English,,0,0,0,,Pegasus Fantasy!\NYes, your dreams are yours alone.
-Dialogue: 0,0:00:42.65,0:00:47.95,English,,0,0,0,,No one can take them away.\NThey are the wings of your heart.
-Dialogue: 0,0:00:48.00,0:00:53.90,English,,0,0,0,,Saint Seiya! Every boy is...
-Dialogue: 0,0:00:54.00,0:00:59.90,English,,0,0,0,,Saint Seiya! A hero of tomorrow!\NOh, yeah!
-Dialogue: 0,0:01:00.00,0:01:05.90,English,,0,0,0,,Saint Seiya! Just like Pegasus...
-Dialogue: 0,0:01:06.00,0:01:14.95,English,,0,0,0,,Saint Seiya! Now's the time\Nto spread your wings!
-Dialogue: 1,0:00:12.80,0:00:17.44,Romaji,,0,0,0,,{\kf296}Dakishimeta {\kf66}kokoro {\kf18}no {\kf84}kosumo
-Dialogue: 1,0:00:18.90,0:00:24.00,Romaji,,0,0,0,,{\kf144}Atsuku {\kf158}moyase {\kf92}kiseki {\kf56}o {\kf60}okose
-Dialogue: 1,0:00:24.82,0:00:32.40,Romaji,,0,0,0,,{\kf272}Kizutsuita {\kf42}mama {\kf32}ja {\kf74}inai {\kf174}to {\kf164}chikaiatta
-Dialogue: 1,0:00:32.60,0:00:36.90,Romaji,,0,0,0,,{\kf80}Haruka {\kf28}na {\kf322}ginga
-Dialogue: 1,0:00:37.68,0:00:42.50,Romaji,,0,0,0,,{\kf104}Pegasasu {\kf96}fantajii! {\kf14}Sou {\kf58}sa, {\kf64}yume {\kf84}dake {\kf62}wa
-Dialogue: 1,0:00:42.60,0:00:47.95,Romaji,,0,0,0,,{\kf28}Dare {\kf54}mo {\kf124}ubaenai {\kf64}kokoro {\kf8}no {\kf74}tsubasa {\kf183}dakara
-Dialogue: 1,0:00:48.66,0:00:53.90,Romaji,,0,0,0,,{\kf34}Saint {\kf132}Seiya! {\kf130}Shounen {\kf40}wa {\kf188}minna
-Dialogue: 1,0:00:54.44,0:00:59.90,Romaji,,0,0,0,,{\kf34}Saint {\kf132}Seiya! {\kf90}Ashita {\kf30}no {\kf148}yuusha! {\kf24}Oh, {\kf88}yeah!
-Dialogue: 1,0:01:00.34,0:01:05.90,Romaji,,0,0,0,,{\kf32}Saint {\kf130}Seiya! {\kf136}Pegasasu {\kf80}no {\kf48}you {\kf130}ni
-Dialogue: 1,0:01:06.08,0:01:14.95,Romaji,,0,0,0,,{\kf46}Saint {\kf120}Seiya! {\kf24}Ima {\kf222}koso {\kf475}habatake!
+Dialogue: 0,0:00:12.00,0:00:17.40,English,,0,0,0,,(Hold the Cosmo in your heart close.)
+Dialogue: 0,0:00:17.85,0:00:23.75,English,,0,0,0,,(Set it ablaze and make a miracle happen!)
+Dialogue: 0,0:00:24.00,0:00:32.00,English,,0,0,0,,(We swore we would never stay broken.)
+Dialogue: 0,0:00:32.00,0:00:36.90,English,,0,0,0,,(Beyond, in the distant galaxy...)
+Dialogue: 0,0:00:37.05,0:00:42.65,English,,0,0,0,,(Pegasus Fantasy!\NYes, your dreams are yours alone.)
+Dialogue: 0,0:00:42.65,0:00:47.95,English,,0,0,0,,(No one can take them away.\NThey are the wings of your heart.)
+Dialogue: 0,0:00:48.00,0:00:53.90,English,,0,0,0,,(Saint Seiya! Every boy is...)
+Dialogue: 0,0:00:54.00,0:00:59.90,English,,0,0,0,,(Saint Seiya! A hero of tomorrow!\NOh, yeah!)
+Dialogue: 0,0:01:00.00,0:01:05.90,English,,0,0,0,,(Saint Seiya! Just like Pegasus...)
+Dialogue: 0,0:01:06.00,0:01:14.95,English,,0,0,0,,(Saint Seiya! Now's the time\Nto spread your wings!)
+Dialogue: 1,0:00:11.80,0:00:17.44,Romaji,,0,0,77,,{\kt100\kf296}Dakishimeta {\kf66}kokoro {\kf18}no {\kf84}kosumo
+Dialogue: 1,0:00:17.90,0:00:24.00,Romaji,,0,0,112,,{\kt100\kf144}Atsuku {\kf158}moyase {\kf92}kiseki {\kf56}o {\kf60}okose
+Dialogue: 1,0:00:23.82,0:00:32.40,Romaji,,0,0,77,,{\kt100\kf272}Kizutsuita {\kf42}mama {\kf32}ja {\kf74}inai {\kf174}to {\kf164}chikaiatta
+Dialogue: 1,0:00:31.60,0:00:36.90,Romaji,,0,0,112,,{\kt100\kf80}Haruka {\kf28}na {\kf322}ginga
+Dialogue: 1,0:00:36.68,0:00:42.50,Romaji,,0,0,77,,{\kt100\kf104}Pegasasu {\kf96}fantajii! {\kf14}Sou {\kf58}sa, {\kf64}yume {\kf84}dake {\kf62}wa
+Dialogue: 1,0:00:41.60,0:00:47.95,Romaji,,0,0,112,,{\kt100\kf28}Dare {\kf54}mo {\kf124}ubaenai {\kf64}kokoro {\kf8}no {\kf74}tsubasa {\kf183}dakara
+Dialogue: 1,0:00:47.66,0:00:53.90,Romaji,,0,0,77,,{\kt100\kf34}Saint {\kf132}Seiya! {\kf130}Shounen {\kf40}wa {\kf188}minna
+Dialogue: 1,0:00:53.44,0:00:59.90,Romaji,,0,0,112,,{\kt100\kf34}Saint {\kf132}Seiya! {\kf90}Ashita {\kf30}no {\kf148}yuusha! {\kf24}Oh, {\kf88}yeah!
+Dialogue: 1,0:00:59.34,0:01:05.90,Romaji,,0,0,77,,{\kt100\kf32}Saint {\kf130}Seiya! {\kf136}Pegasasu {\kf80}no {\kf48}you {\kf130}ni
+Dialogue: 1,0:01:05.08,0:01:14.95,Romaji,,0,0,112,,{\kt100\kf46}Saint {\kf120}Seiya! {\kf24}Ima {\kf222}koso {\kf475}habatake!

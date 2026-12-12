@@ -1,1 +1,1 @@
-video data/scenes/opening.webm 1 0
+# The title script plays the opening selected by the saved language.
