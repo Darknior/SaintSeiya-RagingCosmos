@@ -29,6 +29,27 @@ void main()
     }
     drawIkkiAfterVision(showIkki && !showAftermath, showAftermath);
     drawShakaAftermath(showAftermath);
+    drawVirgoEntranceFade();
+}
+
+void drawVirgoEntranceFade()
+{
+    int now=openborvariant("ticks");
+    void start=getlocalvar("virgo_entrance_fade_start");
+    if(start==NULL()){
+        start=now;
+        setlocalvar("virgo_entrance_fade_start",start);
+    }
+    int elapsed=now-start;
+    int duration=700;
+    if(elapsed>=duration)return;
+
+    // Multiply the scene and HUD by an increasing gray value under Pause.
+    int shade=elapsed*255/duration;
+    int blend=2;
+    if(shade==0)blend=0;
+    drawbox(0,0,openborvariant("hresolution"),openborvariant("vresolution"),
+            1000000100,rgbcolor(shade,shade,shade),blend);
 }
 
 void drawShakaIntro(void dialogue, int page)
