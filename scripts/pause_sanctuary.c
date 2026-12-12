@@ -1,0 +1,311 @@
+#import "data/scripts/native_localization_catalog.c"
+#import "data/scripts/localization.c"
+#import "data/scripts/library/greek_frame.c"
+
+void pauseSanctuaryText(int center, int y, int font, void label, int z)
+{
+    drawstring(center-strwidth(label,font)/2,y,font,label,z);
+}
+
+void pauseSanctuaryLabel()
+{
+    int lang=getglobalvar("ui_lang");
+    if(lang==1 || lang==2 || lang==3)return lang==1 ? "Carte" : "Mapa";
+    return "Map";
+}
+
+int pauseSanctuaryTemple()
+{
+    int file=openfilestream("data/levels.txt",0);
+    if(file<0)return 0;
+
+    int targetSet=openborvariant("current_set");
+    int targetLevel=openborvariant("current_level");
+    int set=-1;
+    int entry=0;
+    int position=0;
+    void path="";
+    // OpenBOR counts scene and character selection entries as levels too.
+    while(position>=0 && set<=targetSet){
+        void command=getfilestreamargument(file,0,"string");
+        if(command=="set"){
+            set++;
+            entry=0;
+        }
+        else if(set==targetSet && (command=="file" || command=="scene" ||
+                                  command=="select" || command=="skipselect")){
+            if(entry==targetLevel && command=="file"){
+                path=getfilestreamargument(file,1,"string");
+                break;
+            }
+            entry++;
+        }
+        filestreamnextline(file);
+        int next=getfilestreamposition(file);
+        if(next==position)break;
+        position=next;
+    }
+    closefilestream(file);
+
+    int temple=13;
+    while(temple>0){
+        if(strinfirst(path,"data/levels/temple"+temple)==path)return temple;
+        temple--;
+    }
+    return 0;
+}
+
+void pauseSanctuaryLandmark(int temple, int active, int x, int y, int z)
+{
+    // The door coordinates use the native 528 x 420 map sprite.
+    int px=0;
+    int py=0;
+    int lx=0;
+    int ly=0;
+    void label="";
+    int french=getglobalvar("ui_lang")==1;
+    if(temple==1){px=426;py=353;lx=424;ly=265;label=french ? "Belier" : "Aries";}
+    if(temple==2){px=286;py=320;lx=286;ly=246;label=french ? "Taureau" : "Taurus";}
+    if(temple==3){px=155;py=299;lx=154;ly=311;label=french ? "Gemeaux" : "Gemini";}
+    if(temple==4){px=73;py=276;lx=73;ly=212;label="Cancer";}
+    if(temple==5){px=161;py=248;lx=162;ly=200;label=french ? "Lion" : "Leo";}
+    if(temple==6){px=244;py=230;lx=251;ly=178;label=french ? "Vierge" : "Virgo";}
+    if(temple==7){px=302;py=200;lx=304;ly=139;label=french ? "Balance" : "Libra";}
+    if(temple==8){px=365;py=176;lx=366;ly=125;label=french ? "Scorpion" : "Scorpio";}
+    if(temple==9){px=441;py=161;lx=477;ly=98;label=french ? "Sagittaire" : "Sagittarius";}
+    if(temple==10){px=412;py=116;lx=411;ly=61;label=french ? "Capricorne" : "Capricorn";}
+    if(temple==11){px=315;py=108;lx=315;ly=43;label=french ? "Verseau" : "Aquarius";}
+    if(temple==12){px=236;py=98;lx=236;ly=39;label=french ? "Poissons" : "Pisces";}
+    if(temple==13){px=137;py=87;lx=130;ly=17;label="Grand Pope";}
+    if(temple==14){px=0;py=0;lx=45;ly=2;label="Athena";}
+
+    pauseSanctuaryText(x+lx,y+ly+2,0,label,z+2);
+    if(active){
+        int frame=(openborvariant("ticks")/75)%12;
+        localizationSprite("data/bgs/sanctuary-map/flame"+frame+".png",
+                           x+px-8,y+py-18,z+3);
+    }
+}
+
+void pauseSanctuaryAudioStop()
+{
+    int sample=getglobalvar("pause_map_sample");
+    int channel=getglobalvar("pause_map_channel");
+    if(channel!=NULL() && channel>=0)stopchannel(channel);
+    if(sample!=NULL() && sample>=0)unloadsample(sample);
+    setglobalvar("pause_map_channel",NULL());
+    setglobalvar("pause_map_sample",NULL());
+}
+
+void pauseSanctuaryOpen()
+{
+    setglobalvar("pause_map_temple",pauseSanctuaryTemple());
+    setglobalvar("pause_map_visible",1);
+
+    // Keep the stage's music stream paused at its current position.
+    // The sample is a PCM copy of music/prologue.ogg for the separate mixer.
+    int volume=openborvariant("musicvol");
+    if(volume>0){
+        int sample=loadsample("data/bgs/sanctuary-map/prologue.wav");
+        if(sample>=0){
+            setglobalvar("pause_map_sample",sample);
+            int channel=playsample(sample,0,volume,volume,100,1);
+            if(channel>=0){
+                setglobalvar("pause_map_channel",channel);
+                pausesample(0,channel);
+            }
+        }
+    }
+}
+
+void pauseSanctuaryStar(int x, int y, int time, int period, int offset, int z)
+{
+    // Use real time so the sky keeps moving while the level is paused.
+    int phase=(time+offset)%period;
+    if(phase>=1100)return;
+    int light=phase;
+    if(light>550)light=1100-light;
+    int strength=light*100/550;
+    int reach=2+strength*5/100;
+    int rays=rgbcolor(65*strength/100,145*strength/100,255*strength/100);
+    drawbox(x-reach,y,reach*2+1,1,z,rays,1);
+    drawbox(x,y-reach,1,reach*2+1,z,rays,1);
+    int core=reach/2;
+    int rayColor=rgbcolor(95+strength,150+strength,255);
+    drawbox(x-core,y,core*2+1,1,z+1,rayColor,6);
+    drawbox(x,y-core,1,core*2+1,z+1,rayColor,6);
+    if(strength>=60){
+        drawbox(x-1,y,3,1,z+2,rgbcolor(226,246,255),0);
+        drawbox(x,y-1,1,3,z+2,rgbcolor(226,246,255),0);
+    }
+}
+
+void pauseSanctuarySky(int x, int y, int z)
+{
+    int time=openborvariant("ticks");
+    pauseSanctuaryStar(x+95,y+24,time,2700,610,z);
+    pauseSanctuaryStar(x+74,y+110,time,4100,2020,z);
+    pauseSanctuaryStar(x+150,y+16,time,3200,2280,z);
+    pauseSanctuaryStar(x+118,y+72,time,4600,3150,z);
+    pauseSanctuaryStar(x+257,y+22,time,3500,1180,z);
+    pauseSanctuaryStar(x+395,y+16,time,3750,330,z);
+    pauseSanctuaryStar(x+468,y+22,time,4400,1550,z);
+    pauseSanctuaryStar(x+681,y+28,time,3600,2900,z);
+    pauseSanctuaryStar(x+723,y+62,time,3900,2660,z);
+    pauseSanctuaryStar(x+774,y+28,time,3100,1250,z);
+    pauseSanctuaryStar(x+823,y+87,time,2900,470,z);
+    pauseSanctuaryStar(x+742,y+109,time,4650,3850,z);
+    pauseSanctuaryStar(x+839,y+135,time,4200,1940,z);
+    pauseSanctuaryStar(x+18,y+47,time,4300,730,z);
+    pauseSanctuaryStar(x+36,y+99,time,3650,2800,z);
+    pauseSanctuaryStar(x+64,y+49,time,3300,1620,z);
+    pauseSanctuaryStar(x+124,y+114,time,4700,960,z);
+    pauseSanctuaryStar(x+205,y+19,time,3850,1750,z);
+    pauseSanctuaryStar(x+328,y+39,time,4450,720,z);
+    pauseSanctuaryStar(x+775,y+90,time,4050,3380,z);
+    pauseSanctuaryStar(x+828,y+48,time,3550,2140,z);
+    pauseSanctuaryStar(x+300,y+45,time,3420,2680,z);
+    pauseSanctuaryStar(x+371,y+56,time,3960,520,z);
+    pauseSanctuaryStar(x+453,y+45,time,4520,3020,z);
+}
+
+void pauseSanctuaryDraw(int selection, int map)
+{
+    int w=openborvariant("hresolution");
+    int h=openborvariant("vresolution");
+    int center=w/2;
+    int z=1000000200;
+    int navy=rgbcolor(13,19,32);
+    changedrawmethod(NULL(),"reset",1);
+    if(map){
+        int x=center-264;
+        int y=(h-420)/2;
+        int mapX=center-432;
+        int mapY=(h-486)/2;
+        localizationSprite("data/bgs/sanctuary-map/map.png",mapX,mapY,z+1);
+        pauseSanctuarySky(mapX,mapY,z+2);
+        int activeTemple=getglobalvar("pause_map_temple");
+        int temple=1;
+        while(temple<=14){
+            pauseSanctuaryLandmark(temple,temple==activeTemple,x,y,z+8);
+            temple++;
+        }
+        void title=pauseSanctuaryLabel();
+        void back="START  /  ESC  -  "+nativeText("Back");
+        int titleWidth=strwidth(title,0)+20;
+        int backWidth=strwidth(back,0)+20;
+        drawbox(center-titleWidth/2,4,titleWidth,20,z+7,navy,6);
+        drawbox(center-backWidth/2,h-24,backWidth,20,z+7,navy,6);
+        pauseSanctuaryText(center,8,0,title,z+8);
+        pauseSanctuaryText(center,h-20,0,back,z+8);
+        return;
+    }
+
+    int x=center-110;
+    int y=h/2-26;
+    // Cover the native two-entry text with the custom three-entry panel.
+    drawbox(x,y,220,110,z,navy,0);
+    drawGreekFrame(x,y,220,110,z+1);
+    pauseSanctuaryText(center,y+16,12,nativeText("Pause"),z+8);
+    pauseSanctuaryText(center,y+43,10+(selection==0),nativeText("Continue"),z+8);
+    pauseSanctuaryText(center,y+63,10+(selection==1),pauseSanctuaryLabel(),z+8);
+    pauseSanctuaryText(center,y+83,10+(selection==2),nativeText("End Game"),z+8);
+}
+
+void pauseSanctuaryNativeKeys(int keys)
+{
+    int p=0;
+    while(p<4){
+        changeplayerproperty(p,"newkeys",keys);
+        p++;
+    }
+}
+
+void pauseSanctuaryMenuSound(int confirm)
+{
+    int sample=openborvariant("global_sample_beep");
+    if(confirm)sample=openborvariant("global_sample_beep_2");
+    int volume=openborvariant("effectvol");
+    if(sample<0 || volume<=0)return;
+
+    int channel=playsample(sample,0,volume,volume,100,0);
+    if(channel>=0)pausesample(0,channel);
+}
+
+int pauseSanctuaryMenu()
+{
+    if(!openborvariant("in_level") || openborvariant("game_paused")!=2){
+        if(getglobalvar("pause_map_selection")!=NULL()){
+            pauseSanctuaryAudioStop();
+            setglobalvar("pause_map_visible",NULL());
+            setglobalvar("pause_map_selection",NULL());
+            setglobalvar("pause_map_quit",NULL());
+        }
+        return 0;
+    }
+
+    if(getglobalvar("pause_map_quit")){
+        // Native Quit uses its own selection and resets party state.
+        pauseSanctuaryNativeKeys(1024);
+        return 1;
+    }
+
+    int selection=getglobalvar("pause_map_selection");
+    int armed=selection!=NULL();
+    if(!armed)selection=0;
+    int map=getglobalvar("pause_map_visible");
+    int testMode=openborvariant("current_set")==1;
+    int p=0;
+    int direction=0;
+    int confirm=0;
+    int back=0;
+    while(p<4){
+        int keys=getplayerproperty(p,"newkeys");
+        if(armed && getplayerproperty(p,"entity")!=NULL()){
+            if(keys&1)direction=-1;
+            if(keys&2)direction=1;
+            if((keys&1024) || (!testMode && (keys&16)))confirm=1;
+            if((keys&4096) || (map && (keys&256)))back=1;
+        }
+        // In Story Mode, leave the existing attack shortcut for level testing.
+        int mask=1024+4096+3;
+        if(!testMode)mask=mask+16;
+        if(map)mask=8191;
+        changeplayerproperty(p,"newkeys",keys & (8191-mask));
+        p++;
+    }
+
+    if(map){
+        if(confirm || back){
+            pauseSanctuaryAudioStop();
+            pauseSanctuaryMenuSound(1);
+            setglobalvar("pause_map_visible",0);
+            pauseSanctuaryDraw(selection,0);
+        }
+        else pauseSanctuaryDraw(selection,1);
+        return 1;
+    }
+
+    selection=(selection+direction+3)%3;
+    setglobalvar("pause_map_selection",selection);
+    if(back || (confirm && selection==0)){
+        pauseSanctuaryNativeKeys(4096);
+        return 1;
+    }
+    if(confirm && selection==2){
+        setglobalvar("pause_map_quit",1);
+        pauseSanctuaryNativeKeys(2);
+        return 1;
+    }
+    if(confirm && selection==1){
+        pauseSanctuaryMenuSound(1);
+        pauseSanctuaryOpen();
+        pauseSanctuaryDraw(selection,1);
+        return 1;
+    }
+
+    if(direction)pauseSanctuaryMenuSound(0);
+    pauseSanctuaryDraw(selection,0);
+    return 0;
+}
+

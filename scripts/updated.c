@@ -1,5 +1,6 @@
 #import "data/scripts/library/greek_frame.c"
 #import "data/scripts/pause_levels.c"
+#import "data/scripts/pause_sanctuary.c"
 #import "data/scripts/localization.c"
 #import "data/scripts/native_localization_catalog.c"
 #import "data/scripts/library/dialog_positions.c"
@@ -40,30 +41,13 @@ void zoom()
 }
 
 
-// Decorative frame for the native pause menu. No input handling.
-void drawPauseFrame()
-{
-    if(!openborvariant("in_level") || openborvariant("game_paused")!=2)return;
-    int x=openborvariant("hresolution")/2-110;
-    int y=openborvariant("vresolution")/2-25;
-    int z=9000;
-    int width=220;
-    int height=110;
-    int blue=rgbcolor(13, 19, 32);
-    setdrawmethod(NULL(),0,256,256,0,0,0,0);
-    drawbox(x, y, width, height, z-3, blue, 6);
-    drawbox(x, y, width, height, z-2, blue, 6);
-    drawbox(x, y, width, height, z-1, blue, 6);
-    drawGreekFrame(x, y, width, height, z);
-}
-
 void main(){//MAIN START
     // Keep the custom guide alive even when the native menu times out.
     if(getglobalvar("ui_main_guide")){
         interfaceDraw();
         return;
     }
-    drawPauseFrame();
+    if(pauseSanctuaryMenu())return;
     if(pauseLevelSelect())return;
     if(openborvariant("in_titlescreen") || openborvariant("in_menuscreen")){
         setglobalvar("versus_round_started",NULL());
