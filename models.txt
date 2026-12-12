@@ -501,6 +501,7 @@ know geyser         data/chars/misc/traps/geyser.txt
 know horloge-flame       data/chars/misc/timer/horloge-flame.txt
 load horloge-flameB      data/chars/misc/timer/horloge-flameB.txt
 know horloge-fond        data/chars/misc/timer/horloge-segment/horloge-fond.txt
+know horloge-ombre       data/chars/misc/timer/horloge-segment/horloge-ombre.txt
 know horloge-segment     data/chars/misc/timer/horloge-segment.txt
 know horloge-belier      data/chars/misc/timer/horloge-belier.txt
 know horloge-taureau     data/chars/misc/timer/horloge-taureau.txt

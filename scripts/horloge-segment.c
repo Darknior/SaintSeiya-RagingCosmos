@@ -1,7 +1,7 @@
-void spawnClockWindowTint(void self)
+void spawnClockWindowTint(void self, void model)
 {
     clearspawnentry();
-    setspawnentry("name", "horloge-fond");
+    setspawnentry("name", model);
     void background = spawn();
     if(background == NULL()) return;
 
@@ -15,6 +15,8 @@ void spawnClockWindowTint(void self)
 void main()
 {
     void self = getlocalvar("self");
-    spawnClockWindowTint(self);
-    spawnClockWindowTint(self);
+    spawnClockWindowTint(self, "horloge-fond");
+    spawnClockWindowTint(self, "horloge-fond");
+    // Multiply the finished window color by 179/255 (about 70%).
+    spawnClockWindowTint(self, "horloge-ombre");
 }

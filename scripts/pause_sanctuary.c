@@ -81,9 +81,11 @@ void pauseSanctuaryLandmark(int temple, int active, int x, int y, int z)
 
     pauseSanctuaryText(x+lx,y+ly+2,0,label,z+2);
     if(active){
-        int frame=(openborvariant("ticks")/75)%12;
-        localizationSprite("data/bgs/sanctuary-map/flame"+frame+".png",
-                           x+px-8,y+py-18,z+3);
+        int frame=(openborvariant("ticks")/92)%12;
+        setdrawmethod(NULL(),1,256,256,0,0,0,1);
+        localizationSprite("data/bgs/sanctuary-map/gold-light"+frame+".png",
+                           x+px-20,y+py-31,z+3);
+        changedrawmethod(NULL(),"reset",1);
     }
 }
 
@@ -169,6 +171,33 @@ void pauseSanctuarySky(int x, int y, int z)
     pauseSanctuaryStar(x+453,y+45,time,4520,3020,z);
 }
 
+void pauseSanctuaryClouds(int x, int y, int temple, int z)
+{
+    int time=openborvariant("ticks");
+    int interval=78+temple*4;
+    int offset=((time%(2048*interval))*3/(2*interval)+temple*97)%1024;
+    int altitude=y+28+(temple%3)*7;
+    void art="data/bgs/sanctuary-map/clouds/clouds-"+temple+".png";
+    setdrawmethod(NULL(),1,256,256,0,0,0,1);
+    localizationSprite(art,x-offset,altitude,z);
+    localizationSprite(art,x-offset+1024,altitude,z);
+    changedrawmethod(NULL(),"reset",1);
+}
+
+void pauseSanctuaryFrontClouds(int x, int y, int temple, int z)
+{
+    int time=openborvariant("ticks");
+    int offset=(time/(39+temple*2)+temple*41)%1024;
+    void light="day";
+    if(temple>=11)light="night";
+    else if(temple>=7)light="sunset";
+    void art="data/bgs/sanctuary-map/clouds/front-"+light+".png";
+    setdrawmethod(NULL(),1,256,256,0,0,0,1);
+    localizationSprite(art,x-offset,y+114,z);
+    localizationSprite(art,x-offset+1024,y+114,z);
+    changedrawmethod(NULL(),"reset",1);
+}
+
 void pauseSanctuaryDraw(int selection, int map)
 {
     int w=openborvariant("hresolution");
@@ -182,9 +211,23 @@ void pauseSanctuaryDraw(int selection, int map)
         int y=(h-420)/2;
         int mapX=center-432;
         int mapY=(h-486)/2;
-        localizationSprite("data/bgs/sanctuary-map/map.png",mapX,mapY,z+1);
-        pauseSanctuarySky(mapX,mapY,z+2);
         int activeTemple=getglobalvar("pause_map_temple");
+        int lightingTemple=activeTemple;
+        if(lightingTemple<1)lightingTemple=1;
+        void art="map.png";
+        if(lightingTemple<13)art="map-temple-"+lightingTemple+".png";
+        localizationSprite("data/bgs/sanctuary-map/sky/"+art,mapX,mapY,z+1);
+        if(lightingTemple>=12)pauseSanctuarySky(mapX,mapY,z+2);
+        else if(lightingTemple==11){
+            int time=openborvariant("ticks");
+            pauseSanctuaryStar(mapX+95,mapY+24,time,3900,620,z+2);
+            pauseSanctuaryStar(mapX+395,mapY+16,time,4300,1800,z+2);
+            pauseSanctuaryStar(mapX+723,mapY+15,time,4700,2890,z+2);
+        }
+        pauseSanctuaryClouds(mapX,mapY,lightingTemple,z+4);
+        localizationSprite("data/bgs/sanctuary-map/terrain/"+art,mapX,mapY,z+5);
+        pauseSanctuaryFrontClouds(mapX,mapY,lightingTemple,z+6);
+
         int temple=1;
         while(temple<=14){
             pauseSanctuaryLandmark(temple,temple==activeTemple,x,y,z+8);
@@ -203,8 +246,10 @@ void pauseSanctuaryDraw(int selection, int map)
 
     int x=center-110;
     int y=h/2-26;
-    // Cover the native two-entry text with the custom three-entry panel.
-    drawbox(x,y,220,110,z,navy,0);
+    // Match the translucent fill used by the original pause frame.
+    drawbox(x,y,220,110,z-3,navy,6);
+    drawbox(x,y,220,110,z-2,navy,6);
+    drawbox(x,y,220,110,z-1,navy,6);
     drawGreekFrame(x,y,220,110,z+1);
     pauseSanctuaryText(center,y+16,12,nativeText("Pause"),z+8);
     pauseSanctuaryText(center,y+43,10+(selection==0),nativeText("Continue"),z+8);

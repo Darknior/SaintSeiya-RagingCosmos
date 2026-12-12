@@ -1,7 +1,7 @@
 name	horloge-fond
 type    panel
 shadow    0
-setlayer 777776
+setlayer 777775
 speed 10
 #no_adjust_base  0
 noquake        1 1
