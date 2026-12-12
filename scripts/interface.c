@@ -144,10 +144,15 @@ void uiPlayLocalizedOpening()
     }
 
     setglobalvar("ui_opening_played", version);
+    int playback;
     if(version == 2){
-        playwebm("data/scenes/opening-fr.webm", 0);
+        playback = playwebm("data/scenes/opening-fr.webm", 0);
     }else{
-        playwebm("data/scenes/opening.webm", 0);
+        playback = playwebm("data/scenes/opening.webm", 0);
+    }
+    if(playback == -1){
+        // Poll input once more so the skip press cannot also open the native menu.
+        playwebm("data/scenes/opening-return-title.webm", 1);
     }
     playmusic("data/music/remix", 1, 0);
 }

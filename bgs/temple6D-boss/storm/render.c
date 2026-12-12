@@ -1,3 +1,5 @@
+#import "data/bgs/temple6D-boss/storm/rain.c"
+
 int virgoStormRandom(int count)
 {
     return (rand() & 2147483647)%count;
@@ -43,30 +45,6 @@ void playVirgoThunder()
         setlocalvar("virgo_storm_thunder",sample);
     }
     playsample(sample,0,volume,volume,100,0);
-}
-
-void updateVirgoRain()
-{
-    int volume=openborvariant("effectvol")*7/10;
-    void channel=getlocalvar("virgo_rain_channel");
-    if(channel!=NULL()){
-        if(isactivesample(channel)){
-            if(volume>0)return;
-            stopchannel(channel);
-        }
-        setlocalvar("virgo_rain_channel",NULL());
-    }
-    if(volume<=0)return;
-
-    void sample=getlocalvar("virgo_rain_sample");
-    if(sample==NULL()){
-        sample=loadsample("data/bgs/temple6D-boss/storm/rain-ambience.wav");
-        setlocalvar("virgo_rain_sample",sample);
-    }
-    if(sample<0)return;
-
-    int played=playsample(sample,1,volume,volume,100,1);
-    if(played>=0)setlocalvar("virgo_rain_channel",played);
 }
 
 void drawVirgoStorm()
@@ -131,8 +109,7 @@ void freeVirgoStorm()
     }
     void sample=getlocalvar("virgo_storm_thunder");
     if(sample!=NULL())unloadsample(sample);
-    void channel=getlocalvar("virgo_rain_channel");
-    if(channel!=NULL())stopchannel(channel);
+    stopVirgoRain();
     sample=getlocalvar("virgo_rain_sample");
     if(sample!=NULL() && sample>=0)unloadsample(sample);
 }
