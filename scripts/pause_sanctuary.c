@@ -198,6 +198,47 @@ void pauseSanctuaryFrontClouds(int x, int y, int temple, int z)
     changedrawmethod(NULL(),"reset",1);
 }
 
+int pauseSanctuaryClockOffset(int position)
+{
+    // One winding around the twelve positions of the dial.
+    int sign=1;
+    if(position>=6)sign=-1;
+    int step=position%6;
+    if(step>3)step=6-step;
+    if(step==0)return 0;
+    if(step==1)return sign*9;
+    if(step==2)return sign*16;
+    return sign*18;
+}
+
+void pauseSanctuaryClock(int x, int y, int temple, int z)
+{
+    int lightingTemple=temple;
+    if(lightingTemple<1)lightingTemple=1;
+    // The base is cut to the foreground ridge in every lighting version.
+    void tower="data/bgs/sanctuary-map/clock/tower-temple-"+lightingTemple+".png";
+    localizationSprite(tower,x,y,z);
+    localizationSprite("data/bgs/sanctuary-map/clock/zodiac-dial-temple-"+lightingTemple+".png",x+18,y+21,z+1);
+
+    int lit=0;
+    if(temple>0){
+        lit=13-temple;
+        if(lit<1)lit=1;
+    }
+    int tick=openborvariant("ticks")/190;
+    int slot;
+    setdrawmethod(NULL(),1,256,256,0,0,0,1);
+    for(slot=12-lit;slot<12;slot++){
+        int position=(slot+1)%12;
+        int dx=x+42+pauseSanctuaryClockOffset(position);
+        int dy=y+45-pauseSanctuaryClockOffset((position+3)%12);
+        int frame=(tick+slot*2)%6;
+        localizationSprite("data/bgs/sanctuary-map/clock/sector-light"+frame+".png",
+                           dx-4,dy-5,z+3);
+    }
+    changedrawmethod(NULL(),"reset",1);
+}
+
 void pauseSanctuaryDraw(int selection, int map)
 {
     int w=openborvariant("hresolution");
@@ -227,6 +268,7 @@ void pauseSanctuaryDraw(int selection, int map)
         pauseSanctuaryClouds(mapX,mapY,lightingTemple,z+4);
         localizationSprite("data/bgs/sanctuary-map/terrain/"+art,mapX,mapY,z+5);
         pauseSanctuaryFrontClouds(mapX,mapY,lightingTemple,z+6);
+        pauseSanctuaryClock(mapX+722,mapY+259,activeTemple,z+7);
 
         int temple=1;
         while(temple<=14){
