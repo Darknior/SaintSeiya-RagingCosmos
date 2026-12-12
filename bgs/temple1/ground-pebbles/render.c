@@ -1,8 +1,11 @@
 #import "data/scripts/library/ground_pebbles.c"
+#import "data/bgs/temple1/grass/render.c"
 
 void main()
 {
     if(openborvariant("game_paused")) return;
+
+    drawAriesGrass();
 
     int top = openborvariant("PLAYER_MIN_Z") + 2;
     int bottom = openborvariant("PLAYER_MAX_Z") - 11;
@@ -12,4 +15,5 @@ void main()
 void ondestroy()
 {
     freeGroundPebbles();
+    freeAriesGrass();
 }
