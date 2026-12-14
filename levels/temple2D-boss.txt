@@ -3,11 +3,20 @@ updatedscript data/bgs/temple2D-boss/ground-pebbles/render.c
 #-------- Level Layers (Ordre: Calque de fond en Haut, Calque de Devant en bas)-----------------
 
 background  data/bgs/temple2D-boss/door-sky.png        0.85 1 0 0 0 0 -1 1 0 0 0 0 0 0 0.1
-bglayer     data/bgs/temple2D-boss/door-pixel-clouds.png     0.65 1 0 58 0 0 -1 1 1 6 0 0 0 0 0.9
+bglayer data/bgs/temple2D-boss/door-pixel-clouds.png 1 1 0 58 0 0 -1 1 1 6 0 0 0 0 0.9 0
+bglayer data/bgs/temple2D-boss/door-pixel-clouds-scroll-1.png 1 1 0 58 0 0 -1 1 1 6 0 0 0 0 0.9 0
+bglayer data/bgs/temple2D-boss/door-pixel-clouds-scroll-2.png 1 1 0 58 0 0 -1 1 1 6 0 0 0 0 0.9 0
+bglayer data/bgs/temple2D-boss/door-pixel-clouds-scroll-3.png 1 1 0 58 0 0 -1 1 1 6 0 0 0 0 0.9 0
 bglayer     data/bgs/temple2D-boss/door-pixel-mountains.png  0.35 1 0 0 0 0 1 1 1 0 0 0 0 0 0
-fglayer     data/bgs/temple2D-boss/temple2_cloud_B.png      -250 0 0 0 -504 0 0 -1 -1 1 1 0 0 0 0 0.5
+fglayer data/bgs/temple2D-boss/temple2_cloud_B.png -250 1 0 0 -504 0 0 -1 -1 1 1 0 0 0 0 0.5 0
+fglayer data/bgs/temple2D-boss/temple2_cloud_B-scroll-1.png -250 1 0 0 -504 0 0 -1 -1 1 1 0 0 0 0 0.5 0
+fglayer data/bgs/temple2D-boss/temple2_cloud_B-scroll-2.png -250 1 0 0 -504 0 0 -1 -1 1 1 0 0 0 0 0.5 0
+fglayer data/bgs/temple2D-boss/temple2_cloud_B-scroll-3.png -250 1 0 0 -504 0 0 -1 -1 1 1 0 0 0 0 0.5 0
 panel           data/bgs/temple2D-boss/templeboss-anime-centered.png
-fglayer     data/bgs/temple2D-boss/temple2_cloud.png        -25 0 0 0 -484 0 0 -1 -1 1 1 0 0 0 0 1.1
+fglayer data/bgs/temple2D-boss/temple2_cloud.png -25 1 0 0 -484 0 0 -1 -1 1 1 0 0 0 0 1.1 0
+fglayer data/bgs/temple2D-boss/temple2_cloud-scroll-1.png -25 1 0 0 -484 0 0 -1 -1 1 1 0 0 0 0 1.1 0
+fglayer data/bgs/temple2D-boss/temple2_cloud-scroll-2.png -25 1 0 0 -484 0 0 -1 -1 1 1 0 0 0 0 1.1 0
+fglayer data/bgs/temple2D-boss/temple2_cloud-scroll-3.png -25 1 0 0 -484 0 0 -1 -1 1 1 0 0 0 0 1.1 0
 
 #-------- Level options ------------------------------------------------------------------------
 

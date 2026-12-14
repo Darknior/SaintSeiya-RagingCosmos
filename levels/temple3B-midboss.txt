@@ -4,10 +4,19 @@ loadingbg		data/sprites/loading/loading_temple3.png 1 -51 405 460 999 999 0
 music           data/music/coliseum.ogg
 background  	data/bgs/temple3B-midboss/background.png		0.4 0 0 0 0 0 -1 -1 1 1 0 0 0 0 0.5
 panel		data/bgs/temple3B-midboss/null.png
-bglayer      data/bgs/temple3B-midboss/clouds-back.png       0.4 0 0 0 0 0 -1 -1 1 1 0 0 0 0 0.5
-fglayer     data/bgs/temple3B-midboss/temple2_cloud.png        -25 -0.7 0 0 -484 0 0 -1 -1 1 1 0 0 0 0 1
+bglayer data/bgs/temple3B-midboss/clouds-back.png 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 0.5 0
+bglayer data/bgs/temple3B-midboss/clouds-back-scroll-1.png 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 0.5 0
+bglayer data/bgs/temple3B-midboss/clouds-back-scroll-2.png 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 0.5 0
+bglayer data/bgs/temple3B-midboss/clouds-back-scroll-3.png 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 0.5 0
+fglayer data/bgs/temple3B-midboss/temple2_cloud.png -25 1 0 0 -484 0 0 -1 -1 1 1 0 0 0 0 1 0
+fglayer data/bgs/temple3B-midboss/temple2_cloud-scroll-1.png -25 1 0 0 -484 0 0 -1 -1 1 1 0 0 0 0 1 0
+fglayer data/bgs/temple3B-midboss/temple2_cloud-scroll-2.png -25 1 0 0 -484 0 0 -1 -1 1 1 0 0 0 0 1 0
+fglayer data/bgs/temple3B-midboss/temple2_cloud-scroll-3.png -25 1 0 0 -484 0 0 -1 -1 1 1 0 0 0 0 1 0
 bglayer      data/bgs/temple3B-midboss/temple2-mountains.png 0.8 1 0 0 0 0 1 1 1 0
-fglayer      data/bgs/temple3B-midboss/clouds-front.png      -5000 0.4 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2
+fglayer data/bgs/temple3B-midboss/clouds-front.png -5000 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
+fglayer data/bgs/temple3B-midboss/clouds-front-scroll-1.png -5000 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
+fglayer data/bgs/temple3B-midboss/clouds-front-scroll-2.png -5000 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
+fglayer data/bgs/temple3B-midboss/clouds-front-scroll-3.png -5000 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
 bgspeed 1 0
 order           a
 direction       both

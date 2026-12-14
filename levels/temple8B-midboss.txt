@@ -6,7 +6,10 @@ panel        data/bgs/temple8A-road/temple8A-road.png
 frontpanel   data/bgs/temple8A-road/layer1.png
 background   data/bgs/temple8A-road/background.png        
 bglayer      data/bgs/temple8A-road/backgroundC.png 0.8 1 0 0 0 0 1 1 1 0
-fglayer      data/bgs/temple8A-road/clouds-road.png   -5000 0.4 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2
+fglayer data/bgs/temple8A-road/clouds-road.png -5000 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
+fglayer data/bgs/temple8A-road/clouds-road-scroll-1.png -5000 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
+fglayer data/bgs/temple8A-road/clouds-road-scroll-2.png -5000 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
+fglayer data/bgs/temple8A-road/clouds-road-scroll-3.png -5000 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
 
 bgspeed      1 0
 

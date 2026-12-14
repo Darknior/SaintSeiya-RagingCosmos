@@ -1,3 +1,4 @@
+#import "data/scripts/library/cloud_scroll.c"
 #import "data/scripts/library/greek_frame.c"
 #import "data/scripts/pause_levels.c"
 #import "data/scripts/pause_sanctuary.c"
@@ -6,6 +7,26 @@
 #import "data/scripts/library/dialog_positions.c"
 #import "data/scripts/interface.c"
 #import "data/scripts/common/effect_tint.c"
+void drawGoScepter()
+{
+    if(!openborvariant("in_level") || !openborvariant("showgo") ||
+       openborvariant("game_paused"))return;
+
+    int direction=get_level_property(NULL(),openborconstant("LEVEL_PROPERTY_SCROLL_DIRECTION"));
+    int left = direction & 8;
+    if(!left && !(direction & 2))return;
+
+    int frame=trunc(openborvariant("elapsed_time") * 20.0 / openborvariant("game_speed")) % 10;
+    void side="right";
+    int x=openborvariant("hresolution")-118;
+    if(left){
+        side="left";
+        x=6;
+    }
+    changedrawmethod(NULL(),"reset",1);
+    localizationSprite("data/sprites/go-scepter/"+side+"-"+frame+".png",x,144,10000);
+}
+
 void zoom()
 {
    void vscreen = openborvariant("vscreen");
@@ -42,13 +63,30 @@ void zoom()
 
 
 void main(){//MAIN START
+    scrollLevelClouds();
     // Keep the custom guide alive even when the native menu times out.
     if(getglobalvar("ui_main_guide")){
+        if(openborvariant("in_level") && openborvariant("game_paused")==2){
+            // The engine suspends key scripts while the level is paused.
+            int player;
+            for(player=0;player<4;player++)uiInput(player);
+        }
         interfaceDraw();
+        if(!getglobalvar("ui_main_guide") && openborvariant("game_paused")==2){
+            pauseSanctuaryDraw(getglobalvar("pause_map_selection"),0);
+        }
         return;
     }
-    if(pauseSanctuaryMenu())return;
+    if(pauseSanctuaryMenu()){
+        if(getglobalvar("pause_guide_requested")){
+            setglobalvar("pause_guide_requested",NULL());
+            uiOpenGuide();
+            interfaceDraw();
+        }
+        return;
+    }
     if(pauseLevelSelect())return;
+    drawGoScepter();
     if(openborvariant("in_titlescreen") || openborvariant("in_menuscreen")){
         setglobalvar("versus_round_started",NULL());
         setglobalvar("versus_score1",NULL());

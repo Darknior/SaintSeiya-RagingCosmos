@@ -2,11 +2,20 @@ noslow 1
 #-------- Level Layers (Ordre: Calque de fond en Haut, Calque de Devant en bas)-----------------
 
 background   data/bgs/temple3A-road/background.png        1 1 0 0 0 0 1 1 1 0
-bglayer      data/bgs/temple3A-road/clouds-back.png       0.75 0 0 0 0 0 -1 -1 1 1 0 0 0 0 1
+bglayer data/bgs/temple3A-road/clouds-back.png 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 1 0
+bglayer data/bgs/temple3A-road/clouds-back-scroll-1.png 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 1 0
+bglayer data/bgs/temple3A-road/clouds-back-scroll-2.png 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 1 0
+bglayer data/bgs/temple3A-road/clouds-back-scroll-3.png 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 1 0
 fglayer     data/bgs/temple3A-road/temple3-mountains.png   	-500 0.92 1 0 0 0 0 1 1 1 0
 fglayer     data/bgs/temple3A-road/temple3A-temple.png      -350 0.5 1 0 0 0 0 1 1 1 0
-fglayer  	 data/bgs/temple3A-road/clouds-front.png		 -250 0.6 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2
-fglayer      data/bgs/temple3A-road/clouds-road.png       -25 -0.4 0 0 -484 0 0 -1 -1 1 1 0 0 0 0 1
+fglayer data/bgs/temple3A-road/clouds-front.png -250 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
+fglayer data/bgs/temple3A-road/clouds-front-scroll-1.png -250 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
+fglayer data/bgs/temple3A-road/clouds-front-scroll-2.png -250 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
+fglayer data/bgs/temple3A-road/clouds-front-scroll-3.png -250 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
+fglayer data/bgs/temple3A-road/clouds-road.png -25 1 0 0 -484 0 0 -1 -1 1 1 0 0 0 0 1 0
+fglayer data/bgs/temple3A-road/clouds-road-scroll-1.png -25 1 0 0 -484 0 0 -1 -1 1 1 0 0 0 0 1 0
+fglayer data/bgs/temple3A-road/clouds-road-scroll-2.png -25 1 0 0 -484 0 0 -1 -1 1 1 0 0 0 0 1 0
+fglayer data/bgs/temple3A-road/clouds-road-scroll-3.png -25 1 0 0 -484 0 0 -1 -1 1 1 0 0 0 0 1 0
 panel		data/bgs/temple3A-road/panel.png 
 order a           # ordre des panels
 

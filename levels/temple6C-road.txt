@@ -9,7 +9,10 @@ background  	data/bgs/temple6C-road/temple6-sky.png		1 1 0 0 0 0 1 1 1 0
 #bglayer  	data/bgs/temple6C-road/clouds-back.png		 0.4 0 0 0 0 0 -1 -1 1 1 0 0 0 0 0.4
 bglayer     data/bgs/temple6C-road/temple6-mountains.png   	0.8 1 0 0 0 0 1 1 1 0
 bglayer     data/bgs/temple6C-road/temple6-temple.png  	0.5 1 0 0 0 0 1 9999 1 0
-fglayer  	data/bgs/temple6C-road/clouds-front.png		 -2000 0.4 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2
+fglayer data/bgs/temple6C-road/clouds-front.png -2000 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
+fglayer data/bgs/temple6C-road/clouds-front-scroll-1.png -2000 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
+fglayer data/bgs/temple6C-road/clouds-front-scroll-2.png -2000 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
+fglayer data/bgs/temple6C-road/clouds-front-scroll-3.png -2000 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
 
 # RAIN
 fglayer  	data/bgs/temple6C-road/rain/rain-1.png		 200 0.6 0 0 0 0 0 -1 -1 1 6 0 0 0 0 2

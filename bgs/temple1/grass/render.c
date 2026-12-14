@@ -28,7 +28,7 @@ void drawAriesGrass()
         drawsprite(ridge, trunc(-cameraX * (1 - ratio)), 0, depth);
     }
     if(hills != NULL()){
-        int depth = getlayerproperty("generic", 2, "z") + 1;
+        int depth = getlayerproperty("generic", 5, "z") + 1;
         drawsprite(hills, trunc(-cameraX), 106, depth);
     }
     if(ground != NULL()){

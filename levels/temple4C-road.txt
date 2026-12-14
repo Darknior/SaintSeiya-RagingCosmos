@@ -2,9 +2,15 @@ noslow 1
 #--------# Level Layers (Ordre: Calque de fond en Haut, Calque de Devant en bas) #-----------------
 
 background     data/bgs/temple4C-road/background.png        1 1 0 0 0 0 1 1 1 0
-bglayer  	data/bgs/temple4C-road/clouds_back.png		 0.7 0 0 0 0 0 -1 -1 1 1 1 4 15 0.5 1
+bglayer data/bgs/temple4C-road/clouds_back.png 1 0 0 0 0 0 -1 -1 1 1 1 4 15 0.5 1 0
+bglayer data/bgs/temple4C-road/clouds_back-scroll-1.png 1 0 0 0 0 0 -1 -1 1 1 1 4 15 0.5 1 0
+bglayer data/bgs/temple4C-road/clouds_back-scroll-2.png 1 0 0 0 0 0 -1 -1 1 1 1 4 15 0.5 1 0
+bglayer data/bgs/temple4C-road/clouds_back-scroll-3.png 1 0 0 0 0 0 -1 -1 1 1 1 4 15 0.5 1 0
 fglayer     data/bgs/temple4C-road/temple4C-mountainsB.png   	-500 0.92 1 0 0 0 0 1 1 1 0
-fglayer  	data/bgs/temple4C-road/clouds-front.png		 -350 0.6 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2
+fglayer data/bgs/temple4C-road/clouds-front.png -350 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
+fglayer data/bgs/temple4C-road/clouds-front-scroll-1.png -350 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
+fglayer data/bgs/temple4C-road/clouds-front-scroll-2.png -350 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
+fglayer data/bgs/temple4C-road/clouds-front-scroll-3.png -350 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
 fglayer     data/bgs/temple4C-road/temple4C-mountainsA.png      -250 0.5 1 0 0 0 0 1 1 1 0
 panel		data/bgs/temple4C-road/temple4C-road.png 
 frontpanel  data/bgs/temple4C-road/layer1.png 

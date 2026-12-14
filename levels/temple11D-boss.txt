@@ -6,8 +6,14 @@ music		data/music/ryuseiken.ogg
 
 background      data/bgs/temple11D-boss/aquarius-night-sky.png 1 1 0 0 0 0 1 1 0
 bglayer         data/bgs/temple11D-boss/aquarius-stars.png     1 1 0 0 0 0 1 1 1
-bglayer         data/bgs/temple11D-boss/aquarius-clouds-far.png  0.88 1 -1200 0 0 0 -1 1 1 0 0 0 0 0 1.4 0
-bglayer         data/bgs/temple11D-boss/aquarius-clouds-near.png 0.75 1 -1200 0 0 0 -1 1 1 0 0 0 0 0 2.1 0
+bglayer data/bgs/temple11D-boss/aquarius-clouds-far.png 1 1 0 0 0 0 -1 1 1 0 0 0 0 0 1.4 0
+bglayer data/bgs/temple11D-boss/aquarius-clouds-far-scroll-1.png 1 1 0 0 0 0 -1 1 1 0 0 0 0 0 1.4 0
+bglayer data/bgs/temple11D-boss/aquarius-clouds-far-scroll-2.png 1 1 0 0 0 0 -1 1 1 0 0 0 0 0 1.4 0
+bglayer data/bgs/temple11D-boss/aquarius-clouds-far-scroll-3.png 1 1 0 0 0 0 -1 1 1 0 0 0 0 0 1.4 0
+bglayer data/bgs/temple11D-boss/aquarius-clouds-near.png 1 1 0 0 0 0 -1 1 1 0 0 0 0 0 2.1 0
+bglayer data/bgs/temple11D-boss/aquarius-clouds-near-scroll-1.png 1 1 0 0 0 0 -1 1 1 0 0 0 0 0 2.1 0
+bglayer data/bgs/temple11D-boss/aquarius-clouds-near-scroll-2.png 1 1 0 0 0 0 -1 1 1 0 0 0 0 0 2.1 0
+bglayer data/bgs/temple11D-boss/aquarius-clouds-near-scroll-3.png 1 1 0 0 0 0 -1 1 1 0 0 0 0 0 2.1 0
 panel           data/bgs/temple11D-boss/aquarius-frost-colonnade.png
 fglayer         data/bgs/temple11D-boss/crystals.png        100 0.1 0 -20 100 0 0 1 1 1 1 0 0 0 0 0.5
 fglayer         data/bgs/temple11D-boss/aquarius-frost-mist.png        -150 -0.4 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2

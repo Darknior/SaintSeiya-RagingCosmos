@@ -3,13 +3,25 @@ updatedscript data/scripts/saori_support.c
 #-------- Level Layers (Ordre: Calque de fond en Haut, Calque de Devant en bas)-----------------
 
 background     data/bgs/temple0/null.png        1 1 0 0 0 0.7 1 1 1 0
-fglayer  	data/bgs/temple0/clouds-back2.png		 -650 0.8 0 0 0 0 0 -1 -1 1 1 0 0 0 0 0
-fglayer  	data/bgs/temple0/clouds_back.png		 -550 0.7 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2
+fglayer data/bgs/temple0/clouds-back2.png -650 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 0 0
+fglayer data/bgs/temple0/clouds-back2-scroll-1.png -650 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 0 0
+fglayer data/bgs/temple0/clouds-back2-scroll-2.png -650 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 0 0
+fglayer data/bgs/temple0/clouds-back2-scroll-3.png -650 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 0 0
+fglayer data/bgs/temple0/clouds_back.png -550 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
+fglayer data/bgs/temple0/clouds_back-scroll-1.png -550 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
+fglayer data/bgs/temple0/clouds_back-scroll-2.png -550 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
+fglayer data/bgs/temple0/clouds_back-scroll-3.png -550 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
 fglayer     data/bgs/temple0/temple0-mountains.png   	-500 0.7 1 0 0 0 0 1 1 1 0
 fglayer     data/bgs/temple0/temple.png      -400 0.03 1 315 20 0 0 1 1 1 0
-fglayer  	data/bgs/temple0/clouds_front.png		 -350 0.7 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2
+fglayer data/bgs/temple0/clouds_front.png -350 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
+fglayer data/bgs/temple0/clouds_front-scroll-1.png -350 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
+fglayer data/bgs/temple0/clouds_front-scroll-2.png -350 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
+fglayer data/bgs/temple0/clouds_front-scroll-3.png -350 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
 panel		 data/bgs/temple0/temple0_panel.png
-fglayer      data/bgs/temple2A-road/clouds-road.png       -25 -0.4 0 0 -484 0 0 -1 -1 1 1 0 0 0 0 1
+fglayer data/bgs/temple0/clouds-road.png -25 1 0 0 -484 0 0 -1 -1 1 1 0 0 0 0 1
+fglayer data/bgs/temple0/clouds-road-scroll-1.png -25 1 0 0 -484 0 0 -1 -1 1 1 0 0 0 0 1
+fglayer data/bgs/temple0/clouds-road-scroll-2.png -25 1 0 0 -484 0 0 -1 -1 1 1 0 0 0 0 1
+fglayer data/bgs/temple0/clouds-road-scroll-3.png -25 1 0 0 -484 0 0 -1 -1 1 1 0 0 0 0 1
 
 order a           # ordre des panels
 

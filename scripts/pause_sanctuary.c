@@ -97,6 +97,13 @@ void pauseSanctuaryAudioStop()
     if(sample!=NULL() && sample>=0)unloadsample(sample);
     setglobalvar("pause_map_channel",NULL());
     setglobalvar("pause_map_sample",NULL());
+
+    int clockChannel=getglobalvar("pause_map_clock_channel");
+    int clockSample=getglobalvar("pause_map_clock_sample");
+    if(clockChannel!=NULL() && clockChannel>=0)stopchannel(clockChannel);
+    if(clockSample!=NULL() && clockSample>=0)unloadsample(clockSample);
+    setglobalvar("pause_map_clock_channel",NULL());
+    setglobalvar("pause_map_clock_sample",NULL());
 }
 
 void pauseSanctuaryOpen()
@@ -115,6 +122,19 @@ void pauseSanctuaryOpen()
             if(channel>=0){
                 setglobalvar("pause_map_channel",channel);
                 pausesample(0,channel);
+            }
+        }
+    }
+
+    int clockVolume=openborvariant("effectvol")*55/100;
+    if(clockVolume>0){
+        int clockSample=loadsample("data/bgs/sanctuary-map/clock.wav");
+        if(clockSample>=0){
+            setglobalvar("pause_map_clock_sample",clockSample);
+            int clockChannel=playsample(clockSample,0,clockVolume,clockVolume,100,1);
+            if(clockChannel>=0){
+                setglobalvar("pause_map_clock_channel",clockChannel);
+                pausesample(0,clockChannel);
             }
         }
     }
@@ -287,16 +307,18 @@ void pauseSanctuaryDraw(int selection, int map)
     }
 
     int x=center-110;
-    int y=h/2-26;
+    int y=h/2-36;
+    int height=130;
     // Match the translucent fill used by the original pause frame.
-    drawbox(x,y,220,110,z-3,navy,6);
-    drawbox(x,y,220,110,z-2,navy,6);
-    drawbox(x,y,220,110,z-1,navy,6);
-    drawGreekFrame(x,y,220,110,z+1);
+    drawbox(x,y,220,height,z-3,navy,6);
+    drawbox(x,y,220,height,z-2,navy,6);
+    drawbox(x,y,220,height,z-1,navy,6);
+    drawGreekFrame(x,y,220,height,z+1);
     pauseSanctuaryText(center,y+16,12,nativeText("Pause"),z+8);
     pauseSanctuaryText(center,y+43,10+(selection==0),nativeText("Continue"),z+8);
     pauseSanctuaryText(center,y+63,10+(selection==1),pauseSanctuaryLabel(),z+8);
-    pauseSanctuaryText(center,y+83,10+(selection==2),nativeText("End Game"),z+8);
+    pauseSanctuaryText(center,y+83,10+(selection==2),nativeText("How To Play"),z+8);
+    pauseSanctuaryText(center,y+103,10+(selection==3),nativeText("End Game"),z+8);
 }
 
 void pauseSanctuaryNativeKeys(int keys)
@@ -342,6 +364,7 @@ int pauseSanctuaryMenu()
     if(!armed)selection=0;
     int map=getglobalvar("pause_map_visible");
     int testMode=openborvariant("current_set")==1;
+    int attackConfirms=!testMode || (!map && selection==2);
     int p=0;
     int direction=0;
     int confirm=0;
@@ -351,12 +374,12 @@ int pauseSanctuaryMenu()
         if(armed && getplayerproperty(p,"entity")!=NULL()){
             if(keys&1)direction=-1;
             if(keys&2)direction=1;
-            if((keys&1024) || (!testMode && (keys&16)))confirm=1;
+            if((keys&1024) || (attackConfirms && (keys&16)))confirm=1;
             if((keys&4096) || (map && (keys&256)))back=1;
         }
         // In Story Mode, leave the existing attack shortcut for level testing.
         int mask=1024+4096+3;
-        if(!testMode)mask=mask+16;
+        if(attackConfirms)mask=mask+16;
         if(map)mask=8191;
         changeplayerproperty(p,"newkeys",keys & (8191-mask));
         p++;
@@ -373,13 +396,19 @@ int pauseSanctuaryMenu()
         return 1;
     }
 
-    selection=(selection+direction+3)%3;
+    selection=(selection+direction+4)%4;
     setglobalvar("pause_map_selection",selection);
     if(back || (confirm && selection==0)){
         pauseSanctuaryNativeKeys(4096);
         return 1;
     }
     if(confirm && selection==2){
+        pauseSanctuaryMenuSound(1);
+        pauseSanctuaryNativeKeys(0);
+        setglobalvar("pause_guide_requested",1);
+        return 1;
+    }
+    if(confirm && selection==3){
         setglobalvar("pause_map_quit",1);
         pauseSanctuaryNativeKeys(2);
         return 1;

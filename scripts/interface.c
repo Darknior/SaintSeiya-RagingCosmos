@@ -27,6 +27,15 @@ void uiClearKeys()
     setglobalvar("ui_key_moveleft",0);setglobalvar("ui_key_moveright",0);setglobalvar("ui_key_moveup",0);setglobalvar("ui_key_movedown",0);
     setglobalvar("ui_key_attack",0);setglobalvar("ui_key_start",0);setglobalvar("ui_key_jump",0);setglobalvar("ui_key_esc",0);
 }
+void uiOpenGuide()
+{
+    setglobalvar("ui_main_guide",1);
+    setglobalvar("ui_view",2);
+    setglobalvar("ui_page",0);
+    setglobalvar("ui_clock",openborvariant("ticks"));
+    uiClearKeys();
+}
+
 void uiRepeatMenuDirection(int player)
 {
     int direction=0;
@@ -106,7 +115,7 @@ void uiInput(int player)
         if(screen==NULL())return;
         uiSyncRootSelection(screen);
         if(getglobalvar("ui_menu")==2){
-            setglobalvar("ui_main_guide",1);setglobalvar("ui_view",2);setglobalvar("ui_page",0);setglobalvar("ui_clock",openborvariant("ticks"));uiClearKeys();changeplayerproperty(player,"newkeys",0);
+            uiOpenGuide();changeplayerproperty(player,"newkeys",0);
         }
     }
 }
@@ -165,6 +174,8 @@ int interfaceDraw()
     if(getglobalvar("ui_main_guide")){
         uiGuide();
         changedrawmethod(NULL(),"reset",1);
+        // The native pause loop composites its frozen scene and queued UI together.
+        if(openborvariant("in_level") && openborvariant("game_paused")==2)return 1;
         drawspriteq(openborvariant("vscreen"),0,openborconstant("MIN_INT"),openborconstant("MAX_INT"),0,0);
         clearspriteq();
         return 1;

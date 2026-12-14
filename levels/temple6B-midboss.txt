@@ -6,9 +6,15 @@ music       data/music/Disciples-De-Shaka.ogg
 panel       data/bgs/temple6B-midboss/temple10_panel.png 
 background     data/bgs/temple6B-midboss/temple10_back.png
 bglayer     data/bgs/temple6B-midboss/temple10_back.png        0.9 1 0 0 0 0 1 1 1 0
-bglayer  	data/bgs/temple6B-midboss/clouds-back.png		 0.05 0 0 0 0 0 -1 -1 1 1 0 0 0 0 0.4
+bglayer data/bgs/temple6B-midboss/clouds-back.png 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 0.4 0
+bglayer data/bgs/temple6B-midboss/clouds-back-scroll-1.png 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 0.4 0
+bglayer data/bgs/temple6B-midboss/clouds-back-scroll-2.png 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 0.4 0
+bglayer data/bgs/temple6B-midboss/clouds-back-scroll-3.png 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 0.4 0
 bglayer     data/bgs/temple6B-midboss/temple10_bglayer.png      0.3 1 0 1 0 0 1 9999 1 0
-fglayer     data/bgs/temple6B-midboss/temple10_cloudB.png        -25 -0.4 0 0 -200 0 0 -1 -1 1 1 0 0 0 0 1
+fglayer data/bgs/temple6B-midboss/temple10_cloudB.png -25 1 0 0 -200 0 0 -1 -1 1 1 0 0 0 0 1 0
+fglayer data/bgs/temple6B-midboss/temple10_cloudB-scroll-1.png -25 1 0 0 -200 0 0 -1 -1 1 1 0 0 0 0 1 0
+fglayer data/bgs/temple6B-midboss/temple10_cloudB-scroll-2.png -25 1 0 0 -200 0 0 -1 -1 1 1 0 0 0 0 1 0
+fglayer data/bgs/temple6B-midboss/temple10_cloudB-scroll-3.png -25 1 0 0 -200 0 0 -1 -1 1 1 0 0 0 0 1 0
 bgspeed 1 0
 
 order       a

@@ -9,7 +9,10 @@ background  	data/bgs/temple13A-road/temple13-sky.png		1 1 0 0 0 0 1 1 1 0
 fglayer         data/bgs/temple13A-road/fogOrange.png         100  0.9 0 -20 0 0 0  1  1 0 1   1 5 30 0.7 0 
 fglayer         data/bgs/temple13A-road/RosesPetals.png         100  0.5 0 -20 0 0 0  1  1 0 1   1 5 30 0.7 0 
 bglayer     data/bgs/temple13A-road/temple13-mountains.png   	0.8 1 0 0 0 0 1 1 1 0
-fglayer  	data/bgs/temple13A-road/clouds-front.png		 -5000 0.6 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2
+fglayer data/bgs/temple13A-road/clouds-front.png -5000 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
+fglayer data/bgs/temple13A-road/clouds-front-scroll-1.png -5000 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
+fglayer data/bgs/temple13A-road/clouds-front-scroll-2.png -5000 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
+fglayer data/bgs/temple13A-road/clouds-front-scroll-3.png -5000 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
 bglayer     data/bgs/temple13A-road/temple13-temple.png  	0.5 1 0 0 0 0 1 9999 1 0
 
 bgspeed 1 0

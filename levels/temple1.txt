@@ -4,11 +4,23 @@ updatedscript data/bgs/temple1/ground-pebbles/render.c
 
 background  	data/bgs/temple1/temple1-day-sky.png
 bglayer  	data/bgs/temple1/temple1-day-sun.png		0.9 1 0 0 0 0 1 1 1 0
-alphamask   data/bgs/temple1/temple1-clouds-alpha.png
-bglayer     data/bgs/temple1/temple1-clouds.png 0.9 1 0 0 0 0 -1 1 1 0 0 0 0 0 2.1 0
+alphamask data/bgs/temple1/temple1-clouds-alpha.png
+bglayer data/bgs/temple1/temple1-clouds.png 1 1 0 0 0 0 -1 1 1 0 0 0 0 0 2.1 0
+alphamask data/bgs/temple1/temple1-clouds-scroll-1-alpha.png
+bglayer data/bgs/temple1/temple1-clouds-scroll-1.png 1 1 0 0 0 0 -1 1 1 0 0 0 0 0 2.1 0
+alphamask data/bgs/temple1/temple1-clouds-scroll-2-alpha.png
+bglayer data/bgs/temple1/temple1-clouds-scroll-2.png 1 1 0 0 0 0 -1 1 1 0 0 0 0 0 2.1 0
+alphamask data/bgs/temple1/temple1-clouds-scroll-3-alpha.png
+bglayer data/bgs/temple1/temple1-clouds-scroll-3.png 1 1 0 0 0 0 -1 1 1 0 0 0 0 0 2.1 0
 layer       data/bgs/temple1/grass/ridge-base.png -1000  	0.3 1 0 0 0 0 1 3 1 0
-alphamask   data/bgs/temple1/temple1-ridge-clouds-alpha.png
-layer       data/bgs/temple1/temple1-ridge-clouds.png -998 0.30 1 0 0 0 0 -1 1 1 0 0 0 0 0 0.784 0
+alphamask data/bgs/temple1/temple1-ridge-clouds-alpha.png
+layer data/bgs/temple1/temple1-ridge-clouds.png -998 1 1 0 0 0 0 -1 1 1 0 0 0 0 0 0.784 0
+alphamask data/bgs/temple1/temple1-ridge-clouds-scroll-1-alpha.png
+layer data/bgs/temple1/temple1-ridge-clouds-scroll-1.png -998 1 1 0 0 0 0 -1 1 1 0 0 0 0 0 0.784 0
+alphamask data/bgs/temple1/temple1-ridge-clouds-scroll-2-alpha.png
+layer data/bgs/temple1/temple1-ridge-clouds-scroll-2.png -998 1 1 0 0 0 0 -1 1 1 0 0 0 0 0 0.784 0
+alphamask data/bgs/temple1/temple1-ridge-clouds-scroll-3-alpha.png
+layer data/bgs/temple1/temple1-ridge-clouds-scroll-3.png -998 1 1 0 0 0 0 -1 1 1 0 0 0 0 0 0.784 0
 layer       data/bgs/temple1/grass/hills-base.png -997  	0 1 0 0 0 0 1 9999 1 0
 panel		data/bgs/temple1/grass/ground-base.png
 frontpanel  data/bgs/temple1/grass/front-base.png

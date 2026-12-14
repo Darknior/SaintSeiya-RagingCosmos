@@ -6,12 +6,21 @@ music		data/music/Pegasus_Fantasy_instrumental.ogg
 panel		data/bgs/temple4A-road/temple4A-road.png 
 frontpanel  data/bgs/temple4A-road/layer1.png 
 background  	data/bgs/temple4A-road/background.png		1 1 0 0 0 0 1 1 1 0
-bglayer  	data/bgs/temple4A-road/clouds-back.png		 0.4 0 0 0 0 0 -1 -1 1 1 0 0 0 0 0.4
+bglayer data/bgs/temple4A-road/clouds-back.png 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 0.4 0
+bglayer data/bgs/temple4A-road/clouds-back-scroll-1.png 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 0.4 0
+bglayer data/bgs/temple4A-road/clouds-back-scroll-2.png 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 0.4 0
+bglayer data/bgs/temple4A-road/clouds-back-scroll-3.png 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 0.4 0
 bglayer  	data/bgs/temple4A-road/sun.png		 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2
 bglayer     data/bgs/temple4A-road/temple4-mountains.png   	0.8 1 0 0 0 0 1 1 1 0
 bglayer     data/bgs/temple4A-road/temple4-temple.png  	0.5 1 0 0 0 0 1 9999 1 0
-fglayer  	data/bgs/temple4A-road/clouds-front.png		 -5000 0.4 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2
-fglayer     data/bgs/temple4A-road/clouds-road.png        -25 -0.4 0 0 -484 0 0 -1 -1 1 1 0 0 0 0 1
+fglayer data/bgs/temple4A-road/clouds-front.png -5000 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
+fglayer data/bgs/temple4A-road/clouds-front-scroll-1.png -5000 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
+fglayer data/bgs/temple4A-road/clouds-front-scroll-2.png -5000 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
+fglayer data/bgs/temple4A-road/clouds-front-scroll-3.png -5000 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
+fglayer data/bgs/temple4A-road/clouds-road.png -25 1 0 0 -484 0 0 -1 -1 1 1 0 0 0 0 1 0
+fglayer data/bgs/temple4A-road/clouds-road-scroll-1.png -25 1 0 0 -484 0 0 -1 -1 1 1 0 0 0 0 1 0
+fglayer data/bgs/temple4A-road/clouds-road-scroll-2.png -25 1 0 0 -484 0 0 -1 -1 1 1 0 0 0 0 1 0
+fglayer data/bgs/temple4A-road/clouds-road-scroll-3.png -25 1 0 0 -484 0 0 -1 -1 1 1 0 0 0 0 1 0
 bgspeed 1 0
 
 light        256 -44

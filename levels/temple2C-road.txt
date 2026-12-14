@@ -6,8 +6,14 @@ loadingbg    data/sprites/loading/loading_temple2.png 1 -51 405 460 999 999 0
 music        data/music/Pegasus_Fantasy_instrumental.ogg
 
 background data/bgs/temple2C-road/taurus-sky.png 1 1 0 0 0 0 1 1 1 0
-alphamask  data/bgs/temple2C-road/taurus-clouds-alpha.png
-bglayer   data/bgs/temple2C-road/taurus-clouds.png 0.75 1 0 0 0 0 -1 1 1 0 0 0 0 0 1.1 0
+alphamask data/bgs/temple2C-road/taurus-clouds-alpha.png
+bglayer data/bgs/temple2C-road/taurus-clouds.png 1 1 0 0 0 0 -1 1 1 0 0 0 0 0 1.1 0
+alphamask data/bgs/temple2C-road/taurus-clouds-scroll-1-alpha.png
+bglayer data/bgs/temple2C-road/taurus-clouds-scroll-1.png 1 1 0 0 0 0 -1 1 1 0 0 0 0 0 1.1 0
+alphamask data/bgs/temple2C-road/taurus-clouds-scroll-2-alpha.png
+bglayer data/bgs/temple2C-road/taurus-clouds-scroll-2.png 1 1 0 0 0 0 -1 1 1 0 0 0 0 0 1.1 0
+alphamask data/bgs/temple2C-road/taurus-clouds-scroll-3-alpha.png
+bglayer data/bgs/temple2C-road/taurus-clouds-scroll-3.png 1 1 0 0 0 0 -1 1 1 0 0 0 0 0 1.1 0
 bglayer   data/bgs/temple2C-road/ascent-valley.png 0.80 1 0 0 0 0 1 1 1 0
 panel data/bgs/temple2C-road/taurus-panorama.png
 frontpanel data/bgs/temple2C-road/ascent-rocks.png
