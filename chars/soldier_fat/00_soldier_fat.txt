@@ -67,8 +67,9 @@ ondeathscript       data/scripts/timer_reset.c          # Mort du Timer à zéro
 
 #-- PALETTES --------------------------------------------------------
 
-icon         data/chars/soldier_fat/icon-palette.png 0
-icondie      data/chars/soldier_fat/icon-ko-gray.png
+icon         data/sprites/enemy-portraits/soldier_fat.png 0
+iconpain      data/sprites/enemy-portraits/soldier_fat-hit.png
+icondie      data/sprites/enemy-portraits/soldier_fat-ko.png
 palette      data/chars/soldier_fat/palettes/palette1.gif
 #remap       data/chars/soldier_fat/palettes/palette1.gif  # 14 Possible MAX
 

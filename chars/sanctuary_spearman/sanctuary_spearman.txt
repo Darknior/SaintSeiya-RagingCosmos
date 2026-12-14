@@ -70,8 +70,9 @@ load sanctuary_javelin
 
 #-- PALETTES --------------------------------------------------------
 
-icon         data/chars/sanctuary_spearman/icon.png 0
-icondie      data/chars/sanctuary_spearman/icon-ko-gray.png
+icon         data/sprites/enemy-portraits/sanctuary_spearman.png 0
+iconpain      data/sprites/enemy-portraits/sanctuary_spearman-hit.png
+icondie      data/sprites/enemy-portraits/sanctuary_spearman-ko.png
 palette      data/chars/sanctuary_spearman/palette.png
 #remap       data/chars/soldier_stick/palettes/palette1.png  # 14 Possible MAX
 

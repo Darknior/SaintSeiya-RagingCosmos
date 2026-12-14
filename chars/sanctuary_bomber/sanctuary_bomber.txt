@@ -15,8 +15,9 @@ nodieblink 2 # Clignotement gere par les images de mort
 dust bomber_fall_dust
 ondrawscript data/chars/sanctuary_bomber/ground_shadow.c
 load sanctuary_bomb
-icon data/chars/sanctuary_bomber/icon.png
-icondie      data/chars/sanctuary_bomber/icon-ko-gray.png
+icon         data/sprites/enemy-portraits/sanctuary_bomber.png 0
+iconpain      data/sprites/enemy-portraits/sanctuary_bomber-hit.png
+icondie      data/sprites/enemy-portraits/sanctuary_bomber-ko.png
 palette data/chars/sanctuary_bomber/idle.png
 animationscript data/chars/sanctuary_bomber/launch.c
 thinkscript data/chars/sanctuary_bomber/landing.c

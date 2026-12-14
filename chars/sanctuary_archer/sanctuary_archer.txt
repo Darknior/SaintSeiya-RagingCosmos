@@ -71,8 +71,9 @@ load sanctuary_arrow
 
 #-- PALETTES --------------------------------------------------------
 
-icon         data/chars/sanctuary_archer/icon.png 0
-icondie      data/chars/sanctuary_archer/icon-ko-gray.png
+icon         data/sprites/enemy-portraits/sanctuary_archer.png 0
+iconpain      data/sprites/enemy-portraits/sanctuary_archer-hit.png
+icondie      data/sprites/enemy-portraits/sanctuary_archer-ko.png
 palette      data/chars/sanctuary_archer/palette.png
 #remap       data/chars/soldier_blue/palettes/palette1.png  # 14 Possible MAX
 

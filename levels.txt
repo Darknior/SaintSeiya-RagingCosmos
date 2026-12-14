@@ -135,7 +135,7 @@ z           230 484
 file        data/levels/temple2A-road.txt
 z           420 484
 file        data/levels/temple2B-midboss.txt
-z           378 484
+z           180 484
 file        data/levels/temple2C-road.txt
 branch      temple2BOSS
 z           378 484
@@ -387,7 +387,7 @@ typemp      1
 custfade	100
 skipselect  seiya
 branch      temple2
-z           378 484
+z           180 484
 file        data/levels/temple2C-road.txt
 branch      gameover
 scene       data/scenes/gameover.txt

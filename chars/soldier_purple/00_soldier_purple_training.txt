@@ -69,8 +69,9 @@ load blood_ground_medium
 
 #-- PALETTES --------------------------------------------------------
 
-icon         data/chars/soldier_purple/palettes/icon1.png 0
-icondie      data/chars/soldier_purple/palettes/icon1-ko-gray.png
+icon         data/sprites/enemy-portraits/soldier2.png 0
+iconpain      data/sprites/enemy-portraits/soldier2-hit.png
+icondie      data/sprites/enemy-portraits/soldier2-ko.png
 palette      data/chars/soldier_purple/palettes/palette2.png
 #remap       data/chars/soldier_purple/palettes/palette1.png  # 14 Possible MAX
 

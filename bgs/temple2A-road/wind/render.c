@@ -1,3 +1,4 @@
+#import "data/bgs/temple2A-road/cloud-scroll.c"
 #import "data/bgs/temple2A-road/fauna/render.c"
 
 void roadWindLayer(void layer, int tiles, int frame, int cameraX, int originY, int depth)
@@ -26,14 +27,15 @@ void main()
     int shakeX = openborvariant("gfx_x_offset");
     int shakeY = openborvariant("gfx_y_offset");
     int groundY = shakeY - trunc(openborvariant("ypos"));
-    float frontRatio = getlayerproperty("frontpanel", 0, "xratio");
-    int frontDepth = getlayerproperty("frontpanel", 0, "z");
 
+    scrollRoadClouds();
     changedrawmethod(NULL(), "reset", 1);
-    roadWindLayer("road", 10, frame, trunc(camera) - shakeX, groundY,
-        openborvariant("panel_z") + 1);
-    roadWindLayer("front", 14, frame, trunc(camera * (1 - frontRatio)) - shakeX, shakeY + 400,
-        frontDepth + 1);
+    if(!openborvariant("game_paused")){
+        roadWindLayer("road", 10, frame, trunc(camera) - shakeX, groundY,
+            openborvariant("panel_z") + 1);
+        roadWindLayer("aligned-front", 10, frame, trunc(camera) - shakeX, groundY + 250,
+            getlayerproperty("fglayer", 0, "z") + 1);
+    }
     drawRoadFauna();
 }
 
@@ -52,6 +54,6 @@ void freeRoadWindLayer(void layer, int tiles)
 void ondestroy()
 {
     freeRoadWindLayer("road", 10);
-    freeRoadWindLayer("front", 14);
+    freeRoadWindLayer("aligned-front", 10);
     freeRoadFauna();
 }

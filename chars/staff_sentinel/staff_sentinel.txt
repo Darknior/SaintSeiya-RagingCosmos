@@ -69,8 +69,9 @@ load blood_ground_big
 
 #-- PALETTES --------------------------------------------------------
 
-icon         data/chars/staff_sentinel/icon.png 0
-icondie      data/chars/staff_sentinel/icon-ko-gray.png
+icon         data/sprites/enemy-portraits/staff_sentinel.png 0
+iconpain      data/sprites/enemy-portraits/staff_sentinel-hit.png
+icondie      data/sprites/enemy-portraits/staff_sentinel-ko.png
 palette      data/chars/staff_sentinel/palette.png
 #remap       data/chars/soldier_stick/palettes/palette1.png  # 14 Possible MAX
 

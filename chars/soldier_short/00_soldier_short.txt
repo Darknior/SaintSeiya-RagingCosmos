@@ -70,8 +70,9 @@ load blood_ground_big
 
 #-- PALETTES --------------------------------------------------------
 
-icon         data/chars/soldier_short/palettes/icon1.png 0
-icondie      data/chars/soldier_short/palettes/icon1-ko-gray.png
+icon         data/sprites/enemy-portraits/soldier_short.png 0
+iconpain      data/sprites/enemy-portraits/soldier_short-hit.png
+icondie      data/sprites/enemy-portraits/soldier_short-ko.png
 palette      data/chars/soldier_short/palettes/palette1.png
 #remap       data/chars/soldier_short/palettes/palette1.png  # 14 Possible MAX
 

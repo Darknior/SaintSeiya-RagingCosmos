@@ -42,7 +42,7 @@ void drawRoadFauna()
     int frame = trunc(t * 10) % 6;
     drawRoadAnimal("squirrel", frame, 560 + run - groundCamera, 326 + groundY - trunc(run * 0.13), 350 - trunc(run * 0.13), turn);
     drawRoadAnimal("squirrel", (frame + 3) % 6, 4540 + run - groundCamera, 290 + groundY - trunc(run * 0.10), 314 - trunc(run * 0.10), turn);
-    drawRoadAnimal("squirrel", frame, 7750 + run - groundCamera, 397 + groundY + trunc(run * 0.13), 421 + trunc(run * 0.13), turn);
+    drawRoadAnimal("squirrel", frame, 7490 + run - groundCamera, 270 + groundY, 294, turn);
 
     int hop = trunc(t * 4 + 0.5) % 32;
     int frogTurn = hop >= 16;

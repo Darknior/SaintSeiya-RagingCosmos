@@ -70,8 +70,9 @@ load blood_ground_big
 
 #-- PALETTES --------------------------------------------------------
 
-icon         data/chars/mountain_scout/icon.png 0
-icondie      data/chars/mountain_scout/icon-ko-gray.png
+icon         data/sprites/enemy-portraits/mountain_scout.png 0
+iconpain      data/sprites/enemy-portraits/mountain_scout-hit.png
+icondie      data/sprites/enemy-portraits/mountain_scout-ko.png
 palette      data/chars/mountain_scout/palette.png
 #remap       data/chars/soldier_blue/palettes/palette1.png  # 14 Possible MAX
 

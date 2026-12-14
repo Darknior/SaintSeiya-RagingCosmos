@@ -75,8 +75,9 @@ load shaka_flame
 
 #-- PALETTES --------------------------------------------------------
 
-icon         data/chars/sanctuary_wrestler/icon.png
-icondie      data/chars/sanctuary_wrestler/icon-ko-gray.png
+icon         data/sprites/enemy-portraits/sanctuary_wrestler.png 0
+iconpain      data/sprites/enemy-portraits/sanctuary_wrestler-hit.png
+icondie      data/sprites/enemy-portraits/sanctuary_wrestler-ko.png
 palette      data/chars/sanctuary_wrestler/idle.png
 #remap       data/chars/soldier_big/palettes/palette1.png  # 14 Possible MAX
 

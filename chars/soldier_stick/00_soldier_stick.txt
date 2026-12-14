@@ -69,8 +69,9 @@ load blood_ground_big
 
 #-- PALETTES --------------------------------------------------------
 
-icon         data/chars/soldier_stick/palettes/icon1.png 0
-icondie      data/chars/soldier_stick/palettes/icon1-ko-gray.png
+icon         data/sprites/enemy-portraits/sticksoldier.png 0
+iconpain      data/sprites/enemy-portraits/sticksoldier-hit.png
+icondie      data/sprites/enemy-portraits/sticksoldier-ko.png
 palette      data/chars/soldier_stick/palettes/palette1.png
 #remap       data/chars/soldier_stick/palettes/palette1.png  # 14 Possible MAX
 

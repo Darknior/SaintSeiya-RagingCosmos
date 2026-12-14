@@ -14,8 +14,9 @@ notgrab 1
 death 1
 nodieblink 2 # Clignotement gere par les images de mort
 load sanctuary_catapult_rock
-icon data/chars/sanctuary_catapult/icon.png
-icondie      data/chars/sanctuary_catapult/icon-ko-gray.png
+icon         data/sprites/enemy-portraits/sanctuary_catapult.png 0
+iconpain      data/sprites/enemy-portraits/sanctuary_catapult-hit.png
+icondie      data/sprites/enemy-portraits/sanctuary_catapult-ko.png
 animationscript data/chars/sanctuary_catapult/launch.c
 
 alternatepal data/chars/sanctuary_catapult/corpse-gray-ready.act

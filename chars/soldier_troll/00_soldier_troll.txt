@@ -66,8 +66,9 @@ ondeathscript       data/scripts/timer_reset.c          # Mort du Timer à zéro
 
 #-- PALETTES --------------------------------------------------------
 
-icon data/chars/soldier_troll/icon.gif
-icondie      data/chars/soldier_troll/icon-ko-gray.png
+icon         data/sprites/enemy-portraits/soldier_troll.png 0
+iconpain      data/sprites/enemy-portraits/soldier_troll-hit.png
+icondie      data/sprites/enemy-portraits/soldier_troll-ko.png
 palette      data/chars/soldier_troll/palettes/palette1.gif
 #remap       data/chars/soldier_basic/palettes/palette1.png  # 14 Possible MAX
 
