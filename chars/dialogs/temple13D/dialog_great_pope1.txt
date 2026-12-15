@@ -27,7 +27,7 @@ anim idle
 	@cmd setVar "portraitName" "great_pope1"
 	@cmd setVar "portraitSide" "right"
 	delay 500
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "I didn't come here to hear your"
 	@cmd setVar "line2" "compliments! There's no time to"
@@ -36,7 +36,7 @@ anim idle
 	@cmd setVar "portraitName" "seiya5"
 	@cmd setVar "portraitSide" "left"
 	sound	data/chars/dialogs/temple13D/voices-ja/great_pope1-02-seiya.wav
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "I can't do anything to help you."
 	@cmd setVar "line2" "There's a room behind my throne"
@@ -44,7 +44,7 @@ anim idle
 	@cmd setVar "line4" "Athena! Direct the light from"
 	@cmd setVar "portraitName" "great_pope1"
 	@cmd setVar "portraitSide" "right"
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "her shield towards your Princess's"
 	@cmd setVar "line2" "heart to save her."
@@ -52,7 +52,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "great_pope1"
 	@cmd setVar "portraitSide" "right"
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "GGGhhh"
 	@cmd setVar "line2" ""
@@ -61,7 +61,7 @@ anim idle
 	@cmd setVar "portraitName" "great_pope2"
 	@cmd setVar "portraitSide" "right"
 	sound	data/chars/dialogs/temple13D/voices-ja/great_pope1-05-great_pope.wav
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "What's going on?"
 	@cmd setVar "line2" "What's happening to you??"
@@ -69,7 +69,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "seiya6"
 	@cmd setVar "portraitSide" "left"
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "pope_intro_walk" 1
 	@cmd setVar "line1" NULL()
@@ -84,7 +84,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "great_pope2"
 	@cmd setVar "portraitSide" "right"
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "Who allowed you to enter my"
 	@cmd setVar "line2" "temple?"
@@ -93,7 +93,7 @@ anim idle
 	@cmd setVar "portraitName" "great_pope3"
 	@cmd setVar "portraitSide" "right"
 	sound	data/chars/dialogs/temple13D/voices-ja/great_pope1-08-great_pope.wav
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" NULL()
 	@cmd setVar "line2" NULL()
@@ -105,4 +105,4 @@ anim idle
 	@cmd setVar "lockButton" 0
 	@cmd suicide
 	delay 50
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png

@@ -2,6 +2,7 @@ name        jaki
 health      500
 mp          50
 type        enemy
+diesound    data/chars/soldier_big/sounds/dead_pun1.wav
 
 
 #-- GENERAL CONFIG --------------------------------------------------

@@ -89,6 +89,22 @@ void pauseSanctuaryLandmark(int temple, int active, int x, int y, int z)
     }
 }
 
+void pauseSanctuaryMusic()
+{
+    int paused=openborvariant("in_level") && openborvariant("game_paused")==2;
+    if(paused && !getglobalvar("pause_map_quit")){
+        if(getglobalvar("pause_map_visible"))return;
+        setmusicvolume(openborvariant("musicvol")/4);
+        if(!getglobalvar("pause_music_reduced")){
+            pausemusic(0);
+            setglobalvar("pause_music_reduced",1);
+        }
+    }else if(getglobalvar("pause_music_reduced")){
+        setmusicvolume(openborvariant("musicvol"));
+        setglobalvar("pause_music_reduced",NULL());
+    }
+}
+
 void pauseSanctuaryAudioStop()
 {
     int sample=getglobalvar("pause_map_sample");
@@ -111,14 +127,15 @@ void pauseSanctuaryOpen()
     setglobalvar("pause_map_temple",pauseSanctuaryTemple());
     setglobalvar("pause_map_visible",1);
 
-    // Keep the stage's music stream paused at its current position.
+    // Put the stage track on hold while the map plays its own music.
+    pausemusic(1);
     // The sample is a PCM copy of music/prologue.ogg for the separate mixer.
     int volume=openborvariant("musicvol");
     if(volume>0){
         int sample=loadsample("data/bgs/sanctuary-map/prologue.wav");
         if(sample>=0){
             setglobalvar("pause_map_sample",sample);
-            int channel=playsample(sample,0,volume,volume,100,1);
+            int channel=playsample(sample,0,100,100,100,1);
             if(channel>=0){
                 setglobalvar("pause_map_channel",channel);
                 pausesample(0,channel);
@@ -390,6 +407,7 @@ int pauseSanctuaryMenu()
             pauseSanctuaryAudioStop();
             pauseSanctuaryMenuSound(1);
             setglobalvar("pause_map_visible",0);
+            pausemusic(0);
             pauseSanctuaryDraw(selection,0);
         }
         else pauseSanctuaryDraw(selection,1);

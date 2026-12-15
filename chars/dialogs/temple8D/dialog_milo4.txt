@@ -27,7 +27,7 @@ anim idle
 	@cmd setVar "portraitSide" "right"
 	delay 500
 	sound	data/chars/dialogs/temple8D/voices-ja/milo4-01-milo.wav
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "Very well, you have proven your"
 	@cmd setVar "line2" "bravery and your honor as a knight,"
@@ -35,7 +35,7 @@ anim idle
 	@cmd setVar "line4" "go join your friends..."
 	@cmd setVar "portraitName" "milo1"
 	@cmd setVar "portraitSide" "right"
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" NULL()
 	@cmd setVar "line2" NULL()
@@ -47,4 +47,4 @@ anim idle
 	@cmd finishlevel
 	@cmd suicide
 	delay 50
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png

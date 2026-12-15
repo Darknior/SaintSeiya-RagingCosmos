@@ -22,7 +22,7 @@ anim idle
 	@cmd setVar "portraitSide" "left"
 	delay 500
 	sound	data/chars/dialogs/temple6D/voices-ja/shaka4-01-shun.wav
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "rest assured that we will continue"
 	@cmd setVar "line2" "the battle for you, and for"
@@ -31,7 +31,7 @@ anim idle
 	@cmd setVar "portraitName" "shun1"
 	@cmd setVar "portraitSide" "left"
 	sound	data/chars/dialogs/temple6D/voices-ja/shaka4-02-shun.wav
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" NULL()
 	@cmd setVar "line2" NULL()
@@ -44,4 +44,4 @@ anim idle
 	@cmd finishlevel
 	@cmd suicide
 	delay 50
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png

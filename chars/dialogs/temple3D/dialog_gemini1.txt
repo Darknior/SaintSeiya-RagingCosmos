@@ -24,7 +24,7 @@ anim idle
 	@cmd setVar "portraitSide" "right"
 	delay 500
 	sound	data/chars/dialogs/temple3D/voices-ja/gemini1-01-shun.wav
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "..."
 	@cmd setVar "line2" ""
@@ -32,7 +32,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "gemini1"
 	@cmd setVar "portraitSide" "right"
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "My chain is not responding! It's as"
 	@cmd setVar "line2" "if this man had no cosmos and"
@@ -41,7 +41,7 @@ anim idle
 	@cmd setVar "portraitName" "shun1"
 	@cmd setVar "portraitSide" "left"
 	sound	data/chars/dialogs/temple3D/voices-ja/gemini1-03-shun.wav
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" NULL()
 	@cmd setVar "line2" NULL()

@@ -2,6 +2,7 @@ name        sirius
 health      500
 mp          100
 type        enemy
+diesound    data/chars/soldier_big/sounds/dead_avsp2.wav
 
 
 #-- GENERAL CONFIG --------------------------------------------------

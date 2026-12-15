@@ -55,6 +55,37 @@ def render(lines, destination, bank="font6", spacing=18):
     mask.save(destination.with_name(destination.stem + "-mask.png"), transparency=0, bits=8)
 
 
+def render_hud_energy():
+    # The HUD's Cosmos label uses the original pixel font (font 0).
+    with Image.open(ROOT / "sprites/font.gif") as font:
+        cell = font.width // 16
+        columns = []
+        for character in "Energie":
+            index = ord(character)
+            x, y = index % 16 * cell, index // 16 * cell
+            glyph = font.crop((x, y, x + cell, y + cell))
+            right = glyph.point([0] + [255] * 255, mode="L").getbbox()[2]
+            columns.append(glyph.crop((0, 0, right, cell)))
+        width = sum(glyph.width for glyph in columns) + len(columns) - 1
+        assert width <= 66
+        label = Image.new("P", (width, cell + 2))
+        palette = font.getpalette()
+        label.putpalette(palette + [0] * (768 - len(palette)))
+        x = 0
+        for glyph in columns:
+            label.paste(glyph, (x, 2))
+            x += glyph.width + 1
+        # The acute accent follows the one-pixel strokes of the original E.
+        white = font.getpalette()[:768]
+        ink = next(i for i in range(1, len(white) // 3) if white[3*i:3*i+3] == [255, 255, 255])
+        label.putpixel((5, 0), ink)
+        label.putpixel((4, 1), ink)
+        label.save(OUT / "energy.png", transparency=0, bits=8)
+        mask = Image.frombytes("P", label.size, label.point([0] + [255] * 255, mode="L").tobytes())
+        mask.putpalette([channel for value in range(256) for channel in (value, value, value)])
+        mask.save(OUT / "energy-mask.png", transparency=0, bits=8)
+
+
 def main():
     layouts = json.loads((ROOT / "reports/native-localization-layouts.json").read_text(encoding="utf-8"))
     OUT.mkdir(parents=True, exist_ok=True)
@@ -62,7 +93,7 @@ def main():
         language, *parts = key.split(":")
         if language == "fr":
             render(layout["lines"], OUT / ("-".join(parts) + ".png"))
-    render(["\u00c9nergie"], OUT / "energy.png", bank="font", spacing=14)
+    render_hud_energy()
 
 
 if __name__ == "__main__":

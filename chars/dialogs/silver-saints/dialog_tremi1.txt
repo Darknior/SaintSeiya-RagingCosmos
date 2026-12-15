@@ -26,7 +26,7 @@ anim idle
 	@cmd setVar "portraitName" "tremi3"
 	@cmd setVar "portraitSide" "right"
 	delay 500
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "We have to meet the Great Pope!"
 	@cmd setVar "line2" "I want to reason with him before it's"
@@ -34,7 +34,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "athena3"
 	@cmd setVar "portraitSide" "left"
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "The only way to get to the Pope's"
 	@cmd setVar "line2" "chamber is to take these stairs and"
@@ -42,7 +42,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "tremi3"
 	@cmd setVar "portraitSide" "right"
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "However..."
 	@cmd setVar "line2" ""
@@ -50,7 +50,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "tremi3"
 	@cmd setVar "portraitSide" "right"
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "You won't ever reach the first"
 	@cmd setVar "line2" "house!! Ahaha!!"
@@ -58,7 +58,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "tremi3"
 	@cmd setVar "portraitSide" "right"
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" NULL()
 	@cmd setVar "line2" NULL()

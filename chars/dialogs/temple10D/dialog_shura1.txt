@@ -24,7 +24,7 @@ anim idle
 	@cmd setVar "portraitSide" "left"
 	delay 500
 	sound	data/chars/dialogs/temple10D/voices-ja/shura1-01-shiryu.wav
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
    sound data/chars/shura/sounds/spawn2.wav
 
 	@cmd setVar "line1" "I am Shura, Golden Knight of"
@@ -34,7 +34,7 @@ anim idle
 	@cmd setVar "portraitName" "shura1"
 	@cmd setVar "portraitSide" "right"
    sound data/chars/shura/sounds/spawn1.wav
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "Do you really think I would have"
 	@cmd setVar "line2" "taken the risk of dirtying the"
@@ -43,7 +43,7 @@ anim idle
 	@cmd setVar "portraitName" "shura1"
 	@cmd setVar "portraitSide" "right"
 	sound	data/chars/dialogs/temple10D/voices-ja/shura1-03-shura.wav
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "How can you say such nonsense!"
 	@cmd setVar "line2" "Saori Kido is the reincarnation of"
@@ -52,7 +52,7 @@ anim idle
 	@cmd setVar "portraitName" "shiryu5"
 	@cmd setVar "portraitSide" "left"
 	sound	data/chars/dialogs/temple10D/voices-ja/shura1-04-shiryu.wav
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "You are usurpers with your false"
 	@cmd setVar "line2" "Athena! You deserve death for"
@@ -61,7 +61,7 @@ anim idle
 	@cmd setVar "portraitName" "shura1"
 	@cmd setVar "portraitSide" "right"
 	sound	data/chars/dialogs/temple10D/voices-ja/shura1-05-shura.wav
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" NULL()
 	@cmd setVar "line2" NULL()

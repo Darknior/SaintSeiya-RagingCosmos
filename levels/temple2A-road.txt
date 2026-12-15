@@ -1,5 +1,6 @@
 noslow 1
 updatescript data/bgs/temple2A-road/road-update.c
+load temple2A-seiya-intro 3
 updatedscript data/bgs/temple2A-road/wind/render.c
 #-------- Level Layers (Ordre: Calque de fond en Haut, Calque de Devant en bas)-----------------
 
@@ -33,7 +34,7 @@ music        data/music/Pegasus_Fantasy_instrumental.ogg        # Musique du niv
 
 light        256 -44             # Direction de l ombre x, y
 at 0
-shadowalpha  2                   # Alpha de l ombre
+shadowalpha  6                   # Alpha de l ombre
 at 0
 shadowopacity 80                 # Opacité de l ombre
 at 0
@@ -693,14 +694,6 @@ at 2400
 wait
 at 2400
 
-#---------- # Dialogs #------
-
-spawn temple2A-dialog1
-coords	200 100 ## MAINTAIN ALWAYS THIS SAME X POSITION TO KEEP DIALOGS CENTERED ON THE SCREEN
-at 2600
-
-#------------------------------
-
 spawn soldier1-1
 spawnscript data/bgs/temple2A-road/align-road-spawn.c
 alias Sebastian
@@ -795,6 +788,11 @@ at 6950
 
 wait
 at 6950
+
+# Dialogue as the Colosseum comes into view.
+spawn temple2A-coliseum-dialogue
+coords 200 100 8
+at 7080
 
 spawn soldier3
 spawnscript data/bgs/temple2A-road/align-road-spawn.c

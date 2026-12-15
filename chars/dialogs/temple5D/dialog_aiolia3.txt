@@ -31,7 +31,7 @@ anim idle
 	@cmd setVar "portraitSide" "right"
 	delay 500
 	sound	data/chars/dialogs/temple5D/voices-ja/aiolia3-01-aiolia.wav
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "Cassios!! Hold on!!"
 	@cmd setVar "line2" "Stop the fight now Aiolia!"
@@ -40,7 +40,7 @@ anim idle
 	@cmd setVar "portraitName" "seiya4"
 	@cmd setVar "portraitSide" "left"
 	sound	data/chars/seiya/sounds/14-cassios.wav
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "No, I have a better idea! I'm going "
 	@cmd setVar "line2" "to kill you both at the same time!!"
@@ -49,7 +49,7 @@ anim idle
 	@cmd setVar "portraitName" "aiolia2"
 	@cmd setVar "portraitSide" "right"
 	sound	data/chars/dialogs/temple5D/voices-ja/aiolia3-03-aiolia.wav
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 		delay	250
 	@cmd setVar "line1" NULL()

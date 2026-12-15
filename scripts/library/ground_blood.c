@@ -32,6 +32,11 @@ void spawnRandomGroundBlood(void fighter)
     changeentityproperty(pool, "position", getentityproperty(fighter, "x") + centerOffset,
                          getentityproperty(fighter, "z"), getentityproperty(fighter, "y"));
     if(roll >= 3) changeentityproperty(pool, "animation", animation);
+    if(getentityproperty(fighter, "type") == openborconstant("TYPE_ENEMY")){
+        // Keep the blood sprite palette and let its animation control opacity.
+        changeentityproperty(pool, "map", 0);
+    }
+
 }
 
 void dropRandomGroundBlood()

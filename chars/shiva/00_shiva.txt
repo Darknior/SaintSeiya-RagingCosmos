@@ -2,6 +2,7 @@ name        shiva
 health      400
 mp          100
 type        enemy
+diesound    data/chars/soldier_big/sounds/dead_cd.wav
 
 
 #-- GENERAL CONFIG --------------------------------------------------

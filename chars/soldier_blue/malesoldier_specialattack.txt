@@ -1,6 +1,7 @@
 name Specialman
 health      30
 type        enemy
+diesound    data/chars/soldier_big/sounds/die01.wav
 
 
 #-- GENERAL CONFIG --------------------------------------------------

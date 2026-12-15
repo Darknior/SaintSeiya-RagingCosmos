@@ -24,7 +24,7 @@ anim idle
 	@cmd setVar "portraitSide" "left"
 	delay 500
 	sound	data/chars/dialogs/temple11D/voices-ja/camus1-01-hyoga.wav
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "Poor fool, you should have stayed"
 	@cmd setVar "line2" "inside your ice coffin!"
@@ -33,7 +33,7 @@ anim idle
 	@cmd setVar "portraitName" "camus1"
 	@cmd setVar "portraitSide" "right"
 	sound	data/chars/dialogs/temple11D/voices-ja/camus1-02-camus.wav
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "Thanks to my friends, that's no"
 	@cmd setVar "line2" "longer the case. Know that I"
@@ -42,7 +42,7 @@ anim idle
 	@cmd setVar "portraitName" "hyoga1"
 	@cmd setVar "portraitSide" "left"
 	sound	data/chars/dialogs/temple11D/voices-ja/camus1-03-hyoga.wav
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "during our previous fights."
 	@cmd setVar "line2" ""
@@ -50,7 +50,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "hyoga1"
 	@cmd setVar "portraitSide" "left"
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "Alright, between us Hyoga! This"
 	@cmd setVar "line2" "time I will fight with all my might!!"
@@ -59,7 +59,7 @@ anim idle
 	@cmd setVar "portraitName" "camus1"
 	@cmd setVar "portraitSide" "right"
 	sound	data/chars/dialogs/temple11D/voices-ja/camus1-05-camus.wav
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" NULL()
 	@cmd setVar "line2" NULL()

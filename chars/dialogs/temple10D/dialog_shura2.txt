@@ -29,7 +29,7 @@ anim idle
 	@cmd setVar "portraitSide" "right"
 	delay 500
 	sound	data/chars/dialogs/temple10D/voices-ja/shura2-01-shura.wav
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "....."
 	@cmd setVar "line2" ""
@@ -37,7 +37,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "shiryu5"
 	@cmd setVar "portraitSide" "right"
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	delay	250
 	@cmd setVar "line1" NULL()
@@ -59,4 +59,4 @@ anim idle
 	@cmd setVar "dialog_entity" NULL()
 	@cmd spawnDialog "dialog_shura3" 200 100
 	@cmd suicide
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png

@@ -1,6 +1,7 @@
 name        soldier_mud
 health      150
 type        enemy
+diesound    data/chars/soldier_big/sounds/dead_blood.wav
 
 
 #-- GENERAL CONFIG --------------------------------------------------

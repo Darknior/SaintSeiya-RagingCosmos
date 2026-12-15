@@ -3,12 +3,14 @@ type	none
 shadow	0
 remove 0
 setlayer 1
+palette data/chars/misc/blood/blood_ground_small/small-2.png
 animationscript	data/scripts/player.c
 
 anim	idle
 	loop	0
 	delay	15
 	offset	80 0
+	drawmethod remap 0
 	drawmethod alpha 6
         drawmethod  channel 0.6
 	frame	data/chars/misc/blood/blood_ground_medium/blood_ground_medium-0.png

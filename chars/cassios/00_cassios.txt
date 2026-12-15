@@ -2,6 +2,7 @@ name        cassios
 health      500
 mp          50
 type        enemy
+diesound    data/chars/soldier_big/sounds/die12.wav
 
 
 #-- GENERAL CONFIG --------------------------------------------------

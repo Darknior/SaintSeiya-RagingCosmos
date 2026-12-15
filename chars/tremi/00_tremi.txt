@@ -2,6 +2,7 @@ name          tremi
 health        500
 mp            100
 type          enemy
+diesound    data/sounds/enemy-ko/tremi.wav
 
 #-- GENERAL CONFIG --------------------------------------------------
 

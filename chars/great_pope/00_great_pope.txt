@@ -2,6 +2,7 @@ name        great_pope
 health      700
 mp          100
 type        enemy
+diesound    data/chars/great_pope/sounds/arldie.wav
 
 #-- GENERAL CONFIG --------------------------------------------------
 

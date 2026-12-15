@@ -2,6 +2,7 @@ name        mu2
 health      700
 mp          100
 type        enemy
+diesound    data/sounds/enemy-ko/mu.wav
 
 
 #-- GENERAL CONFIG --------------------------------------------------

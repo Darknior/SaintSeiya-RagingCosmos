@@ -1,5 +1,6 @@
 name sanctuary_bomber
 type enemy
+diesound    data/chars/soldier_big/sounds/m5pain2.wav
 health 102
 speed 8
 aimove chase

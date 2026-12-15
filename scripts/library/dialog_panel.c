@@ -123,6 +123,9 @@ void drawDialoguePanel(void key, void portraitName, int portraitOnLeft, int time
 
     int x = (openborvariant("hresolution") - width) / 2;
     int y = 190;
+    // Route panels and the Taurus approach dialogue use the higher placement.
+    int actorType = getentityproperty(self, "type");
+    if(actorType == openborconstant("TYPE_PANEL") || actorType == openborconstant("TYPE_ENDLEVEL"))y = 132;
     int textY = y + (height - ((rows - 1) * lineSpacing + fontHeight)) / 2;
     int portraitX = x + padding;
     if(!onLeft)portraitX = x + width - padding - portraitSize;

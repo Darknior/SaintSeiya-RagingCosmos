@@ -1,6 +1,7 @@
 name        soldier_fat
 health      70
 type        enemy
+diesound    data/chars/soldier_fat/sounds/bguyd08.wav
 
 
 #-- GENERAL CONFIG --------------------------------------------------
@@ -361,7 +362,6 @@ anim death
 	delay	10
 	offset	118 145
 	frame	data/chars/soldier_fat/cade001
-   sound	data/chars/soldier_fat/sounds/bguyd08.wav
 	frame	data/chars/soldier_fat/cade002
 	frame	data/chars/soldier_fat/cade003
 	delay	50

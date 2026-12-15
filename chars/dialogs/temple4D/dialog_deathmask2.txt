@@ -28,7 +28,7 @@ anim idle
 	@cmd setVar "portraitSide" "right"
 	delay 500
 	sound	data/chars/dialogs/temple4D/voices-ja/deathmask2-01-deathmask.wav
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	delay	1
 	@cmd setVar "line1" NULL()
@@ -52,4 +52,4 @@ anim idle
 	@cmd setVar "lockButton" 0
 	@cmd finishlevel
 	@cmd suicide
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png

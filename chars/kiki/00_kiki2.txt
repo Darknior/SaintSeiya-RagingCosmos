@@ -1,6 +1,7 @@
 name        KIKI2
 health      30
 type        enemy
+diesound    data/chars/seiya/sounds/20-hurt.wav
 
 
 #-- GENERAL CONFIG --------------------------------------------------

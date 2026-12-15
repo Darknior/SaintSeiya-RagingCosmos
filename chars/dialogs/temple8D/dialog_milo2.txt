@@ -27,7 +27,7 @@ anim idle
 	@cmd setVar "portraitSide" "right"
 	delay 500
 	sound	data/chars/dialogs/temple8D/voices-ja/milo2-01-milo.wav
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	delay	250
 	@cmd setVar "line1" NULL()
@@ -61,4 +61,4 @@ anim idle
 	@cmd setVar "dialog_entity" NULL()
 	@cmd spawnDialog "dialog_milo3" 200 100
 	@cmd suicide
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png

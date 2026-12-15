@@ -2,6 +2,7 @@ name        Shura
 health      700
 mp          100
 type        enemy
+diesound    data/chars/shura/sounds/die1.wav
 
 #-- GENERAL CONFIG --------------------------------------------------
 

@@ -2,6 +2,7 @@ name        agora
 health      400
 mp          100
 type        enemy
+diesound    data/chars/soldier_big/sounds/m5pain2.wav
 
 
 #-- GENERAL CONFIG --------------------------------------------------

@@ -22,7 +22,7 @@ anim idle
 	@cmd setVar "portraitSide" "right"
 	delay 500
 	sound	data/chars/dialogs/temple5D/voices-ja/aiolia2-01-aiolia.wav
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "Hold on! I've been waiting for"
 	@cmd setVar "line2" "this moment for too long! It's up to"
@@ -31,7 +31,7 @@ anim idle
 	@cmd setVar "portraitName" "cassios1"
 	@cmd setVar "portraitSide" "left"
 	@cmd startCassiosRescue
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "What are you doing? You fool!"
 	@cmd setVar "line2" ""
@@ -40,7 +40,7 @@ anim idle
 	@cmd setVar "portraitName" "aiolia2"
 	@cmd setVar "portraitSide" "right"
 	sound	data/chars/dialogs/temple5D/voices-ja/aiolia2-03-aiolia.wav
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 		delay	250
 	@cmd setVar "line1" NULL()
@@ -52,4 +52,4 @@ anim idle
 	@cmd setVar "dialog_entity" NULL()
 	@cmd spawnDialog "dialog_aiolia3" 200 100
 	@cmd suicide
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png

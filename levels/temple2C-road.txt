@@ -669,3 +669,8 @@ at 6870
 
 wait
 at 6870
+
+# Dialogue at the entrance to Taurus after the final encounter.
+spawn temple2A-dialog1
+coords 200 100 8
+at 7000

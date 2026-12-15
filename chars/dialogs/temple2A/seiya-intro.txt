@@ -1,0 +1,40 @@
+name temple2A-seiya-intro
+type panel
+scroll 1
+shadow 0
+noquake 1 1
+ondrawscript data/scripts/dialogs/dialog.c
+animationscript data/scripts/dialogs/animation.c
+
+anim idle
+    loop 0
+    @script
+    if(frame == 0){
+        setentityvar(getlocalvar("self"), "dialog_fr_sprite_prefix", "temple2A-seiya-intro-");
+    }
+    @end_script
+    @cmd setVar "portraitName" "seiya1"
+    @cmd setVar "portraitSide" "left"
+    @cmd setVar "line1" "Mu restored our Cloths."
+    @cmd setVar "line2" "I can feel them pulsing"
+    @cmd setVar "line3" "like never before!"
+    @cmd setVar "line4" ""
+    delay 500
+    sound data/chars/dialogs/temple2A/1.wav
+    frame data/chars/dialogs/empty.png
+
+    @cmd setVar "line1" "Let's hurry, friends!"
+    @cmd setVar "line2" "We only have 11 hours left"
+    @cmd setVar "line3" "to save Athena!"
+    @cmd setVar "line4" ""
+    sound data/chars/dialogs/temple13D/voices-ja/great_pope1-02-seiya.wav
+    frame data/chars/dialogs/empty.png
+
+    @cmd setVar "line1" NULL()
+    @cmd setVar "line2" NULL()
+    @cmd setVar "line3" NULL()
+    @cmd setVar "line4" NULL()
+    @cmd setVar "portraitName" "empty"
+    @cmd setVar "dialog_entity" NULL()
+    @cmd suicide
+    frame data/chars/dialogs/empty.png

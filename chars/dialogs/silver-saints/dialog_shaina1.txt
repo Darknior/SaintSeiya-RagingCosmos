@@ -22,7 +22,7 @@ anim idle
 	@cmd setVar "portraitSide" "right"
 	delay 500
 	sound	data/chars/dialogs/silver-saints/voices-ja/shaina1-01-shaina.wav
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "Saina of Ophiuchus! interesting to"
 	@cmd setVar "line2" "see some silver knights around"
@@ -31,7 +31,7 @@ anim idle
 	@cmd setVar "portraitName" "seiya3"
 	@cmd setVar "portraitSide" "left"
 	sound	data/chars/dialogs/silver-saints/voices-ja/shaina1-02-seiya.wav
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" NULL()
 	@cmd setVar "line2" NULL()
@@ -42,4 +42,4 @@ anim idle
 	@cmd setVar "dialog_entity" NULL()
 	@cmd suicide
 	delay 50
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png

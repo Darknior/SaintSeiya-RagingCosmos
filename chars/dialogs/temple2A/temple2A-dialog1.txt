@@ -1,5 +1,6 @@
 name			temple2A-dialog1 #TIMELINE
-type			panel
+type endlevel
+subject_to_gravity 0
 scroll			1
 setlayer		1000000001
 noquake			1 1
@@ -21,7 +22,7 @@ anim idle
 	@cmd setVar "portraitName" "seiya1"
 	@cmd setVar "portraitSide" "left"
 	delay 500
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	delay	600
    sound    data/chars/dialogs/temple2A/2.wav
@@ -32,7 +33,7 @@ anim idle
 	@cmd setVar "portraitName" "hyoga1"
 	@cmd setVar "portraitSide" "left"
 	delay 500
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	delay	600
    sound    data/chars/dialogs/temple2A/3.wav
@@ -43,7 +44,7 @@ anim idle
 	@cmd setVar "portraitName" "shun1"
 	@cmd setVar "portraitSide" "left"
 	delay 500
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	delay	600
    sound    data/chars/dialogs/temple2A/4.wav
@@ -54,7 +55,7 @@ anim idle
 	@cmd setVar "portraitName" "shiryu1"
 	@cmd setVar "portraitSide" "left"
 	delay 500
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	delay	600
    sound    data/chars/dialogs/temple2A/5.wav
@@ -65,7 +66,7 @@ anim idle
 	@cmd setVar "portraitName" "seiya1"
 	@cmd setVar "portraitSide" "left"
 	delay 500
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" NULL()
 	@cmd setVar "line2" NULL()

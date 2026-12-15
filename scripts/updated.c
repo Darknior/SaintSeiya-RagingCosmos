@@ -64,6 +64,7 @@ void zoom()
 
 void main(){//MAIN START
     scrollLevelClouds();
+    pauseSanctuaryMusic();
     // Keep the custom guide alive even when the native menu times out.
     if(getglobalvar("ui_main_guide")){
         if(openborvariant("in_level") && openborvariant("game_paused")==2){
@@ -353,15 +354,17 @@ void overlayFunction(void player, int pIndex)
 			drawstring(xPos+xAdd+18, 1+yText1, 0, nativeText("Cosmos"), layer1);
             if(getglobalvar("ui_lang") == 1){
                 void label = getglobalvar("hudEnergyFrench");
-                if(label == NULL()){
+                if(typeof(label) != openborconstant("VT_PTR")){
                     label = loadsprite("data/sprites/localization/fr-text/energy.png",
                                       "data/sprites/localization/fr-text/energy-mask.png");
-                    if(label != NULL())setglobalvar("hudEnergyFrench", label);
+                    if(typeof(label) == openborconstant("VT_PTR"))setglobalvar("hudEnergyFrench", label);
                 }
-                if(label != NULL()){
+                if(typeof(label) == openborconstant("VT_PTR")){
                     setdrawmethod(NULL(),0,256,256,0,0,0,0);
-                    drawsprite(label, xPos+xAdd+18, 1+yText2, layer1);
+                    drawsprite(label, xPos+xAdd+18, yText2-1, layer1);
                     setdrawmethod(NULL(),1,256,256,0,0,0,2);
+                }else{
+                    drawstring(xPos+xAdd+18, 1+yText2, 0, "Sante", layer1);
                 }
             }else{
                 drawstring(xPos+xAdd+18, 1+yText2, 0, nativeText("Energy"), layer1);

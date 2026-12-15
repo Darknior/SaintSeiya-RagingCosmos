@@ -29,7 +29,7 @@ anim idle
 	@cmd setVar "portraitSide" "right"
 	delay 500
 	sound	data/chars/dialogs/temple6D/voices-ja/shaka3-01-shaka.wav
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "But..."
 	@cmd setVar "line2" "what is this burning cosmos i sense?"
@@ -38,7 +38,7 @@ anim idle
 	@cmd setVar "portraitName" "shaka2"
 	@cmd setVar "portraitSide" "right"
 	sound	data/chars/dialogs/temple6D/voices-ja/shaka3-02-shaka.wav
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	delay	250
 	@cmd setVar "line1" NULL()
@@ -58,4 +58,4 @@ anim idle
 	@cmd setVar "dialog_entity" NULL()
 	@cmd spawnDialog "dialog_shaka4" 200 100
 	@cmd suicide
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png

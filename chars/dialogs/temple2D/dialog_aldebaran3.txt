@@ -27,7 +27,7 @@ anim idle
 	@cmd setVar "portraitSide" "right"
 	delay 500
 	sound	data/chars/dialogs/temple2D/voices-ja/aldebaran3-01-aldebaran.wav
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "Mwahaha!! You blew me away!!"
 	@cmd setVar "line2" "You managed to break one of my"
@@ -35,7 +35,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "aldebaran3"
 	@cmd setVar "portraitSide" "right"
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "I really underestimated you bronze"
 	@cmd setVar "line2" "knights! By way of gratitude, I agree"
@@ -44,7 +44,7 @@ anim idle
 	@cmd setVar "portraitName" "aldebaran4"
 	@cmd setVar "portraitSide" "right"
 	sound	data/chars/dialogs/temple2D/voices-ja/aldebaran3-03-aldebaran.wav
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" NULL()
 	@cmd setVar "line2" NULL()
@@ -57,4 +57,4 @@ anim idle
 	@cmd finishlevel
 	@cmd suicide
 	delay 50
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png

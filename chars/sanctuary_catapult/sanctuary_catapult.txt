@@ -1,5 +1,6 @@
 name sanctuary_catapult
 type enemy
+diesound    data/chars/mu/sounds/05-explosion.wav
 subtype notgrab
 health 110
 speed 8

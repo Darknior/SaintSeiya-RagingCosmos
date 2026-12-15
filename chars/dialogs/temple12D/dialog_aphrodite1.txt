@@ -29,7 +29,7 @@ anim idle
 	@cmd setVar "portraitSide" "right"
 	delay 100
 	sound	data/chars/dialogs/temple12D/voices-ja/aphrodite1-01-aphrodite.wav
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "Those roses you're holding! It was"
 	@cmd setVar "line2" "you who murdered my master Albior"
@@ -38,7 +38,7 @@ anim idle
 	@cmd setVar "portraitName" "shun2"
 	@cmd setVar "portraitSide" "left"
 	sound	data/chars/dialogs/temple12D/voices-ja/aphrodite1-02-shun.wav
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "Of course! Albior was a traitor"
 	@cmd setVar "line2" "who did not obey the orders of"
@@ -47,7 +47,7 @@ anim idle
 	@cmd setVar "portraitName" "aphrodite1"
 	@cmd setVar "portraitSide" "right"
 	sound	data/chars/dialogs/temple12D/voices-ja/aphrodite1-03-aphrodite.wav
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "In this case, you leave me"
 	@cmd setVar "line2" "no choice, I hate to fight, but"
@@ -56,7 +56,7 @@ anim idle
 	@cmd setVar "portraitName" "shun1"
 	@cmd setVar "portraitSide" "left"
 	sound	data/chars/dialogs/temple12D/voices-ja/aphrodite1-04-shun.wav
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "You'll never get there, I lined"
 	@cmd setVar "line2" "the road leading to the grand pope"
@@ -65,7 +65,7 @@ anim idle
 	@cmd setVar "portraitName" "aphrodite1"
 	@cmd setVar "portraitSide" "right"
 	sound	data/chars/dialogs/temple12D/voices-ja/aphrodite1-05-aphrodite.wav
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" NULL()
 	@cmd setVar "line2" NULL()

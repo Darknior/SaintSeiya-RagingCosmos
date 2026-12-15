@@ -28,7 +28,7 @@ anim idle
 	@cmd setVar "portraitSide" "left"
 	delay 500
 	sound	data/chars/dialogs/temple13D/voices-ja/great_pope4-01-seiya.wav
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" NULL()
 	@cmd setVar "line2" NULL()
@@ -41,4 +41,4 @@ anim idle
 	@cmd finishlevel
 	@cmd suicide
 	delay 50
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png

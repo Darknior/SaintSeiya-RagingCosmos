@@ -1,6 +1,7 @@
 name        SOLDIERTRAINING
 health      60
 type        enemy
+diesound    data/chars/soldier_big/sounds/m5pain2.wav
 
 
 #-- GENERAL CONFIG --------------------------------------------------

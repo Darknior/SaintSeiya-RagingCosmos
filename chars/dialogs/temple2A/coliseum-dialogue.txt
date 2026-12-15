@@ -1,0 +1,60 @@
+name temple2A-coliseum-dialogue
+type endlevel
+subject_to_gravity 0
+shadow 0
+noquake 1 1
+ondrawscript data/scripts/dialogs/dialog.c
+animationscript data/scripts/dialogs/animation.c
+
+anim idle
+    loop 0
+    @script
+    if(frame == 0){
+        setentityvar(getlocalvar("self"), "dialog_fr_sprite_prefix", "temple2A-coliseum-");
+    }
+    @end_script
+    delay 500
+    @cmd setVar "portraitName" "seiya1"
+    @cmd setVar "portraitSide" "left"
+    @cmd setVar "line1" "Here's the Colosseum."
+    @cmd setVar "line2" "It brings back memories"
+    @cmd setVar "line3" "of training with Marin."
+    @cmd setVar "line4" ""
+    sound data/chars/seiya/sounds/12-marin.wav
+    frame data/chars/dialogs/empty.png
+
+    @cmd setVar "portraitName" "shun1"
+    @cmd setVar "portraitSide" "left"
+    @cmd setVar "line1" "This is where you earned"
+    @cmd setVar "line2" "the Pegasus Cloth, right?"
+    @cmd setVar "line3" ""
+    @cmd setVar "line4" ""
+    sound data/chars/dialogs/temple2A/coliseum-shun-question.wav
+    frame data/chars/dialogs/empty.png
+
+    @cmd setVar "portraitName" "seiya1"
+    @cmd setVar "portraitSide" "left"
+    @cmd setVar "line1" "Yes, against Cassios."
+    @cmd setVar "line2" "It was an unforgettable fight!"
+    @cmd setVar "line3" ""
+    @cmd setVar "line4" ""
+    sound data/chars/seiya/sounds/14-cassios.wav
+    frame data/chars/dialogs/empty.png
+
+    @cmd setVar "portraitName" "seiya1"
+    @cmd setVar "portraitSide" "left"
+    @cmd setVar "line1" "That was the day I felt"
+    @cmd setVar "line2" "the full power of the Cosmos!"
+    @cmd setVar "line3" ""
+    @cmd setVar "line4" ""
+    sound data/chars/seiya/sounds/00-cosmos.wav
+    frame data/chars/dialogs/empty.png
+
+    @cmd setVar "line1" NULL()
+    @cmd setVar "line2" NULL()
+    @cmd setVar "line3" NULL()
+    @cmd setVar "line4" NULL()
+    @cmd setVar "portraitName" "empty"
+    @cmd setVar "dialog_entity" NULL()
+    @cmd suicide
+    frame data/chars/dialogs/empty.png

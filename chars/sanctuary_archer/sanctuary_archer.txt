@@ -1,6 +1,7 @@
 name        sanctuary_archer
 health      48
 type        enemy
+diesound    data/chars/soldier_base/sounds/die1.wav
 
 
 #-- GENERAL CONFIG --------------------------------------------------

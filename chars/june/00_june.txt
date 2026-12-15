@@ -2,6 +2,7 @@ name        june
 health      500
 mp          100
 type        enemy
+diesound    data/chars/june/sounds/junedie.wav
 
 
 #-- GENERAL CONFIG --------------------------------------------------

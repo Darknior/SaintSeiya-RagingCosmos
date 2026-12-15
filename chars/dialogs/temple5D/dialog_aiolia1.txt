@@ -24,7 +24,7 @@ anim idle
 	@cmd setVar "portraitSide" "left"
 	delay 500
 	sound	data/chars/seiya/sounds/13-aiolia.wav
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "....."
 	@cmd setVar "line2" ""
@@ -32,7 +32,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "aiolia1"
 	@cmd setVar "portraitSide" "right"
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "What is going on? You do not"
 	@cmd setVar "line2" "answer? Your Eyes! You have"
@@ -40,7 +40,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "seiya4"
 	@cmd setVar "portraitSide" "left"
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "....."
 	@cmd setVar "line2" ""
@@ -48,7 +48,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "aiolia1"
 	@cmd setVar "portraitSide" "right"
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "I see an evil look in your eyes!"
 	@cmd setVar "line2" "You are possessed! Your mind is"
@@ -57,7 +57,7 @@ anim idle
 	@cmd setVar "portraitName" "seiya4"
 	@cmd setVar "portraitSide" "left"
 	sound	data/chars/dialogs/temple5D/voices-ja/aiolia1-05-seiya.wav
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "Grrrr!"
 	@cmd setVar "line2" ""
@@ -65,7 +65,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "aiolia2"
 	@cmd setVar "portraitSide" "right"
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" NULL()
 	@cmd setVar "line2" NULL()

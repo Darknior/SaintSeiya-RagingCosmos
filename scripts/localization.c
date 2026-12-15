@@ -1,14 +1,23 @@
 #import "data/scripts/native_localization_catalog.c"
 #ifndef NATIVE_LOCALIZATION_RUNTIME
 #define NATIVE_LOCALIZATION_RUNTIME 1
-void localizationSprite(void path,int x,int y,int layer)
+void localizationCachedSprite(void path,void mask)
 {
     void sprite=getglobalvar("loc:"+path);
     if(sprite==NULL()){
-        sprite=loadsprite(path);setglobalvar("loc:"+path,sprite);
+        if(mask==NULL())sprite=loadsprite(path);
+        else sprite=loadsprite(path,mask);
+        if(sprite==NULL())return NULL();
+        setglobalvar("loc:"+path,sprite);
         int count=getglobalvar("loc_count");if(count==NULL())count=0;
         setglobalvar("loc_sprite_"+count,sprite);setglobalvar("loc_path_"+count,path);setglobalvar("loc_count",count+1);
     }
+    return sprite;
+}
+
+void localizationSprite(void path,int x,int y,int layer)
+{
+    void sprite=localizationCachedSprite(path,NULL());
     if(sprite!=NULL())drawsprite(sprite,x,y,layer);
 }
 void localizationRelease()

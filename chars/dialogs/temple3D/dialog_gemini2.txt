@@ -26,7 +26,7 @@ anim idle
 	@cmd setVar "portraitName" "gemini1"
 	@cmd setVar "portraitSide" "right"
 	delay 500
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 		delay	250
 	@cmd setVar "line1" "I must succeed in defeating him"
@@ -37,7 +37,7 @@ anim idle
 	@cmd setVar "portraitSide" "right"
 	delay 500
 	sound	data/chars/dialogs/temple3D/voices-ja/gemini2-02-shun.wav
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 	@cmd spawnFade "out" 0 0 0 10000000001 0.5
 	
 		delay	250
@@ -58,4 +58,4 @@ anim idle
 	@cmd setVar "dialog_entity" NULL()
 	@cmd spawnDialog "dialog_gemini3" 200 100
 	@cmd suicide
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png

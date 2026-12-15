@@ -1,6 +1,7 @@
 name        soldier_basic
 health      70
 type        enemy
+diesound    data/chars/soldier_base/sounds/die1.wav
 
 
 #-- GENERAL CONFIG --------------------------------------------------

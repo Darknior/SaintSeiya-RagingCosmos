@@ -27,7 +27,7 @@ anim idle
 	@cmd setVar "portraitName" "seiya6"
 	@cmd setVar "portraitSide" "left"
 	delay 500
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 		delay	600
 	@cmd setVar "line1" "It's too late for athena! She"
@@ -38,7 +38,7 @@ anim idle
 	@cmd setVar "portraitSide" "right"
 	delay 500
 	sound	data/chars/dialogs/temple13D/voices-ja/great_pope2-02-saga.wav
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 
 	@cmd setVar "line1" NULL()
@@ -51,4 +51,4 @@ anim idle
 	@cmd spawnDialog "dialog_great_pope3" 200 100
 	@cmd suicide
 	delay 600
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png

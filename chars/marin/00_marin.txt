@@ -2,6 +2,7 @@ name        marin
 health      500
 mp          100
 type        enemy
+diesound    data/chars/marin/sounds/15-death.wav
 
 #-- GENERAL CONFIG --------------------------------------------------
 

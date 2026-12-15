@@ -21,7 +21,7 @@ anim idle
 	@cmd setVar "portraitName" "seiya1"
 	@cmd setVar "portraitSide" "left"
 	delay 500
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	delay	600
    sound    data/chars/dialogs/temple4C/2.wav
@@ -32,7 +32,7 @@ anim idle
 	@cmd setVar "portraitName" "hyoga1"
 	@cmd setVar "portraitSide" "left"
 	delay 500
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	delay	600
    sound    data/chars/dialogs/temple4C/3.wav
@@ -43,7 +43,7 @@ anim idle
 	@cmd setVar "portraitName" "shun1"
 	@cmd setVar "portraitSide" "left"
 	delay 500
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	delay	600
    sound    data/chars/dialogs/temple4C/4.wav
@@ -54,7 +54,7 @@ anim idle
 	@cmd setVar "portraitName" "shiryu1"
 	@cmd setVar "portraitSide" "left"
 	delay 500
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	delay	600
    sound    data/chars/dialogs/temple4C/5.wav
@@ -65,7 +65,7 @@ anim idle
 	@cmd setVar "portraitName" "seiya1"
 	@cmd setVar "portraitSide" "left"
 	delay 500
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" NULL()
 	@cmd setVar "line2" NULL()

@@ -2,6 +2,7 @@ name        shaka
 health      700
 mp          0
 type        enemy
+diesound    data/chars/shaka/sounds/die1.wav
 
 
 #-- GENERAL CONFIG --------------------------------------------------

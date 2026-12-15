@@ -27,7 +27,7 @@ anim idle
 	@cmd setVar "portraitSide" "right"
 	delay 500
 	sound	data/chars/dialogs/temple6D/voices-ja/shaka2-01-shaka.wav
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "The treasure of heaven is a"
 	@cmd setVar "line2" "destructive technique that I use"
@@ -36,7 +36,7 @@ anim idle
 	@cmd setVar "portraitName" "shaka2"
 	@cmd setVar "portraitSide" "right"
 	sound	data/chars/dialogs/temple6D/voices-ja/shaka2-02-shaka.wav
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png
 
 	delay	250
 	@cmd setVar "line1" NULL()
@@ -55,4 +55,4 @@ anim idle
 	@cmd setVar "dialog_entity" NULL()
 	@cmd spawnDialog "dialog_shaka3" 200 100
 	@cmd suicide
-	frame	data/chars/dialogs/textbox.png
+	frame	data/chars/dialogs/empty.png

@@ -2,6 +2,7 @@ name        aiolia
 health      700
 mp          100
 type        enemy
+diesound    data/sounds/enemy-ko/aiolia.wav
 
 
 #-- GENERAL CONFIG --------------------------------------------------
