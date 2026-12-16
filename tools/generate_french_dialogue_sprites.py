@@ -1,5 +1,6 @@
 """Build the French dialogue and HUD sprites for engines that load fonts before fontmbs."""
 import json
+import unicodedata
 from functools import lru_cache
 from pathlib import Path
 
@@ -30,8 +31,49 @@ def glyph(bank, character):
     return image.crop((left, 0, right, height)), right - left + width // 10
 
 
+@lru_cache(maxsize=None)
+def hud_dialogue_glyph(character):
+    substitutions = {"’": "'", "‘": "'", "…": "...", "–": "-", "—": "-", "œ": "oe", "Œ": "OE", "«": '"', "»": '"'}
+    value = unicodedata.normalize("NFD", substitutions.get(character, character))
+    letters = [c for c in value if c.isascii() and 32 <= ord(c) < 127]
+    if not letters or character.isspace():
+        return None, 4
+    with Image.open(ROOT / "sprites/font.gif") as font:
+        cell = font.width // 16
+        parts = []
+        for letter in letters:
+            index = ord(letter)
+            x, y = index % 16 * cell, index // 16 * cell
+            glyph = font.crop((x, y, x + cell, y + cell))
+            opacity = glyph.point([0] + [255] * 255, mode="L")
+            bounds = opacity.getbbox()
+            if bounds is None:
+                continue
+            glyph = glyph.convert("RGBA")
+            glyph.putalpha(opacity)
+            parts.append(glyph.crop((0, 0, bounds[2], cell)))
+    if not parts:
+        return None, 4
+    width = sum(part.width + 1 for part in parts)
+    glyph = Image.new("RGBA", (width, 12))
+    x = 0
+    for part in parts:
+        glyph.alpha_composite(part, (x, 2))
+        x += part.width + 1
+    accents = {
+        "\u0300": ((0, 0), (1, 1)), "\u0301": ((1, 0), (0, 1)),
+        "\u0302": ((0, 1), (1, 0), (2, 1)), "\u0308": ((0, 0), (2, 0)),
+        "\u0327": ((1, 10), (0, 11)),
+    }
+    for accent in value:
+        for px, py in accents.get(accent, ()):
+            glyph.putpixel((min(width - 1, (width - 2) // 2 + px), py), (255, 255, 255, 255))
+    return glyph, width
+
+
 def render(lines, destination, bank="font6", spacing=18):
-    rows = [[glyph(bank, character) for character in line] for line in lines]
+    rows = [[hud_dialogue_glyph(character) if bank == "hud-pixel" else glyph(bank, character)
+             for character in line] for line in lines]
     width = max(1, max(sum(advance for _, advance in row) for row in rows))
     canvas = Image.new("RGBA", (width, len(rows) * spacing))
     for row_index, row in enumerate(rows):
@@ -40,6 +82,18 @@ def render(lines, destination, bank="font6", spacing=18):
             if image is not None:
                 canvas.alpha_composite(image, (x, row_index * spacing))
             x += advance
+
+    if bank == "hud-pixel" and width > 243:
+        fitted = Image.new("RGBA", (243, canvas.height))
+        for index, row in enumerate(rows):
+            row_width = sum(advance for _, advance in row)
+            if row_width:
+                top = index * spacing
+                line = canvas.crop((0, top, row_width, top + spacing))
+                if row_width > 243:
+                    line = line.resize((243, spacing), Image.Resampling.NEAREST)
+                fitted.alpha_composite(line, (0, top))
+        canvas = fitted
 
     indexed = canvas.convert("RGB").quantize(colors=255)
     palette = [0, 0, 0] + indexed.getpalette()[:765]
@@ -92,7 +146,7 @@ def main():
     for key, layout in layouts.items():
         language, *parts = key.split(":")
         if language == "fr":
-            render(layout["lines"], OUT / ("-".join(parts) + ".png"))
+            render(layout["lines"], OUT / ("-".join(parts) + ".png"), bank="hud-pixel")
     render_hud_energy()
 
 

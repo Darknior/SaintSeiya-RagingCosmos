@@ -7,242 +7,449 @@ animationscript	data/scripts/player.c
 
 anim	idle
 	loop	0
-	delay	4
 	offset	876 16
    drawmethod  alpha 6
-   drawmethod  channel 0.20
+	delay	2
+	drawmethod channel 0.062
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation1.png
-   drawmethod  channel 0.30
+	drawmethod channel 0.188
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation1.png
-   drawmethod  channel 0.40
+	drawmethod channel 0.275
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation1.png
-   drawmethod  channel 0.50
+	drawmethod channel 0.325
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation1.png
-   drawmethod  channel 0.60
+	drawmethod channel 0.375
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation1.png
-   drawmethod  channel 0.70
+	drawmethod channel 0.425
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation1.png
-   drawmethod  channel 0.80
+	drawmethod channel 0.475
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation1.png
-   drawmethod  channel 0.90
+	drawmethod channel 0.525
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation1.png
-   drawmethod  channel 0.99
+	drawmethod channel 0.575
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation1.png
+	drawmethod channel 0.625
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation1.png
+	drawmethod channel 0.675
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation1.png
+	drawmethod channel 0.725
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation1.png
+	drawmethod channel 0.775
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation1.png
+	drawmethod channel 0.825
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation1.png
+	drawmethod channel 0.874
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation1.png
+	drawmethod channel 0.921
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation1.png
 	delay	50
+	drawmethod channel 0.990
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation1.png
 	delay	4
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation1.png
-   drawmethod  channel 0.90
+	delay	2
+	drawmethod channel 0.921
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation1.png
-   drawmethod  channel 0.80
+	drawmethod channel 0.874
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation1.png
-   drawmethod  channel 0.70
+	drawmethod channel 0.825
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation1.png
-   drawmethod  channel 0.60
+	drawmethod channel 0.775
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation1.png
-   drawmethod  channel 0.50
+	drawmethod channel 0.725
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation1.png
-   drawmethod  channel 0.40
+	drawmethod channel 0.675
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation1.png
-   drawmethod  channel 0.30
+	drawmethod channel 0.625
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation1.png
-   drawmethod  channel 0.20
+	drawmethod channel 0.575
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation1.png
-   drawmethod  channel 0.10
+	drawmethod channel 0.525
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation1.png
-   drawmethod  channel 0.20
+	drawmethod channel 0.475
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation1.png
+	drawmethod channel 0.425
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation1.png
+	drawmethod channel 0.375
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation1.png
+	drawmethod channel 0.325
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation1.png
+	drawmethod channel 0.275
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation1.png
+	drawmethod channel 0.225
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation1.png
+	drawmethod channel 0.175
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation1.png
+	drawmethod channel 0.150
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation1.png
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation1.png
+	drawmethod channel 0.175
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation2.png
-   drawmethod  channel 0.30
+	drawmethod channel 0.225
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation2.png
-   drawmethod  channel 0.40
+	drawmethod channel 0.275
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation2.png
-   drawmethod  channel 0.50
+	drawmethod channel 0.325
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation2.png
-   drawmethod  channel 0.60
+	drawmethod channel 0.375
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation2.png
-   drawmethod  channel 0.70
+	drawmethod channel 0.425
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation2.png
-   drawmethod  channel 0.80
+	drawmethod channel 0.475
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation2.png
-   drawmethod  channel 0.90
+	drawmethod channel 0.525
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation2.png
-   drawmethod  channel 0.99
+	drawmethod channel 0.575
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation2.png
+	drawmethod channel 0.625
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation2.png
+	drawmethod channel 0.675
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation2.png
+	drawmethod channel 0.725
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation2.png
+	drawmethod channel 0.775
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation2.png
+	drawmethod channel 0.825
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation2.png
+	drawmethod channel 0.874
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation2.png
+	drawmethod channel 0.921
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation2.png
 	delay	50
+	drawmethod channel 0.990
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation2.png
 	delay	4
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation2.png
-   drawmethod  channel 0.90
+	delay	2
+	drawmethod channel 0.921
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation2.png
-   drawmethod  channel 0.80
+	drawmethod channel 0.874
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation2.png
-   drawmethod  channel 0.70
+	drawmethod channel 0.825
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation2.png
-   drawmethod  channel 0.60
+	drawmethod channel 0.775
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation2.png
-   drawmethod  channel 0.50
+	drawmethod channel 0.725
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation2.png
-   drawmethod  channel 0.40
+	drawmethod channel 0.675
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation2.png
-   drawmethod  channel 0.30
+	drawmethod channel 0.625
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation2.png
-   drawmethod  channel 0.20
+	drawmethod channel 0.575
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation2.png
-   drawmethod  channel 0.10
+	drawmethod channel 0.525
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation2.png
-   drawmethod  channel 0.20
+	drawmethod channel 0.475
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation2.png
+	drawmethod channel 0.425
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation2.png
+	drawmethod channel 0.375
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation2.png
+	drawmethod channel 0.325
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation2.png
+	drawmethod channel 0.275
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation2.png
+	drawmethod channel 0.225
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation2.png
+	drawmethod channel 0.175
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation2.png
+	drawmethod channel 0.150
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation2.png
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation2.png
+	drawmethod channel 0.175
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation3.png
-   drawmethod  channel 0.30
+	drawmethod channel 0.225
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation3.png
-   drawmethod  channel 0.40
+	drawmethod channel 0.275
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation3.png
-   drawmethod  channel 0.50
+	drawmethod channel 0.325
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation3.png
-   drawmethod  channel 0.60
+	drawmethod channel 0.375
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation3.png
-   drawmethod  channel 0.70
+	drawmethod channel 0.425
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation3.png
-   drawmethod  channel 0.80
+	drawmethod channel 0.475
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation3.png
-   drawmethod  channel 0.90
+	drawmethod channel 0.525
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation3.png
-   drawmethod  channel 0.99
+	drawmethod channel 0.575
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation3.png
+	drawmethod channel 0.625
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation3.png
+	drawmethod channel 0.675
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation3.png
+	drawmethod channel 0.725
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation3.png
+	drawmethod channel 0.775
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation3.png
+	drawmethod channel 0.825
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation3.png
+	drawmethod channel 0.874
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation3.png
+	drawmethod channel 0.921
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation3.png
 	delay	50
+	drawmethod channel 0.990
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation3.png
 	delay	4
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation3.png
-   drawmethod  channel 0.90
+	delay	2
+	drawmethod channel 0.921
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation3.png
-   drawmethod  channel 0.80
+	drawmethod channel 0.874
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation3.png
-   drawmethod  channel 0.70
+	drawmethod channel 0.825
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation3.png
-   drawmethod  channel 0.60
+	drawmethod channel 0.775
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation3.png
-   drawmethod  channel 0.50
+	drawmethod channel 0.725
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation3.png
-   drawmethod  channel 0.40
+	drawmethod channel 0.675
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation3.png
-   drawmethod  channel 0.30
+	drawmethod channel 0.625
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation3.png
-   drawmethod  channel 0.20
+	drawmethod channel 0.575
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation3.png
-   drawmethod  channel 0.10
+	drawmethod channel 0.525
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation3.png
-   drawmethod  channel 0.20
+	drawmethod channel 0.475
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation3.png
+	drawmethod channel 0.425
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation3.png
+	drawmethod channel 0.375
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation3.png
+	drawmethod channel 0.325
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation3.png
+	drawmethod channel 0.275
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation3.png
+	drawmethod channel 0.225
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation3.png
+	drawmethod channel 0.175
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation3.png
+	drawmethod channel 0.150
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation3.png
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation3.png
+	drawmethod channel 0.175
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation4.png
-   drawmethod  channel 0.30
+	drawmethod channel 0.225
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation4.png
-   drawmethod  channel 0.40
+	drawmethod channel 0.275
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation4.png
-   drawmethod  channel 0.50
+	drawmethod channel 0.325
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation4.png
-   drawmethod  channel 0.60
+	drawmethod channel 0.375
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation4.png
-   drawmethod  channel 0.70
+	drawmethod channel 0.425
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation4.png
-   drawmethod  channel 0.80
+	drawmethod channel 0.475
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation4.png
-   drawmethod  channel 0.90
+	drawmethod channel 0.525
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation4.png
-   drawmethod  channel 0.99
+	drawmethod channel 0.575
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation4.png
+	drawmethod channel 0.625
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation4.png
+	drawmethod channel 0.675
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation4.png
+	drawmethod channel 0.725
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation4.png
+	drawmethod channel 0.775
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation4.png
+	drawmethod channel 0.825
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation4.png
+	drawmethod channel 0.874
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation4.png
+	drawmethod channel 0.921
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation4.png
 	delay	50
+	drawmethod channel 0.990
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation4.png
 	delay	4
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation4.png
-   drawmethod  channel 0.90
+	delay	2
+	drawmethod channel 0.921
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation4.png
-   drawmethod  channel 0.80
+	drawmethod channel 0.874
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation4.png
-   drawmethod  channel 0.70
+	drawmethod channel 0.825
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation4.png
-   drawmethod  channel 0.60
+	drawmethod channel 0.775
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation4.png
-   drawmethod  channel 0.50
+	drawmethod channel 0.725
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation4.png
-   drawmethod  channel 0.40
+	drawmethod channel 0.675
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation4.png
-   drawmethod  channel 0.30
+	drawmethod channel 0.625
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation4.png
-   drawmethod  channel 0.20
+	drawmethod channel 0.575
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation4.png
-   drawmethod  channel 0.10
+	drawmethod channel 0.525
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation4.png
-   drawmethod  channel 0.20
+	drawmethod channel 0.475
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation4.png
+	drawmethod channel 0.425
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation4.png
+	drawmethod channel 0.375
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation4.png
+	drawmethod channel 0.325
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation4.png
+	drawmethod channel 0.275
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation4.png
+	drawmethod channel 0.225
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation4.png
+	drawmethod channel 0.175
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation4.png
+	drawmethod channel 0.150
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation4.png
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation4.png
+	drawmethod channel 0.175
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation5.png
-   drawmethod  channel 0.30
+	drawmethod channel 0.225
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation5.png
-   drawmethod  channel 0.40
+	drawmethod channel 0.275
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation5.png
-   drawmethod  channel 0.50
+	drawmethod channel 0.325
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation5.png
-   drawmethod  channel 0.60
+	drawmethod channel 0.375
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation5.png
-   drawmethod  channel 0.70
+	drawmethod channel 0.425
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation5.png
-   drawmethod  channel 0.80
+	drawmethod channel 0.475
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation5.png
-   drawmethod  channel 0.90
+	drawmethod channel 0.525
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation5.png
-   drawmethod  channel 0.99
+	drawmethod channel 0.575
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation5.png
+	drawmethod channel 0.625
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation5.png
+	drawmethod channel 0.675
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation5.png
+	drawmethod channel 0.725
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation5.png
+	drawmethod channel 0.775
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation5.png
+	drawmethod channel 0.825
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation5.png
+	drawmethod channel 0.874
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation5.png
+	drawmethod channel 0.921
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation5.png
 	delay	50
+	drawmethod channel 0.990
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation5.png
 	delay	4
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation5.png
-   drawmethod  channel 0.90
+	delay	2
+	drawmethod channel 0.921
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation5.png
-   drawmethod  channel 0.80
+	drawmethod channel 0.874
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation5.png
-   drawmethod  channel 0.70
+	drawmethod channel 0.825
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation5.png
-   drawmethod  channel 0.60
+	drawmethod channel 0.775
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation5.png
-   drawmethod  channel 0.50
+	drawmethod channel 0.725
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation5.png
-   drawmethod  channel 0.40
+	drawmethod channel 0.675
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation5.png
-   drawmethod  channel 0.30
+	drawmethod channel 0.625
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation5.png
-   drawmethod  channel 0.20
+	drawmethod channel 0.575
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation5.png
-   drawmethod  channel 0.10
+	drawmethod channel 0.525
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation5.png
-   drawmethod  channel 0.20
+	drawmethod channel 0.475
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation5.png
+	drawmethod channel 0.425
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation5.png
+	drawmethod channel 0.375
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation5.png
+	drawmethod channel 0.325
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation5.png
+	drawmethod channel 0.275
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation5.png
+	drawmethod channel 0.225
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation5.png
+	drawmethod channel 0.175
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation5.png
+	drawmethod channel 0.150
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation5.png
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation5.png
+	drawmethod channel 0.175
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation6.png
-   drawmethod  channel 0.30
+	drawmethod channel 0.225
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation6.png
-   drawmethod  channel 0.40
+	drawmethod channel 0.275
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation6.png
-   drawmethod  channel 0.50
+	drawmethod channel 0.325
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation6.png
-   drawmethod  channel 0.60
+	drawmethod channel 0.375
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation6.png
-   drawmethod  channel 0.70
+	drawmethod channel 0.425
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation6.png
-   drawmethod  channel 0.80
+	drawmethod channel 0.475
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation6.png
-   drawmethod  channel 0.90
+	drawmethod channel 0.525
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation6.png
-   drawmethod  channel 0.99
+	drawmethod channel 0.575
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation6.png
+	drawmethod channel 0.625
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation6.png
+	drawmethod channel 0.675
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation6.png
+	drawmethod channel 0.725
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation6.png
+	drawmethod channel 0.775
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation6.png
+	drawmethod channel 0.825
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation6.png
+	drawmethod channel 0.874
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation6.png
+	drawmethod channel 0.921
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation6.png
 	delay	50
+	drawmethod channel 0.990
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation6.png
 	delay	4
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation6.png
-   drawmethod  channel 0.90
+	delay	2
+	drawmethod channel 0.921
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation6.png
-   drawmethod  channel 0.80
+	drawmethod channel 0.874
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation6.png
-   drawmethod  channel 0.70
+	drawmethod channel 0.825
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation6.png
-   drawmethod  channel 0.60
+	drawmethod channel 0.775
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation6.png
-   drawmethod  channel 0.50
+	drawmethod channel 0.725
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation6.png
-   drawmethod  channel 0.40
+	drawmethod channel 0.675
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation6.png
-   drawmethod  channel 0.30
+	drawmethod channel 0.625
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation6.png
-   drawmethod  channel 0.20
+	drawmethod channel 0.575
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation6.png
-   drawmethod  channel 0.10
+	drawmethod channel 0.525
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation6.png
+	drawmethod channel 0.475
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation6.png
+	drawmethod channel 0.425
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation6.png
+	drawmethod channel 0.375
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation6.png
+	drawmethod channel 0.325
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation6.png
+	drawmethod channel 0.275
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation6.png
+	drawmethod channel 0.225
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation6.png
+	drawmethod channel 0.175
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation6.png
+	drawmethod channel 0.113
+	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation6.png
+	drawmethod channel 0.038
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation6.png
 	@cmd suicide
+	delay	4
+	drawmethod channel 0.100
 	frame	data/chars/shaka/special/shaka_constellation/shaka_constellation6.png

@@ -22,6 +22,9 @@ void localizationSprite(void path,int x,int y,int layer)
 }
 void localizationRelease()
 {
+    void dialogueCanvas=getglobalvar("dialog_text_canvas");
+    if(dialogueCanvas!=NULL())free(dialogueCanvas);
+    setglobalvar("dialog_text_canvas",NULL());
     int i;int count=getglobalvar("loc_count");if(count==NULL())count=0;
     for(i=0;i<count;i++){
         void sprite=getglobalvar("loc_sprite_"+i);void path=getglobalvar("loc_path_"+i);

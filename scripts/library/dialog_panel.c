@@ -112,7 +112,8 @@ void drawDialoguePanel(void key, void portraitName, int portraitOnLeft, int time
 
     int portraitSize = dialoguePortraitSize(portraitName);
     int onLeft = dialoguePortraitOnLeft(portraitName, portraitOnLeft);
-    int padding = 8;
+    int portraitPadding = 8;
+    int textMargin = 20;
     // The frame adds 12 pixels on each side.
     int width = 346;
     int i;
@@ -127,11 +128,16 @@ void drawDialoguePanel(void key, void portraitName, int portraitOnLeft, int time
     int actorType = getentityproperty(self, "type");
     if(actorType == openborconstant("TYPE_PANEL") || actorType == openborconstant("TYPE_ENDLEVEL"))y = 132;
     int textY = y + (height - ((rows - 1) * lineSpacing + fontHeight)) / 2;
-    int portraitX = x + padding;
-    if(!onLeft)portraitX = x + width - padding - portraitSize;
+    int portraitX = x + portraitPadding;
+    if(!onLeft)portraitX = x + width - portraitPadding - portraitSize;
 
-    int textLeft = x + padding;
-    if(portraitSize > 0 && onLeft)textLeft = portraitX + portraitSize + 10;
+    int textLeft = x + textMargin;
+    int textRight = x + width - textMargin;
+    if(portraitSize > 0){
+        if(onLeft)textLeft = portraitX + portraitSize + textMargin;
+        else textRight = portraitX - textMargin;
+    }
+    int textWidth = textRight - textLeft;
     int layer = 1000000002;
 
     setdrawmethod(NULL(), 0, 256, 256, 0, 0, 0, 0);
@@ -149,9 +155,13 @@ void drawDialoguePanel(void key, void portraitName, int portraitOnLeft, int time
             sprite = loadsprite(path + ".png", path + "-mask.png");
             if(sprite != NULL())setglobalvar(cacheKey, sprite);
         }
-        if(sprite != NULL()){
+        if(typeof(sprite) == openborconstant("VT_PTR")){
             changedrawmethod(NULL(), "enabled", 1);
-            changedrawmethod(NULL(), "clip", textLeft, textY, width - padding, rows * lineSpacing);
+            int spriteWidth = getgfxproperty(sprite, "srcwidth");
+            if(spriteWidth > textWidth)changedrawmethod(NULL(), "scalex", textWidth * 256 / spriteWidth);
+            int clipHeight = y + height - textMargin - textY;
+            if(clipHeight > rows * lineSpacing)clipHeight = rows * lineSpacing;
+            changedrawmethod(NULL(), "clip", textLeft, textY, textWidth, clipHeight);
             drawsprite(sprite, textLeft, textY - firstLine * lineSpacing, layer + 3);
             changedrawmethod(NULL(), "clip", 0, 0, 0, 0);
             changedrawmethod(NULL(), "enabled", 0);
@@ -159,9 +169,35 @@ void drawDialoguePanel(void key, void portraitName, int portraitOnLeft, int time
         }
     }
 
+    int dialogueFont = 0;
+    if(getglobalvar("ui_lang") >= 2)dialogueFont = 5;
+    int widest = 0;
+    for(i = 0; i < rows; i++){
+        int advance = strwidth(dialoguePanelLine(key, firstLine + i, a, b, c, d),dialogueFont);
+        if(advance > widest)widest = advance;
+    }
+
+    void canvas = NULL();
+    if(widest > textWidth){
+        canvas = getglobalvar("dialog_text_canvas");
+        if(canvas == NULL()){
+            canvas = allocscreen(openborvariant("hresolution"),3 * lineSpacing);
+            setglobalvar("dialog_text_canvas",canvas);
+        }
+        clearscreen(canvas);
+    }
     for(i = 0; i < rows; i++){
         void line = dialoguePanelLine(key, firstLine + i, a, b, c, d);
-        if(line != "")drawstring(textLeft, textY + i * lineSpacing, 5, line, layer + 3);
+        if(line == "")continue;
+        if(canvas != NULL())drawstringtoscreen(canvas,0,i * lineSpacing,dialogueFont,line);
+        else drawstring(textLeft,textY + i * lineSpacing,dialogueFont,line,layer + 3);
+    }
+    if(canvas != NULL()){
+        changedrawmethod(NULL(),"enabled",1);
+        changedrawmethod(NULL(),"scalex",textWidth * 256 / widest);
+        changedrawmethod(NULL(),"transbg",1);
+        drawscreen(canvas,textLeft,textY,layer + 3);
+        changedrawmethod(NULL(),"reset",1);
     }
 }
 #endif

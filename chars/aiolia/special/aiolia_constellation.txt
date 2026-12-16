@@ -7,34 +7,132 @@ animationscript	data/scripts/player.c
 
 anim	idle
 	loop	0
-	delay	15
 	offset	876 16
 	#drawmethod scale 1 1
     drawmethod  alpha 6
-    drawmethod  channel 0.20
+	delay	2
+	drawmethod channel 0.023
+	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
+	drawmethod channel 0.070
+	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
+	drawmethod channel 0.117
+	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
+	drawmethod channel 0.163
+	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
+	drawmethod channel 0.210
+	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
+	drawmethod channel 0.257
+	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
+	drawmethod channel 0.303
+	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
+	delay	1
+	drawmethod channel 0.338
 	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
     drawmethod  alpha 6
-    drawmethod  channel 0.50
+	delay	2
+	drawmethod channel 0.368
+	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
+	drawmethod channel 0.405
+	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
+	drawmethod channel 0.442
+	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
+	drawmethod channel 0.478
+	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
+	drawmethod channel 0.515
+	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
+	drawmethod channel 0.552
+	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
+	drawmethod channel 0.588
+	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
+	delay	1
+	drawmethod channel 0.616
 	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
     drawmethod  alpha 6
-    drawmethod  channel 0.75
+	delay	2
+	drawmethod channel 0.641
+	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
+	drawmethod channel 0.674
+	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
+	drawmethod channel 0.707
+	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
+	drawmethod channel 0.739
+	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
+	drawmethod channel 0.772
+	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
+	drawmethod channel 0.805
+	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
+	drawmethod channel 0.837
+	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
+	delay	1
+	drawmethod channel 0.862
 	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
     drawmethod  alpha 6
-    drawmethod  channel 0.99
+	delay	15
+	drawmethod channel 0.990
 	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
 	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
 	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
 	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
 	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
     drawmethod  alpha 6
-    drawmethod  channel 0.75
+	delay	2
+	drawmethod channel 0.854
+	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
+	drawmethod channel 0.821
+	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
+	drawmethod channel 0.788
+	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
+	drawmethod channel 0.756
+	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
+	drawmethod channel 0.723
+	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
+	drawmethod channel 0.690
+	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
+	drawmethod channel 0.658
+	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
+	delay	1
+	drawmethod channel 0.633
 	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
     drawmethod  alpha 6
-    drawmethod  channel 0.50
+	delay	2
+	drawmethod channel 0.607
+	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
+	drawmethod channel 0.570
+	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
+	drawmethod channel 0.533
+	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
+	drawmethod channel 0.497
+	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
+	drawmethod channel 0.460
+	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
+	drawmethod channel 0.423
+	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
+	drawmethod channel 0.387
+	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
+	delay	1
+	drawmethod channel 0.359
 	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
     drawmethod  alpha 6
-    drawmethod  channel 0.20
+	delay	2
+	drawmethod channel 0.327
+	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
+	drawmethod channel 0.280
+	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
+	drawmethod channel 0.233
+	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
+	drawmethod channel 0.187
+	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
+	drawmethod channel 0.140
+	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
+	drawmethod channel 0.093
+	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
+	drawmethod channel 0.047
+	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
+	delay	1
+	drawmethod channel 0.012
 	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
 	@cmd suicide
+	delay	15
+	drawmethod channel 0.200
 	frame	data/chars/aiolia/special/aiolia_constellation/aiolia_constellation.png
 

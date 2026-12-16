@@ -265,7 +265,7 @@ void pauseSanctuaryClock(int x, int y, int temple, int z)
     int tick=openborvariant("ticks")/190;
     int slot;
     setdrawmethod(NULL(),1,256,256,0,0,0,1);
-    for(slot=12-lit;slot<12;slot++){
+    for(slot=0;slot<lit;slot++){
         int position=(slot+1)%12;
         int dx=x+42+pauseSanctuaryClockOffset(position);
         int dy=y+45-pauseSanctuaryClockOffset((position+3)%12);

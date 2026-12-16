@@ -9,6 +9,9 @@ void drawRoadAnimal(void kind, int frame, int x, int y, int depth, int flip)
     }
     if(sprite != NULL()){
         changedrawmethod(NULL(), "flipx", flip);
+        if(getglobalvar("special_covers_scenery") && depth > openborvariant("hole_z")){
+            depth = openborvariant("hole_z");
+        }
         drawsprite(sprite, x, y, depth);
         changedrawmethod(NULL(), "reset", 1);
     }

@@ -6,49 +6,195 @@ setlayer 5
 animationscript	data/scripts/player.c
 
 anim	idle
-	delay	10
 	offset	876 16
 	drawmethod scale 1 1
         drawmethod  alpha 6
-        drawmethod  channel 0.1
+	delay	2
+	drawmethod channel 0.015
 	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
-        drawmethod  channel 0.2
+	drawmethod channel 0.045
 	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
-        drawmethod  channel 0.3
+	drawmethod channel 0.075
 	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
-        drawmethod  channel 0.4
+	drawmethod channel 0.105
 	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
-        drawmethod  channel 0.5
+	drawmethod channel 0.135
 	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
-        drawmethod  channel 0.6
+	drawmethod channel 0.160
 	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
-        drawmethod  channel 0.7
+	drawmethod channel 0.180
 	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
-        drawmethod  channel 0.8
+	drawmethod channel 0.200
 	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
-        drawmethod  channel 0.9
+	drawmethod channel 0.220
 	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
-        drawmethod  channel 0.99
+	drawmethod channel 0.240
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.260
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.280
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.300
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.320
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.340
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.360
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.380
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.400
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.420
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.440
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.460
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.480
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.500
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.520
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.540
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.560
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.580
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.600
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.620
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.640
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.660
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.680
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.700
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.720
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.740
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.760
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.780
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.800
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.820
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.840
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.860
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.879
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.898
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.917
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.936
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
 	delay	300
+	drawmethod channel 0.990
 	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
-	delay	10
-        drawmethod  channel 0.9
+	delay	2
+	drawmethod channel 0.936
 	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
-        drawmethod  channel 0.8
+	drawmethod channel 0.917
 	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
-        drawmethod  channel 0.7
+	drawmethod channel 0.898
 	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
-        drawmethod  channel 0.6
+	drawmethod channel 0.879
 	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
-        drawmethod  channel 0.5
+	drawmethod channel 0.860
 	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
-        drawmethod  channel 0.4
+	drawmethod channel 0.840
 	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
-        drawmethod  channel 0.3
+	drawmethod channel 0.820
 	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
-        drawmethod  channel 0.2
+	drawmethod channel 0.800
 	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
-        drawmethod  channel 0.1
+	drawmethod channel 0.780
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.760
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.740
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.720
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.700
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.680
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.660
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.640
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.620
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.600
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.580
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.560
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.540
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.520
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.500
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.480
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.460
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.440
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.420
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.400
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.380
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.360
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.340
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.320
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.300
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.280
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.260
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.240
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.220
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.200
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.180
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.160
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.135
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.105
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.075
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.045
+	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
+	drawmethod channel 0.015
 	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
 	@cmd suicide
+	delay	10
+	drawmethod channel 0.100
 	frame	data/chars/seiya/special/seiya_constellation/seiya_constellation.png
