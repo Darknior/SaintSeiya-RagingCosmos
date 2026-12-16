@@ -1,3 +1,5 @@
+#import "data/scripts/library/health_portrait.c"
+
 void main()
 {
 	lifeBar();
@@ -11,12 +13,16 @@ void lifeBar()
 	int xLife = 225;
 	int yLife = 461;
 	int layer1 = 10000;
-	changeentityproperty(self, "iconposition", xLife+1, yLife-36);
 	if(getglobalvar("charIcon3") == NULL()){
 		setglobalvar("charIcon3", loadsprite("data/sprites/charicon3.png"));
 	}
 	setdrawmethod(NULL(),0,256,256,0,0,0,0);
 	drawsprite(getglobalvar("charIcon3"), xLife-1, yLife-47, layer1);
+	// Aldebaran's scripted portrait owns the slot so the native HUD cannot cover it.
+	int customPortrait = drawHealthPortrait(self, "aldebaran", getentityproperty(self, "health"),
+	                                       getentityproperty(self, "maxhealth"), xLife+1, yLife-36, layer1+1, 1);
+	if(customPortrait) changeentityproperty(self, "iconposition", -1000, -1000);
+	else changeentityproperty(self, "iconposition", xLife+1, yLife-36);
 
 	//DETECTS IF THE ENTITY IS IN-GAME AND ALIVE
 	if(!dead){

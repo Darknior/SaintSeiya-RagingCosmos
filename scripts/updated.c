@@ -7,6 +7,7 @@
 #import "data/scripts/library/dialog_positions.c"
 #import "data/scripts/interface.c"
 #import "data/scripts/common/effect_tint.c"
+#import "data/scripts/library/health_portrait.c"
 void drawGoScepter()
 {
     if(!openborvariant("in_level") || !openborvariant("showgo") ||
@@ -350,6 +351,12 @@ void overlayFunction(void player, int pIndex)
 			setdrawmethod(NULL(),0,256,256,0,0,0,0);
 			hudBackground(getglobalvar("hudBack1"), xPos+xAdd, yPos1, layer1);
 			drawsprite(getglobalvar("charIcon1"), xPos+xAdd, yPos1, layer1); //PLAYER CHARACTER ICON OVERLAY
+            void bronze = getentityproperty(player, "defaultname");
+            if(bronze == "seiya" || bronze == "shiryu" || bronze == "hyoga" ||
+               bronze == "shun" || bronze == "ikki"){
+                drawHealthPortrait(player, bronze, getentityproperty(player, "health"),
+                                   getentityproperty(player, "maxhealth"), xPos+xAdd+22, yPos1+24, layer1+1, 0);
+            }
 			setdrawmethod(NULL(),1,256,256,0,0,0,2);
 			drawstring(xPos+xAdd+18, 1+yText1, 0, nativeText("Cosmos"), layer1);
             if(getglobalvar("ui_lang") == 1){
