@@ -15,6 +15,13 @@ anim idle
       changeentityproperty(self, "health", Health-1);
     }
     if(Health <= 0 && openborvariant("elapsed_time") >= getglobalvar("mu_dialog_until")){
+      if(getentityvar(self, "mu_final_video") == 1){
+        void base = "data/bgs/temple1/scene1";
+        setentityvar(self, "mu_final_video", 0);
+        if(getglobalvar("ui_lang") == 1) base = base + "-vf";
+        playwebm(base + "-intro.webm", 1);
+        playwebm(base + "-suite.webm", 0);
+      }
       changeentityproperty(self,"lifespancountdown",-1);
     }
 @end_script

@@ -207,6 +207,7 @@ void main() {
 	performattack(getlocalvar("self"), openborconstant("ANI_follow1"));
 } @end_script
 coords	850 500
+item time
 at 0
 
 #-------------------------------------
@@ -361,6 +362,10 @@ void main() {
 at 0
 
 spawn dialogdelay
+@script
+void main(){
+    setentityvar(getlocalvar("self"), "mu_final_video", 1);
+} @end_script
 coords	0 
 at 0
 #-------------------------------------

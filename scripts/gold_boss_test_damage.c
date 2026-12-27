@@ -4,7 +4,7 @@ void boostGoldBossTestDamage()
     if(openborvariant("current_set") < 2)return;
 
     void branch = openborvariant("current_branch");
-    if(branch != "temple1" && branch != "temple2boss" &&
+    if(branch != "temple2boss" &&
        branch != "temple3boss" && branch != "temple4boss" &&
        branch != "temple5boss" && branch != "temple6boss" &&
        branch != "temple8BOSS" && branch != "temple10BOSS" &&

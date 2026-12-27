@@ -126,7 +126,6 @@ z           400 484
 scene       data/scenes/story-transition.txt
 z           330 464
 file        data/levels/temple1.txt
-scene       data/bgs/temple1/temple1-video.txt
 next
 
 branch      trial1
@@ -368,7 +367,6 @@ skipselect  seiya
 branch      temple1
 z           330 464
 file        data/levels/temple1.txt
-scene       data/bgs/temple1/temple1-video.txt
 branch      gameover
 scene       data/scenes/gameover.txt
 end
