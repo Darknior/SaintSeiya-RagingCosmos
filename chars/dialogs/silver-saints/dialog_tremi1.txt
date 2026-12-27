@@ -88,6 +88,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "tremi2"
 	@cmd setVar "portraitSide" "right"
+	sound data/chars/dialogs/temple0/voices-ja/tremi-laugh.wav
 	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" NULL()

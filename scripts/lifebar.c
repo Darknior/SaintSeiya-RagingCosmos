@@ -28,7 +28,7 @@ void lifeBar()
 	if(model == "Shura") model = "shura";
 
 	int customPortrait = 0;
-	if(model == "mu" || model == "aldebaran" || model == "gemini" ||
+	if(model == "tremi" || model == "mu" || model == "aldebaran" || model == "gemini" ||
 	   model == "deathmask" || model == "aiolia" || model == "shaka" ||
 	   model == "milo" || model == "shura" || model == "camus" ||
 	   model == "aphrodite" || model == "great_pope" || model == "saga"){

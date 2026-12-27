@@ -1,3 +1,5 @@
+#import "data/bgs/temple2A-road/fauna/render.c"
+#import "data/scripts/library/aries_birds.c"
 #import "data/scripts/library/ground_pebbles.c"
 
 void drawTemple0OpeningFlare()
@@ -42,6 +44,7 @@ void main()
                       "data/bgs/temple0/ground-pebbles", rgbcolor(79, 45, 59),
                       "pebble-", 0.65, 1);
 
+    drawAriesBirds(0);
     drawTemple0OpeningFlare();
 
     if(getglobalvar("line1") || getglobalvar("lockButton")==1)return;
@@ -76,6 +79,7 @@ void main()
 
 void ondestroy()
 {
+    freeRoadFaunaKind("bird");
     freeGroundPebbles();
     void flare = getlocalvar("temple0_opening_flare");
     if(flare != NULL())free(flare);

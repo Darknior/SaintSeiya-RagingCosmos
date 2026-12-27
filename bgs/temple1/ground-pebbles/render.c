@@ -1,3 +1,5 @@
+#import "data/bgs/temple2A-road/fauna/render.c"
+#import "data/scripts/library/aries_birds.c"
 #import "data/scripts/library/ground_pebbles.c"
 #import "data/bgs/temple1/grass/render.c"
 
@@ -39,6 +41,7 @@ void main()
     if(openborvariant("game_paused")) return;
 
     drawAriesGrass();
+    drawAriesBirds(210);
     drawAriesOpeningFlare();
 
     int top = openborvariant("PLAYER_MIN_Z") + 2;
@@ -48,6 +51,7 @@ void main()
 
 void ondestroy()
 {
+    freeRoadFaunaKind("bird");
     freeGroundPebbles();
     freeAriesGrass();
     void flare = getlocalvar("aries_opening_flare");

@@ -18,13 +18,9 @@ anim idle
     @cmd setVar "lockButton" 1
     @cmd setVar "line1" NULL()
     @cmd setVar "portraitName" "empty"
-    @cmd hideTemple0Combatants
     frame data/chars/dialogs/empty.png
 
     @cmd playTemple0Video 1
-    delay 1
-    frame data/chars/dialogs/empty.png
-
     @cmd showTemple0Tableau
     delay 90
     frame data/chars/dialogs/empty.png
