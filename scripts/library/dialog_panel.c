@@ -95,11 +95,13 @@ void drawDialoguePanel(void key, void portraitName, int portraitOnLeft, int time
         setentityvar(self, "dialog_paged_text", paragraph);
         setentityvar(self, "dialog_paged_start", now);
         int duration = pages * pageTime;
-        if(timeline){
+        if(timeline > 0){
             changeentityproperty(self, "nextanim", now + duration);
         }else{
-            changeentityproperty(self, "lifespancountdown", duration);
-            setglobalvar("mu_dialog_until", now + duration);
+            // A negative timeline leaves the panel lifetime to its caller.
+            if(timeline == 0)changeentityproperty(self, "lifespancountdown", duration);
+            if(getglobalvar("mu_dialog_until") == NULL())setglobalvar("mu_dialog_until", now + duration);
+            setentityvar(self, "dialog_paged_end", now + duration);
         }
     }
     int page = 0;

@@ -89,6 +89,11 @@ at 0
 
 spawn Comboman
 alias combo_man
+@script
+void main() {
+    void advice = getglobalvar("mu_dialog_owner");
+    if(advice != NULL())setentityvar(advice, "mu_training_enemy", getlocalvar("self"));
+} @end_script
 coords	850 500
 at 0
 
@@ -113,6 +118,8 @@ spawn downman
 alias down_man
 @script
 void main() {
+    void advice = getglobalvar("mu_dialog_owner");
+    if(advice != NULL())setentityvar(advice, "mu_training_enemy", getlocalvar("self"));
 	performattack(getlocalvar("self"), openborconstant("ANI_follow1"));
 } @end_script
 coords	850 500
@@ -139,6 +146,8 @@ spawn upman
 alias up_man
 @script
 void main() {
+    void advice = getglobalvar("mu_dialog_owner");
+    if(advice != NULL())setentityvar(advice, "mu_training_enemy", getlocalvar("self"));
 	performattack(getlocalvar("self"), openborconstant("ANI_follow1"));
 } @end_script
 coords	0 500
@@ -165,6 +174,8 @@ spawn specialman
 alias special_man
 @script
 void main() {
+    void advice = getglobalvar("mu_dialog_owner");
+    if(advice != NULL())setentityvar(advice, "mu_training_enemy", getlocalvar("self"));
 	performattack(getlocalvar("self"), openborconstant("ANI_follow1"));
 } @end_script
 coords	850 500
@@ -191,6 +202,8 @@ spawn jumpman
 alias jump_man
 @script
 void main() {
+    void advice = getglobalvar("mu_dialog_owner");
+    if(advice != NULL())setentityvar(advice, "mu_training_enemy", getlocalvar("self"));
 	performattack(getlocalvar("self"), openborconstant("ANI_follow1"));
 } @end_script
 coords	850 500
@@ -217,6 +230,8 @@ spawn runningman
 alias running_man
 @script
 void main() {
+    void advice = getglobalvar("mu_dialog_owner");
+    if(advice != NULL())setentityvar(advice, "mu_training_enemy", getlocalvar("self"));
 	performattack(getlocalvar("self"), openborconstant("ANI_follow1"));
 } @end_script
 coords	0 500
@@ -243,6 +258,8 @@ spawn chargeman
 alias charge_man
 @script
 void main() {
+    void advice = getglobalvar("mu_dialog_owner");
+    if(advice != NULL())setentityvar(advice, "mu_training_enemy", getlocalvar("self"));
 	performattack(getlocalvar("self"), openborconstant("ANI_follow1"));
 } @end_script
 coords	850 500
@@ -269,6 +286,8 @@ spawn grabman
 alias grab_man
 @script
 void main() {
+    void advice = getglobalvar("mu_dialog_owner");
+    if(advice != NULL())setentityvar(advice, "mu_training_enemy", getlocalvar("self"));
 	performattack(getlocalvar("self"), openborconstant("ANI_follow1"));
 } @end_script
 coords	850 500
@@ -295,6 +314,8 @@ spawn uppercutman
 alias uppercut_man
 @script
 void main() {
+    void advice = getglobalvar("mu_dialog_owner");
+    if(advice != NULL())setentityvar(advice, "mu_training_enemy", getlocalvar("self"));
 	performattack(getlocalvar("self"), openborconstant("ANI_follow1"));
 } @end_script
 coords	850 500
@@ -321,6 +342,8 @@ spawn Specialman
 alias ultra_man
 @script
 void main() {
+    void advice = getglobalvar("mu_dialog_owner");
+    if(advice != NULL())setentityvar(advice, "mu_training_enemy", getlocalvar("self"));
 	performattack(getlocalvar("self"), openborconstant("ANI_follow1"));
 } @end_script
 coords	850 500

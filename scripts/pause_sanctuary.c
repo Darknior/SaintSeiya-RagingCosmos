@@ -1,5 +1,7 @@
 #import "data/scripts/native_localization_catalog.c"
 #import "data/scripts/localization.c"
+#import "data/scripts/library/sanctuary_temple_light.c"
+#import "data/scripts/library/sanctuary_stars.c"
 #import "data/scripts/library/greek_frame.c"
 
 void pauseSanctuaryText(int center, int y, int font, void label, int z)
@@ -58,35 +60,27 @@ int pauseSanctuaryTemple()
 void pauseSanctuaryLandmark(int temple, int active, int x, int y, int z)
 {
     // The door coordinates use the native 528 x 420 map sprite.
-    int px=0;
-    int py=0;
     int lx=0;
     int ly=0;
     void label="";
     int french=getglobalvar("ui_lang")==1;
-    if(temple==1){px=426;py=353;lx=424;ly=265;label=french ? "Belier" : "Aries";}
-    if(temple==2){px=286;py=320;lx=286;ly=246;label=french ? "Taureau" : "Taurus";}
-    if(temple==3){px=155;py=299;lx=154;ly=311;label=french ? "Gemeaux" : "Gemini";}
-    if(temple==4){px=73;py=276;lx=73;ly=212;label="Cancer";}
-    if(temple==5){px=161;py=248;lx=162;ly=200;label=french ? "Lion" : "Leo";}
-    if(temple==6){px=244;py=230;lx=251;ly=178;label=french ? "Vierge" : "Virgo";}
-    if(temple==7){px=302;py=200;lx=304;ly=139;label=french ? "Balance" : "Libra";}
-    if(temple==8){px=365;py=176;lx=366;ly=125;label=french ? "Scorpion" : "Scorpio";}
-    if(temple==9){px=441;py=161;lx=477;ly=98;label=french ? "Sagittaire" : "Sagittarius";}
-    if(temple==10){px=412;py=116;lx=411;ly=61;label=french ? "Capricorne" : "Capricorn";}
-    if(temple==11){px=315;py=108;lx=315;ly=43;label=french ? "Verseau" : "Aquarius";}
-    if(temple==12){px=236;py=98;lx=236;ly=39;label=french ? "Poissons" : "Pisces";}
-    if(temple==13){px=137;py=87;lx=130;ly=17;label="Grand Pope";}
-    if(temple==14){px=0;py=0;lx=45;ly=2;label="Athena";}
+    if(temple==1){lx=424;ly=265;label=french ? "Belier" : "Aries";}
+    if(temple==2){lx=286;ly=246;label=french ? "Taureau" : "Taurus";}
+    if(temple==3){lx=154;ly=311;label=french ? "Gemeaux" : "Gemini";}
+    if(temple==4){lx=73;ly=212;label="Cancer";}
+    if(temple==5){lx=162;ly=200;label=french ? "Lion" : "Leo";}
+    if(temple==6){lx=251;ly=178;label=french ? "Vierge" : "Virgo";}
+    if(temple==7){lx=304;ly=139;label=french ? "Balance" : "Libra";}
+    if(temple==8){lx=366;ly=125;label=french ? "Scorpion" : "Scorpio";}
+    if(temple==9){lx=477;ly=98;label=french ? "Sagittaire" : "Sagittarius";}
+    if(temple==10){lx=411;ly=61;label=french ? "Capricorne" : "Capricorn";}
+    if(temple==11){lx=315;ly=43;label=french ? "Verseau" : "Aquarius";}
+    if(temple==12){lx=236;ly=39;label=french ? "Poissons" : "Pisces";}
+    if(temple==13){lx=130;ly=17;label="Grand Pope";}
+    if(temple==14){lx=45;ly=2;label="Athena";}
 
     pauseSanctuaryText(x+lx,y+ly+2,0,label,z+2);
-    if(active){
-        int frame=(openborvariant("ticks")/92)%12;
-        setdrawmethod(NULL(),1,256,256,0,0,0,1);
-        localizationSprite("data/bgs/sanctuary-map/gold-light"+frame+".png",
-                           x+px-20,y+py-31,z+3);
-        changedrawmethod(NULL(),"reset",1);
-    }
+    if(active)drawSanctuaryTempleLight(temple,x,y,z+3);
 }
 
 void pauseSanctuaryMusic()
@@ -157,55 +151,33 @@ void pauseSanctuaryOpen()
     }
 }
 
-void pauseSanctuaryStar(int x, int y, int time, int period, int offset, int z)
-{
-    // Use real time so the sky keeps moving while the level is paused.
-    int phase=(time+offset)%period;
-    if(phase>=1100)return;
-    int light=phase;
-    if(light>550)light=1100-light;
-    int strength=light*100/550;
-    int reach=2+strength*5/100;
-    int rays=rgbcolor(65*strength/100,145*strength/100,255*strength/100);
-    drawbox(x-reach,y,reach*2+1,1,z,rays,1);
-    drawbox(x,y-reach,1,reach*2+1,z,rays,1);
-    int core=reach/2;
-    int rayColor=rgbcolor(95+strength,150+strength,255);
-    drawbox(x-core,y,core*2+1,1,z+1,rayColor,6);
-    drawbox(x,y-core,1,core*2+1,z+1,rayColor,6);
-    if(strength>=60){
-        drawbox(x-1,y,3,1,z+2,rgbcolor(226,246,255),0);
-        drawbox(x,y-1,1,3,z+2,rgbcolor(226,246,255),0);
-    }
-}
-
 void pauseSanctuarySky(int x, int y, int z)
 {
     int time=openborvariant("ticks");
-    pauseSanctuaryStar(x+95,y+24,time,2700,610,z);
-    pauseSanctuaryStar(x+74,y+110,time,4100,2020,z);
-    pauseSanctuaryStar(x+150,y+16,time,3200,2280,z);
-    pauseSanctuaryStar(x+118,y+72,time,4600,3150,z);
-    pauseSanctuaryStar(x+257,y+22,time,3500,1180,z);
-    pauseSanctuaryStar(x+395,y+16,time,3750,330,z);
-    pauseSanctuaryStar(x+468,y+22,time,4400,1550,z);
-    pauseSanctuaryStar(x+681,y+28,time,3600,2900,z);
-    pauseSanctuaryStar(x+723,y+62,time,3900,2660,z);
-    pauseSanctuaryStar(x+774,y+28,time,3100,1250,z);
-    pauseSanctuaryStar(x+823,y+87,time,2900,470,z);
-    pauseSanctuaryStar(x+742,y+109,time,4650,3850,z);
-    pauseSanctuaryStar(x+839,y+135,time,4200,1940,z);
-    pauseSanctuaryStar(x+18,y+47,time,4300,730,z);
-    pauseSanctuaryStar(x+36,y+99,time,3650,2800,z);
-    pauseSanctuaryStar(x+64,y+49,time,3300,1620,z);
-    pauseSanctuaryStar(x+124,y+114,time,4700,960,z);
-    pauseSanctuaryStar(x+205,y+19,time,3850,1750,z);
-    pauseSanctuaryStar(x+328,y+39,time,4450,720,z);
-    pauseSanctuaryStar(x+775,y+90,time,4050,3380,z);
-    pauseSanctuaryStar(x+828,y+48,time,3550,2140,z);
-    pauseSanctuaryStar(x+300,y+45,time,3420,2680,z);
-    pauseSanctuaryStar(x+371,y+56,time,3960,520,z);
-    pauseSanctuaryStar(x+453,y+45,time,4520,3020,z);
+    drawSanctuaryStar(x+95,y+24,time,2700,610,z);
+    drawSanctuaryStar(x+74,y+110,time,4100,2020,z);
+    drawSanctuaryStar(x+150,y+16,time,3200,2280,z);
+    drawSanctuaryStar(x+118,y+72,time,4600,3150,z);
+    drawSanctuaryStar(x+257,y+22,time,3500,1180,z);
+    drawSanctuaryStar(x+395,y+16,time,3750,330,z);
+    drawSanctuaryStar(x+468,y+22,time,4400,1550,z);
+    drawSanctuaryStar(x+681,y+28,time,3600,2900,z);
+    drawSanctuaryStar(x+723,y+62,time,3900,2660,z);
+    drawSanctuaryStar(x+774,y+28,time,3100,1250,z);
+    drawSanctuaryStar(x+823,y+87,time,2900,470,z);
+    drawSanctuaryStar(x+742,y+109,time,4650,3850,z);
+    drawSanctuaryStar(x+839,y+135,time,4200,1940,z);
+    drawSanctuaryStar(x+18,y+47,time,4300,730,z);
+    drawSanctuaryStar(x+36,y+99,time,3650,2800,z);
+    drawSanctuaryStar(x+64,y+49,time,3300,1620,z);
+    drawSanctuaryStar(x+124,y+114,time,4700,960,z);
+    drawSanctuaryStar(x+205,y+19,time,3850,1750,z);
+    drawSanctuaryStar(x+328,y+39,time,4450,720,z);
+    drawSanctuaryStar(x+775,y+90,time,4050,3380,z);
+    drawSanctuaryStar(x+828,y+48,time,3550,2140,z);
+    drawSanctuaryStar(x+300,y+45,time,3420,2680,z);
+    drawSanctuaryStar(x+371,y+56,time,3960,520,z);
+    drawSanctuaryStar(x+453,y+45,time,4520,3020,z);
 }
 
 void pauseSanctuaryClouds(int x, int y, int temple, int z)
@@ -298,9 +270,9 @@ void pauseSanctuaryDraw(int selection, int map)
         if(lightingTemple>=12)pauseSanctuarySky(mapX,mapY,z+2);
         else if(lightingTemple==11){
             int time=openborvariant("ticks");
-            pauseSanctuaryStar(mapX+95,mapY+24,time,3900,620,z+2);
-            pauseSanctuaryStar(mapX+395,mapY+16,time,4300,1800,z+2);
-            pauseSanctuaryStar(mapX+723,mapY+15,time,4700,2890,z+2);
+            drawSanctuaryStar(mapX+95,mapY+24,time,3900,620,z+2);
+            drawSanctuaryStar(mapX+395,mapY+16,time,4300,1800,z+2);
+            drawSanctuaryStar(mapX+723,mapY+15,time,4700,2890,z+2);
         }
         pauseSanctuaryClouds(mapX,mapY,lightingTemple,z+4);
         localizationSprite("data/bgs/sanctuary-map/terrain/"+art,mapX,mapY,z+5);

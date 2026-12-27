@@ -1,6 +1,8 @@
 #import "data/scripts/library/safe_expire.c"
+#import "data/scripts/story_results.c"
 void main()
 {//Remove remaining characters after a reset timer event
+    rememberStoryTemple();
 	void player1	= getplayerproperty(0, "entity");
 	void player2	= getplayerproperty(1, "entity");
 	void player3	= getplayerproperty(2, "entity");

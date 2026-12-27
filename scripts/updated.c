@@ -8,6 +8,7 @@
 #import "data/scripts/interface.c"
 #import "data/scripts/common/effect_tint.c"
 #import "data/scripts/library/health_portrait.c"
+#import "data/scripts/story_results.c"
 void drawGoScepter()
 {
     if(!openborvariant("in_level") || !openborvariant("showgo") ||
@@ -64,6 +65,7 @@ void zoom()
 
 
 void main(){//MAIN START
+    if(drawStoryResults())return;
     scrollLevelClouds();
     pauseSanctuaryMusic();
     // Keep the custom guide alive even when the native menu times out.
@@ -489,6 +491,8 @@ void timeOver()
 
 void drawRush()
 {//Draw rush counter
+	if(getglobalvar("lockButton") == 1 || getglobalvar("line1")){return;}
+
 	void player1 = getplayerproperty(0, "entity");
 	void player2 = getplayerproperty(1, "entity");
 	void player3 = getplayerproperty(2, "entity");

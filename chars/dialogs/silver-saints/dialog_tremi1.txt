@@ -45,6 +45,7 @@ anim idle
 	@cmd setVar "portraitName" "tremi3"
 	@cmd setVar "portraitSide" "right"
 	delay 500
+    sound data/chars/dialogs/temple0/voices-ja/tremi-welcome.wav
 	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "We have to meet the Great Pope!"
@@ -53,6 +54,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "athena3"
 	@cmd setVar "portraitSide" "left"
+    sound data/chars/dialogs/temple0/voices-ja/saori-grand-pope.wav
 	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "The only way to get to the Pope's"

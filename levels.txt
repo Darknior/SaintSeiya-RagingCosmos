@@ -117,15 +117,17 @@ select data/select-all.txt
 branch      temple0
 z           378 484
 file        data/levels/temple0.txt
+next
 
 #-- Temple 1 Belier (TUTORIAL) --
 
 branch      temple1
 z           400 484
-scene       data/bgs/temple1/temple01_intro.txt
+scene       data/scenes/story-transition.txt
 z           330 464
 file        data/levels/temple1.txt
 scene       data/bgs/temple1/temple1-video.txt
+next
 
 #-- Temple 2 Taurus (Aldébaran du Taureau) --
 
@@ -138,9 +140,10 @@ z           180 484
 file        data/levels/temple2C-road.txt
 branch      temple2BOSS
 z           378 484
-scene       data/bgs/temple2D-boss/temple2D-boss-intro.txt
+scene       data/scenes/story-transition.txt
 z           378 484
 file        data/levels/temple2D-boss.txt
+next
 
 #-- Temple 3 Gemini (l'Illusion de Saga le Gemeaux) --
 
@@ -154,9 +157,10 @@ z           378 484
 file        data/levels/temple3C-road.txt
 branch      temple3BOSS
 z           378 484
-scene       data/bgs/temple3D-boss/temple3D-boss-intro.txt
+scene       data/scenes/story-transition.txt
 z           378 484
 file        data/levels/temple3D-boss.txt
+next
 
 #-- Temple 4 Cancer (Deathmask du Cancer) --
 
@@ -170,9 +174,10 @@ z           378 484
 file        data/levels/temple4C-road.txt
 branch      temple4BOSS
 z           378 484
-scene       data/bgs/temple4D-boss/temple4D-boss-intro.txt
+scene       data/scenes/story-transition.txt
 z           378 484
 file        data/levels/temple4D-boss.txt
+next
 
 #-- Temple 5 Leo (Aiolia du Lion) --
 
@@ -186,9 +191,10 @@ z           378 484
 file        data/levels/temple5C-road.txt
 branch      temple5BOSS
 z           378 484
-scene       data/bgs/temple5D-boss/temple5D-boss-intro.txt
+scene       data/scenes/story-transition.txt
 z           378 484
 file        data/levels/temple5D-boss.txt
+next
 
 #-- Temple 6 Virgo (Shaka de la Vierge) --
 
@@ -202,9 +208,10 @@ z           250 484
 file        data/levels/temple6C-road.txt
 branch      temple6BOSS
 z           378 484
-scene       data/bgs/temple6D-boss/temple6D-boss-intro.txt
+scene       data/scenes/story-transition.txt
 z           390 484
 file        data/levels/temple6D-boss.txt
+next
 
 #-- Temple 7 Libra (Balance, casser le cerceuil de glace) --
 
@@ -212,7 +219,8 @@ file        data/levels/temple6D-boss.txt
 branch      temple7
 z           375 430
 file        data/levels/temple7A-road.txt
-scene       data/bgs/temple7D-boss/temple7D-boss-intro.txt
+next
+scene       data/scenes/story-transition.txt
 
 #-- Temple 8 Scorpius (Milo du Scorpion) --
 
@@ -226,9 +234,10 @@ z           390 484
 file        data/levels/temple8C-road.txt
 branch      temple8BOSS
 z           378 484
-scene       data/bgs/temple8D-boss/temple8D-boss-intro.txt
+scene       data/scenes/story-transition.txt
 z           378 484
 file        data/levels/temple8D-boss.txt
+next
 
 #-- Temple 9 Sagitarius (Les épreuves du Sagittaire) --
 
@@ -246,9 +255,10 @@ z           340 484
 file        data/levels/temple10C-road.txt
 branch      temple10BOSS
 z           378 484
-scene       data/bgs/temple10D-boss/temple10D-boss-intro.txt
+scene       data/scenes/story-transition.txt
 z           378 484
 file        data/levels/temple10D-boss.txt
+next
 
 #-- Temple 11 Aquarius (Camus du Verseau) --
 
@@ -262,9 +272,10 @@ z           385 484
 file        data/levels/temple11C-road.txt
 branch      temple11BOSS
 z           378 484
-scene       data/bgs/temple11D-boss/temple11D-boss-intro.txt
+scene       data/scenes/story-transition.txt
 z           378 484
 file        data/levels/temple11D-boss.txt
+next
 
 #-- Temple 12 Pisces (Aphrodite des poissons) --
 
@@ -278,9 +289,10 @@ z           388 484
 file        data/levels/temple12C-road.txt
 branch      temple12BOSS
 z           378 484
-scene       data/bgs/temple12D-boss/temple12D-boss-intro.txt
+scene       data/scenes/story-transition.txt
 z           395 484
 file        data/levels/temple12D-boss.txt
+next
 
 #-- Temple final: Gand Pope Gemini (Gemeaux) --
 
@@ -294,10 +306,11 @@ z           288 444
 file        data/levels/temple13C-road.txt
 branch      temple13BOSS
 z           378 484
-scene       data/bgs/temple13D-boss/temple13D-boss-intro.txt
+scene       data/scenes/story-transition.txt
 z           378 430
 file        data/levels/temple13D-boss.txt
 scene       data/bgs/temple13D-boss/temple13D-boss-video.txt
+next
 
 #-- ENDING --
 

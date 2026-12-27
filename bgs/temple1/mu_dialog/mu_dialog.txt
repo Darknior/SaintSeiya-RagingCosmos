@@ -2,10 +2,10 @@ ondrawscript data/scripts/localization_mu.c
 onspawnscript data/scripts/onspawn/mu_dialog.c
 name	 mu_dialog
 type	 panel
-speed	 5
-scroll -0.5
+speed	 0
+scroll 0
 setlayer 1000
-lifespan 5
+lifespan 3600
 noquake     1 1
 
 
