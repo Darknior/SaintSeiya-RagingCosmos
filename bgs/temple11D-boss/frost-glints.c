@@ -25,6 +25,30 @@ void drawAquariusStarGlint(int x, int y, int layer, int phase)
     drawbox(x, y, 1, 1, layer + 1, rgbcolor(122 + 30*light, 150 + 24*light, 212 + 10*light));
 }
 
+void floatingIce(int id, int x, int y, int layer, float t, float phase)
+{
+    void ice = getlocalvar("skyIce"+id);
+    if(ice == NULL()){
+        ice = loadsprite("data/bgs/temple11D-boss/frost-star"+id+".png");
+        if(ice == NULL()) return;
+        setlocalvar("skyIce"+id, ice);
+    }
+    float fade = 1.0;
+    if(t < 2) fade = t/2.0;
+    if(t > 12) fade = (15.0-t)/3.0;
+    int light = trunc(fade*(166+30*sin(t*1.7+phase)));
+    changedrawmethod(NULL(), "enabled", 1);
+    changedrawmethod(NULL(), "alpha", 1);
+    changedrawmethod(NULL(), "channelr", light);
+    changedrawmethod(NULL(), "channelg", light);
+    changedrawmethod(NULL(), "channelb", light);
+    // Wind carries the flakes left, with brief reversals as they sway.
+    float drift = (21.0 + phase*2.0)*t;
+    float sway = 40*sin(t*0.94+phase) + 10*sin(t*1.52+phase*2);
+    drawsprite(ice, x+trunc(sway-drift), y+trunc(6*sin(t*1.13+phase)), layer);
+    changedrawmethod(NULL(), "reset", 1);
+}
+
 void main()
 {
     if(openborvariant("game_paused")) return;
@@ -37,6 +61,22 @@ void main()
     int frostLayer = openborvariant("panel_z") + 1;
     changedrawmethod(NULL(), "reset", 1);
 
+    float t = openborvariant("elapsed_time") * 1.0 / openborvariant("game_speed");
+    if(t < 15){
+        int iceLayer = openborvariant("PLAYER_MAX_Z") + 1500;
+        // Stagger the two groups across the full height of the screen.
+        floatingIce(0, 170, trunc(52*t)+15, iceLayer, t, 0.0);
+        floatingIce(1, 347, trunc(51*t)-155, iceLayer, t, 0.8);
+        floatingIce(2, 519, trunc(53*t)-42, iceLayer, t, 1.4);
+        floatingIce(1, 699, trunc(52*t)-113, iceLayer, t, 2.0);
+        floatingIce(0, 864, trunc(55*t)-19, iceLayer, t, 1.6);
+
+        floatingIce(2, 227, trunc(49*t)-218, iceLayer, t, 1.1);
+        floatingIce(0, 424, trunc(50*t)-342, iceLayer, t, 2.0);
+        floatingIce(1, 609, trunc(48*t)-176, iceLayer, t, 2.4);
+        floatingIce(2, 791, trunc(50*t)-282, iceLayer, t, 3.2);
+        floatingIce(1, 961, trunc(49*t)-245, iceLayer, t, 4.1);
+    }
     drawAquariusStarGlint(82, 173, skyLayer, (tick + 12) % 25);
     drawAquariusStarGlint(85, 173, skyLayer, (tick + 28) % 21);
     drawAquariusStarGlint(92, 143, skyLayer, (tick + 26) % 18);
@@ -126,5 +166,10 @@ void main()
 
 void ondestroy()
 {
+    int i;
+    for(i=0; i<3; i++){
+        void ice = getlocalvar("skyIce"+i);
+        if(ice != NULL()) free(ice);
+    }
     freeFloorReflections();
 }
