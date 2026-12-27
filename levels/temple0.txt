@@ -3,14 +3,15 @@ updatedscript data/scripts/saori_support.c
 #-------- Level Layers (Ordre: Calque de fond en Haut, Calque de Devant en bas)-----------------
 
 background data/bgs/temple1/temple1-day-sky.png
+bglayer data/bgs/temple0/tremi-sky-padded.png 1 1 -68 0 0 0 2 1 1 0
 alphamask data/bgs/temple1/temple1-clouds-alpha.png
-bglayer data/bgs/temple1/temple1-clouds.png 1 1 0 0 0 0 -1 1 1 0
+bglayer data/bgs/temple1/temple1-clouds.png 1 1 -140 0 0 0 -1 1 1 0
 alphamask data/bgs/temple1/temple1-clouds-scroll-1-alpha.png
-bglayer data/bgs/temple1/temple1-clouds-scroll-1.png 1 1 0 0 0 0 -1 1 1 0
+bglayer data/bgs/temple1/temple1-clouds-scroll-1.png 1 1 -140 0 0 0 -1 1 1 0
 alphamask data/bgs/temple1/temple1-clouds-scroll-2-alpha.png
-bglayer data/bgs/temple1/temple1-clouds-scroll-2.png 1 1 0 0 0 0 -1 1 1 0
+bglayer data/bgs/temple1/temple1-clouds-scroll-2.png 1 1 -140 0 0 0 -1 1 1 0
 alphamask data/bgs/temple1/temple1-clouds-scroll-3-alpha.png
-bglayer data/bgs/temple1/temple1-clouds-scroll-3.png 1 1 0 0 0 0 -1 1 1 0
+bglayer data/bgs/temple1/temple1-clouds-scroll-3.png 1 1 -140 0 0 0 -1 1 1 0
 layer data/bgs/temple0/aries-rose-mountains.png -1000 0.3 1 -25 25 0 0 1 1 1 0
 alphamask data/bgs/temple1/temple1-ridge-clouds-alpha.png
 layer data/bgs/temple1/temple1-ridge-clouds.png -998 1 1 0 0 0 0 -1 1 1 0 0 0 0 0 0.784 0

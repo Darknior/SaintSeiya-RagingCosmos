@@ -31,7 +31,7 @@ void scrollLevelClouds()
 
     if (levelName == "data/levels/temple0.txt"){
         float travel = ticks * 4.0 / 30.0;
-        scrollCloudLayer("bglayer", 0, 900, 0, (camera + travel * 1.4) * 0.1);
+        scrollCloudLayer("bglayer", 1, 900, -140, (camera + travel * 1.4) * 0.1);
         scrollCloudLayer("generic", 1, 900, 0, (camera + travel * 0.784) * 0.7);
     } else
     if (levelName == "data/levels/temple1.txt"){

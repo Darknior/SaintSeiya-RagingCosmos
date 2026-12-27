@@ -20,13 +20,46 @@ void drawGoScepter()
 
     int frame=trunc(openborvariant("elapsed_time") * 20.0 / openborvariant("game_speed")) % 10;
     void side="right";
-    int x=openborvariant("hresolution")-118;
+    int x=openborvariant("hresolution")-150;
     if(left){
         side="left";
         x=6;
     }
     changedrawmethod(NULL(),"reset",1);
-    localizationSprite("data/sprites/go-scepter/"+side+"-"+frame+".png",x,144,10000);
+    // Extend only the straight shaft. Clip the small baked-in label off the handle.
+    void staff=localizationCachedSprite("data/sprites/go-scepter/"+side+"-"+frame+".png",NULL());
+    void gold=localizationCachedSprite("data/sprites/go-gold.png","data/sprites/go-gold-mask.png");
+    void shine=localizationCachedSprite("data/sprites/shine-go.png","data/sprites/shine-go-mask.png");
+    if(staff==NULL() || gold==NULL() || shine==NULL())return;
+    int seam=60;
+    int firstY=160;
+    int lastY=144;
+    if(left){
+        seam=84;
+        firstY=144;
+        lastY=160;
+    }
+    changedrawmethod(NULL(),"enabled",1);
+    changedrawmethod(NULL(),"clip",x,firstY,seam,194-firstY);
+    drawsprite(staff,x,144,10000);
+    changedrawmethod(NULL(),"clip",x+seam,lastY,144-seam,194-lastY);
+    drawsprite(staff,x+32,144,10000);
+    changedrawmethod(NULL(),"reset",1);
+
+    // Native-size glyphs and coverage masks keep the dark outline antialiased.
+    int labelX=x+35;
+    int labelY=117;
+    drawsprite(gold,labelX,labelY,10001);
+    changedrawmethod(NULL(),"enabled",1);
+    int sweep=trunc(openborvariant("elapsed_time")*96.0/openborvariant("game_speed"))%118-17;
+    if(left)sweep=75-sweep;
+    changedrawmethod(NULL(),"clip",labelX+sweep-5,labelY,11,28);
+    changedrawmethod(NULL(),"alpha",6);
+    drawsprite(shine,labelX,labelY,10002);
+    changedrawmethod(NULL(),"clip",labelX+sweep-2,labelY,4,28);
+    changedrawmethod(NULL(),"alpha",0);
+    drawsprite(shine,labelX,labelY,10003);
+    changedrawmethod(NULL(),"reset",1);
 }
 
 void zoom()
@@ -666,4 +699,3 @@ void tintEntities()
         }
     }
 }
-

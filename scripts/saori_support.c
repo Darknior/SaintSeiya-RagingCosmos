@@ -5,10 +5,10 @@ void drawTemple0OpeningFlare()
     int now = openborvariant("elapsed_time");
     int speed = openborvariant("game_speed");
     float seconds = now * 1.0 / speed;
-    if(seconds <= 1.35 || seconds >= 6.4)return;
-
-    float fade = (seconds-1.35)/2.25;
-    if(seconds >= 3.6)fade = (6.4-seconds)/2.8;
+    // Hold through the stage fade-in, then ease the light down to zero.
+    if(seconds >= 9.0)return;
+    float fade = 1.0;
+    if(seconds > 3.5)fade = (9.0-seconds)/5.5;
     fade = fade*fade*(3.0-2.0*fade);
 
     void flare = getlocalvar("temple0_opening_flare");
@@ -18,17 +18,16 @@ void drawTemple0OpeningFlare()
         setlocalvar("temple0_opening_flare", flare);
     }
 
-    int light = trunc(fade*152);
-    int cameraX = trunc(openborvariant("xpos")*0.18);
+    int light = trunc(fade*255);
+    if(light <= 0)return;
     changedrawmethod(NULL(), "reset", 1);
     changedrawmethod(NULL(), "enabled", 1);
     changedrawmethod(NULL(), "alpha", 1);
     changedrawmethod(NULL(), "scalex", 280);
     changedrawmethod(NULL(), "scaley", 280);
-    changedrawmethod(NULL(), "channelr", light);
-    changedrawmethod(NULL(), "channelg", light);
-    changedrawmethod(NULL(), "channelb", light);
-    drawsprite(flare, openborvariant("hresolution")-875-cameraX, -42,
+    changedrawmethod(NULL(), "tintmode", 2);
+    changedrawmethod(NULL(), "tintcolor", rgbcolor(light, light, light));
+    drawsprite(flare, openborvariant("hresolution")-875, -42,
                openborvariant("PLAYER_MAX_Z")+1500);
     changedrawmethod(NULL(), "reset", 1);
 }
