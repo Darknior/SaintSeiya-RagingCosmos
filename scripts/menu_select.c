@@ -6,7 +6,7 @@ void main()
 	void self = getlocalvar("self");
 	
 	if(openborvariant("in_selectscreen")){
-		if(openborvariant("current_set") <= 2){
+		if(openborvariant("current_set") <= 2 || openborvariant("current_set") == 44){
             int clock = 0;
             if(getglobalvar("ss_cursor_clock") != NULL()){clock = getglobalvar("ss_cursor_clock");}
             setglobalvar("ss_cursor_clock", (clock + 1) % 96);

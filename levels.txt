@@ -129,6 +129,10 @@ file        data/levels/temple1.txt
 scene       data/bgs/temple1/temple1-video.txt
 next
 
+branch      trial1
+z           394 410
+file        data/levels/cosmos-trial.txt
+
 #-- Temple 2 Taurus (Aldébaran du Taureau) --
 
 branch      temple2
@@ -139,8 +143,6 @@ file        data/levels/temple2B-midboss.txt
 z           180 484
 file        data/levels/temple2C-road.txt
 branch      temple2BOSS
-z           378 484
-scene       data/scenes/story-transition.txt
 z           378 484
 file        data/levels/temple2D-boss.txt
 next
@@ -162,6 +164,10 @@ z           378 484
 file        data/levels/temple3D-boss.txt
 next
 
+branch      trial2
+z           394 410
+file        data/levels/cosmos-trial.txt
+
 #-- Temple 4 Cancer (Deathmask du Cancer) --
 
 #skipselect DRAGON-SHIRYU
@@ -173,8 +179,6 @@ file        data/levels/temple4B-midboss.txt
 z           378 484
 file        data/levels/temple4C-road.txt
 branch      temple4BOSS
-z           378 484
-scene       data/scenes/story-transition.txt
 z           378 484
 file        data/levels/temple4D-boss.txt
 next
@@ -196,6 +200,10 @@ z           378 484
 file        data/levels/temple5D-boss.txt
 next
 
+branch      trial3
+z           394 410
+file        data/levels/cosmos-trial.txt
+
 #-- Temple 6 Virgo (Shaka de la Vierge) --
 
 #skipselect PHOENIX-IKKI
@@ -207,8 +215,6 @@ file        data/levels/temple6B-midboss.txt
 z           250 484
 file        data/levels/temple6C-road.txt
 branch      temple6BOSS
-z           378 484
-scene       data/scenes/story-transition.txt
 z           390 484
 file        data/levels/temple6D-boss.txt
 next
@@ -222,6 +228,10 @@ file        data/levels/temple7A-road.txt
 next
 scene       data/scenes/story-transition.txt
 
+branch      trial4
+z           394 410
+file        data/levels/cosmos-trial.txt
+
 #-- Temple 8 Scorpius (Milo du Scorpion) --
 
 #skipselect CYGNUS-HYOGA
@@ -234,14 +244,20 @@ z           390 484
 file        data/levels/temple8C-road.txt
 branch      temple8BOSS
 z           378 484
-scene       data/scenes/story-transition.txt
-z           378 484
 file        data/levels/temple8D-boss.txt
 next
 
 #-- Temple 9 Sagitarius (Les épreuves du Sagittaire) --
 
 
+
+branch      temple9
+z           390 484
+file        data/levels/temple9.txt
+next
+branch      trial5
+z           394 410
+file        data/levels/cosmos-trial.txt
 
 #-- Temple 10 Capricornus (Shura du Capricorne) --
 
@@ -254,8 +270,6 @@ file        data/levels/temple10B-midboss.txt
 z           340 484
 file        data/levels/temple10C-road.txt
 branch      temple10BOSS
-z           378 484
-scene       data/scenes/story-transition.txt
 z           378 484
 file        data/levels/temple10D-boss.txt
 next
@@ -277,6 +291,10 @@ z           378 484
 file        data/levels/temple11D-boss.txt
 next
 
+branch      trial6
+z           394 410
+file        data/levels/cosmos-trial.txt
+
 #-- Temple 12 Pisces (Aphrodite des poissons) --
 
 #skipselect ANDROMEDA-SHUN
@@ -288,8 +306,6 @@ file        data/levels/temple12B-midboss.txt
 z           388 484
 file        data/levels/temple12C-road.txt
 branch      temple12BOSS
-z           378 484
-scene       data/scenes/story-transition.txt
 z           395 484
 file        data/levels/temple12D-boss.txt
 next
@@ -991,4 +1007,21 @@ z           390 480
 file        data/levels/temple10A-road.txt
 branch      gameover
 scene       data/scenes/gameover.txt
+end
+# Standalone bonus. Keep all existing set indices intact.
+set Test_Your_Might
+maxplayers 4
+lives 3
+credits 0
+disablehof 1
+noshowcomplete 1
+disablegameover 1
+typemp 0
+skipselect
+select data/select-might.txt
+branch cosmos_trial
+z 394 410
+file data/levels/cosmos-trial.txt
+branch trial_end
+scene data/scenes/story-transition.txt
 end

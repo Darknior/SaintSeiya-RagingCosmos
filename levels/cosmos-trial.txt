@@ -1,0 +1,17 @@
+background data/sprites/cosmos-trial/sky.png 1 1 0 0 0 0 1 1 0
+panel data/sprites/cosmos-trial/sky.png
+order a
+music data/music/coliseum.ogg
+direction both
+notime 1
+noslow 1
+shadowcolor -1
+at 0
+spawn1 402 8 0
+spawn2 402 8 0
+spawn3 402 8 0
+spawn4 402 8 0
+updatedscript data/scripts/cosmos_trial.c
+spawn versus_ring_anchor
+coords 1050 8
+at 0
