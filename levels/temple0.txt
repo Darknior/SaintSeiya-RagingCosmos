@@ -2,26 +2,26 @@ noslow 1
 updatedscript data/scripts/saori_support.c
 #-------- Level Layers (Ordre: Calque de fond en Haut, Calque de Devant en bas)-----------------
 
-background     data/bgs/temple0/null.png        1 1 0 0 0 0.7 1 1 1 0
-fglayer data/bgs/temple0/clouds-back2.png -650 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 0 0
-fglayer data/bgs/temple0/clouds-back2-scroll-1.png -650 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 0 0
-fglayer data/bgs/temple0/clouds-back2-scroll-2.png -650 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 0 0
-fglayer data/bgs/temple0/clouds-back2-scroll-3.png -650 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 0 0
-fglayer data/bgs/temple0/clouds_back.png -550 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
-fglayer data/bgs/temple0/clouds_back-scroll-1.png -550 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
-fglayer data/bgs/temple0/clouds_back-scroll-2.png -550 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
-fglayer data/bgs/temple0/clouds_back-scroll-3.png -550 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
-fglayer     data/bgs/temple0/temple0-mountains.png   	-500 0.7 1 0 0 0 0 1 1 1 0
-fglayer     data/bgs/temple0/temple.png      -400 0.03 1 315 20 0 0 1 1 1 0
-fglayer data/bgs/temple0/clouds_front.png -350 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
-fglayer data/bgs/temple0/clouds_front-scroll-1.png -350 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
-fglayer data/bgs/temple0/clouds_front-scroll-2.png -350 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
-fglayer data/bgs/temple0/clouds_front-scroll-3.png -350 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
-panel		 data/bgs/temple0/temple0_panel.png
-fglayer data/bgs/temple0/clouds-road.png -25 1 0 0 -484 0 0 -1 -1 1 1 0 0 0 0 1
-fglayer data/bgs/temple0/clouds-road-scroll-1.png -25 1 0 0 -484 0 0 -1 -1 1 1 0 0 0 0 1
-fglayer data/bgs/temple0/clouds-road-scroll-2.png -25 1 0 0 -484 0 0 -1 -1 1 1 0 0 0 0 1
-fglayer data/bgs/temple0/clouds-road-scroll-3.png -25 1 0 0 -484 0 0 -1 -1 1 1 0 0 0 0 1
+background data/bgs/temple1/temple1-day-sky.png
+alphamask data/bgs/temple1/temple1-clouds-alpha.png
+bglayer data/bgs/temple1/temple1-clouds.png 1 1 0 0 0 0 -1 1 1 0
+alphamask data/bgs/temple1/temple1-clouds-scroll-1-alpha.png
+bglayer data/bgs/temple1/temple1-clouds-scroll-1.png 1 1 0 0 0 0 -1 1 1 0
+alphamask data/bgs/temple1/temple1-clouds-scroll-2-alpha.png
+bglayer data/bgs/temple1/temple1-clouds-scroll-2.png 1 1 0 0 0 0 -1 1 1 0
+alphamask data/bgs/temple1/temple1-clouds-scroll-3-alpha.png
+bglayer data/bgs/temple1/temple1-clouds-scroll-3.png 1 1 0 0 0 0 -1 1 1 0
+layer data/bgs/temple0/aries-rose-mountains.png -1000 0.3 1 -25 25 0 0 1 1 1 0
+alphamask data/bgs/temple1/temple1-ridge-clouds-alpha.png
+layer data/bgs/temple1/temple1-ridge-clouds.png -998 1 1 0 0 0 0 -1 1 1 0 0 0 0 0 0.784 0
+alphamask data/bgs/temple1/temple1-ridge-clouds-scroll-1-alpha.png
+layer data/bgs/temple1/temple1-ridge-clouds-scroll-1.png -998 1 1 0 0 0 0 -1 1 1 0 0 0 0 0 0.784 0
+alphamask data/bgs/temple1/temple1-ridge-clouds-scroll-2-alpha.png
+layer data/bgs/temple1/temple1-ridge-clouds-scroll-2.png -998 1 1 0 0 0 0 -1 1 1 0 0 0 0 0 0.784 0
+alphamask data/bgs/temple1/temple1-ridge-clouds-scroll-3-alpha.png
+layer data/bgs/temple1/temple1-ridge-clouds-scroll-3.png -998 1 1 0 0 0 0 -1 1 1 0 0 0 0 0 0.784 0
+panel data/bgs/temple0/aries-stair-approach.png
+fglayer data/bgs/temple0/aries-stair-foreground.png 180 -0.15 1 0 404 0 0 1 1 1 0
 
 order a           # ordre des panels
 
@@ -74,10 +74,6 @@ spawn           athena
 flip 1
 coords          150 410
 at 0
-
-spawn           barrel
-coords          750 410
-at   
 
 group			1 1
 at				0

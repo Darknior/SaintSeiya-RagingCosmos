@@ -1,7 +1,15 @@
+#import "data/scripts/library/ground_pebbles.c"
+
 // Saori rallies injured fighters who return to her during the prologue.
 void main()
 {
     if(!openborvariant("in_level") || openborvariant("game_paused"))return;
+    int top = openborvariant("PLAYER_MIN_Z") + 4;
+    int bottom = openborvariant("PLAYER_MAX_Z") - 8;
+    drawGroundScatter(openborvariant("elapsed_time"), top, bottom, 60,
+                      "data/bgs/temple0/ground-pebbles", rgbcolor(79, 45, 59),
+                      "pebble-", 0.65, 1);
+
     if(getglobalvar("line1") || getglobalvar("lockButton")==1)return;
 
     int player;
@@ -30,4 +38,9 @@ void main()
         changeentityproperty(hero,"health",current+maximum/5);
         setlocalvar("saori_helped_"+player,1);
     }
+}
+
+void ondestroy()
+{
+    freeGroundPebbles();
 }

@@ -1,12 +1,13 @@
 int drawHealthPortrait(void player, void model, int health, int maxHealth, int x, int y, int layer, int replaceNative)
 {
-    if(getentityproperty(player, "defaultname") != model || maxHealth <= 0) return 0;
+    if(maxHealth <= 0) return 0;
     if(!replaceNative && (health <= 0 || health * 2 >= maxHealth)) return 0;
 
     int inPain = getentityproperty(player, "aiflag", "inpain") & 1;
 
     int getting = getentityproperty(player, "aiflag", "getting");
     void icon = "icon1";
+    if(model == "saga") icon = "icon";
     if(health <= 0){
         icon = "icon-critical";
     }else if(health * 2 < maxHealth){

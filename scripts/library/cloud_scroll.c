@@ -30,11 +30,9 @@ void scrollLevelClouds()
     float camera = openborvariant("xpos");
 
     if (levelName == "data/levels/temple0.txt"){
-        float travel = ticks * 4.0 / 30.0 * 1.0;
-        scrollCloudLayer("fglayer", 0, 900, 0, (camera + travel * 0.0) * 0.2);
-        scrollCloudLayer("fglayer", 4, 900, 0, (camera + travel * 2.0) * 0.3);
-        scrollCloudLayer("fglayer", 10, 2000, 0, (camera + travel * 2.0) * 0.3);
-        scrollCloudLayer("fglayer", 14, 1380, 0, (camera + travel) * 1.4);
+        float travel = ticks * 4.0 / 30.0;
+        scrollCloudLayer("bglayer", 0, 900, 0, (camera + travel * 1.4) * 0.1);
+        scrollCloudLayer("generic", 1, 900, 0, (camera + travel * 0.784) * 0.7);
     } else
     if (levelName == "data/levels/temple1.txt"){
         float travel = ticks * 4.0 / 30.0 * 1.0;

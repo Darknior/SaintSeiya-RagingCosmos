@@ -117,7 +117,6 @@ select data/select-all.txt
 branch      temple0
 z           378 484
 file        data/levels/temple0.txt
-scene       data/bgs/temple0/temple0-video.txt
 
 #-- Temple 1 Belier (TUTORIAL) --
 

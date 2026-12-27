@@ -1,0 +1,11 @@
+name temple0_tremi_fallen
+type endlevel
+subject_to_gravity 0
+remove 0
+gfxshadow 1 4
+
+anim idle
+    loop 0
+    delay -1000
+    offset 84 136
+    frame data/chars/tremi/death14.png

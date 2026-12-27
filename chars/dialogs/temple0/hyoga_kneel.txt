@@ -1,0 +1,11 @@
+name temple0_hyoga_kneel
+type none
+subject_to_gravity 0
+remove 0
+gfxshadow 1 4
+
+anim idle
+    loop 0
+    delay -1000
+    offset 76 139
+    frame data/chars/hyoga/rise2.png

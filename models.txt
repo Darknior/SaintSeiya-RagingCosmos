@@ -599,6 +599,14 @@ know asterion        data/chars/asterion/00_asterion.txt
 know shaina_ally      data/chars/shaina/00_shaina_ally.txt
 know shaina          data/chars/shaina/00_shaina.txt
 know tremi           data/chars/tremi/00_tremi.txt
+know dialog_tremi_ending data/chars/dialogs/temple0/dialog_tremi_ending.txt
+know temple0_athena_fallen data/chars/dialogs/temple0/athena_fallen.txt
+know temple0_tremi_fallen data/chars/dialogs/temple0/tremi_fallen.txt
+know temple0_seiya_kneel data/chars/dialogs/temple0/seiya_kneel.txt
+know temple0_shiryu_kneel data/chars/dialogs/temple0/shiryu_kneel.txt
+know temple0_hyoga_kneel data/chars/dialogs/temple0/hyoga_kneel.txt
+know temple0_shun_kneel data/chars/dialogs/temple0/shun_kneel.txt
+know temple0_ikki_kneel data/chars/dialogs/temple0/ikki_kneel.txt
 know sirius          data/chars/sirius/00_sirius.txt
 know june            data/chars/june/00_june.txt
 know shiva           data/chars/shiva/00_shiva.txt
@@ -606,6 +614,7 @@ know agora           data/chars/agora/00_agora.txt
 
 ## GOLD KINGHTS ##
 
+know mu_ram          data/chars/mu/special/mu_ram.txt
 know MU2             data/chars/mu/00_mu.txt
 know ALDEBARAN       data/chars/aldebaran/00_aldebaran.txt
 know AIOLIA          data/chars/aiolia/00_aiolia.txt

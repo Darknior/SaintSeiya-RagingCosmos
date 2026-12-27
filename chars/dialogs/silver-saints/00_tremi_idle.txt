@@ -6,11 +6,15 @@ palette     data/chars/tremi/palettes/palette1.png
 #-- ANIMATIONS -------------------------------------------------------
 
 anim idle
-     loop     1 12 21
+     loop     1
      offset     141 120
-     delay     2000
+     delay     10
      frame     data/chars/tremi/spawn0.png
-     delay     100
+
+anim follow1
+     loop     1 10 19
+     offset     141 120
+     delay     14
      frame     data/chars/tremi/spawn1.png
      delay     10
      frame     data/chars/tremi/spawn2.png

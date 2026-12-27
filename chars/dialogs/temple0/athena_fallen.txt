@@ -1,0 +1,11 @@
+name temple0_athena_fallen
+type none
+subject_to_gravity 0
+remove 0
+gfxshadow 1 4
+
+anim idle
+    loop 0
+    delay -1000
+    offset 90 102
+    frame data/chars/dialogs/temple0/athena-arrow.png

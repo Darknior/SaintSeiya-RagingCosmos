@@ -82,7 +82,9 @@ load aldebaran_swing
 #-- PALETTES --------------------------------------------------------
 
 icon        data/chars/mu/palettes/icon1.png 0
-icondie      data/chars/mu/palettes/icon1.png
+icondie      data/chars/mu/palettes/icon-critical.png
+iconpain      data/chars/mu/palettes/iconpain.png
+iconget      data/chars/mu/palettes/iconget.png
 palette     data/chars/mu/palettes/palette1.png
 #remap      data/chars/mu/palettes/palette1.png  # 14 Possible MAX
 

@@ -106,7 +106,8 @@ load milo_idle
 
 icon         data/chars/milo/palettes/icon1.png
 iconpain        data/chars/milo/palettes/iconpain.png
-icondie        data/chars/milo/palettes/icon1.png
+icondie      data/chars/milo/palettes/icon-critical.png
+iconget      data/chars/milo/palettes/iconget.png
 palette      data/chars/milo/palettes/palette1.png
 #remap       data/chars/milo/palettes/palettes/palette1.png  # 14 Possible MAX
 

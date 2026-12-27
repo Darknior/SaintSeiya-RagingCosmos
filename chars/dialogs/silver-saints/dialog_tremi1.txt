@@ -7,6 +7,25 @@ ondrawscript	data/scripts/dialogs/dialog.c
 animationscript	data/scripts/dialogs/animation.c
 
 anim idle
+    @script
+    if(frame == 5){
+        void tremi = getentityvar(getlocalvar("self"), "tremi_idle");
+        if(tremi != NULL()){
+            changeentityproperty(tremi, "animation", openborconstant("ANI_FOLLOW1"));
+        }
+    }
+    if(frame == 6){
+        int i;
+        for(i = 0; i < openborvariant("ent_max"); i++){
+            void actor = getentity(i);
+            if(actor != NULL() && getentityproperty(actor, "exists") &&
+               getentityproperty(actor, "defaultname") == "tremi"){
+                setentityvar(actor, "tremi_cape_removed", 1);
+                break;
+            }
+        }
+    }
+    @end_script
 	loop	0
 	delay	400
 	offset	0 -15
@@ -52,11 +71,20 @@ anim idle
 	@cmd setVar "portraitSide" "right"
 	frame	data/chars/dialogs/empty.png
 
+    delay 125
+    @cmd setVar "line1" NULL()
+    @cmd setVar "line2" NULL()
+    @cmd setVar "line3" NULL()
+    @cmd setVar "line4" NULL()
+    @cmd setVar "portraitName" "empty"
+    frame data/chars/dialogs/empty.png
+
+    delay 500
 	@cmd setVar "line1" "You won't ever reach the first"
 	@cmd setVar "line2" "house!! Ahaha!!"
 	@cmd setVar "line3" ""
 	@cmd setVar "line4" ""
-	@cmd setVar "portraitName" "tremi3"
+	@cmd setVar "portraitName" "tremi2"
 	@cmd setVar "portraitSide" "right"
 	frame	data/chars/dialogs/empty.png
 

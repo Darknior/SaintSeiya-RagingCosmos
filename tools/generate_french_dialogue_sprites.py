@@ -9,6 +9,16 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "sprites/localization/fr-text"
 GLYPHS = json.loads((ROOT / "translations/native-glyphs.json").read_text(encoding="utf-8"))
+# Match the narrowest text column in dialog_panel.c after portrait and margins.
+DIALOGUE_WIDTH = 221
+CUSTOM_DIALOGUE_LINES = {
+    "temple0-tremi-ending-3": ["Nous devons nous dépêcher", "et trouver de l’aide !"],
+    "temple0-tremi-ending-4": ["Le temps joue contre nous,", "et la vie de Saori dépend", "de nous !"],
+    "libra-intro-2": ["Il est vivant !", "Je sens encore son cosmos."],
+    "temple2A-coliseum-1": ["C’est à cet endroit que tu as", "obtenu l’armure de Pégase,", "pas vrai ?"],
+    "temple2A-coliseum-3": ["C’est ce jour-là que j’ai", "ressenti toute la puissance", "du Cosmos !"],
+    "temple2A-seiya-intro-1": ["Dépêchons-nous les amis,", "il ne nous reste que 11 heures", "pour sauver Athéna !"],
+}
 
 
 @lru_cache(maxsize=None)
@@ -74,6 +84,24 @@ def hud_dialogue_glyph(character):
 def render(lines, destination, bank="font6", spacing=18):
     rows = [[hud_dialogue_glyph(character) if bank == "hud-pixel" else glyph(bank, character)
              for character in line] for line in lines]
+    if bank == "hud-pixel":
+        for line, row in zip(lines, rows):
+            overflow = sum(advance for _, advance in row) - DIALOGUE_WIDTH
+            spaces = [i for i, character in enumerate(line) if character.isspace()]
+            trailing_space = [
+                i for i, (image, advance) in enumerate(row)
+                if image is not None and image.getbbox(alpha_only=True)[2] < advance
+            ]
+            # Adjust advances only. Every pixel of each glyph and accent is kept.
+            positions = spaces * 2 + trailing_space
+            for index in positions:
+                if overflow <= 0:
+                    break
+                image, advance = row[index]
+                row[index] = image, advance - 1
+                overflow -= 1
+            if overflow > 0:
+                raise ValueError(f"{destination.name}: dialogue line is too wide: {line!r}")
     width = max(1, max(sum(advance for _, advance in row) for row in rows))
     canvas = Image.new("RGBA", (width, len(rows) * spacing))
     for row_index, row in enumerate(rows):
@@ -82,18 +110,6 @@ def render(lines, destination, bank="font6", spacing=18):
             if image is not None:
                 canvas.alpha_composite(image, (x, row_index * spacing))
             x += advance
-
-    if bank == "hud-pixel" and width > 243:
-        fitted = Image.new("RGBA", (243, canvas.height))
-        for index, row in enumerate(rows):
-            row_width = sum(advance for _, advance in row)
-            if row_width:
-                top = index * spacing
-                line = canvas.crop((0, top, row_width, top + spacing))
-                if row_width > 243:
-                    line = line.resize((243, spacing), Image.Resampling.NEAREST)
-                fitted.alpha_composite(line, (0, top))
-        canvas = fitted
 
     indexed = canvas.convert("RGB").quantize(colors=255)
     palette = [0, 0, 0] + indexed.getpalette()[:765]
@@ -140,13 +156,17 @@ def render_hud_energy():
         mask.save(OUT / "energy-mask.png", transparency=0, bits=8)
 
 
+def dialogue_layouts(layouts):
+    french = {key[3:].replace(":", "-"): layout["lines"]
+              for key, layout in layouts.items() if key.startswith("fr:")}
+    return french | CUSTOM_DIALOGUE_LINES
+
+
 def main():
     layouts = json.loads((ROOT / "reports/native-localization-layouts.json").read_text(encoding="utf-8"))
     OUT.mkdir(parents=True, exist_ok=True)
-    for key, layout in layouts.items():
-        language, *parts = key.split(":")
-        if language == "fr":
-            render(layout["lines"], OUT / ("-".join(parts) + ".png"), bank="hud-pixel")
+    for name, lines in dialogue_layouts(layouts).items():
+        render(lines, OUT / (name + ".png"), bank="hud-pixel")
     render_hud_energy()
 
 

@@ -84,6 +84,14 @@ load milo_blood
 #---------- # Dialogs #-----------------------------------------------
 
 load dialog_tremi1
+load dialog_tremi_ending
+load temple0_athena_fallen
+load temple0_tremi_fallen
+load temple0_seiya_kneel
+load temple0_shiryu_kneel
+load temple0_hyoga_kneel
+load temple0_shun_kneel
+load temple0_ikki_kneel
 load tremi_idle
 
 #-- PALETTES --------------------------------------------------------
@@ -91,6 +99,9 @@ load tremi_idle
 icon         data/chars/tremi/palettes/icon1.png
 iconpain         data/chars/tremi/palettes/iconpain.png
 icondie         data/chars/tremi/palettes/icondie.png
+iconposition    -1000 -1000
+nameposition    -1000 -1000
+lifeposition    -1000 -1000
 palette      data/chars/tremi/palettes/palette1.png
 
 #-- ANIMATIONS -------------------------------------------------------
@@ -445,6 +456,7 @@ anim death
      frame     data/chars/tremi/death13.png
      offset     84 126
     delay    300
+     @cmd spawnDialog "dialog_tremi_ending" 200 100
      frame     data/chars/tremi/death14.png
     drawmethod remap 2
     @cmd applyCorpsePalette 2

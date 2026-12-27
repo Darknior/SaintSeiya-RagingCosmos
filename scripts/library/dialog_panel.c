@@ -157,8 +157,6 @@ void drawDialoguePanel(void key, void portraitName, int portraitOnLeft, int time
         }
         if(typeof(sprite) == openborconstant("VT_PTR")){
             changedrawmethod(NULL(), "enabled", 1);
-            int spriteWidth = getgfxproperty(sprite, "srcwidth");
-            if(spriteWidth > textWidth)changedrawmethod(NULL(), "scalex", textWidth * 256 / spriteWidth);
             int clipHeight = y + height - textMargin - textY;
             if(clipHeight > rows * lineSpacing)clipHeight = rows * lineSpacing;
             changedrawmethod(NULL(), "clip", textLeft, textY, textWidth, clipHeight);

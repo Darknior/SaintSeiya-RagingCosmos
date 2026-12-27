@@ -1,0 +1,61 @@
+name dialog_tremi_ending
+type text
+subtype noskip
+shadow 0
+animationscript data/chars/dialogs/temple0/tremi_ending.c
+ondrawscript data/scripts/dialogs/dialog.c
+
+anim idle
+    loop 0
+    @script
+    if(frame == 0){
+        void self = getlocalvar("self");
+        setentityvar(self, "keep_dialog_combatants", 1);
+        setentityvar(self, "dialog_fr_sprite_prefix", "temple0-tremi-ending-");
+    }
+    @end_script
+    delay 30
+    @cmd setVar "lockButton" 1
+    @cmd setVar "line1" NULL()
+    @cmd setVar "portraitName" "empty"
+    @cmd hideTemple0Combatants
+    frame data/chars/dialogs/empty.png
+
+    @cmd playTemple0Video 1
+    delay 1
+    frame data/chars/dialogs/empty.png
+
+    @cmd showTemple0Tableau
+    delay 90
+    frame data/chars/dialogs/empty.png
+
+    @cmd setVar "portraitName" "seiya1"
+    @cmd setVar "portraitSide" "left"
+    @cmd setVar "line1" "We must hurry"
+    @cmd setVar "line2" "and find help!"
+    @cmd setVar "line3" ""
+    @cmd setVar "line4" ""
+    delay 500
+    frame data/chars/dialogs/empty.png
+
+    @cmd setVar "line1" "Time is running out,"
+    @cmd setVar "line2" "and Saori's life"
+    @cmd setVar "line3" "depends on us!"
+    frame data/chars/dialogs/empty.png
+
+    @cmd setVar "line1" NULL()
+    @cmd setVar "line2" NULL()
+    @cmd setVar "line3" NULL()
+    @cmd setVar "line4" NULL()
+    @cmd setVar "portraitName" "empty"
+    delay 1
+    frame data/chars/dialogs/empty.png
+
+    @cmd playTemple0Video 2
+    frame data/chars/dialogs/empty.png
+
+    @cmd setVar "dialog_entity" NULL()
+    @cmd setVar "lockButton" 0
+    @cmd finishlevel
+    @cmd suicide
+    frame data/chars/dialogs/empty.png
