@@ -8,8 +8,8 @@ float roadSlideDepth(float x, float z, int direction)
     // normal movement code so enemies, camera boundaries and waits still apply.
     float step;
     for(step = 0.5; step <= 2.5; step += 0.5){
-        if(z-step >= 230 && !checkwall(x,z-step) && !checkwall(nextX,z-step))return z-step;
-        if(z+step <= 484 && !checkwall(x,z+step) && !checkwall(nextX,z+step))return z+step;
+        if(z-step >= openborvariant("PLAYER_MIN_Z") && !checkwall(x,z-step) && !checkwall(nextX,z-step))return z-step;
+        if(z+step <= openborvariant("PLAYER_MAX_Z") && !checkwall(x,z+step) && !checkwall(nextX,z+step))return z+step;
     }
     return z;
 }
@@ -24,20 +24,22 @@ void slidePlayersAlongRoad()
         int left = playerkeys(player,0,"moveleft") != 0;
         int right = playerkeys(player,0,"moveright") != 0;
         if(left == right)continue;
-        if(playerkeys(player,0,"moveup") || playerkeys(player,0,"movedown"))continue;
+
         void fighter = getplayerproperty(player,"entity");
         if(typeof(fighter) != openborconstant("VT_PTR") || fighter == NULL())continue;
         if(getentityproperty(fighter,"dead") || getentityproperty(fighter,"a") > 0)continue;
         int anim = getentityproperty(fighter,"animationid");
         if(anim != openborconstant("ANI_IDLE") && anim != openborconstant("ANI_WALK") &&
            anim != openborconstant("ANI_RUN") && anim != openborconstant("ANI_BACKWALK"))continue;
-        if(getentityvar(fighter,"temple2a_road_slide_tick") == now)continue;
+        if(getentityvar(fighter,"road_slide_tick") == now)continue;
 
         float x = getentityproperty(fighter,"x");
         float z = getentityproperty(fighter,"z");
         float nextZ = roadSlideDepth(x,z,right-left);
+        if(nextZ<z && playerkeys(player,0,"movedown"))continue;
+        if(nextZ>z && playerkeys(player,0,"moveup"))continue;
         if(nextZ != z){
-            setentityvar(fighter,"temple2a_road_slide_tick",now);
+            setentityvar(fighter,"road_slide_tick",now);
             changeentityproperty(fighter,"z",nextZ);
         }
     }
@@ -52,7 +54,7 @@ void slideRoadEnemy(void enemy)
        anim != openborconstant("ANI_RUN") && anim != openborconstant("ANI_BACKWALK"))return;
 
     int now = openborvariant("elapsed_time");
-    if(getentityvar(enemy,"temple2a_road_slide_tick") == now)return;
+    if(getentityvar(enemy,"road_slide_tick") == now)return;
     float x = getentityproperty(enemy,"x");
     float z = getentityproperty(enemy,"z");
     float motion = getentityproperty(enemy,"xdir");
@@ -74,7 +76,7 @@ void slideRoadEnemy(void enemy)
 
     float nextZ = roadSlideDepth(x,z,direction);
     if(nextZ != z){
-        setentityvar(enemy,"temple2a_road_slide_tick",now);
+        setentityvar(enemy,"road_slide_tick",now);
         changeentityproperty(enemy,"z",nextZ);
     }
 }

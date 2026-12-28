@@ -1,0 +1,97 @@
+#import "data/bgs/temple2A-road/seiya-test-offense.c"
+
+#import "data/bgs/temple2C-road/bounds.c"
+
+// Follow a sloping boundary only while trying to walk through it.
+float followAscent(void actor, int kind, float x, float z, float scroll)
+{
+    if(openborvariant("textbox") || getentityproperty(actor,"dead") ||
+       getentityproperty(actor,"a")>0 || getentityproperty(actor,"attacking"))return z;
+    int anim=getentityproperty(actor,"animationid");
+    if(anim!=openborconstant("ANI_IDLE") && anim!=openborconstant("ANI_WALK") &&
+       anim!=openborconstant("ANI_RUN") && anim!=openborconstant("ANI_BACKWALK"))return z;
+    int now=openborvariant("elapsed_time");
+    if(getentityvar(actor,"ascent_slide_tick")==now)return z;
+    int side=0;
+    if(kind==openborconstant("TYPE_PLAYER")){
+        int slot=getentityproperty(actor,"playerindex");
+        if(playerkeys(slot,0,"movedown"))return z;
+        if(playerkeys(slot,0,"moveleft"))side--;
+        if(playerkeys(slot,0,"moveright"))side++;
+    }else{
+        float speed=getentityproperty(actor,"xdir");
+        if(speed>0)side=1;
+        if(speed<0)side=-1;
+        if(!side){
+            void target=findtarget(actor);
+            if(typeof(target)!=openborconstant("VT_PTR") || target==NULL())return z;
+            float dx=getentityproperty(target,"x")-x;
+            if(dx>55)side=1;
+            if(dx< -55)side=-1;
+        }
+    }
+    if(!side)return z;
+    float probe=x+side*2;
+    float edge=ascentBound(probe,z);
+    if((probe-edge)*side<=0)return z;
+    float step=1.5;
+    float best=z;
+    float gain=0;
+    int dir;
+    for(dir=-1;dir<=1;dir+=2){
+        float test=z+dir*step;
+        if(test<390 || test>7910 || test<scroll+164 || test>scroll+442)continue;
+        float delta=(ascentBound(probe,test)-edge)*side;
+        if(delta>gain){
+            gain=delta;
+            best=test;
+        }
+    }
+    if(kind==openborconstant("TYPE_PLAYER") && best>z && playerkeys(getentityproperty(actor,"playerindex"),0,"moveup"))return z;
+    if(best!=z)setentityvar(actor,"ascent_slide_tick",now);
+    return best;
+}
+
+void main()
+{
+    if(openborvariant("game_paused"))return;
+    if(!getlocalvar("initial_camera")){
+        changeopenborvariant("xpos",1136);
+        setlocalvar("initial_camera",1);
+    }
+    setSeiyaRoadOffense(10);
+    int i;
+    for(i=0; i<openborvariant("ent_max"); i++){
+        void actor=getentity(i);
+        if(typeof(actor)!=openborconstant("VT_PTR") || actor==NULL())continue;
+        int kind=getentityproperty(actor,"type");
+        if(kind!=openborconstant("TYPE_PLAYER") && kind!=openborconstant("TYPE_ENEMY"))continue;
+        float z=getentityproperty(actor,"z");
+        float x=getentityproperty(actor,"x");
+        if(kind==openborconstant("TYPE_PLAYER") && !getentityvar(actor,"ascent_spawn")){
+            setentityvar(actor,"ascent_spawn",1);
+            if(openborvariant("ypos")>7500){
+                changeopenborvariant("xpos",1136);
+                x=1780-getentityproperty(actor,"playerindex")*45;
+                changeentityproperty(actor,"direction",0);
+            }else{
+                x=openborvariant("xpos")+432;
+            }
+        }
+        float scroll=openborvariant("ypos");
+        if(z<scroll+164)z=scroll+164;
+        if(z>scroll+442)z=scroll+442;
+        if(z>7910)z=7910;
+        if(z<390)z=390;
+        // Keep the party in view during a turn, including multiplayer.
+        if(kind==openborconstant("TYPE_PLAYER")){
+            float left=openborvariant("xpos")+22;
+            if(x<left)x=left;
+            if(x>left+820)x=left+820;
+        }
+        z=followAscent(actor,kind,x,z,scroll);
+        x=ascentBound(x,z);
+        changeentityproperty(actor,"x",x);
+        changeentityproperty(actor,"z",z);
+    }
+}
