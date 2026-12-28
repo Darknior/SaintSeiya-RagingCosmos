@@ -1,4 +1,4 @@
-void drawFloorReflections()
+void drawSurfaceReflections(int depth)
 {
     float cameraX = openborvariant("xpos") - openborvariant("gfx_x_offset");
     float cameraY = openborvariant("ypos") - openborvariant("gfx_y_offset");
@@ -69,13 +69,18 @@ void drawFloorReflections()
         changedrawmethod(NULL(), "rotate", rotation);
         changedrawmethod(NULL(), "centery", flipY ? -trunc(altitude) : trunc(altitude));
         drawspritetoscreen(getentityproperty(actor, "sprite"), reflection,
-            trunc(getentityproperty(actor, "x") - cameraX), trunc(z - cameraY));
+            trunc(getentityproperty(actor, "x") - cameraX), trunc(z - cameraY - depth));
     }
     changedrawmethod(NULL(), "reset", 1);
     // Average with black twice to retain 25% of the tinted pixels.
     drawboxtoscreen(reflection, 0, 0, width, height, rgbcolor(0, 0, 0), 6);
     drawboxtoscreen(reflection, 0, 0, width, height, rgbcolor(0, 0, 0), 6);
     drawscreen(reflection, 0, 0, openborvariant("shadow_z"), 1);
+}
+
+void drawFloorReflections()
+{
+    drawSurfaceReflections(0);
 }
 
 void freeFloorReflections()

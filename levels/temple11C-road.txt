@@ -1,46 +1,129 @@
 noslow 1
-loadingbg		data/sprites/loading/loading_temple11.png 1 -51 405 460 999 999 0
-
-music		data/music/ikki2.ogg
-background	data/bgs/temple11C-road/empty.png
-panel		data/bgs/temple11C-road/original_doubled-a.png
-fglayer		data/bgs/temple11C-road/original_doubled-b.png -300 0 0 0 0 0 0 -1 -1 1 0 0 0 0 0 0 1
-fglayer		data/bgs/temple11C-road/original_doubled-c.png -400 0 0 0 0 0 0 -1 -1 1 0 5 2 10 1 0 1
-fglayer		data/bgs/temple11C-road/original_doubled-d.png -150 0 0 0 0 0 0 -1 -1 1 0 0 0 0 0 0 1
-#fglayer    data/bgs/temple11C-road/rock.png 20 0 0 0 280 220 0 2 1 1
-#fglayer    data/bgs/temple11C-road/raft.png -300 0.5 0 0 0 0 0 -1 1 1 0 5 2 10 1
-
+loadingbg data/sprites/loading/loading_temple11.png 1 -51 405 460 999 999 0
+music data/music/ikki2.ogg
+background data/bgs/temple11C-road/empty.png
+panel data/bgs/temple11C-road/aquarius.png
+order a
 cameratype 1
-
 direction both
-
 settime 99
 noreset 2
-order	a
-
 nosave 1
-#blocked 1
-updatescript	data/scripts/updatelevel/temple11_water.c
+shadowcolor -1
+shadowalpha 1
+updatedscript data/scripts/updatelevel/temple11_water.c
 
-wall	0 500 0 0 350 350 200 1000
+spawn1 120 48 0
+spawn2 192 22 0
+spawn3 264 64 0
+spawn4 336 40 0
 
-# -------------------------------------
+spawn horloge-segment
+coords 411 89
+at 0
 
-spawn       horloge-segment
-coords      411 89
-at          0
+spawn horloge-verseau
+coords 411 89
+at 0
 
-spawn       horloge-verseau
-coords      411 89
-at          0
-
-spawn       horloge-flame
-coords      430 44
-at          0
-
-
+spawn horloge-flame
+coords 430 44
+at 0
 
 spawn soldier1
 alias SOLDIER
-coords	920 300 0
+coords 940 425 0
 at 400
+
+wait
+at 640
+
+spawn soldier2
+coords 930 405 0
+at 1190
+
+spawn soldier1
+coords -96 457 0
+at 1190
+
+wait
+at 1440
+
+spawn sticksoldier
+coords 930 405 0
+at 2240
+
+spawn soldier1
+coords -96 457 0
+item apple
+at 2240
+
+wait
+at 2490
+
+spawn soldier_shield
+health 150
+coords 930 405 0
+at 3320
+
+spawn soldier2
+coords -96 457 0
+at 3320
+
+wait
+at 3570
+
+spawn soldier1
+coords 930 405 0
+at 4420
+
+spawn soldier2
+coords -96 457 0
+item apple
+at 4420
+
+spawn sticksoldier
+coords 1000 433 0
+at 4420
+
+wait
+at 4670
+
+spawn soldier3
+coords 930 405 0
+at 5540
+
+spawn soldier1
+coords -96 457 0
+at 5540
+
+wait
+at 5790
+
+spawn soldier_shield_dress
+health 150
+coords 930 405 0
+at 6650
+
+spawn sticksoldier
+coords -96 457 0
+item apple
+at 6650
+
+wait
+at 6900
+
+spawn soldier3
+coords 930 405 0
+at 7510
+
+spawn soldier2
+coords -96 457 0
+at 7510
+
+spawn soldier1
+coords 1000 433 0
+at 7510
+
+wait
+at 7770
