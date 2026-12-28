@@ -737,6 +737,14 @@ know Batu data/chars/misc/rocks/rocks/batu.txt
 
 know versus_ring_anchor data/chars/misc/versus/ring-anchor.txt
 
+load gravats2c0 data/chars/misc/rocher_2c/gravats2c0.txt
+load roc_puff data/chars/misc/rocher_2c/roc_puff.txt
+load roc_ground data/chars/misc/rocher_2c/roc_ground.txt
+know roc2c0 data/chars/misc/rocher_2c/roc2c0.txt
+load gravats2c1 data/chars/misc/rocher_2c/gravats2c1.txt
+know roc2c1 data/chars/misc/rocher_2c/roc2c1.txt
+load debris_2c data/chars/misc/colonne_2c/debris_2c.txt
+know colonne_2c data/chars/misc/colonne_2c/colonne_2c.txt
 load colonne_taureau data/chars/misc/colonne_taureau/colonne_taureau.txt
 
 load brasero_taureau data/chars/misc/taureau_ambient/brasero_taureau/brasero_taureau.txt
@@ -758,6 +766,10 @@ load papillon_taureau data/chars/misc/taureau_ambient/papillon_taureau/papillon_
 load amphore_taureau data/chars/misc/amphore_taureau/amphore_taureau.txt
 load debris_amphore_taureau data/chars/misc/amphore_taureau/debris_amphore_taureau.txt
 
+load socle2c data/chars/misc/statue_taureau/socle2c.txt
+load socle_venus2c data/chars/misc/venus2c/socle.txt
+know venus2c data/chars/misc/venus2c/venus2c.txt
+know hoplite2c data/chars/misc/statue_taureau/hoplite2c.txt
 load statue_taureau data/chars/misc/statue_taureau/statue_taureau.txt
 load debris_statue_taureau data/chars/misc/statue_taureau/debris_statue_taureau.txt
 

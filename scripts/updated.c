@@ -11,12 +11,22 @@
 #import "data/scripts/story_results.c"
 void drawGoScepter()
 {
-    if(!openborvariant("in_level") || !openborvariant("showgo") ||
-       openborvariant("game_paused"))return;
-
-    int direction=get_level_property(NULL(),openborconstant("LEVEL_PROPERTY_SCROLL_DIRECTION"));
-    int left = direction & 8;
-    if(!left && !(direction & 2))return;
+    if(!openborvariant("in_level") || openborvariant("game_paused"))return;
+    int ascent=get_level_property(NULL(),openborconstant("LEVEL_PROPERTY_NAME"))=="data/levels/temple2C-road.txt";
+    int left=0;
+    if(ascent){
+        // The ascent starts on the right, with a landing every 735 pixels.
+        int travel=7514-trunc(openborvariant("ypos"));
+        int landing=trunc((travel+175)/735);
+        if(landing>=10 || travel-landing*735>300 || openborvariant("textbox") ||
+           openborvariant("count_enemies")>0 || openborvariant("elapsed_time")<20)return;
+        left=(landing%2)==0;
+    }else{
+        if(!openborvariant("showgo"))return;
+        int direction=get_level_property(NULL(),openborconstant("LEVEL_PROPERTY_SCROLL_DIRECTION"));
+        left=direction & 8;
+        if(!left && !(direction & 2))return;
+    }
 
     int frame=trunc(openborvariant("elapsed_time") * 20.0 / openborvariant("game_speed")) % 10;
     void side="right";
@@ -40,15 +50,40 @@ void drawGoScepter()
         lastY=160;
     }
     changedrawmethod(NULL(),"enabled",1);
-    changedrawmethod(NULL(),"clip",x,firstY,seam,194-firstY);
-    drawsprite(staff,x,144,10000);
-    changedrawmethod(NULL(),"clip",x+seam,lastY,144-seam,194-lastY);
-    drawsprite(staff,x+32,144,10000);
+    if(ascent){
+        // Assemble the staff before rotating, keeping the lettering upright.
+        void buffer=getlocalvar("ascent_staff");
+        if(buffer==NULL()){
+            buffer=allocscreen(144,50);
+            setlocalvar("ascent_staff",buffer);
+        }
+        clearscreen(buffer);
+        changedrawmethod(NULL(),"clip",0,firstY-144,seam,194-firstY);
+        drawspritetoscreen(staff,buffer,0,0);
+        changedrawmethod(NULL(),"clip",seam,lastY-144,144-seam,194-lastY);
+        drawspritetoscreen(staff,buffer,32,0);
+        changedrawmethod(NULL(),"reset",1);
+        changedrawmethod(NULL(),"enabled",1);
+        changedrawmethod(NULL(),"centerx",72);
+        changedrawmethod(NULL(),"centery",25);
+        changedrawmethod(NULL(),"rotate",left ? 35 : 325);
+        changedrawmethod(NULL(),"transbg",1);
+        drawscreen(buffer,x+72,192,10000);
+    }else{
+        changedrawmethod(NULL(),"clip",x,firstY,seam,194-firstY);
+        drawsprite(staff,x,144,10000);
+        changedrawmethod(NULL(),"clip",x+seam,lastY,144-seam,194-lastY);
+        drawsprite(staff,x+32,144,10000);
+    }
     changedrawmethod(NULL(),"reset",1);
 
     // Native-size glyphs and coverage masks keep the dark outline antialiased.
     int labelX=x+35;
     int labelY=117;
+    if(ascent){
+        labelX=x+(left ? 72 : 0);
+        labelY=143;
+    }
     drawsprite(gold,labelX,labelY,10001);
     changedrawmethod(NULL(),"enabled",1);
     int sweep=trunc(openborvariant("elapsed_time")*96.0/openborvariant("game_speed"))%118-17;
@@ -698,4 +733,10 @@ void tintEntities()
             }
         }
     }
+}
+
+void ondestroy()
+{
+    void staffBuffer=getlocalvar("ascent_staff");
+    if(staffBuffer!=NULL())free(staffBuffer);
 }

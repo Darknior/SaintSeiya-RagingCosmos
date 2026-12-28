@@ -1,7 +1,7 @@
 background data/sprites/cosmos-trial/sky.png 1 1 0 0 0 0 1 1 0
 panel data/sprites/cosmos-trial/sky.png
 order a
-music data/music/coliseum.ogg
+music data/music/MSC-violent.ogg
 direction both
 notime 1
 noslow 1

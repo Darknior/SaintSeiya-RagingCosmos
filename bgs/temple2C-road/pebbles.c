@@ -1,3 +1,4 @@
+#import "data/bgs/temple2C-road/fauna/render.c"
 #import "data/bgs/temple2C-road/grass.c"
 #import "data/bgs/temple2C-road/bounds.c"
 #import "data/scripts/library/ground_pebbles.c"
@@ -23,6 +24,7 @@ void main()
     int shadow=rgbcolor(79,45,59);
     changedrawmethod(NULL(),"reset",1);
     drawAscentGrass(cx,cy,now,layer);
+    drawPlateauFauna(now,cx,cy);
     // Stable world-space slots. Only sample the visible part of the climb.
     int i;
     for(i=trunc(cy/14);i<=trunc((cy+510)/14);i++){
@@ -58,6 +60,7 @@ void main()
 
 void ondestroy()
 {
+    freePlateauFauna();
     freeAscentGrass();
     freeGroundPebbles();
 }

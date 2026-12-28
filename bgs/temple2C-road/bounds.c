@@ -40,6 +40,16 @@ float ascentBound(float x, float z)
                 farEdge=exitEdge+(730-exitEdge)*(dz-610)/125.0;
             }
         }
+        // Left buttress of the Taurus forecourt, including stance clearance.
+        // Taper into the last flight so the diagonal slide stays continuous.
+        if(z<560){
+            float west=1240;
+            if(z<418)west=1240+(418-z)*1.25;
+            else if(z<500)west=1240+(z-418)*0.20;
+            else west=1256.4-(z-500)*1.2;
+            if(x<west)x=west;
+            offset=(origin-x)*sign;
+        }
         if(offset>nearEdge)return origin-sign*nearEdge;
         if(offset<farEdge)return origin-sign*farEdge;
         return x;

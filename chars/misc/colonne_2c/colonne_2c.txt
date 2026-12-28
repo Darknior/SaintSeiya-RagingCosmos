@@ -1,0 +1,51 @@
+name colonne_2c
+type obstacle
+icon data/chars/misc/colonne_2c/icon.png
+health 30
+score 100
+gfxshadow 0
+animationscript data/scripts/player.c
+nodieblink 3
+falldie 1
+
+shadow 0
+
+anim idle
+ loop 1
+ delay 10
+ offset 90 226
+ platform 90 226 -30 -30 30 30 20 215
+ bbox 65 4 50 222
+ frame data/chars/misc/colonne_2c/frame01.png
+
+anim pain
+ loop 0
+ delay 8
+ offset 90 226
+ platform 90 226 -30 -30 30 30 20 215
+ bbox 65 4 50 222
+ frame data/chars/misc/colonne_2c/frame02.png
+
+anim death
+ loop 0
+ delay 8
+ offset 90 226
+ bbox 0 0 0 0
+ sound data/sounds/cosmos-trial/impact-stone.wav
+ frame data/chars/misc/colonne_2c/frame01.png
+ frame data/chars/misc/colonne_2c/frame02.png
+ frame data/chars/misc/colonne_2c/frame03.png
+ frame data/chars/misc/colonne_2c/frame04.png
+ frame data/chars/misc/colonne_2c/frame05.png
+ frame data/chars/misc/colonne_2c/frame06.png
+ frame data/chars/misc/colonne_2c/frame07.png
+ @cmd spawn01 "round_dustB" 0 0 1
+ frame data/chars/misc/colonne_2c/frame08.png
+ frame data/chars/misc/colonne_2c/frame09.png
+ frame data/chars/misc/colonne_2c/frame10.png
+ frame data/chars/misc/colonne_2c/frame11.png
+ frame data/chars/misc/colonne_2c/frame12.png
+ frame data/chars/misc/colonne_2c/frame13.png
+ frame data/chars/misc/colonne_2c/frame14.png
+ @cmd spawn01 "debris_2c" 0 0 0
+ frame data/chars/misc/colonne_2c/frame15.png

@@ -1,0 +1,52 @@
+name venus2c
+type obstacle
+icon data/chars/misc/venus2c/icon.png
+health 40
+score 150
+gfxshadow 0
+animationscript data/scripts/player.c
+nodieblink 3
+falldie 1
+
+shadow 0
+
+anim idle
+ loop 1
+ delay 10
+ offset 120 243
+ platform 120 243 -34 -34 34 34 22 210
+ bbox 89 33 60 210
+ frame data/chars/misc/venus2c/frame01.png
+
+anim pain
+ loop 0
+ delay 8
+ offset 120 243
+ platform 120 243 -34 -34 34 34 22 210
+ bbox 89 33 60 210
+ frame data/chars/misc/venus2c/frame02.png
+
+anim death
+ loop 0
+ delay 8
+ offset 120 243
+ bbox 0 0 0 0
+ frame data/chars/misc/venus2c/frame01.png
+ frame data/chars/misc/venus2c/frame02.png
+ frame data/chars/misc/venus2c/frame03.png
+ @cmd spawn01 "roc_puff" 0 70 1
+ frame data/chars/misc/venus2c/frame04.png
+ frame data/chars/misc/venus2c/frame05.png
+ frame data/chars/misc/venus2c/frame06.png
+ frame data/chars/misc/venus2c/frame07.png
+ sound data/chars/misc/statue_taureau/stone_break.wav
+ @cmd spawn01 "roc_ground" 0 0 2
+ frame data/chars/misc/venus2c/frame08.png
+ frame data/chars/misc/venus2c/frame09.png
+ frame data/chars/misc/venus2c/frame10.png
+ frame data/chars/misc/venus2c/frame11.png
+ frame data/chars/misc/venus2c/frame12.png
+ frame data/chars/misc/venus2c/frame13.png
+ frame data/chars/misc/venus2c/frame14.png
+ @cmd spawn01 "socle_venus2c" 0 0 0
+ frame data/chars/misc/venus2c/frame15.png

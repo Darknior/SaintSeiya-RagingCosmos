@@ -1,0 +1,52 @@
+name roc2c1
+type obstacle
+icon data/chars/misc/rocher_2c/icon.png
+health 40
+score 100
+gfxshadow 0
+animationscript data/scripts/player.c
+nodieblink 3
+falldie 1
+
+shadow 0
+
+anim idle
+ loop 1
+ delay 10
+ offset 120 180
+ platform 120 180 -52 -52 52 52 24 105
+ bbox 66 75 108 105
+ frame data/chars/misc/rocher_2c/frame16.png
+
+anim pain
+ loop 0
+ delay 6
+ offset 120 180
+ platform 120 180 -52 -52 52 52 24 105
+ bbox 66 75 108 105
+ frame data/chars/misc/rocher_2c/frame17.png
+
+anim death
+ loop 0
+ delay 6
+ offset 120 180
+ bbox 0 0 0 0
+ sound data/sounds/cosmos-trial/impact-stone.wav
+ frame data/chars/misc/rocher_2c/frame16.png
+ frame data/chars/misc/rocher_2c/frame17.png
+ @cmd spawn01 "roc_puff" 0 34 1
+ frame data/chars/misc/rocher_2c/frame18.png
+ frame data/chars/misc/rocher_2c/frame19.png
+ frame data/chars/misc/rocher_2c/frame20.png
+ frame data/chars/misc/rocher_2c/frame21.png
+ frame data/chars/misc/rocher_2c/frame22.png
+ @cmd spawn01 "roc_ground" 0 0 2
+ frame data/chars/misc/rocher_2c/frame23.png
+ frame data/chars/misc/rocher_2c/frame24.png
+ frame data/chars/misc/rocher_2c/frame25.png
+ frame data/chars/misc/rocher_2c/frame26.png
+ frame data/chars/misc/rocher_2c/frame27.png
+ frame data/chars/misc/rocher_2c/frame28.png
+ frame data/chars/misc/rocher_2c/frame29.png
+ @cmd spawn01 "gravats2c1" 0 0 0
+ frame data/chars/misc/rocher_2c/frame30.png

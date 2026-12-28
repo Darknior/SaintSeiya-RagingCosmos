@@ -213,7 +213,195 @@ void trialShout(void name,int frame,int center,int top,float age)
     if(mouth!=NULL())drawsprite(mouth,center+x-6,top+y-3,7951);
 }
 
-void trialPose(void hero,int center,float age,int voiced,int stopRound,int breath)
+// Draw each strip once so the moving silhouette reveals the scenery.
+void trialHairStrip(void sprite,int x,int y,int lo,int hi,int left,int right,int drift)
+{
+    changedrawmethod(NULL(),"clip",x,y+lo,left,hi-lo);
+    drawsprite(sprite,x+drift,y,7950);
+    changedrawmethod(NULL(),"clip",x+left,y+lo,right-left,hi-lo);
+    drawsprite(sprite,x,y,7950);
+    changedrawmethod(NULL(),"clip",x+right,y+lo,272-right,hi-lo);
+    drawsprite(sprite,x+drift,y,7950);
+}
+
+void trialHair(void sprite,void name,int x,int y)
+{
+    float t=openborvariant("elapsed_time")*1.0/openborvariant("game_speed");
+    // OpenBOR sin() takes integer degrees.
+    float phase=t*155.0+27.0*sin(t*80.0)-x*0.115;
+    float wave=sin(phase);
+    float lag=sin(phase-33.0);
+    int dx=wave>0.46 ? 1 : (wave< -0.46 ? -1 : 0);
+    int tail=lag>0.46 ? 1 : (lag< -0.46 ? -1 : 0);
+    int lo=72;
+    int mid=76;
+    int hi=80;
+    int left=112;
+    int right=175;
+    if(name=="shiryu"){lo=82;mid=85;hi=89;left=116;right=173;}
+    if(name=="hyoga"){
+        // Wind catches the short outer tufts first, then the locks on the chest.
+        int flick=trunc(2.0*wave+0.5+4)-4;
+        int curl=trunc(2.0*sin(phase-54.0)+0.5+4)-4;
+        changedrawmethod(NULL(),"enabled",1);
+        changedrawmethod(NULL(),"clip",x,y,272,82);
+        drawsprite(sprite,x,y,7950);
+        trialHairStrip(sprite,x,y,82,84,108,179,dx);
+        trialHairStrip(sprite,x,y,84,90,111,176,flick);
+        trialHairStrip(sprite,x,y,90,94,112,175,tail);
+        changedrawmethod(NULL(),"clip",x,y+94,272,130);
+        drawsprite(sprite,x,y,7950);
+        changedrawmethod(NULL(),"clip",x+111,y+94,18,8);
+        drawsprite(sprite,x+tail,y,7951);
+        changedrawmethod(NULL(),"clip",x+158,y+94,18,8);
+        drawsprite(sprite,x+tail,y,7951);
+        changedrawmethod(NULL(),"clip",x+114,y+102,15,12);
+        drawsprite(sprite,x+curl,y,7951);
+        changedrawmethod(NULL(),"clip",x+158,y+102,15,12);
+        drawsprite(sprite,x+curl,y,7951);
+        changedrawmethod(NULL(),"reset",1);
+        return;
+    }
+    if(name=="shun"){lo=41;mid=65;hi=80;left=106;right=181;}
+    if(name=="ikki"){lo=61;mid=75;hi=84;left=114;right=176;}
+    changedrawmethod(NULL(),"enabled",1);
+    changedrawmethod(NULL(),"clip",x,y,272,lo);
+    drawsprite(sprite,x,y,7950);
+    trialHairStrip(sprite,x,y,lo,mid,left,right,dx);
+    trialHairStrip(sprite,x,y,mid,hi,left,right,tail);
+    changedrawmethod(NULL(),"clip",x,y+hi,272,224-hi);
+    drawsprite(sprite,x,y,7950);
+    // Long locks over the breastplate, below the chin.
+    if(name=="shiryu" && tail!=0){
+        changedrawmethod(NULL(),"clip",x+119,y+118,15,20);
+        drawsprite(sprite,x+tail,y,7950);
+        changedrawmethod(NULL(),"clip",x+161,y+118,13,19);
+        drawsprite(sprite,x+tail,y,7950);
+    }
+    changedrawmethod(NULL(),"reset",1);
+}
+
+// Mouth anchors for the upright pose. Keep the nose and jaw intact.
+void trialExpression(void name,int center,int top,int win)
+{
+    int x=center+8;
+    int y=top+91;
+    if(name=="shiryu")x=center+10;
+    if(name=="hyoga")y=top+92;
+    if(name=="shun"){x=center+9;y=top+87;}
+    if(name=="ikki"){x=center+11;y=top+89;}
+    int ink=rgbcolor(83,29,25);
+    int edge=rgbcolor(154,65,35);
+    int skin=rgbcolor(255,195,132);
+    drawbox(x-6,y-1,12,3,7952,skin);
+    drawbox(x-4,y+2,8,2,7952,skin);
+    if(win){
+        drawbox(x-7,y-2,14,1,7953,ink);
+        drawbox(x-6,y-1,12,2,7953,ink);
+        drawbox(x-5,y+1,10,1,7953,ink);
+        drawbox(x-3,y+2,6,1,7953,edge);
+        drawbox(x-5,y-1,10,1,7954,rgbcolor(255,253,232));
+        drawbox(x-4,y,8,1,7954,rgbcolor(255,227,192));
+    }else{
+        drawbox(x-3,y-1,6,1,7953,edge);
+        drawbox(x-4,y,8,1,7953,ink);
+        drawbox(x-6,y+1,3,1,7953,ink);
+        drawbox(x+3,y+1,3,1,7953,ink);
+        drawbox(x-7,y+2,2,1,7953,edge);
+        drawbox(x+5,y+2,2,1,7953,edge);
+        drawbox(x-2,y+2,4,1,7953,rgbcolor(221,130,79));
+    }
+}
+
+// Delay the victory line until both the chop pose and attack voice have ended.
+float trialVictoryStart(void name)
+{
+    if(name=="shiryu")return 1.80;
+    if(name=="hyoga")return 1.46;
+    return 1.04;
+}
+
+float trialVictoryLength(void name)
+{
+    if(name=="shiryu")return 2.56;
+    if(name=="seiya")return 2.944;
+    if(name=="ikki")return 2.409;
+    if(name=="hyoga")return 2.176;
+    return 1.383;
+}
+
+// Silent intervals measured in the five recordings at 12 samples per second.
+void trialSpeaking(void name,int center,int top,float seconds)
+{
+    int beat=trunc(seconds*12);
+    if(name=="shiryu" && ((beat>=4 && beat<16) || beat>=27))return;
+    if(name=="seiya" && ((beat>=9 && beat<20) || beat>=33 || beat==2))return;
+    if(name=="ikki" && beat>=21)return;
+    if(name=="hyoga" && (beat<1 || beat>=23))return;
+    if(name=="shun" && (beat==6 || beat==7 || beat==11 || beat>=14))return;
+    int small=(beat%3==1 || beat%5==2);
+    changedrawmethod(NULL(),"enabled",1);
+    changedrawmethod(NULL(),"scaley",small ? 128 : 212);
+    trialShout(name,0,center,top+(small ? 2 : 1),0.1);
+    changedrawmethod(NULL(),"reset",1);
+}
+
+// A narrow moving highlight follows each metal edge in upright pose coordinates.
+void trialPolish(int x,int y,int dx,int dy,int phase,int warm)
+{
+    if(phase<0 || phase>=620)return;
+    x+=trunc(dx*phase/620.0);
+    y+=trunc(dy*phase/620.0);
+    int power=phase<310 ? phase : 620-phase;
+    int peak=trunc(power*power*1.0/410);
+    int reach=1+trunc(peak/35.0);
+    int i;
+    for(i=1;i<=reach;i++){
+        int v=trunc(peak*(reach+1-i)*1.0/(reach+1));
+        int tint=warm ? rgbcolor(v,v*3/4,v/2) : rgbcolor(v*2/3,v*5/6,v);
+        drawbox(x-i,y,1,1,7955,tint,1);
+        drawbox(x+i,y,1,1,7955,tint,1);
+        drawbox(x,y-i,1,1,7955,tint,1);
+        drawbox(x,y+i,1,1,7955,tint,1);
+    }
+    drawbox(x,y,1,1,7956,rgbcolor(peak,peak,peak),1);
+    if(peak>100)drawbox(x-1,y-1,3,3,7954,rgbcolor(peak/3,peak/3,peak/3),1);
+}
+
+void trialArmorLight(void name,int center,int top)
+{
+    int ms=trunc(openborvariant("elapsed_time")*1000.0/openborvariant("game_speed"));
+    int phase=(ms+(center>432 ? 2170 : 0))%5100;
+    int x=center-96;
+    if(name=="seiya"){
+        trialPolish(x+38,top+92,25,6,phase,0);
+        trialPolish(x+98,top+25,9,6,phase-1410,0);
+        trialPolish(x+142,top+104,22,-4,phase-2510,0);
+        trialPolish(x+85,top+140,18,-7,phase-3950,0);
+    }else if(name=="shiryu"){
+        trialPolish(x+41,top+87,29,12,phase,0);
+        trialPolish(x+118,top+50,16,-14,phase-1410,1);
+        trialPolish(x+141,top+109,15,-5,phase-2510,0);
+        trialPolish(x+106,top+123,1,17,phase-3950,0);
+    }else if(name=="hyoga"){
+        trialPolish(x+33,top+103,24,1,phase,0);
+        trialPolish(x+134,top+58,15,-23,phase-1410,0);
+        trialPolish(x+146,top+104,20,-4,phase-2510,0);
+        trialPolish(x+68,top+127,25,6,phase-3950,0);
+    }else if(name=="shun"){
+        trialPolish(x+27,top+131,21,-34,phase,1);
+        trialPolish(x+89,top+35,15,-8,phase-1410,1);
+        trialPolish(x+150,top+106,14,-17,phase-2510,1);
+        trialPolish(x+109,top+112,0,26,phase-3950,1);
+    }else if(name=="ikki"){
+        trialPolish(x+39,top+90,31,9,phase,0);
+        trialPolish(x+129,top+49,10,-22,phase-1410,1);
+        trialPolish(x+141,top+99,26,-6,phase-2510,0);
+        trialPolish(x+65,top+116,28,12,phase-3950,0);
+    }
+}
+
+void trialPose(void hero,int center,float age,int voiced,int stopRound,int breath,float speech,float resultAge)
 {
     void name=getentityproperty(hero,"defaultname");
     int frame=0;
@@ -235,7 +423,7 @@ void trialPose(void hero,int center,float age,int voiced,int stopRound,int breat
     }
     changedrawmethod(NULL(),"reset",1);
     int top=frame==3 ? 102 : 115;
-    if(age<0)top+=breath;
+    if(age<0 || age>=0.92)top+=breath;
     if(frame==4){
         // First opaque row at the centre of each slab. Hand ends at row 175.
         int rim=4;
@@ -244,8 +432,12 @@ void trialPose(void hero,int center,float age,int voiced,int stopRound,int breat
         if(stopRound==6)rim=6;
         top=309-(30+stopRound*2)+rim-176;
     }
-    drawsprite(sprite,center-136,top,7950);
-    if(voiced && age>=0)trialShout(name,frame,center,top,age);
+    if(frame==0)trialHair(sprite,name,center-136,top);
+    else drawsprite(sprite,center-136,top,7950);
+    if(frame==0)trialArmorLight(name,center,top);
+    if(speech>=0)trialSpeaking(name,center,top,speech);
+    else if(resultAge>=0 && resultAge<3.0)trialExpression(name,center,top,!stopRound);
+    else if(voiced && age<0.92)trialShout(name,frame,center,top,age<0 ? 0.1 : age);
     if(frame==3){
         // Keep the striking wrist in front of the slab, behind flying debris.
         changedrawmethod(NULL(),"enabled",1);
@@ -270,6 +462,26 @@ int trialLane(int active,int center,int round,int now,int start,int prev,int hz,
     int strike=playerkeys(active,1,"jump");
     int remain=start+10*hz-now;
     if(prev==NULL() || prev<start)prev=start;
+    // One charge voice per lane and round. Never restart it on repeated taps.
+    void chargeName=getentityproperty(hero,"defaultname");
+    void channelKey="chargeChannel"+active;
+    void untilKey="chargeUntil"+active;
+    if(now>=start && hit<0 && taps && !strike && remain>0 && getlocalvar(untilKey)==NULL()){
+        void sound=getlocalvar("charge_"+chargeName);
+        if(sound!=NULL() && sound>=0){
+            int chan=playsample(sound,0,100,100,100,0);
+            if(chan>=0){
+                setlocalvar(channelKey,chan);
+                float duration=1.5;
+                if(chargeName=="ikki")duration=5.0;
+                if(chargeName=="hyoga")duration=1.7;
+                if(chargeName=="shiryu")duration=1.66;
+                if(chargeName=="shun")duration=0.40;
+                setlocalvar(untilKey,now+trunc(hz*duration));
+            }
+        }
+    }
+    int charging=getlocalvar(untilKey)!=NULL() && now<getlocalvar(untilKey);
     if(now>=start && hit<0){
         power=power-(now-prev)*8.0/hz;
         if(power<0)power=0;
@@ -277,6 +489,8 @@ int trialLane(int active,int center,int round,int now,int start,int prev,int hz,
         if(power>100)power=100;
         setlocalvar("power"+active,power);
         if(strike || remain<=0){
+            if(charging)stopchannel(getlocalvar(channelKey));
+            setlocalvar(channelKey,NULL());
             hit=now;
             setlocalvar("voiced"+active,0);
             if(strike && remain>0){
@@ -301,13 +515,34 @@ int trialLane(int active,int center,int round,int now,int start,int prev,int hz,
     if(hit>=0 && !getlocalvar("win"+active))stopRound=round;
     // Ease in and out over four pixels, offset each player in co-op.
     int breath=0;
-    if(hit<0){
+    if(hit<0 || age>=0.92){
         int cycle=trunc(hz*2.4);
         float phase=((now+trunc(active*hz*0.57))%cycle)*2.0/cycle;
         if(phase>1.0)phase=2.0-phase;
         breath=2-trunc(4.0*phase*phase*(3.0-2.0*phase)+0.5);
     }
-    trialPose(hero,center,age,getlocalvar("voiced"+active),stopRound,breath);
+    float speech=-1.0;
+    float resultAge=age-0.92;
+    if(hit>=0 && getlocalvar("win"+active)){
+        void lineKey="victoryStart"+active;
+        void began=getlocalvar(lineKey);
+        resultAge=-1.0;
+        if(began==NULL() && age>=trialVictoryStart(chargeName)){
+            int line=getlocalvar("victory_"+chargeName);
+            began=-1;
+            if(line>=0 && playsample(line,0,100,100,100,0)>=0)began=now;
+            setlocalvar(lineKey,began);
+        }
+        if(began!=NULL()){
+            if(began<0)resultAge=age-trialVictoryStart(chargeName);
+            else{
+                float elapsed=(now-began)*1.0/hz;
+                resultAge=elapsed-trialVictoryLength(chargeName);
+                if(resultAge<0)speech=elapsed;
+            }
+        }
+    }
+    trialPose(hero,center,age,hit<0 ? charging : getlocalvar("voiced"+active),stopRound,breath,speech,resultAge);
     float fall=-1.0;
     if(age>=0.30){
         int win=getlocalvar("win"+active);
@@ -322,8 +557,39 @@ int trialLane(int active,int center,int round,int now,int start,int prev,int hz,
             }
         }
         if(win)fall=age-0.30;
-        msg=win ? (fr ? "BRAVO !" : "EXCELLENT!") : (fr ? "ECHEC" : "FAILED");
-        drawstring(center-strwidth(msg,7)/2,97,7,msg,11001);
+    }
+    // A single announcer for both lanes. Share simultaneous identical calls.
+    void announced=getlocalvar("announced"+active);
+    if(resultAge>=3.0 && announced==NULL()){
+        int success=getlocalvar("win"+active);
+        void last=getlocalvar("callTime");
+        if(last!=NULL() && now-last<hz/5 && getlocalvar("callWin")==success){
+            announced=last;
+        }else if(last==NULL() || now-last>=trunc(1.15*hz)){
+            int call=getlocalvar(success ? "announceSuccess" : "announceFail");
+            if(call>=0)playsample(call,0,100,100,100,0);
+            announced=now;
+            setlocalvar("callTime",now);
+            setlocalvar("callWin",success);
+        }
+        if(announced!=NULL())setlocalvar("announced"+active,announced);
+    }
+    if(announced!=NULL()){
+        int won=getlocalvar("win"+active);
+        msg=won ? (fr ? "SUCCES !" : "SUCCESS!") : (fr ? "ECHEC !" : "FAIL!");
+        int resultX=center-strwidth(msg,7)/2;
+        drawstring(resultX,97,7,msg,11001);
+        // Font 7 has no accented capitals. Match the white keyline of its E.
+        if(fr){
+            int accent=resultX+6;
+            if(won)accent+=strwidth("SUCC",7);
+            int side=won ? -1 : 1;
+            drawbox(accent-2,93,6,4,11002,rgbcolor(255,255,255));
+            drawbox(accent-2+side*2,92,6,3,11002,rgbcolor(255,255,255));
+            drawbox(accent-1+side*2,93,4,1,11003,rgbcolor(240,26,13));
+            drawbox(accent-1+side,94,4,1,11003,rgbcolor(240,26,13));
+            drawbox(accent-1,95,4,1,11003,rgbcolor(240,26,13));
+        }
     }
     trialAltar(round,fall,center-432);
     if(center<=432)meter(center==432 ? 145 : 12,trunc(power),goal);
@@ -331,11 +597,17 @@ int trialLane(int active,int center,int round,int now,int start,int prev,int hz,
     void label="P"+(active+1)+"   "+getentityproperty(hero,"name")+"    "+getlocalvar("pts"+active)+" PTS";
 
     drawstring(center-strwidth(label,0)/2,421,0,label,11000);
-    return hit>=0 && now-hit>=2*hz;
+    return announced!=NULL() && now-announced>=trunc(1.65*hz);
 }
 
 void releaseTrialSky()
 {
+    int leaf;
+    for(leaf=0;leaf<16;leaf++){
+        void bush=getlocalvar("trialBush"+leaf);
+        if(bush!=NULL())free(bush);
+        setlocalvar("trialBush"+leaf,NULL());
+    }
     if(getlocalvar("ridge")!=NULL())free(getlocalvar("ridge"));
     if(getlocalvar("drift")!=NULL())free(getlocalvar("drift"));
     setlocalvar("ridge",NULL());
@@ -406,6 +678,91 @@ void trialSun(int tick,int theme)
     changedrawmethod(NULL(),"reset",1);
 }
 
+// Sway only the foliage at native resolution. Coordinates are local to the ridge.
+void trialLeaves(void ridge, int x, int y, int width, int height, float breeze)
+{
+    if(breeze > -0.52 && breeze < 0.52)return;
+    int dx=breeze>0 ? 1 : -1;
+    int bend=trunc(height*0.55);
+    if(breeze>0.85 || breeze< -0.85)bend=height;
+    changedrawmethod(NULL(),"clip",138+x,137+y,width,bend);
+    drawsprite(ridge,138+dx,137,7711);
+}
+
+// Each frame bends branches around their roots, with the local sky palette.
+void trialBush(int x,int y,int size,int phase,int clock)
+{
+    int frame=(clock+phase)%16;
+    void key="trialBush"+frame;
+    void bush=getlocalvar(key);
+    if(bush==NULL()){
+        bush=loadsprite("data/sprites/cosmos-trial/wind/"+getlocalvar("skyTheme")+"-"+frame+".png");
+        if(bush==NULL())return;
+        setlocalvar(key,bush);
+    }
+    changedrawmethod(NULL(),"enabled",1);
+    changedrawmethod(NULL(),"scalex",size);
+    changedrawmethod(NULL(),"scaley",size);
+    drawsprite(bush,138+x-trunc(24*size/256.0),137+y-trunc(21*size/256.0),7712);
+}
+
+void trialWind(void ridge,int tick)
+{
+    float t=tick*1.0/openborvariant("game_speed");
+    float gust=0.76+0.24*sin(t*1.19);
+    float a=gust*sin(t*2.35);
+    float b=gust*sin(t*2.35-0.64);
+    float c=gust*sin(t*2.35-1.42);
+    float d=gust*sin(t*2.35-2.1);
+    changedrawmethod(NULL(),"enabled",1);
+    // Draw the skyline once. Separate the exposed tips so the sky shows through.
+    changedrawmethod(NULL(),"clip",138,179,588,154);
+    drawsprite(ridge,138,137,7710);
+    changedrawmethod(NULL(),"clip",586,137,90,42);
+    drawsprite(ridge,138,137,7710);
+    int left=a>0.46 ? 1 : (a< -0.46 ? -1 : 0);
+    int right=c>0.46 ? 1 : (c< -0.46 ? -1 : 0);
+    changedrawmethod(NULL(),"clip",550,137,36,42);
+    drawsprite(ridge,138+left,137,7710);
+    changedrawmethod(NULL(),"clip",676,137,50,42);
+    drawsprite(ridge,138+right,137,7710);
+    // Cypress crowns along the switchbacks. Keep trunks, steps and roofs still.
+    trialLeaves(ridge,232,158,10,9,a);
+    trialLeaves(ridge,261,159,7,9,b);
+    trialLeaves(ridge,271,146,14,9,a);
+    trialLeaves(ridge,287,139,11,11,b);
+    trialLeaves(ridge,312,134,7,9,b);
+    trialLeaves(ridge,322,130,5,10,c);
+    trialLeaves(ridge,347,122,6,12,b);
+    trialLeaves(ridge,355,116,7,9,c);
+    trialLeaves(ridge,364,110,5,10,b);
+    trialLeaves(ridge,373,108,7,9,c);
+    trialLeaves(ridge,382,102,7,10,c);
+    trialLeaves(ridge,392,103,10,8,d);
+    trialLeaves(ridge,420,86,6,9,c);
+    trialLeaves(ridge,428,78,9,10,d);
+    trialLeaves(ridge,442,76,8,9,c);
+    trialLeaves(ridge,453,62,6,10,d);
+    trialLeaves(ridge,467,55,12,8,d);
+    trialLeaves(ridge,509,47,10,6,c);
+
+    changedrawmethod(NULL(),"reset",1);
+    int windClock=trunc(t*7.5+0.9*sin(t*1.6));
+    trialBush(57,131,196,0,windClock);
+    trialBush(76,136,135,1,windClock);
+    trialBush(44,162,234,2,windClock);
+    trialBush(68,169,186,3,windClock);
+    trialBush(111,157,150,4,windClock);
+    trialBush(145,176,223,5,windClock);
+    trialBush(167,180,146,6,windClock);
+    trialBush(482,175,160,8,windClock);
+    trialBush(522,165,184,9,windClock);
+    trialBush(543,158,240,10,windClock);
+    trialBush(562,152,145,11,windClock);
+    trialBush(554,131,175,12,windClock);
+    changedrawmethod(NULL(),"reset",1);
+}
+
 void trialSky(int tick,int theme)
 {
     if(getlocalvar("skyTheme")!=theme){
@@ -450,7 +807,8 @@ void trialSky(int tick,int theme)
     drawsprite(clouds,-dx,0,7700);
     drawsprite(clouds,864-dx,0,7700);
     trialFlock(tick*1.0/openborvariant("game_speed"),theme);
-    drawsprite(getlocalvar("ridge"),138,137,7710);
+
+    trialWind(getlocalvar("ridge"),tick);
     int nearX=trunc(tick*19.0/openborvariant("game_speed"))%864;
     drawsprite(getlocalvar("drift"),-nearX,216,7730);
     drawsprite(getlocalvar("drift"),864-nearX,216,7730);
@@ -513,6 +871,18 @@ void main()
         if(!material || material==4)setlocalvar("smash4",loadsample("data/sounds/cosmos-trial/impact-steel.wav"));
         if(!material || material==5)setlocalvar("smash5",loadsample("data/sounds/cosmos-trial/impact-gold.wav"));
         if(!material || material==6)setlocalvar("smash6",loadsample("data/sounds/cosmos-trial/impact-diamond.wav"));
+        setlocalvar("victory_shiryu",loadsample("data/chars/shiryu/sounds/victory2.wav"));
+        setlocalvar("victory_seiya",loadsample("data/chars/seiya/sounds/select-victory.wav"));
+        setlocalvar("victory_ikki",loadsample("data/chars/ikki/sounds/victory1.wav"));
+        setlocalvar("victory_hyoga",loadsample("data/chars/hyoga/sounds/victory1.wav"));
+        setlocalvar("announceSuccess",loadsample("data/sounds/cosmos-trial/announce-success.wav"));
+        setlocalvar("announceFail",loadsample("data/sounds/cosmos-trial/announce-fail.wav"));
+        setlocalvar("victory_shun",loadsample("data/chars/shun/sounds/rise7.wav"));
+        setlocalvar("charge_shun",loadsample("data/chars/shun/sounds/rise2.wav"));
+        setlocalvar("charge_shiryu",loadsample("data/chars/shiryu/sounds/concentration.wav"));
+        setlocalvar("charge_hyoga",loadsample("data/chars/hyoga/sounds/concentration.wav"));
+        setlocalvar("charge_seiya",loadsample("data/chars/seiya/sounds/cosmos.wav"));
+        setlocalvar("charge_ikki",loadsample("data/chars/ikki/sounds/concentration2.wav"));
         setlocalvar("seiyaStrike",loadsample("data/chars/seiya/sounds/attack.wav"));
         setlocalvar("shunStrike",loadsample("data/chars/shun/sounds/attack2.wav"));
         setlocalvar("shiryuStrike",loadsample("data/chars/shiryu/sounds/attack8.wav"));
@@ -532,6 +902,11 @@ void main()
     for(i=0;i<4;i++){
         void actor=getplayerproperty(i,"entity");
         if(actor==NULL())continue;
+        // Keep playerkeys available to trialLane, but hold the hidden fighter
+        // before native combat animations can emit their frame sounds.
+        setentityvar(actor,"trialInputOnly",1);
+        changeentityproperty(actor,"freezetime",now+hz);
+        changeentityproperty(actor,"aiflag","frozen",1);
         int mirror=dual && i==partner;
         int x=dual ? (mirror ? 657 : 207) : 402;
         changedrawmethod(actor,"enabled",1);
@@ -590,6 +965,9 @@ void main()
     trialText(453,0,msg);
     if(done){
         for(i=0;i<4;i++){
+            setlocalvar("announced"+i,NULL());
+            setlocalvar("victoryStart"+i,NULL());
+            setlocalvar("chargeUntil"+i,NULL());
             setlocalvar("power"+i,0);
             setlocalvar("hit"+i,-1);
         }
@@ -609,6 +987,14 @@ void main()
 void ondestroy()
 {
     int i;
+    for(i=0;i<4;i++){
+        void fighter=getplayerproperty(i,"entity");
+        if(fighter!=NULL() && getentityvar(fighter,"trialInputOnly")){
+            setentityvar(fighter,"trialInputOnly",NULL());
+            changeentityproperty(fighter,"freezetime",0);
+            changeentityproperty(fighter,"aiflag","frozen",0);
+        }
+    }
     for(i=0;i<getlocalvar("poses");i++)free(getlocalvar("asset"+i));
     for(i=1;i<=6;i++){
         void pillar=getlocalvar("pillar"+i);
@@ -645,6 +1031,21 @@ void ondestroy()
         int snd=getlocalvar("smash"+i);
         if(snd!=NULL() && snd>=0)unloadsample(snd);
     }
+    for(i=0;i<4;i++){
+        if(getlocalvar("chargeChannel"+i)!=NULL() && openborvariant("elapsed_time")<getlocalvar("chargeUntil"+i))stopchannel(getlocalvar("chargeChannel"+i));
+    }
+    if(getlocalvar("victory_shiryu")!=NULL() && getlocalvar("victory_shiryu")>=0)unloadsample(getlocalvar("victory_shiryu"));
+    if(getlocalvar("victory_seiya")!=NULL() && getlocalvar("victory_seiya")>=0)unloadsample(getlocalvar("victory_seiya"));
+    if(getlocalvar("victory_ikki")!=NULL() && getlocalvar("victory_ikki")>=0)unloadsample(getlocalvar("victory_ikki"));
+    if(getlocalvar("victory_hyoga")!=NULL() && getlocalvar("victory_hyoga")>=0)unloadsample(getlocalvar("victory_hyoga"));
+    if(getlocalvar("announceSuccess")!=NULL() && getlocalvar("announceSuccess")>=0)unloadsample(getlocalvar("announceSuccess"));
+    if(getlocalvar("announceFail")!=NULL() && getlocalvar("announceFail")>=0)unloadsample(getlocalvar("announceFail"));
+    if(getlocalvar("victory_shun")!=NULL() && getlocalvar("victory_shun")>=0)unloadsample(getlocalvar("victory_shun"));
+    if(getlocalvar("charge_shun")!=NULL() && getlocalvar("charge_shun")>=0)unloadsample(getlocalvar("charge_shun"));
+    if(getlocalvar("charge_shiryu")!=NULL() && getlocalvar("charge_shiryu")>=0)unloadsample(getlocalvar("charge_shiryu"));
+    if(getlocalvar("charge_hyoga")!=NULL() && getlocalvar("charge_hyoga")>=0)unloadsample(getlocalvar("charge_hyoga"));
+    if(getlocalvar("charge_seiya")!=NULL() && getlocalvar("charge_seiya")>=0)unloadsample(getlocalvar("charge_seiya"));
+    if(getlocalvar("charge_ikki")!=NULL() && getlocalvar("charge_ikki")>=0)unloadsample(getlocalvar("charge_ikki"));
     if(getlocalvar("seiyaStrike")!=NULL() && getlocalvar("seiyaStrike")>=0)unloadsample(getlocalvar("seiyaStrike"));
     if(getlocalvar("shunStrike")!=NULL() && getlocalvar("shunStrike")>=0)unloadsample(getlocalvar("shunStrike"));
     if(getlocalvar("shiryuStrike")!=NULL() && getlocalvar("shiryuStrike")>=0)unloadsample(getlocalvar("shiryuStrike"));

@@ -122,7 +122,13 @@ void localizeObstacleLabel(void model)
         if(lang==6)return "…óƒ¼";
         return "Barrel";
     }
-    if(model=="colonne_taureau"){
+    if(model=="roc2c0" || model=="roc2c1"){
+        if(lang==1)return "Rocher";
+        if(lang==2)return "Roca";
+        if(lang==3)return "Rocha";
+        return "Rock";
+    }
+    if(model=="colonne_taureau" || model=="colonne_2c"){
         if(lang==1)return "Colonne";
         if(lang==2)return "Columna";
         if(lang==3)return "Coluna";
@@ -131,7 +137,7 @@ void localizeObstacleLabel(void model)
         if(lang==6)return "‡˜ƒÒ";
         return "Column";
     }
-    if(model=="statue_taureau"){
+    if(model=="statue_taureau" || model=="hoplite2c" || model=="venus2c"){
         if(lang==1)return "Statue";
         if(lang==2)return "Estatua";
         if(lang==3)return "Est€‰tua";

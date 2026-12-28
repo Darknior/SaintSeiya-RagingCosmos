@@ -79,6 +79,26 @@ void main()
             }
         }
         float scroll=openborvariant("ypos");
+        // Keep incoming guards on their own landing until the camera reaches it.
+        if(kind==openborconstant("TYPE_ENEMY")){
+            if(!getentityvar(actor,"landing_ready")){
+                if(getentityvar(actor,"landing_z")==NULL()){
+                    if(z<390)z=390;
+                    setentityvar(actor,"landing_z",z);
+                    setentityvar(actor,"landing_x",ascentBound(x,z));
+                    if(z<scroll+164)changeentityproperty(actor,"noaicontrol",1);
+                }
+                z=getentityvar(actor,"landing_z");
+                x=getentityvar(actor,"landing_x");
+                if(z<scroll+164){
+                    changeentityproperty(actor,"x",x);
+                    changeentityproperty(actor,"z",z);
+                    continue;
+                }
+                changeentityproperty(actor,"noaicontrol",0);
+                setentityvar(actor,"landing_ready",1);
+            }
+        }
         if(z<scroll+164)z=scroll+164;
         if(z>scroll+442)z=scroll+442;
         if(z>7910)z=7910;

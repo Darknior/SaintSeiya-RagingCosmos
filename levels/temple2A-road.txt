@@ -554,9 +554,9 @@ spawn4 110 190 0 # position du joueur4 (x, z, Y)
 spawn soldier2
 spawnscript data/bgs/temple2A-road/align-road-spawn.c
 alias konstantinos
-coords 920 440 0
+coords 1030 440 0
 item diamantecd
-at 120
+at 10
 
 
 spawn soldier2
@@ -564,7 +564,7 @@ spawnscript data/bgs/temple2A-road/align-road-spawn.c
 alias Teo
 coords -120 470 0
 item apple
-at 400
+at 250
 
 
 wait
@@ -574,29 +574,29 @@ at 400
 spawn soldier2
 spawnscript data/bgs/temple2A-road/align-road-spawn.c
 alias Stephan
-coords 920 400 0
+coords 1100 400 0
 item boots
-at 1000
+at 750
 
 spawn soldier2
 spawnscript data/bgs/temple2A-road/align-road-spawn.c
 alias Leander
 item cosmos-stars
 coords -120 410 0
-at 1000
+at 750
 
 spawn soldier3
 spawnscript data/bgs/temple2A-road/align-road-spawn.c
 alias Luka
 coords -120 470 0
 item helmet
-at 1000
+at 750
 
 spawn sticksoldier
 spawnscript data/bgs/temple2A-road/align-road-spawn.c
 alias Carlito
-coords 8 430
-at 1000
+coords -100 430
+at 750
 
 
 wait
@@ -606,27 +606,27 @@ spawn soldier_shield
 health 150
 spawnscript data/bgs/temple2A-road/align-road-spawn.c
 alias Chris
-coords 850 400
-at 1500
+coords 1100 400
+at 1250
 
 spawn soldier_basic
 spawnscript data/bgs/temple2A-road/align-road-spawn.c
 alias Emile
-coords 850 430
-at 1500
+coords 1100 430
+at 1250
 
 spawn soldier2
 spawnscript data/bgs/temple2A-road/align-road-spawn.c
 alias Helios
 coords -120 410 0
-at 1500
+at 1250
 
 spawn soldier3
 spawnscript data/bgs/temple2A-road/align-road-spawn.c
 alias Alexy
 coords -120 470 0
 item limaocc
-at 1500
+at 1250
 
 
 wait
@@ -638,28 +638,28 @@ spawn soldier_shield_dress
 health 150
 spawnscript data/bgs/temple2A-road/align-road-spawn.c
 alias Swan
-coords 850 400
-at 2000
+coords 1100 400
+at 1750
 
 spawn sticksoldier
 spawnscript data/bgs/temple2A-road/align-road-spawn.c
 alias Neo
-coords 8 430
+coords -100 430
 item time
-at 2000
+at 1750
 
 spawn soldier2
 spawnscript data/bgs/temple2A-road/align-road-spawn.c
 alias Greg
 coords -120 410 0
-at 2000
+at 1750
 
 spawn soldier1
 spawnscript data/bgs/temple2A-road/align-road-spawn.c
 alias Achille
 coords -120 470 0
 item cosmos-stars
-at 2000
+at 1750
 
 
 wait
@@ -669,27 +669,27 @@ at 2000
 spawn soldier3
 spawnscript data/bgs/temple2A-road/align-road-spawn.c
 alias Emilio
-coords 920 400 0
-at 2400
+coords 1100 400 0
+at 2150
 
 spawn soldier_basic
 spawnscript data/bgs/temple2A-road/align-road-spawn.c
 alias Cassandre
-coords 850 430
-at 2400
+coords 1100 430
+at 2150
 
 spawn malesoldier
 spawnscript data/bgs/temple2A-road/align-road-spawn.c
 alias Linus
-coords 8 410
-at 2400
+coords -100 410
+at 2150
 
 spawn soldier1-1
 spawnscript data/bgs/temple2A-road/align-road-spawn.c
 alias Remi
 coords -120 470 0
 item sacocd
-at 2400
+at 2150
 
 wait
 at 2400
@@ -697,23 +697,23 @@ at 2400
 spawn soldier1-1
 spawnscript data/bgs/temple2A-road/align-road-spawn.c
 alias Sebastian
-coords 920 400 0
+coords 1100 400 0
 item boots
-at 2800
+at 2550
 
 spawn soldier2
 spawnscript data/bgs/temple2A-road/align-road-spawn.c
 alias Damon
 coords -120 410 0
 item time
-at 2800
+at 2550
 
 spawn soldier1-1
 spawnscript data/bgs/temple2A-road/align-road-spawn.c
 alias Hugo
 coords -120 470 0
 item diamondff
-at 2800
+at 2550
 
 wait
 at 2800
@@ -724,21 +724,21 @@ at 2800
 spawn soldier_basic
 spawnscript data/bgs/temple2A-road/align-road-spawn.c
 alias Petros
-coords 760 335
-at 4200
+coords 1010 335
+at 3950
 
 spawn sticksoldier
 spawnscript data/bgs/temple2A-road/align-road-spawn.c
 alias Ilias
-coords 280 350
-at 4200
+coords 980 350
+at 3950
 
 spawn soldier2
 spawnscript data/bgs/temple2A-road/align-road-spawn.c
 alias Nikos
 coords -100 390
 item apple
-at 4200
+at 3950
 
 wait
 at 4200
@@ -747,21 +747,21 @@ spawn soldier_shield
 health 150
 spawnscript data/bgs/temple2A-road/align-road-spawn.c
 alias Leon
-coords 720 390
-at 5400
+coords 980 390
+at 5150
 
 spawn soldier3
 spawnscript data/bgs/temple2A-road/align-road-spawn.c
 alias Timon
-coords 800 408
-at 5400
+coords 1050 408
+at 5150
 
 spawn soldier1
 spawnscript data/bgs/temple2A-road/align-road-spawn.c
 alias Dimos
 coords -100 350
 item time
-at 5400
+at 5150
 
 wait
 at 5400
@@ -769,22 +769,22 @@ at 5400
 spawn sticksoldier
 spawnscript data/bgs/temple2A-road/align-road-spawn.c
 alias Aris
-coords 620 300
-at 6950
+coords 980 300
+at 6700
 
 spawn soldier_shield_dress
 health 150
 spawnscript data/bgs/temple2A-road/align-road-spawn.c
 alias Theron
-coords 760 335
-at 6950
+coords 1010 335
+at 6700
 
 spawn soldier3
 spawnscript data/bgs/temple2A-road/align-road-spawn.c
 alias Nereus
 coords -100 365
 item apple
-at 6950
+at 6700
 
 wait
 at 6950
@@ -799,29 +799,29 @@ spawnscript data/bgs/temple2A-road/align-road-spawn.c
 alias Enyo
 coords -120 400 0
 item 1up-silver
-at 8300
+at 7800
 
 spawn sticksoldier
 spawnscript data/bgs/temple2A-road/align-road-spawn.c
 alias Vangelis
-coords 8 430
-at 8300
+coords -100 430
+at 7800
 
 spawn soldier3
 spawnscript data/bgs/temple2A-road/align-road-spawn.c
 alias Milan
 coords -120 410 0
-at 8300
+at 7800
 
 spawn soldier3
 spawnscript data/bgs/temple2A-road/align-road-spawn.c
 alias Doryan
 coords -120 470 0
 item helmet
-at 8300
+at 7800
 
 
 wait
-at 8300
+at 8100
 
 # ----------# End of Level #---------------------------------------------------------------

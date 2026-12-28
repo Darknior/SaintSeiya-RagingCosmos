@@ -58,6 +58,10 @@ spawn       horloge-flame
 coords      1566 44
 at          0
 
+spawn colonne_2c
+coords 1250 278
+at 0
+
 spawn soldier_muscles
 alias konstantinos
 item diamantecd
@@ -85,214 +89,300 @@ at 0
 wait
 at 0
 
+spawn colonne_2c
+item apple
+coords 730 -110
+at 297
+
 spawn soldier3
 alias Anthonin
-coords 240 291
-at 747
+coords 240 -159
+at 297
 
 spawn sticksoldier
 alias Teo
 item apple
-coords 610 337
-at 747
+coords 610 -113
+at 297
+
+spawn roc2c0
+coords 175 -56
+at 297
+
+spawn venus2c
+flip 1
+coords 141 -202
+at 297
 
 wait
 at 747
 
+spawn colonne_2c
+coords 1800 -196
+at 1032
+
 spawn soldier3
 alias Stephan
-coords 1340 291
-at 1482
+coords 1340 -159
+at 1032
 
 spawn soldier2
 alias Leander
 item cosmos-stars
-coords 1710 337
-at 1482
+coords 1710 -113
+at 1032
 
 spawn soldier3
 alias Luka
 item 1up-bronze
-coords 1470 308
-at 1482
+coords 1470 -142
+at 1032
 
 spawn sticksoldier
 alias Carlito
-coords 1620 362
-at 1482
+coords 1620 -88
+at 1032
+
+spawn roc2c1
+item apple
+coords 1305 -61
+at 1032
 
 wait
 at 1482
+
+spawn colonne_2c
+item cosmos-stars
+coords 189 -96
+at 1767
 
 spawn soldier_shield
 alias Thales
-coords 240 291
-at 2217
+coords 240 -159
+at 1767
 
 spawn sticksoldier
 alias Dorian
-coords 610 337
-at 2217
+coords 610 -113
+at 1767
+
+spawn hoplite2c
+flip 0
+coords 735 -198
+at 1767
 
 wait
 at 2217
 
+spawn colonne_2c
+coords 1295 -151
+at 2502
+
 spawn soldier1
 alias Chris
-coords 1340 291
-at 2952
+coords 1340 -159
+at 2502
 
 spawn soldier_basic
 alias Emile
-coords 1710 337
-at 2952
+coords 1710 -113
+at 2502
 
 spawn soldier2
 alias Helios
-coords 1470 308
-at 2952
+coords 1470 -142
+at 2502
 
 spawn soldier3
 alias Alexy
 item limaocc
-coords 1620 362
-at 2952
+coords 1620 -88
+at 2502
+
+spawn roc2c0
+coords 1835 -192
+at 2502
 
 wait
 at 2952
 
+spawn colonne_2c
+coords 718 -172
+at 3237
+
 spawn soldier1-1
 alias Swan
-coords 240 291
-at 3687
+coords 240 -159
+at 3237
 
 spawn sticksoldier
 alias Neo
 item time
-coords 610 337
-at 3687
+coords 610 -113
+at 3237
 
 spawn soldier2
 alias Greg
-coords 370 308
-at 3687
+coords 370 -142
+at 3237
 
 spawn soldier1
 alias Achille
 item cosmos-stars
-coords 520 362
-at 3687
+coords 520 -88
+at 3237
+
+spawn roc2c1
+coords 165 -210
+at 3237
 
 wait
 at 3687
 
+spawn colonne_2c
+item time
+coords 1815 -110
+at 3972
+
 spawn soldier2
 alias Iason
-coords 1340 291
-at 4422
+coords 1340 -159
+at 3972
 
 spawn soldier_basic
 alias Lysias
-coords 1710 337
-at 4422
+coords 1710 -113
+at 3972
 
 spawn soldier3
 alias Titus
 item apple
-coords 1470 308
-at 4422
+coords 1470 -142
+at 3972
+
+spawn hoplite2c
+flip 1
+coords 1250 -68
+at 3972
 
 wait
 at 4422
 
+spawn colonne_2c
+coords 204 -196
+at 4707
+
 spawn soldier3
 alias Emilio
-coords 240 291
-at 5157
+coords 240 -159
+at 4707
 
 spawn soldier_basic
 alias Cassandre
-coords 610 337
-at 5157
+coords 610 -113
+at 4707
 
 spawn soldier1-1
 alias Linus
-coords 370 308
-at 5157
+coords 370 -142
+at 4707
 
 spawn soldier1-1
 alias Remi
 item sacocd
-coords 520 362
-at 5157
+coords 520 -88
+at 4707
+
+spawn roc2c0
+item cosmos-stars
+coords 735 -88
+at 4707
 
 wait
 at 5157
+
+spawn colonne_2c
+item apple
+coords 1280 -96
+at 5442
 
 spawn soldier1-1
 alias Sebastian
 item sacocd
-coords 1340 291
-at 5892
+coords 1340 -159
+at 5442
 
 spawn soldier2
 alias Damon
 item time
-coords 1710 337
-at 5892
+coords 1710 -113
+at 5442
 
 spawn soldier1-1
 alias Hugo
 item diamondff
-coords 1470 308
-at 5892
+coords 1470 -142
+at 5442
+
+spawn venus2c
+flip 0
+coords 1810 -185
+at 5442
 
 wait
 at 5892
 
+spawn colonne_2c
+coords 725 -151
+at 6177
+
 spawn soldier_shield_dress
 alias Kleon
-coords 240 291
-at 6627
+coords 240 -159
+at 6177
 
 spawn sticksoldier
 alias Panos
-coords 610 337
-at 6627
+coords 610 -113
+at 6177
 
 spawn soldier1
 alias Marios
 item time
-coords 370 308
-at 6627
+coords 370 -142
+at 6177
+
+spawn roc2c1
+coords 162 -60
+at 6177
 
 wait
 at 6627
 
-scrollx 1118 1118
-at 7250
-
 spawn soldier3
 alias Enyo
 item 1up-silver
-coords 1340 291
-at 7362
+coords 1340 -159
+at 6912
 
 spawn sticksoldier
 alias Vangelis
-coords 1710 337
-at 7362
+coords 1710 -113
+at 6912
 
 spawn soldier3
 alias Milan
-coords 1470 308
-at 7362
+coords 1470 -142
+at 6912
 
 spawn soldier3
 alias Doryan
 item colarcd
-coords 1620 362
-at 7362
+coords 1620 -88
+at 6912
+
+scrollx 1118 1118
+at 7250
 
 wait
 at 7362

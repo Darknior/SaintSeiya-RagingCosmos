@@ -1,0 +1,59 @@
+name roc_ground
+type none
+shadow 0
+setlayer 1
+antigravity 100
+subject_to_platform 0
+subject_to_obstacle 0
+animationscript data/scripts/player.c
+
+anim idle
+ loop 0
+ delay 5
+ offset 192 115
+ drawmethod alpha 1
+ drawmethod channel 0.75
+ drawmethod scale 0.72 0.49
+ frame data/sprites/cosmos-trial/dust0.png
+ drawmethod scale 0.74 0.50
+ frame data/sprites/cosmos-trial/dust1.png
+ drawmethod scale 0.75 0.51
+ frame data/sprites/cosmos-trial/dust2.png
+ drawmethod scale 0.77 0.52
+ frame data/sprites/cosmos-trial/dust3.png
+ drawmethod scale 0.79 0.54
+ frame data/sprites/cosmos-trial/dust4.png
+ drawmethod scale 0.80 0.55
+ frame data/sprites/cosmos-trial/dust5.png
+ drawmethod scale 0.82 0.56
+ frame data/sprites/cosmos-trial/dust6.png
+ drawmethod scale 0.84 0.57
+ frame data/sprites/cosmos-trial/dust7.png
+ drawmethod scale 0.86 0.58
+ frame data/sprites/cosmos-trial/dust8.png
+ drawmethod scale 0.87 0.59
+ frame data/sprites/cosmos-trial/dust9.png
+ drawmethod scale 0.89 0.61
+ frame data/sprites/cosmos-trial/dust10.png
+ drawmethod scale 0.91 0.62
+ frame data/sprites/cosmos-trial/dust11.png
+ drawmethod scale 0.92 0.63
+ frame data/sprites/cosmos-trial/dust12.png
+ drawmethod scale 0.94 0.64
+ frame data/sprites/cosmos-trial/dust13.png
+ drawmethod scale 0.96 0.65
+ frame data/sprites/cosmos-trial/dust14.png
+ drawmethod scale 0.97 0.66
+ frame data/sprites/cosmos-trial/dust15.png
+ drawmethod scale 0.99 0.67
+ frame data/sprites/cosmos-trial/dust16.png
+ drawmethod scale 1.01 0.69
+ frame data/sprites/cosmos-trial/dust17.png
+ drawmethod scale 1.03 0.70
+ frame data/sprites/cosmos-trial/dust18.png
+ drawmethod scale 1.04 0.71
+ frame data/sprites/cosmos-trial/dust19.png
+ drawmethod scale 1.06 0.72
+ frame data/sprites/cosmos-trial/dust20.png
+ @cmd suicide
+ frame data/sprites/cosmos-trial/dust20.png

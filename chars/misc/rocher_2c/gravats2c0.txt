@@ -1,0 +1,15 @@
+name gravats2c0
+type none
+gfxshadow 0
+remove 0
+subject_to_gravity 0
+subject_to_obstacle 0
+subject_to_platform 0
+
+shadow 0
+
+anim idle
+ loop 1
+ delay 100
+ offset 120 180
+ frame data/chars/misc/rocher_2c/frame15.png
