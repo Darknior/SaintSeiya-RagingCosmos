@@ -34,19 +34,179 @@ void poolAmbience()
     if(played>=0)setlocalvar("poolChannel",played);
 }
 
+void riverStar(int x,int y,int ms,int layer)
+{
+    int period=2150+(x*47)%2700;
+    int phase=(ms+x*137)%period;
+    if(phase>=1500)return;
+    float pulse=sin(phase*0.12);
+    int light=trunc(210*pulse*pulse);
+    if(light<3)return;
+    drawbox(x,y,1,1,layer,rgbcolor(light,light,light),1);
+    int r;
+    int reach=2+x%4;
+    for(r=1;r<=reach;r++){
+        int v=light*(reach+1-r)*(reach+1-r)/(reach*reach);
+        int color=rgbcolor(v/2,v*4/5,v);
+        drawbox(x-r,y,1,1,layer,color,1);
+        drawbox(x+r,y,1,1,layer,color,1);
+        drawbox(x,y-r,1,1,layer,color,1);
+        drawbox(x,y+r,1,1,layer,color,1);
+    }
+}
 void riverArt(int slot,void name,int x,int y,int layer)
 {
     void art=getlocalvar(slot);
     if(art==NULL()){
         void path="data/bgs/temple11C-road/"+name+".png";
-        if(slot>=6 && slot<=9)path="data/bgs/temple11B-midboss/"+name+".png";
+        if((slot>=6 && slot<=9) || slot>=18)path="data/bgs/temple11B-midboss/"+name+".png";
         if(slot==0)path="data/bgs/temple11B-midboss/deck.png";
         if(slot>=11 && slot<=16)path="data/chars/misc/splash/splash0"+(slot-8)+".png";
+        if(slot>=24)path="data/bgs/temple2A-road/fauna/bird-"+(slot-24)+".png";
+        if(slot>=30)path="data/chars/soldier_stick/"+name+".png";
         art=loadsprite(path);
         if(art==NULL())return;
         setlocalvar(slot,art);
     }
     drawsprite(art,x,y,layer);
+}
+
+
+// Both rider and boat use the same path until takeoff.
+int ferryX(int age,int left)
+{
+    int x=692-trunc((age-450)*0.245);
+    return left ? 864-x : x;
+}
+
+void riverFerry(int ms,int dy,int layer)
+{
+    void launch=getlocalvar("ferryStart");
+    if(launch==NULL())return;
+    int age=ms-launch;
+    int left=getlocalvar("ferryLeft");
+    int cx=ferryX(age,left);
+    if(cx< -120 || cx>984)return;
+    int y=294+dy+trunc(2*sin(ms*0.42));
+    changedrawmethod(NULL(),"enabled",1);
+    changedrawmethod(NULL(),"scalex",76);
+    changedrawmethod(NULL(),"scaley",76);
+    riverArt(0,"deck",cx-112,y,layer+8);
+    changedrawmethod(NULL(),"reset",1);
+    int j;
+    for(j=0;j<28;j++){
+        int phase=(ms+j*73)%450;
+        int offset=100+phase/10;
+        int py=y+10+j%31;
+        drawbox(cx+(left ? -offset : offset),py,3+j%9,1,layer+7,rgbcolor(60,125,155),1);
+        drawbox(cx+(left ? 99 : -99),py-trunc(7*sin(phase*0.4)),2,2,layer+9,rgbcolor(100,166,200),1);
+    }
+}
+
+// The combat entity waits above the playfield while the foreground sprite jumps.
+int riverBoard(void actor,int ms,int dy,int sway,int bob)
+{
+    void start=getentityvar(actor,"boarding");
+    if(start==NULL() || start<0)return 0;
+    int age=ms-start;
+    int left=getentityvar(actor,"side");
+    int kind=getentityvar(actor,"staff")*3;
+    int tx=getentityvar(actor,"deckX")+sway;
+    int tz=getentityvar(actor,"lane")+bob;
+    int paused=openborvariant("game_paused");
+    if(age>=1550){
+        if(!paused){
+            if(getentityvar(actor,"ready")==NULL()){
+                changeentityproperty(actor,"position",tx,tz,0);
+                changeentityproperty(actor,"velocity",0,0,0);
+                changeentityproperty(actor,"direction",left);
+                changeentityproperty(actor,"takeaction",NULL());
+                changeentityproperty(actor,"aiflag","jumping",0);
+                changeentityproperty(actor,"aiflag","drop",0);
+                changeentityproperty(actor,"aiflag","attacking",0);
+                changeentityproperty(actor,"animation",openborconstant("ANI_IDLE"));
+                changeentityproperty(actor,"aiflag","idling",1);
+                setentityvar(actor,"ready",1);
+            }
+            if(age>=1750){
+                changeentityproperty(actor,"noaicontrol",0);
+                setentityvar(actor,"boarding",-1);
+            }
+        }
+        return 0;
+    }
+    if(!paused){
+        changeentityproperty(actor,"velocity",0,0,0);
+        changeentityproperty(actor,"position",tx,tz,950);
+    }
+
+    if(kind && age<1170){
+        int rx=ferryX(age,left);
+        int ry=316+trunc(2*sin(ms*0.42));
+        int size=165;
+        int frame=trunc(ms/230)%2;
+        int ox=44;
+        int oy=118;
+        void label="idle"+(frame+1);
+        if(age>=450){
+            float flight=(age-450)/720.0;
+            int origin=ferryX(450,left);
+            rx=origin+trunc((tx-origin)*flight);
+            ry=trunc(316+(tz-316)*flight-125*4*flight*(1-flight));
+            size+=trunc(91*flight);
+            frame=(age<580 || age>1030) ? 2 : 3;
+            label="jump"+(frame-1);
+            ox=52;
+            oy=130;
+            if(age>=900)drawbox(tx-19,tz+dy-2,38,4,openborvariant("hole_z")+11,rgbcolor(18,9,24),6);
+        }
+        if(rx> -80 && rx<944){
+            changedrawmethod(NULL(),"enabled",1);
+            changedrawmethod(NULL(),"table",getentityproperty(actor,"colourmap"));
+            changedrawmethod(NULL(),"scalex",size);
+            changedrawmethod(NULL(),"scaley",size);
+            changedrawmethod(NULL(),"flipx",!left);
+            riverArt(30+frame,label,rx+(left ? -1 : 1)*trunc(ox*size/256),ry+dy-trunc(oy*size/256),316);
+            changedrawmethod(NULL(),"reset",1);
+        }
+        return 1;
+    }
+    if(age<0)return 1;
+    int pose=0;
+    int zoom=768;
+    int px=left ? 144 : 720;
+    int py=610;
+    int layer=openborvariant("hole_z")+156;
+    if(age<240)py+=trunc(215*(240-age)/240.0);
+    if(age>=450 && age<1170){
+        pose=1;
+        float p=(age-450)/720.0;
+        zoom=trunc(256+512*(1-p)*(1-p));
+        px+=trunc((tx-px)*p);
+        py=trunc(610+(tz-610)*p-198*4*p*(1-p));
+    }
+    if(age>=1170){
+        pose=2;
+        zoom=kind ? 200 : 192; // Match helmet and shoulder proportions to idle.
+        px=tx;
+        py=tz;
+        layer=tz;
+    }
+    if(age>=900){
+        int radius=age<1170 ? 9+(age-900)/16 : 26;
+        drawbox(tx-radius,tz+dy-2,radius*2,4,openborvariant("hole_z")+11,rgbcolor(18,9,24),6);
+    }
+    int feet=kind ? 131 : 132;
+    if(pose!=1)feet=kind ? (pose==0 ? 152 : 145) : 143;
+    int half=trunc(80*zoom/256);
+    int id=kind+pose;
+    changedrawmethod(NULL(),"enabled",1);
+    changedrawmethod(NULL(),"scalex",zoom);
+    changedrawmethod(NULL(),"scaley",zoom);
+    changedrawmethod(NULL(),"flipx",!left);
+    riverArt(18+id,"guard"+id,left ? px-half : px+half,py+dy-trunc(feet*zoom/256),layer);
+    changedrawmethod(NULL(),"reset",1);
+    return 1;
 }
 
 void riverCrew(int ms,int dy,int sway,int bob)
@@ -74,32 +234,44 @@ void riverCrew(int ms,int dy,int sway,int bob)
         float localX=oldX-previousX;
         float lane=oldZ-previousZ;
         // Reserve room for the full swell inside the engine's fixed Z bounds.
-        if(lane<354)lane=354;
+        if(lane<375)lane=375;
         if(lane>436)lane=436;
         float x=localX+sway;
         float z=lane+bob;
         if(item){
-            if(localX<124)x=124+sway;
-            if(localX>740)x=740+sway;
+            if(localX<224)x=224+sway;
+            if(localX>640)x=640+sway;
             if(x!=oldX || z!=oldZ)changeentityproperty(actor,"position",x,z,a);
             continue;
         }
         if(enemy && getentityvar(actor,"boarding")==NULL()){
-            setentityvar(actor,"boarding",ms+640);
-            setentityvar(actor,"lane",lane);
-            setentityvar(actor,"side",x<432);
             int total=getlocalvar("crew");
             if(total==NULL())total=0;
+            int order=total<2 ? total : (total-2)%3;
+            int left=x<432;
+            int distance=order==2 ? 342 : 246;
+            int start=ms+order*510;
+            if(total<2)start+=600;
+            if(getentityproperty(actor,"defaultname")=="sticksoldier"){
+                start=ms+1250;
+                setlocalvar("ferryStart",start);
+                setlocalvar("ferryLeft",left);
+            }
+            setentityvar(actor,"boarding",start);
+            setentityvar(actor,"lane",lane);
+            setentityvar(actor,"side",left);
+            setentityvar(actor,"deckX",left ? distance : 864-distance);
+            setentityvar(actor,"staff",getentityproperty(actor,"defaultname")=="sticksoldier");
+            changeentityproperty(actor,"noaicontrol",1);
             setlocalvar("crew",total+1);
             if(total==11)setlocalvar("dock",ms);
         }
-        if(enemy && getentityvar(actor,"boarding")>ms){
-            float p=1.0-(getentityvar(actor,"boarding")-ms)/640.0;
-            float offset=12+p*158;
-            changeentityproperty(actor,"position",(getentityvar(actor,"side") ? offset : 864-offset)+sway,getentityvar(actor,"lane")+bob,(1-p)*(52+255*p));
-            continue;
+        if(enemy && getentityvar(actor,"boarding")!=-1){
+            int waiting=getentityvar(actor,"ready")==NULL();
+            if(riverBoard(actor,ms,dy,sway,bob))continue;
+            if(waiting)continue;
         }
-        int edge=100-trunc((lane-350)*0.28);
+        int edge=200-trunc((lane-375)*0.28);
         if(enemy && (localX<edge || localX>864-edge) && (getentityproperty(actor,"aiflag","falling") || getentityproperty(actor,"dead")) ){
             if(getentityvar(actor,"washed")==NULL()){
                 setentityvar(actor,"washed",1);
@@ -158,7 +330,48 @@ void main()
         travel=trunc((dock+progress*(1.0-progress/10800.0))*0.095);
     }
     riverArt(1,"sky",0,dy,layer);
+    riverStar(13,8+dy,ms,layer);
+    riverStar(15,60+dy,ms,layer);
+    riverStar(41,19+dy,ms,layer);
+    riverStar(74,45+dy,ms,layer);
+    riverStar(82,85+dy,ms,layer);
+    riverStar(122,32+dy,ms,layer);
+    riverStar(133,9+dy,ms,layer);
+    riverStar(167,78+dy,ms,layer);
+    riverStar(208,47+dy,ms,layer);
+    riverStar(248,9+dy,ms,layer);
+    riverStar(272,25+dy,ms,layer);
+    riverStar(288,93+dy,ms,layer);
+    riverStar(331,47+dy,ms,layer);
+    riverStar(370,16+dy,ms,layer);
+    riverStar(382,67+dy,ms,layer);
+    riverStar(402,39+dy,ms,layer);
+    riverStar(441,68+dy,ms,layer);
+    riverStar(488,24+dy,ms,layer);
+    riverStar(497,93+dy,ms,layer);
+    riverStar(518,43+dy,ms,layer);
+    riverStar(531,5+dy,ms,layer);
+    riverStar(565,57+dy,ms,layer);
+    riverStar(565,13+dy,ms,layer);
+    riverStar(602,34+dy,ms,layer);
+    riverStar(676,11+dy,ms,layer);
+    riverStar(717,27+dy,ms,layer);
+    riverStar(727,42+dy,ms,layer);
+    riverStar(754,8+dy,ms,layer);
+    riverStar(780,64+dy,ms,layer);
+    riverStar(814,24+dy,ms,layer);
+    riverStar(831,5+dy,ms,layer);
+    riverStar(857,43+dy,ms,layer);
     for(i=0;i<4;i++)riverArt(2+i,"cloud"+i,((i*351+trunc(ms*0.013))%1250)-360,32+i*31+dy,layer+1);
+    for(i=0;i<7;i++){
+        int group=i>=4;
+        int bx=(320+group*352+i*36+trunc(ms*(0.058+group*0.014)))%1280-160;
+        int by=38+group*24+(i*17)%31+trunc(8*sin(ms*0.055+i*39))+dy;
+        if(bx<864 && bx> -25){
+            int wing=(trunc(ms*0.011)+i*2)%6;
+            riverArt(24+wing,"",bx,by,layer+1);
+        }
+    }
     // Slow ridge and faster pine-covered bank. Overlap the banks at the pine line.
     changedrawmethod(NULL(),"enabled",1);
     int band;
@@ -201,7 +414,18 @@ void main()
     int bob=trunc(motion*(2.4*sin(ms*0.29)+1.4*sin(ms*0.52)));
     int sway=trunc(motion*4*sin(ms*0.14));
     if(!openborvariant("game_paused"))riverCrew(ms,dy,sway,bob);
-    riverArt(0,"deck",53+sway,322+dy+bob,layer+9);
+    else{
+        for(i=0;i<openborvariant("ent_max");i++){
+            void guard=getentity(i);
+            if(guard!=NULL())riverBoard(guard,ms,dy,sway,bob);
+        }
+    }
+    riverFerry(ms,dy,layer);
+    changedrawmethod(NULL(),"enabled",1);
+    changedrawmethod(NULL(),"scalex",179);
+    changedrawmethod(NULL(),"scaley",179);
+    riverArt(0,"deck",167+sway,354+dy+bob,layer+9);
+    changedrawmethod(NULL(),"reset",1);
     for(i=0;i<96;i++){
         int px=(i*179+1850-trunc(ms*0.28)%920)%920-28;
         int py=291+(i*79)%197+dy;
@@ -210,12 +434,12 @@ void main()
     for(i=0;i<140;i++){
         int side=i%2;
         int phase=(ms+i*127)%540;
-        int y=(i*43)%138;
-        int edge=102-y/3-phase/10;
+        int y=(i*43)%96;
+        int edge=201-y/3-phase/10;
         int x=(side ? 864-edge : edge)+sway;
         int h=trunc((8+i%22)*sin(phase/3.0));
-        drawbox(x,336+y+dy+bob-h,1+i%3,2,layer+10,rgbcolor(120,196,233),1);
-        drawbox(x-5,337+y+dy+bob,6+i%10,2,layer+8,rgbcolor(86,144,177),1);
+        drawbox(x,363+y+dy+bob-h,1+i%3,2,layer+10,rgbcolor(120,196,233),1);
+        drawbox(x-5,364+y+dy+bob,6+i%10,2,layer+8,rgbcolor(86,144,177),1);
     }
     changedrawmethod(NULL(),"enabled",1);
     changedrawmethod(NULL(),"alpha",1);
@@ -223,14 +447,14 @@ void main()
         int spray=i%4;
         int right=i>=4;
         int foam=trunc(ms/88+i*1.7)%6;
-        int fx=92-spray*13;
-        changedrawmethod(NULL(),"scalex",105+spray*7);
-        changedrawmethod(NULL(),"scaley",76+spray*8);
-        riverArt(11+foam,"",sway+(right ? 864-fx : fx)-48,310+spray*33+dy+bob,layer+10);
+        int fx=195-spray*9;
+        changedrawmethod(NULL(),"scalex",74+spray*5);
+        changedrawmethod(NULL(),"scaley",53+spray*6);
+        riverArt(11+foam,"",sway+(right ? 864-fx : fx)-34,346+spray*23+dy+bob,layer+10);
     }
     changedrawmethod(NULL(),"reset",1);
     if(progress>0){
-        int dockX=1324-trunc(progress*0.101);
+        int dockX=1210-trunc(progress*0.101);
         changedrawmethod(NULL(),"enabled",1);
         changedrawmethod(NULL(),"flipx",1);
         riverArt(10,"quay",dockX,316+dy,layer+7);
@@ -244,7 +468,7 @@ void main()
 void ondestroy()
 {
     int i;
-    for(i=0;i<=17;i++){
+    for(i=0;i<=33;i++){
         void art=getlocalvar(i);
         if(art!=NULL())free(art);
     }
