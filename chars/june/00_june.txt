@@ -477,7 +477,7 @@ anim death
     frame    data/chars/june/fall4.png
     frame    data/chars/june/fall5.png
     frame    data/chars/june/fall6.png
-    delay    300
+    delay    150
     frame    data/chars/june/fall7.png
     drawmethod remap 2
     @cmd applyCorpsePalette 2

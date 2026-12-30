@@ -195,7 +195,7 @@ anim death
 	frame	data/chars/soldier_mud/death13.gif
 	frame	data/chars/soldier_mud/death14.gif
 	frame	data/chars/soldier_mud/death15.gif
-    delay    300
+    delay    150
 	frame	data/chars/soldier_mud/death16.gif
     drawmethod remap 2
     @cmd applyCorpsePalette 2

@@ -373,7 +373,7 @@ anim death
 	delay	300
 	frame	data/chars/soldier_fat/rialza2
 	delay	1
-    delay    300
+    delay    150
 	frame	data/chars/soldier_fat/rialza2
     drawmethod remap 2
     @cmd applyCorpsePalette 2

@@ -207,7 +207,7 @@ anim death
    offset    98 125
    frame    data/chars/soldier_shield/death1.png
    @cmd dropRandomGroundBlood
-    delay    300
+    delay    150
    frame    data/chars/soldier_shield/death.png
     drawmethod remap 2
     @cmd applyCorpsePalette 2

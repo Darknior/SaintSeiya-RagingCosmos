@@ -327,7 +327,7 @@ anim death
     @cmd dropRandomGroundBlood
     frame    data/chars/sanctuary_spearman/fall3.png
     frame    data/chars/sanctuary_spearman/fall3.png
-    delay    300
+    delay    150
     frame    data/chars/sanctuary_spearman/fall3.png
     drawmethod remap 2
     @cmd applyCorpsePalette 2

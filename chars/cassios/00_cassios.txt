@@ -247,7 +247,7 @@ anim death
     frame    data/chars/cassios/death6.png
     frame    data/chars/cassios/death7.png
     offset   146 199
-    delay    300
+    delay    150
     frame    data/chars/cassios/fall6.png
     drawmethod remap 2
     @cmd applyCorpsePalette 2

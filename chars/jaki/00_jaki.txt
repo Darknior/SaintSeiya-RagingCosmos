@@ -266,7 +266,7 @@ anim death
     frame    data/chars/jaki/death3.png
     frame    data/chars/jaki/death4.png
     offset   146 182
-    delay    300
+    delay    150
     frame    data/chars/jaki/fall6.png
     drawmethod remap 2
     @cmd applyCorpsePalette 2

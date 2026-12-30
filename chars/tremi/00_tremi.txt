@@ -455,7 +455,7 @@ anim death
      frame     data/chars/tremi/death12.png
      frame     data/chars/tremi/death13.png
      offset     84 126
-    delay    300
+    delay    150
      @cmd spawnDialog "dialog_tremi_ending" 200 100
      frame     data/chars/tremi/death14.png
     drawmethod remap 2

@@ -424,7 +424,7 @@ anim death
     frame    data/chars/marin/death3.png
     frame    data/chars/marin/death2.png
     offset   67 115
-    delay    300
+    delay    150
     frame    data/chars/marin/fall6.png
     drawmethod remap 2
     @cmd applyCorpsePalette 2

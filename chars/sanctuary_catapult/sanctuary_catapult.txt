@@ -96,7 +96,7 @@ anim death
     delay 18
     offset 100 216
     frame data/chars/sanctuary_catapult/wreck.png
-    delay    300
+    delay    150
     frame data/chars/sanctuary_catapult/down.png
     drawmethod remap 2
     @cmd applyCorpsePalette 2

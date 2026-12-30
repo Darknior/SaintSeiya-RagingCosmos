@@ -163,11 +163,12 @@ void aquariusVista(int cx,int cy,int ms)
         return;
     }
     aquariusLayer("sky",0,dy,base+1);
+    float cloudTime=ms*0.42;
     int i;
     for(i=0;i<8;i++){
         int id=i%4;
         int speed=9+id*3;
-        int x=(i*347+1580+trunc(ms*0.001*speed)-trunc(cx*0.025))%1320-375;
+        int x=(i*347+1580+trunc(cloudTime*0.001*speed)-trunc(cx*0.025))%1320-375;
         int y=26+(i*53)%121;
         if(x<864 && x> -360)aquariusLayer("cloud"+id,x,y+dy,base+2);
     }
@@ -175,7 +176,7 @@ void aquariusVista(int cx,int cy,int ms)
     // Low clouds drift in front of the peaks, behind the pool rim.
     changedrawmethod(NULL(),"alpha",1);
     for(i=0;i<4;i++){
-        int cloudX=(1630+i*337+trunc(ms*(0.022+i*0.003))-trunc(cx*0.17))%1320-375;
+        int cloudX=(1630+i*337+trunc(cloudTime*(0.022+i*0.003))-trunc(cx*0.17))%1320-375;
         int cloudY=187+(i*37)%57+dy;
         if(cloudX<864 && cloudX> -360)aquariusLayer("cloud"+i,cloudX,cloudY,base+4);
     }
@@ -241,10 +242,31 @@ void aquariusPond(int cx,int cy,int ms)
     }
 }
 
+void aquariusShore(int cy,int ms)
+{
+    int scroll=trunc(openborvariant("xpos")*1.12)-openborvariant("gfx_x_offset");
+    int depth=openborvariant("hole_z")+170;
+    if(getglobalvar("special_covers_scenery"))depth=openborvariant("hole_z")+7;
+    int i;
+    changedrawmethod(NULL(),"reset",1);
+    for(i=0;i<20;i++){
+        int x=i*468-104+(i*137)%223-scroll;
+        int kind=(i*5+2*(i/6))%6;
+        if(i==18){x=8640-scroll;kind=1;}
+        if(i==19){x=9345-scroll;kind=3;}
+        if(x< -240 || x>=864)continue;
+        int y=419+(i*7)%12-cy;
+        if(kind==4)y=415-cy;
+        if(i==0 || i==19)y=415-cy;
+        int phase=(trunc(ms/180.0)+i*3)%8;
+        aquariusLayer("shore"+(kind+6*phase),x,y,depth);
+    }
+}
+
 void releaseVista()
 {
     int i;
-    for(i=0;i<59;i++){
+    for(i=0;i<203;i++){
         void key="cloud"+i;
         if(i==4)key="sky";
         if(i==5)key="mountains";
@@ -258,6 +280,8 @@ void releaseVista()
         if(i>=38)key="poolBird"+(i-38);
         if(i>=44)key="swim"+(i-44);
         if(i>=56)key="pad"+(i-56);
+        if(i>=59)key="shaft"+(i-59);
+        if(i>=155)key="shore"+(i-155);
         void art=getlocalvar(key);
         if(art!=NULL())free(art);
         setlocalvar(key,NULL());
@@ -293,6 +317,21 @@ void main()
         }
         changedrawmethod(NULL(),"reset",1);
     }
+    // Keep beams anchored to each opening, with independent animation phases.
+    int arch;
+    for(arch=0;arch<4;arch++){
+        int beamX=0;
+        if(arch==1)beamX=1122;
+        if(arch==2)beamX=4320;
+        if(arch==3)beamX=6760;
+        beamX-=cx;
+        if(beamX<= -324 || beamX>=864)continue;
+        int localTime=ms+arch*920;
+        changedrawmethod(NULL(),"enabled",1);
+        changedrawmethod(NULL(),"alpha",1);
+        aquariusLayer("shaft"+((localTime/40)%96),beamX,-cy+trunc(5*sin(localTime*0.09375)),openborvariant("hole_z")+5);
+        changedrawmethod(NULL(),"reset",1);
+    }
     cascade(977,198,36,cx,cy,ms);
     cascade(2114,105,36,cx,cy,ms);
     cascade(2614,184,20,cx,cy,ms);
@@ -308,6 +347,7 @@ void main()
     aquariusPond(cx,cy,ms);
     drawSurfaceReflections(POOL_DEPTH);
     waterSplash(pool,cx,cy,ms);
+    aquariusShore(cy,ms);
 }
 
 void ondestroy()

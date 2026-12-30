@@ -300,7 +300,7 @@ anim death
     fshadow 0
     frame    data/chars/sanctuary_wrestler/down.png
     frame    data/chars/sanctuary_wrestler/down.png
-    delay    300
+    delay    150
     frame    data/chars/sanctuary_wrestler/down.png
     drawmethod remap 2
     @cmd applyCorpsePalette 2

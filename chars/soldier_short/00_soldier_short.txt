@@ -284,7 +284,7 @@ anim death
     frame    data/chars/soldier_short/fall6.png
     frame    data/chars/soldier_short/fall6.png
     frame    data/chars/soldier_short/fall6.png
-    delay    300
+    delay    150
     frame    data/chars/soldier_short/fall6.png
     drawmethod remap 2
     @cmd applyCorpsePalette 2

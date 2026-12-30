@@ -468,7 +468,7 @@ anim death
     frame    data/chars/asterion/death5.png
     frame    data/chars/asterion/death6.png
     frame    data/chars/asterion/death7.png
-    delay    300
+    delay    150
     frame    data/chars/asterion/death8.png
     drawmethod remap 2
     @cmd applyCorpsePalette 2

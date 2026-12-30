@@ -463,7 +463,7 @@ anim death
     frame    data/chars/sirius/death10.png
     frame    data/chars/sirius/death11.png
     frame    data/chars/sirius/death12.png
-    delay    300
+    delay    150
     frame    data/chars/sirius/death13.png
     drawmethod remap 2
     @cmd applyCorpsePalette 2
