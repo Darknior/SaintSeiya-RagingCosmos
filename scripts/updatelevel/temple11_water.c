@@ -1,5 +1,3 @@
-#import "data/scripts/library/floor_reflections.c"
-
 #define POOL_DEPTH 39
 
 void poolRing(int x,int y,int z,int phase)
@@ -39,7 +37,7 @@ void cascade(int wx,int top,int width,int cx,int cy,int ms)
 {
     int x=wx-cx;
     if(x< -70 || x>934)return;
-    int z=openborvariant("hole_z")+5;
+    int z=openborvariant("hole_z")+7;
     int bottom=322-cy;
     int i;
     void panelArt=getlocalvar("pool");
@@ -82,29 +80,9 @@ void aquariusFire(int wx,int foot,int size,int cx,int cy,int ms)
     int x=wx-cx;
     int y=foot-cy;
     if(x< -90 || x>954)return;
-    int z=openborvariant("hole_z")+5;
-    int i;
-    void panelArt=getlocalvar("pool");
+    int z=openborvariant("hole_z")+7;
     ms+=wx*13;
-// Rebuild the niche behind the baked fire from unlit masonry above it.
-    void panelArt=getlocalvar("pool");
     int big=size>60;
-    int h=big ? 102 : 60;
-    changedrawmethod(NULL(),"enabled",1);
-    // Continue the horizontal stone courses from both sides of the fire.
-    int strip=12;
-    if(wx<8000 && !big && panelArt!=NULL()){
-        if(poolClip(x-21,y-60,42,30))drawsprite(panelArt,x-1754,y-156,z);
-        if(poolClip(x-21,y-30,42,30))drawsprite(panelArt,x-1754,y-126,z);
-    }
-    if(big)
-    for(i=0;i<3;i++){
-        int dx=i*strip;
-        if(panelArt!=NULL() && poolClip(x+dx,y-h,strip,h))
-            drawsprite(panelArt,-cx+dx-3*strip,-cy,z);
-        if(panelArt!=NULL() && poolClip(x-dx-strip,y-h,strip,h))
-            drawsprite(panelArt,-cx-dx+3*strip,-cy,z);
-    }
     changedrawmethod(NULL(),"reset",1);
     changedrawmethod(NULL(),"enabled",1);
     changedrawmethod(NULL(),"alpha",1);
@@ -152,6 +130,96 @@ void aquariusLayer(void key,int x,int y,int layer)
     drawsprite(art,x,y,layer);
 }
 
+// Leave the moving vista visible through the three brazier arches.
+void arcadePiece(int cx,int cy,int layer,int left,int top,int width,int height)
+{
+    if(poolClip(left-cx,top-cy,width,height))aquariusLayer("ruins",-cx,-cy,layer);
+}
+
+void aquariusArcade(int cx,int cy,int layer)
+{
+    int center=0;
+    if(cx>810 && cx<1834)center=1754;
+    if(cx>1987 && cx<3011)center=2931;
+    if(cx>3166 && cx<4190)center=4110;
+    if(!center){
+        arcadePiece(cx,cy,layer,0,0,7830,322);
+        return;
+    }
+    int left=center-80;
+    int right=center+80;
+    arcadePiece(cx,cy,layer,0,0,left,322);
+    arcadePiece(cx,cy,layer,right,0,7830-right,322);
+    if(center==2931){
+        // Recessed arch between the two water bearers.
+        arcadePiece(cx,cy,layer,left,0,160,164);
+        int row;
+        int radius=54;
+        for(row=204;row>=164;row-=2){
+            while(radius*radius*1764>2916*(1764-(205-row)*(205-row)))radius=radius-1;
+            arcadePiece(cx,cy,layer,left,row,80-radius,2);
+            arcadePiece(cx,cy,layer,center+radius,row,80-radius,2);
+        }
+        arcadePiece(cx,cy,layer,left,206,30,18);
+        arcadePiece(cx,cy,layer,center+50,206,30,18);
+        arcadePiece(cx,cy,layer,left,224,24,80);
+        arcadePiece(cx,cy,layer,center+56,224,24,80);
+        for(row=263;row<279;row+=2){
+            int bowl=29-(row-263)*(row-263)/15;
+            arcadePiece(cx,cy,layer,center-bowl,row,bowl*2,2);
+        }
+        arcadePiece(cx,cy,layer,center-16,279,32,21);
+        arcadePiece(cx,cy,layer,center-24,300,48,4);
+        arcadePiece(cx,cy,layer,left,304,160,18);
+        return;
+    }
+    arcadePiece(cx,cy,layer,left,0,160,80);
+    int y;
+    // Trace the inner ellipse from its widest point to the crown.
+    int span=78;
+    for(y=138;y>=80;y-=2){
+        while(span*span*3600>6084*(3600-(139-y)*(139-y)))span=span-1;
+        arcadePiece(cx,cy,layer,left,y,80-span,2);
+        arcadePiece(cx,cy,layer,center+span,y,80-span,2);
+    }
+    arcadePiece(cx,cy,layer,left,140,11,30);
+    arcadePiece(cx,cy,layer,right-11,140,11,30);
+    arcadePiece(cx,cy,layer,left,170,3,140);
+    arcadePiece(cx,cy,layer,right-3,170,3,140);
+    // Keep the bowl, stem and plinth in front of the distant shore.
+    for(y=226;y<252;y+=2){
+        int half=44-(y-226)*(y-226)/30;
+        arcadePiece(cx,cy,layer,center-half,y,half*2,2);
+    }
+    arcadePiece(cx,cy,layer,center-26,252,52,15);
+    arcadePiece(cx,cy,layer,center-21,267,42,21);
+    arcadePiece(cx,cy,layer,center-29,288,58,5);
+    arcadePiece(cx,cy,layer,center-41,293,82,17);
+    arcadePiece(cx,cy,layer,left,310,160,12);
+}
+
+// Pulse over the painted stars. Keep all rays in one layer below the clouds.
+void poolStar(int x,int y,int ms,int layer)
+{
+    int period=2150+(x*47)%2700;
+    int phase=(ms+x*137)%period;
+    if(phase>=1500)return;
+    float pulse=sin(phase*0.12);
+    int light=trunc(210*pulse*pulse);
+    if(light<3)return;
+    drawbox(x,y,1,1,layer,rgbcolor(light,light,light),1);
+    int r;
+    int reach=2+x%4;
+    for(r=1;r<=reach;r++){
+        int v=light*(reach+1-r)*(reach+1-r)/(reach*reach);
+        int color=rgbcolor(v/2,v*4/5,v);
+        drawbox(x-r,y,1,1,layer,color,1);
+        drawbox(x+r,y,1,1,layer,color,1);
+        drawbox(x,y-r,1,1,layer,color,1);
+        drawbox(x,y+r,1,1,layer,color,1);
+    }
+}
+
 void aquariusVista(int cx,int cy,int ms)
 {
     int base=openborvariant("hole_z");
@@ -162,7 +230,39 @@ void aquariusVista(int cx,int cy,int ms)
         changedrawmethod(NULL(),"reset",1);
         return;
     }
-    aquariusLayer("sky",0,dy,base+1);
+    aquariusLayer("sky",0,dy,base);
+    poolStar(13,8+dy,ms,base+1);
+    poolStar(15,60+dy,ms,base+1);
+    poolStar(41,19+dy,ms,base+1);
+    poolStar(74,45+dy,ms,base+1);
+    poolStar(82,85+dy,ms,base+1);
+    poolStar(122,32+dy,ms,base+1);
+    poolStar(133,9+dy,ms,base+1);
+    poolStar(167,78+dy,ms,base+1);
+    poolStar(208,47+dy,ms,base+1);
+    poolStar(248,9+dy,ms,base+1);
+    poolStar(272,25+dy,ms,base+1);
+    poolStar(288,93+dy,ms,base+1);
+    poolStar(331,47+dy,ms,base+1);
+    poolStar(370,16+dy,ms,base+1);
+    poolStar(382,67+dy,ms,base+1);
+    poolStar(402,39+dy,ms,base+1);
+    poolStar(441,68+dy,ms,base+1);
+    poolStar(488,24+dy,ms,base+1);
+    poolStar(497,93+dy,ms,base+1);
+    poolStar(518,43+dy,ms,base+1);
+    poolStar(531,5+dy,ms,base+1);
+    poolStar(565,57+dy,ms,base+1);
+    poolStar(565,13+dy,ms,base+1);
+    poolStar(602,34+dy,ms,base+1);
+    poolStar(676,11+dy,ms,base+1);
+    poolStar(717,27+dy,ms,base+1);
+    poolStar(727,42+dy,ms,base+1);
+    poolStar(754,8+dy,ms,base+1);
+    poolStar(780,64+dy,ms,base+1);
+    poolStar(814,24+dy,ms,base+1);
+    poolStar(831,5+dy,ms,base+1);
+    poolStar(857,43+dy,ms,base+1);
     float cloudTime=ms*0.42;
     int i;
     for(i=0;i<8;i++){
@@ -196,21 +296,21 @@ void aquariusVista(int cx,int cy,int ms)
             if(birdArt!=NULL())drawsprite(birdArt,bx,by,base+4);
         }
     }
-    // The stone rim follows the pool, behind the colonnade.
+    // Keep the rim strictly above low clouds and below the colonnade.
     for(i=0;i<11;i++){
         int rimX=i*850-140-cx;
-        if(rimX<864 && rimX> -900)aquariusLayer("bank",rimX,235-cy,base+4);
+        if(rimX<864 && rimX> -900)aquariusLayer("bank",rimX,235-cy,base+5);
     }
-    if(poolClip(-cx,-cy,7830,322))aquariusLayer("ruins",-cx,-cy,base+4);
+    aquariusArcade(cx,cy,base+6);
     // Offset only the isolated leaves, with separate gusts along the gallery.
     int block=trunc(cx/216);
     for(i=block;i<=block+4;i++){
         int sway=trunc(1.48*sin(ms*0.19+i*46)+0.38*sin(ms*0.31+i*25));
         if(sway && poolClip(i*216-cx,-cy,216,322))
-            aquariusLayer("ivy",sway-cx,-cy,base+4);
+            aquariusLayer("ivy",sway-cx,-cy,base+7);
     }
     if(cx>7156 && poolClip(8020-cx,12-cy,620,310))
-        aquariusLayer("rotunda",8020-cx,12-cy,base+4);
+        aquariusLayer("rotunda",8020-cx,12-cy,base+6);
     changedrawmethod(NULL(),"reset",1);
 }
 
@@ -242,13 +342,33 @@ void aquariusPond(int cx,int cy,int ms)
     }
 }
 
-void aquariusShore(int cy,int ms)
+void aquariusShore(int cx,int cy,int ms)
 {
     int scroll=trunc(openborvariant("xpos")*1.12)-openborvariant("gfx_x_offset");
     int depth=openborvariant("hole_z")+170;
     if(getglobalvar("special_covers_scenery"))depth=openborvariant("hole_z")+7;
     int i;
     changedrawmethod(NULL(),"reset",1);
+    if(cx>3136 && cx<4640){
+        changedrawmethod(NULL(),"enabled",1);
+        int row;
+        for(row=0;row<88;row+=4){
+            int inset=(88-row)*3/4;
+            if(poolClip(4000+inset-cx,408+row-cy,640-2*inset,4))
+                aquariusLayer("bank",3870-cx,408-cy,depth-1);
+        }
+        changedrawmethod(NULL(),"reset",1);
+    }
+    if(cx>7166)aquariusLayer("bank",8030-cx,409-cy,depth-1);
+    if(scroll<570){
+        int wind=trunc(ms/180.0)%8;
+        // Keep the taller rock ridge anchored to the lip of the landing.
+        int rim=trunc(openborvariant("xpos"))-openborvariant("gfx_x_offset");
+        aquariusLayer("bank",-499-rim,382-cy,depth-1);
+        aquariusLayer("shore"+(5+wind*6),262-rim,408-cy,depth);
+        aquariusLayer("shore"+(1+wind*6),57-scroll,414-cy,depth+1);
+        aquariusLayer("shore"+(4+wind*6),178-scroll,421-cy,depth+2);
+    }
     for(i=0;i<20;i++){
         int x=i*468-104+(i*137)%223-scroll;
         int kind=(i*5+2*(i/6))%6;
@@ -259,14 +379,14 @@ void aquariusShore(int cy,int ms)
         if(kind==4)y=415-cy;
         if(i==0 || i==19)y=415-cy;
         int phase=(trunc(ms/180.0)+i*3)%8;
-        aquariusLayer("shore"+(kind+6*phase),x,y,depth);
+        aquariusLayer("shore"+(kind+6*phase),x,y,depth+3);
     }
 }
 
 void releaseVista()
 {
     int i;
-    for(i=0;i<203;i++){
+    for(i=0;i<205;i++){
         void key="cloud"+i;
         if(i==4)key="sky";
         if(i==5)key="mountains";
@@ -282,6 +402,8 @@ void releaseVista()
         if(i>=56)key="pad"+(i-56);
         if(i>=59)key="shaft"+(i-59);
         if(i>=155)key="shore"+(i-155);
+        if(i==203)key="quay";
+        if(i==204)key="quayWet";
         void art=getlocalvar(key);
         if(art!=NULL())free(art);
         setlocalvar(key,NULL());
@@ -289,9 +411,51 @@ void releaseVista()
 }
 
 
+// Join the two dry halves at world x=4320. The waterline stays outside the join.
+void middleQuay(int cx,int cy)
+{
+    if(cx<3006 || cx>=4770)return;
+    int side;
+    int layer=openborvariant("hole_z")+8;
+    for(side=0;side<2;side++){
+        int origin=(side ? 4170 : 4470)-cx;
+        changedrawmethod(NULL(),"enabled",1);
+        if(poolClip(3870+450*side-cx,322-cy,450,186)){
+            changedrawmethod(NULL(),"flipx",1-side);
+            aquariusLayer("quay",origin,322-cy,layer);
+            changedrawmethod(NULL(),"alpha",6);
+            aquariusLayer("quayWet",origin,322-cy,layer+1);
+        }
+        changedrawmethod(NULL(),"reset",1);
+    }
+}
+
+void poolAmbience()
+{
+    int volume=(openborvariant("effectvol")*595+500)/1000;
+    void channel=getlocalvar("poolChannel");
+    if(channel!=NULL()){
+        if(isactivesample(channel)){
+            if(volume>0)return;
+            stopchannel(channel);
+        }
+        setlocalvar("poolChannel",NULL());
+    }
+    if(volume<=0)return;
+    void sample=getlocalvar("poolSample");
+    if(sample==NULL()){
+        sample=loadsample("data/bgs/temple11C-road/ambiance-aquatique.wav");
+        setlocalvar("poolSample",sample);
+    }
+    if(sample<0)return;
+    int played=playsample(sample,1,volume,volume,100,1);
+    if(played>=0)setlocalvar("poolChannel",played);
+}
+
 void main()
 {
     if(openborvariant("game_paused"))return;
+    poolAmbience();
     int now=openborvariant("elapsed_time");
     int ms=trunc(now*1000.0/openborvariant("game_speed"));
     int cx=trunc(openborvariant("xpos"))-openborvariant("gfx_x_offset");
@@ -326,10 +490,10 @@ void main()
         if(arch==3)beamX=6760;
         beamX-=cx;
         if(beamX<= -324 || beamX>=864)continue;
-        int localTime=ms+arch*920;
+        int localTime=ms/2+arch*920;
         changedrawmethod(NULL(),"enabled",1);
         changedrawmethod(NULL(),"alpha",1);
-        aquariusLayer("shaft"+((localTime/40)%96),beamX,-cy+trunc(5*sin(localTime*0.09375)),openborvariant("hole_z")+5);
+        aquariusLayer("shaft"+((localTime/40)%96),beamX,-cy+trunc(5*sin(localTime*0.09375)),openborvariant("hole_z")+7);
         changedrawmethod(NULL(),"reset",1);
     }
     cascade(977,198,36,cx,cy,ms);
@@ -345,15 +509,43 @@ void main()
     aquariusFire(8115,266,51,cx,cy,ms);
     aquariusFire(8545,266,51,cx,cy,ms);
     aquariusPond(cx,cy,ms);
-    drawSurfaceReflections(POOL_DEPTH);
+    middleQuay(cx,cy);
+    if(cx<600)aquariusLayer("quay",-cx,322-cy,openborvariant("hole_z")+8);
+    if(cx<600){
+        changedrawmethod(NULL(),"enabled",1);
+        changedrawmethod(NULL(),"alpha",6);
+        aquariusLayer("quayWet",-cx,322-cy,openborvariant("hole_z")+8);
+        changedrawmethod(NULL(),"reset",1);
+    }
+    // Mirror the entry steps at the rotunda and extend the paving to the right.
+    if(cx>6976){
+        int edge=8440-cx;
+        int deck=openborvariant("hole_z")+8;
+        changedrawmethod(NULL(),"enabled",1);
+        changedrawmethod(NULL(),"flipx",1);
+        aquariusLayer("quay",edge,322-cy,deck);
+        changedrawmethod(NULL(),"alpha",6);
+        aquariusLayer("quayWet",edge,322-cy,deck+1);
+        changedrawmethod(NULL(),"reset",1);
+        changedrawmethod(NULL(),"enabled",1);
+        if(poolClip(edge,322-cy,200,186))aquariusLayer("quay",edge,322-cy,deck);
+        changedrawmethod(NULL(),"reset",1);
+    }
+
     waterSplash(pool,cx,cy,ms);
-    aquariusShore(cy,ms);
+    aquariusShore(cx,cy,ms);
 }
 
 void ondestroy()
 {
+    void channel=getlocalvar("poolChannel");
+    void sample=getlocalvar("poolSample");
+    if(channel!=NULL()){
+        if(isactivesample(channel))stopchannel(channel);
+    }
+    if(sample!=NULL() && sample>=0)unloadsample(sample);
     releaseVista();
-    freeFloorReflections();
+
     if(getlocalvar("pool")!=NULL())free(getlocalvar("pool"));
 }
 
@@ -380,6 +572,86 @@ void wake(void actor,int cx,int cy,int ms)
     }
 }
 
+// Cross one riser before OpenBOR triggers walkoff on the downward edge.
+void quayStep(void actor,int type,int x,int z)
+{
+    if(x<330 || (x>560 && x<3880) || (x>4125 && x<4515) || (x>4760 && x<7840) || x>8100 || getentityproperty(actor,"dead") || getentityproperty(actor,"attacking"))return;
+    float a=getentityproperty(actor,"a");
+    if(a>getentityproperty(actor,"base")+1)return;
+    int dx=0;
+    int dz=0;
+    if(type==openborconstant("TYPE_PLAYER")){
+        int slot=getentityproperty(actor,"playerindex");
+        if(playerkeys(slot,0,"moveleft"))dx=-4;
+        if(playerkeys(slot,0,"moveup"))dz=-3;
+        if(playerkeys(slot,0,"moveright"))dx=4;
+        if(playerkeys(slot,0,"movedown"))dz=3;
+    }else{
+        if(getentityproperty(actor,"xdir")<0)dx=-4;
+        if(getentityproperty(actor,"zdir")<0)dz=-3;
+        if(getentityproperty(actor,"xdir")>0)dx=4;
+        if(getentityproperty(actor,"zdir")>0)dz=3;
+    }
+    if(!dx && !dz)return;
+    if(z+dz<385 || z+dz>484)dz=0;
+    int next=checkwall(x+dx,z+dz);
+    if(next!=a && next>=a-6 && next<=a+6){
+        changeentityproperty(actor,"position",x+dx,z+dz,next);
+        changeentityproperty(actor,"base",next);
+    }
+}
+
+// Mirror the visible part of each fighter around the surface, not the feet.
+void poolShadowAndMirror(void actor,int sx,int sy,int ms)
+{
+    if(!getentityproperty(actor,"gfxshadow") || getentityproperty(actor,"blink"))return;
+    void art=getentityproperty(actor,"sprite");
+    if(art==NULL())return;
+    int face=!getentityproperty(actor,"direction");
+    int scale=174;
+    int width=256;
+    if(getdrawmethod(actor,"enabled")){
+        face=face!=(getdrawmethod(actor,"flipx")!=0);
+        scale=trunc(scale*getdrawmethod(actor,"scaley")/256);
+        width=getdrawmethod(actor,"scalex");
+    }
+    if(scale<=0 || width<=0)return;
+    // The stone overlays sit above the native OpenBOR shadow layer.
+    int ground=trunc(getentityproperty(actor,"base"));
+    if(ground>=POOL_DEPTH){
+        int lift=trunc(getentityproperty(actor,"a"))-ground;
+        changedrawmethod(NULL(),"reset",1);
+        changedrawmethod(NULL(),"enabled",1);
+        changedrawmethod(NULL(),"flipx",face);
+        changedrawmethod(NULL(),"scalex",width);
+        changedrawmethod(NULL(),"flipy",1);
+        changedrawmethod(NULL(),"scaley",trunc(scale*0.26));
+        changedrawmethod(NULL(),"shiftx",face ? -180 : 180);
+        changedrawmethod(NULL(),"fillcolor",rgbcolor(8,7,30));
+        changedrawmethod(NULL(),"alpha",6);
+        drawsprite(art,sx-lift/8,sy-ground+lift/6,openborvariant("hole_z")+10);
+        changedrawmethod(NULL(),"reset",1);
+        return;
+    }
+    int surface=sy-POOL_DEPTH;
+    int origin=surface+trunc((getentityproperty(actor,"a")-POOL_DEPTH)*scale/256);
+    int layer=openborvariant("hole_z")+4;
+    changedrawmethod(NULL(),"reset",1);
+    changedrawmethod(NULL(),"enabled",1);
+    changedrawmethod(NULL(),"table",getentityproperty(actor,"colourmap"));
+    changedrawmethod(NULL(),"flipx",face);
+    changedrawmethod(NULL(),"flipy",1);
+    changedrawmethod(NULL(),"scalex",width);
+    changedrawmethod(NULL(),"scaley",scale);
+    changedrawmethod(NULL(),"alpha",6);
+    int row;
+    for(row=0;row<120 && surface+row<486;row+=4){
+        int shift=trunc((1.5+row*0.045)*sin(ms*0.21+row*15+sx));
+        if(poolClip(0,surface+row,864,4))drawsprite(art,sx+shift,origin,layer);
+    }
+    changedrawmethod(NULL(),"reset",1);
+}
+
 void waterSplash(void pool,int cx,int cy,int ms)
 {
     int i;
@@ -394,7 +666,9 @@ void waterSplash(void pool,int cx,int cy,int ms)
         int sx=wx-cx;
         int sy=wz-cy;
         if(sx< -100 || sx>964)continue;
-        int high=getentityproperty(actor,"a")>POOL_DEPTH;
+        quayStep(actor,type,wx,wz);
+        int high=getentityproperty(actor,"a")>=POOL_DEPTH;
+        poolShadowAndMirror(actor,sx,sy,ms);
         int landing=!high && getentityvar(actor,"poolAir")==1;
         setentityvar(actor,"poolAir",high);
         void lastX=getentityvar(actor,"poolLastX");
@@ -402,11 +676,17 @@ void waterSplash(void pool,int cx,int cy,int ms)
         setentityvar(actor,"poolLastX",wx);
         setentityvar(actor,"poolLastZ",wz);
         if(!high){
-            if(pool!=NULL()){
+            if(pool!=NULL() && wx>493){
                 changedrawmethod(NULL(),"reset",1);
                 changedrawmethod(NULL(),"enabled",1);
                 changedrawmethod(NULL(),"alpha",6);
-                if(poolClip(sx-51,sy-POOL_DEPTH,102,POOL_DEPTH+5))drawsprite(pool,-cx,-cy,wz+2);
+                int start=sx-51;
+                if(start<552-cx)start=552-cx;
+                int endX=sx+51;
+                if(wx<4320 && endX>3918-cx)endX=3918-cx;
+                if(wx>=4320 && start<4722-cx)start=4722-cx;
+                if(endX>7888-cx)endX=7888-cx;
+                if(poolClip(start,sy-POOL_DEPTH,endX-start,POOL_DEPTH+5))drawsprite(pool,-cx,-cy,wz+2);
                 changedrawmethod(NULL(),"reset",1);
             }
             // Add refracted blue light only inside the submerged sprite silhouette.
@@ -454,6 +734,7 @@ void spawnWeakSplash(void entity)
 	float x	= getentityproperty(entity, "x");
 	float y = POOL_DEPTH;
 	float z	= getentityproperty(entity, "z");
+    if(checkwall(x,z) >= POOL_DEPTH)return;
 
 	clearspawnentry();
 	setspawnentry("name", "splash");
@@ -479,6 +760,7 @@ void spawnStrongSplash(void entity)
 	float x	= getentityproperty(entity, "x");
 	float y = POOL_DEPTH;
 	float z	= getentityproperty(entity, "z");
+    if(checkwall(x,z) >= POOL_DEPTH)return;
 
 	clearspawnentry();
 	setspawnentry("name", "splash");
