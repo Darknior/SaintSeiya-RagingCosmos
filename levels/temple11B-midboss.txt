@@ -1,117 +1,96 @@
 noslow 1
-loadingbg		data/sprites/loading/loading_temple8.png 1 -51 405 460 999 999 0
-
-music		data/music/Cascade-Gelee.ogg
-
-panel		data/bgs/temple8C-road/temple8C-road.png 
-frontpanel  data/bgs/temple8C-road/layer1.png 
-background  	data/bgs/temple8C-road/background.png		1 1 0 0 0 0 1 1 1 0
-bglayer data/bgs/temple8C-road/clouds-back.png 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 0.4 0
-bglayer data/bgs/temple8C-road/clouds-back-scroll-1.png 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 0.4 0
-bglayer data/bgs/temple8C-road/clouds-back-scroll-2.png 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 0.4 0
-bglayer data/bgs/temple8C-road/clouds-back-scroll-3.png 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 0.4 0
-bglayer  	data/bgs/temple8C-road/sun.png		 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2
-bglayer     data/bgs/temple8C-road/temple5-mountains.png   	0.8 1 0 0 0 0 1 1 1 0
-bglayer     data/bgs/temple8C-road/temple5-temple.png  	0.5 1 0 0 0 0 1 9999 1 0
-fglayer data/bgs/temple8C-road/clouds-front.png -5000 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
-fglayer data/bgs/temple8C-road/clouds-front-scroll-1.png -5000 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
-fglayer data/bgs/temple8C-road/clouds-front-scroll-2.png -5000 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
-fglayer data/bgs/temple8C-road/clouds-front-scroll-3.png -5000 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
-fglayer data/bgs/temple8C-road/clouds-road.png -25 1 0 0 -484 0 0 -1 -1 1 1 0 0 0 0 1 0
-fglayer data/bgs/temple8C-road/clouds-road-scroll-1.png -25 1 0 0 -484 0 0 -1 -1 1 1 0 0 0 0 1 0
-fglayer data/bgs/temple8C-road/clouds-road-scroll-2.png -25 1 0 0 -484 0 0 -1 -1 1 1 0 0 0 0 1 0
-fglayer data/bgs/temple8C-road/clouds-road-scroll-3.png -25 1 0 0 -484 0 0 -1 -1 1 1 0 0 0 0 1 0
-bgspeed 1 0
-
-light        256 -44
-at        0
-shadowalpha 6
-shadowopacity 0
-direction right
-
+loadingbg data/sprites/loading/loading_temple11.png 1 -51 405 460 999 999 0
+music data/music/Cascade-Gelee.ogg
+background data/bgs/temple11C-road/empty.png
+panel data/bgs/temple11B-midboss/panel.png
+order a
+direction both
 settime 99
 noreset 2
 cameratype 1
+light 256 -44
+at 0
+shadowalpha 6
+shadowopacity 80
+updatedscript data/scripts/updatelevel/rapids11.c
 
-order	a
+spawn1 305 40 0
+spawn2 380 65 0
+spawn3 450 20 0
+spawn4 524 45 0
 
+spawn horloge-segment
+coords 411 89
+at 0
 
-# Camus freezes the road to Aquarius. Break through the icy patrols.
-spawn1 50 25 0
-spawn2 90 40 0
-spawn3 120 55 0
-spawn4 150 70 0
+spawn horloge-verseau
+coords 411 89
+at 0
 
-wait
+spawn horloge-flame
+coords 430 44
+at 0
+
+group 2 2
 at 0
 
 spawn malesoldier
-coords 850 405 0
+coords 28 376 0
 item apple
 at 0
 
 spawn sticksoldier
-coords 860 455 0
+coords 836 416 0
 item cosmos-stars
 at 0
 
-wait
-at 600
+group 3 3
+at 0
 
 spawn malesoldier
-coords 8 405 0
-at 600
+coords 28 390 0
+at 0
 
 spawn sticksoldier
-coords 860 455 0
-at 600
+coords 836 369 0
+at 0
 
 spawn malesoldier
-coords 850 465 0
-at 600
-
-wait
-at 1933
+coords 28 430 0
+at 0
 
 spawn malesoldier
-coords 8 405 0
-at 1933
+coords 836 376 0
+at 0
 
 spawn sticksoldier
-coords 860 455 0
-at 1933
+coords 28 416 0
+at 0
 
 spawn malesoldier
-coords 850 465 0
-at 1933
-
-wait
-at 3267
+coords 836 390 0
+at 0
 
 spawn malesoldier
-coords 8 405 0
-at 3267
+coords 28 369 0
+at 0
 
 spawn sticksoldier
-coords 860 455 0
-at 3267
+coords 836 430 0
+at 0
 
 spawn malesoldier
-coords 850 465 0
-at 3267
-
-wait
-at 4600
+coords 28 376 0
+at 0
 
 spawn malesoldier
-coords 8 405 0
-at 4600
+coords 836 416 0
+at 0
 
 spawn sticksoldier
-coords 860 455 0
-at 4600
+coords 28 390 0
+at 0
 
 spawn malesoldier
-coords 850 465 0
-at 4600
-
+coords 836 369 0
+at 0

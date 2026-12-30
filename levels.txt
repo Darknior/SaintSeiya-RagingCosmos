@@ -279,7 +279,7 @@ next
 branch      temple11
 z           325 484
 file        data/levels/temple11A-road.txt
-z           390 480
+z           350 440
 file        data/levels/temple11B-midboss.txt
 z           385 484
 file        data/levels/temple11C-road.txt
@@ -1022,4 +1022,20 @@ z 394 410
 file data/levels/cosmos-trial.txt
 branch trial_end
 scene data/scenes/story-transition.txt
+end
+
+set         11B_Raft-Hyoga
+maxplayers  4
+lives       3
+credits     10
+cansave     2
+disablehof  0
+typemp      1
+custfade	100
+skipselect  Hyoga
+branch      temple11
+z           350 440
+file        data/levels/temple11B-midboss.txt
+branch      gameover
+scene       data/scenes/gameover.txt
 end

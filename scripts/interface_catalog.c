@@ -136,6 +136,7 @@ int levelCount(int mode,int row)
  if(mode==30) return 1;
  if(mode==31) return 1;
  if(mode==32) return 1;
+ if(mode==45) return 1;
  if(mode==33) return 1;
  if(mode==34) return 1;
  if(mode==35) return 1;
@@ -286,6 +287,9 @@ int levelEntry(int mode,int row)
   if(row==0) return 1;
  }
  if(mode==32){
+  if(row==0) return 1;
+ }
+ if(mode==45){
   if(row==0) return 1;
  }
  if(mode==33){
@@ -454,6 +458,9 @@ void levelLabel(int mode,int row)
  if(mode==32){
   if(row==0) return "Temple 11A - Road";
  }
+ if(mode==45){
+  if(row==0) return "Temple 11B - Raft";
+ }
  if(mode==33){
   if(row==0) return "Temple 11C - Road";
  }
@@ -619,6 +626,9 @@ void levelPath(int mode,int row)
  }
  if(mode==32){
   if(row==0) return "data/levels/temple11A-road.txt";
+ }
+ if(mode==45){
+  if(row==0) return "data/levels/temple11B-midboss.txt";
  }
  if(mode==33){
   if(row==0) return "data/levels/temple11C-road.txt";

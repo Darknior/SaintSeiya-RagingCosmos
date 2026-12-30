@@ -54,7 +54,7 @@ void main()
     }
 	
 	//WORKS ONLY IN THE BRANCHES BELOW
-	if(branch == "temple11"){
+	if(branch == "temple11" && get_level_property(NULL(),openborconstant("LEVEL_PROPERTY_NAME")) != "data/levels/temple11B-midboss.txt"){
 
 		//THESE ENTITIES WILL BE ERASED COMPLETELY
 		if(	name == "dash_dust"		||

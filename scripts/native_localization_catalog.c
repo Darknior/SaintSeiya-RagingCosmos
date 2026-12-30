@@ -137,6 +137,15 @@ void nativeText(void text){if(text==NULL())return "";int n=getglobalvar("ui_lang
   if(n==5)return "€®€Å€µ€Á 11A - €¨€È€Ç€Ñ";
   if(n==6)return "‡¢†¦ 11A - ‰–ñ";
  }
+ if(text=="11B_Raft-Hyoga"){
+  if(n==0)return "Temple 11B - Raft";
+  if(n==1)return "Temple 11B - Radeau";
+  if(n==2)return "Templo 11B - Balsa";
+  if(n==3)return "Templo 11B - Jangada";
+  if(n==4)return "‡¢†¦ 11B - ‰–ˆî";
+  if(n==5)return "€®€Å€µ€Á 11B - €¨€È€Ç€Ñ";
+  if(n==6)return "‡¢†¦ 11B - ‰–ñ";
+ }
  if(text=="11C_Road-Hyoga"){
   if(n==0)return "Temple 11C - Road";
   if(n==1)return "Temple 11C - Chemin";

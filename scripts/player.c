@@ -315,7 +315,7 @@ void quake(void type, float intensity, float delay, float duration)
 
 void runSplash()
 {
-  if(openborvariant("current_branch") == "temple11"){
+  if(openborvariant("current_branch") == "temple11" && get_level_property(NULL(),openborconstant("LEVEL_PROPERTY_NAME")) != "data/levels/temple11B-midboss.txt"){
     spawnStrongSplash(getlocalvar("self"));
   }
 }
