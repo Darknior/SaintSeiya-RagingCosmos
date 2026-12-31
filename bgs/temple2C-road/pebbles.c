@@ -3,8 +3,66 @@
 #import "data/bgs/temple2C-road/bounds.c"
 #import "data/scripts/library/ground_pebbles.c"
 
+void drawLeap(int age,int tx,int tz,int depth,int kind)
+{
+    int left=tx<432;
+    int pose=0;
+    int zoom=768;
+    int px=left ? 144 : 720;
+    int py=610;
+    int layer=depth+500;
+    if(age<240)py+=trunc(215*(240-age)/240.0);
+    if(age>=450 && age<1170){
+        pose=1;
+        float p=(age-450)/720.0;
+        zoom=trunc(256+512*(1-p)*(1-p));
+        px+=trunc((tx-px)*p);
+        py=trunc(610+(tz-610)*p-132*4*p*(1-p));
+    }
+    if(age>=1170){
+        pose=2;
+        zoom=kind ? 200 : 192; // Match helmet and shoulder proportions to idle.
+        px=tx;
+        py=tz;
+        layer=depth;
+    }
+    if(age>=900){
+        int radius=age<1170 ? 9+(age-900)/16 : 26;
+        drawbox(tx-radius,tz-2,radius*2,4,depth-1,rgbcolor(18,9,24),6);
+    }
+    int feet=kind ? 131 : 132;
+    if(pose!=1)feet=kind ? (pose==0 ? 152 : 145) : 143;
+    int half=trunc(80*zoom/256);
+    int id=kind+pose;
+    void key="leapSprite"+id;
+    void art=getlocalvar(key);
+    if(art==NULL()){
+        art=loadsprite("data/bgs/temple11B-midboss/guard"+id+".png");
+        if(art==NULL())return;
+        setlocalvar(key,art);
+    }
+    changedrawmethod(NULL(),"enabled",1);
+    changedrawmethod(NULL(),"scalex",zoom);
+    changedrawmethod(NULL(),"scaley",zoom);
+    changedrawmethod(NULL(),"flipx",!left);
+    drawsprite(art,left ? px-half : px+half,py-trunc(feet*zoom/256),layer);
+    changedrawmethod(NULL(),"reset",1);
+}
+
 void main()
 {
+    int ms=trunc(openborvariant("elapsed_time")*1000.0/openborvariant("game_speed"));
+    int j;
+    for(j=0;j<openborvariant("ent_max");j++){
+        void guard=getentity(j);
+        if(guard==NULL() || getentityproperty(guard,"type")!=openborconstant("TYPE_ENEMY"))continue;
+        void start=getentityvar(guard,"leapStart");
+        if(start==NULL() || ms<start || ms-start>=1550)continue;
+        int depth=trunc(getentityproperty(guard,"z"));
+        int tx=trunc(getentityproperty(guard,"x")-openborvariant("xpos"))+openborvariant("gfx_x_offset");
+        int tz=depth-trunc(openborvariant("ypos"))+openborvariant("gfx_y_offset");
+        drawLeap(ms-start,tx,tz,depth,getentityvar(guard,"leapArt")-1);
+    }
     if(openborvariant("game_paused"))return;
     int now=openborvariant("elapsed_time");
     int shake=openborvariant("gfx_y_offset");
@@ -60,6 +118,11 @@ void main()
 
 void ondestroy()
 {
+    int j;
+    for(j=0;j<6;j++){
+        void art=getlocalvar("leapSprite"+j);
+        if(art!=NULL())free(art);
+    }
     freePlateauFauna();
     freeAscentGrass();
     freeGroundPebbles();

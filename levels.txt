@@ -93,6 +93,8 @@ select data/select-all.txt
 
 z           330 464
 file        data/levels/temple1.txt
+next
+scene data/scenes/story-transition.txt
 end
 
 ##-----------------------------------------------------
@@ -131,16 +133,20 @@ next
 branch      trial1
 z           394 410
 file        data/levels/cosmos-trial.txt
+next
 
 #-- Temple 2 Taurus (Aldébaran du Taureau) --
 
 branch      temple2
 z           230 484
 file        data/levels/temple2A-road.txt
+next
 z           420 484
 file        data/levels/temple2B-midboss.txt
+next
 z           100 7999
 file        data/levels/temple2C-road.txt
+next
 branch      temple2BOSS
 z           378 484
 file        data/levels/temple2D-boss.txt
@@ -152,10 +158,13 @@ next
 branch      temple3
 z           320 444
 file        data/levels/temple3A-road.txt
+next
 z           420 484
 file        data/levels/temple3B-midboss.txt
+next
 z           378 484
 file        data/levels/temple3C-road.txt
+next
 branch      temple3BOSS
 z           378 484
 scene       data/scenes/story-transition.txt
@@ -166,6 +175,7 @@ next
 branch      trial2
 z           394 410
 file        data/levels/cosmos-trial.txt
+next
 
 #-- Temple 4 Cancer (Deathmask du Cancer) --
 
@@ -173,10 +183,13 @@ file        data/levels/cosmos-trial.txt
 branch      temple4
 z           378 484
 file        data/levels/temple4A-road.txt
+next
 z           420 484
 file        data/levels/temple4B-midboss.txt
+next
 z           378 484
 file        data/levels/temple4C-road.txt
+next
 branch      temple4BOSS
 z           378 484
 file        data/levels/temple4D-boss.txt
@@ -188,10 +201,13 @@ next
 branch      temple5
 z           378 484
 file        data/levels/temple5A-road.txt
+next
 z           420 484
 file        data/levels/temple5B-midboss.txt
+next
 z           378 484
 file        data/levels/temple5C-road.txt
+next
 branch      temple5BOSS
 z           378 484
 scene       data/scenes/story-transition.txt
@@ -202,6 +218,7 @@ next
 branch      trial3
 z           394 410
 file        data/levels/cosmos-trial.txt
+next
 
 #-- Temple 6 Virgo (Shaka de la Vierge) --
 
@@ -209,10 +226,13 @@ file        data/levels/cosmos-trial.txt
 branch      temple6
 z           190 710
 file        data/levels/temple6A-road.txt
+next
 z           390 484
 file        data/levels/temple6B-midboss.txt
+next
 z           250 484
 file        data/levels/temple6C-road.txt
+next
 branch      temple6BOSS
 z           390 484
 file        data/levels/temple6D-boss.txt
@@ -230,6 +250,7 @@ scene       data/scenes/story-transition.txt
 branch      trial4
 z           394 410
 file        data/levels/cosmos-trial.txt
+next
 
 #-- Temple 8 Scorpius (Milo du Scorpion) --
 
@@ -237,10 +258,13 @@ file        data/levels/cosmos-trial.txt
 branch      temple8
 z           620 790
 file        data/levels/temple8A-road.txt
+next
 z           620 790
 file        data/levels/temple8B-midboss.txt
+next
 z           390 484
 file        data/levels/temple8C-road.txt
+next
 branch      temple8BOSS
 z           378 484
 file        data/levels/temple8D-boss.txt
@@ -257,6 +281,7 @@ next
 branch      trial5
 z           394 410
 file        data/levels/cosmos-trial.txt
+next
 
 #-- Temple 10 Capricornus (Shura du Capricorne) --
 
@@ -264,10 +289,13 @@ file        data/levels/cosmos-trial.txt
 branch      temple10
 z           390 480
 file        data/levels/temple10A-road.txt
+next
 z           390 480
 file        data/levels/temple10B-midboss.txt
+next
 z           340 484
 file        data/levels/temple10C-road.txt
+next
 branch      temple10BOSS
 z           378 484
 file        data/levels/temple10D-boss.txt
@@ -279,10 +307,13 @@ next
 branch      temple11
 z           325 484
 file        data/levels/temple11A-road.txt
+next
 z           350 440
 file        data/levels/temple11B-midboss.txt
+next
 z           385 484
 file        data/levels/temple11C-road.txt
+next
 branch      temple11BOSS
 z           378 484
 scene       data/scenes/story-transition.txt
@@ -293,6 +324,7 @@ next
 branch      trial6
 z           394 410
 file        data/levels/cosmos-trial.txt
+next
 
 #-- Temple 12 Pisces (Aphrodite des poissons) --
 
@@ -300,10 +332,13 @@ file        data/levels/cosmos-trial.txt
 branch      temple12
 z           390 480
 file        data/levels/temple12A-road.txt
+next
 z           390 480
 file        data/levels/temple12B-midboss.txt
+next
 z           388 484
 file        data/levels/temple12C-road.txt
+next
 branch      temple12BOSS
 z           395 484
 file        data/levels/temple12D-boss.txt
@@ -315,10 +350,13 @@ next
 branch      temple13
 z           388 484
 file        data/levels/temple13A-road.txt
+next
 z           390 480
 file        data/levels/temple13B-midboss.txt
+next
 z           288 444
 file        data/levels/temple13C-road.txt
+next
 branch      temple13BOSS
 z           378 484
 scene       data/scenes/story-transition.txt
@@ -326,14 +364,13 @@ z           378 430
 file        data/levels/temple13D-boss.txt
 scene       data/bgs/temple13D-boss/temple13D-boss-video.txt
 next
+scene data/scenes/story-transition.txt
 
 #-- ENDING --
 
 
-#-- GAME OVER --
 
-branch      gameover
-scene       data/scenes/gameover.txt
+
 end
 
 ##-----------------------------------------------------
@@ -351,8 +388,8 @@ skipselect  seiya
 branch      temple0
 z           378 484
 file        data/levels/temple0.txt
-branch      gameover
-scene       data/scenes/gameover.txt
+next
+scene data/scenes/story-transition.txt
 end
 
 set         1_BOSS_Mu-Seiya
@@ -367,8 +404,24 @@ skipselect  seiya
 branch      temple1
 z           330 464
 file        data/levels/temple1.txt
-branch      gameover
-scene       data/scenes/gameover.txt
+next
+scene data/scenes/story-transition.txt
+end
+
+set 1E_Test_Your_Might
+maxplayers 4
+lives 3
+credits 0
+disablehof 0
+disablegameover 1
+typemp 0
+skipselect
+select data/select-might.txt
+branch practice1
+z 394 410
+file data/levels/cosmos-trial.txt
+next
+scene data/scenes/story-transition.txt
 end
 
 set         2A_Road-Seiya
@@ -383,8 +436,20 @@ skipselect  seiya
 branch      temple2
 z           230 484
 file        data/levels/temple2A-road.txt
-branch      gameover
-scene       data/scenes/gameover.txt
+next
+scene data/scenes/story-transition.txt
+end
+
+set 2A_Prototype
+maxplayers 4
+disablehof 0
+lives 3
+credits 10
+skipselect seiya
+z 350 455
+file data/levels/temple2A-prototype.txt
+next
+scene data/scenes/story-transition.txt
 end
 
 set         2B_Midboss-Seiya
@@ -399,8 +464,8 @@ skipselect  seiya
 branch      temple2
 z           420 484
 file        data/levels/temple2B-midboss.txt
-branch      gameover
-scene       data/scenes/gameover.txt
+next
+scene data/scenes/story-transition.txt
 end
 
 set         2C_Road-Seiya
@@ -415,8 +480,8 @@ skipselect  seiya
 branch      temple2
 z           100 7999
 file        data/levels/temple2C-road.txt
-branch      gameover
-scene       data/scenes/gameover.txt
+next
+scene data/scenes/story-transition.txt
 end
 
 set         2D_BOSS_Taureau-Seiya
@@ -431,8 +496,8 @@ skipselect  seiya
 branch      temple2boss
 z           378 484
 file        data/levels/temple2D-boss.txt
-branch      gameover
-scene       data/scenes/gameover.txt
+next
+scene data/scenes/story-transition.txt
 end
 
 set         3A_Road-Shun
@@ -447,8 +512,8 @@ skipselect  shun
 branch      temple3
 z           320 444
 file        data/levels/temple3A-road.txt
-branch      gameover
-scene       data/scenes/gameover.txt
+next
+scene data/scenes/story-transition.txt
 end
 
 set         3B_Midboss-Asterion
@@ -463,8 +528,8 @@ skipselect  shun
 branch      temple3
 z           420 484
 file        data/levels/temple3B-midboss.txt
-branch      gameover
-scene       data/scenes/gameover.txt
+next
+scene data/scenes/story-transition.txt
 end
 
 set         3C_Road-Shun
@@ -479,8 +544,8 @@ skipselect  shun
 branch      temple3
 z           378 484
 file        data/levels/temple3C-road.txt
-branch      gameover
-scene       data/scenes/gameover.txt
+next
+scene data/scenes/story-transition.txt
 end
 
 set         3D_BOSS_Gemini
@@ -495,8 +560,24 @@ skipselect  shun
 branch      temple3boss
 z           378 484
 file        data/levels/temple3D-boss.txt
-branch      gameover
-scene       data/scenes/gameover.txt
+next
+scene data/scenes/story-transition.txt
+end
+
+set 3E_Test_Your_Might
+maxplayers 4
+lives 3
+credits 0
+disablehof 0
+disablegameover 1
+typemp 0
+skipselect
+select data/select-might.txt
+branch practice2
+z 394 410
+file data/levels/cosmos-trial.txt
+next
+scene data/scenes/story-transition.txt
 end
 
 set         4A_Road-Shiryu
@@ -511,8 +592,8 @@ skipselect  Shiryu
 branch      temple4
 z           378 484
 file        data/levels/temple4A-road.txt
-branch      gameover
-scene       data/scenes/gameover.txt
+next
+scene data/scenes/story-transition.txt
 end
 
 set         4B_Midboss-Deathmask
@@ -527,8 +608,8 @@ skipselect  Shiryu
 branch      temple4
 z           420 484
 file        data/levels/temple4B-midboss.txt
-branch      gameover
-scene       data/scenes/gameover.txt
+next
+scene data/scenes/story-transition.txt
 end
 
 set         4C_Road-Shiryu
@@ -543,8 +624,8 @@ skipselect  Shiryu
 branch      temple4
 z           378 484
 file        data/levels/temple4C-road.txt
-branch      gameover
-scene       data/scenes/gameover.txt
+next
+scene data/scenes/story-transition.txt
 end
 
 set         4D_BOSS_Cancer
@@ -559,8 +640,8 @@ skipselect  Shiryu
 branch      temple4boss
 z           378 484
 file        data/levels/temple4D-boss.txt
-branch      gameover
-scene       data/scenes/gameover.txt
+next
+scene data/scenes/story-transition.txt
 end
 
 set         5A_Road-Seiya
@@ -575,8 +656,8 @@ skipselect  Seiya
 branch      temple5
 z           378 484
 file        data/levels/temple5A-road.txt
-branch      gameover
-scene       data/scenes/gameover.txt
+next
+scene data/scenes/story-transition.txt
 end
 
 set         5B_Midboss-Cassios
@@ -591,8 +672,8 @@ skipselect  Seiya
 branch      temple5
 z           420 484
 file        data/levels/temple5B-midboss.txt
-branch      gameover
-scene       data/scenes/gameover.txt
+next
+scene data/scenes/story-transition.txt
 end
 
 set         5C_Road-Seiya
@@ -607,8 +688,8 @@ skipselect  Seiya
 branch      temple5
 z           378 484
 file        data/levels/temple5C-road.txt
-branch      gameover
-scene       data/scenes/gameover.txt
+next
+scene data/scenes/story-transition.txt
 end
 
 set         5D_BOSS_Lion
@@ -623,8 +704,24 @@ skipselect  Seiya
 branch      temple5boss
 z           378 484
 file        data/levels/temple5D-boss.txt
-branch      gameover
-scene       data/scenes/gameover.txt
+next
+scene data/scenes/story-transition.txt
+end
+
+set 5E_Test_Your_Might
+maxplayers 4
+lives 3
+credits 0
+disablehof 0
+disablegameover 1
+typemp 0
+skipselect
+select data/select-might.txt
+branch practice3
+z 394 410
+file data/levels/cosmos-trial.txt
+next
+scene data/scenes/story-transition.txt
 end
 
 set         6A_Road-Ikki
@@ -639,8 +736,8 @@ skipselect  ikki
 branch      temple6
 z           190 710
 file        data/levels/temple6A-road.txt
-branch      gameover
-scene       data/scenes/gameover.txt
+next
+scene data/scenes/story-transition.txt
 end
 
 set         6B_Midboss_Shiva_Agora
@@ -655,8 +752,8 @@ skipselect  ikki
 branch      temple6
 z           390 484
 file        data/levels/temple6B-midboss.txt
-branch      gameover
-scene       data/scenes/gameover.txt
+next
+scene data/scenes/story-transition.txt
 end
 
 set         6C_Road-Ikki
@@ -671,8 +768,8 @@ skipselect  ikki
 branch      temple6
 z           250 484
 file        data/levels/temple6C-road.txt
-branch      gameover
-scene       data/scenes/gameover.txt
+next
+scene data/scenes/story-transition.txt
 end
 
 set         6D_BOSS_Vierge
@@ -687,8 +784,8 @@ skipselect  ikki
 branch      temple6boss
 z           390 484
 file        data/levels/temple6D-boss.txt
-branch      gameover
-scene       data/scenes/gameover.txt
+next
+scene data/scenes/story-transition.txt
 end
 
 set         7A_Road_Elevator-Shiryu
@@ -703,8 +800,8 @@ skipselect  Shun
 branch      temple7
 z           375 430
 file        data/levels/temple7A-road.txt
-branch      gameover
-scene       data/scenes/gameover.txt
+next
+scene data/scenes/story-transition.txt
 end
 
 set         7_BOSS_Balance-Shiryu
@@ -720,8 +817,24 @@ branch      temple7BOSS
 scene       data/bgs/temple7D-boss/temple7D-boss-video.txt
 z           355 470
 file        data/levels/temple7D-boss.txt
-branch      gameover
-scene       data/scenes/gameover.txt
+next
+scene data/scenes/story-transition.txt
+end
+
+set 7E_Test_Your_Might
+maxplayers 4
+lives 3
+credits 0
+disablehof 0
+disablegameover 1
+typemp 0
+skipselect
+select data/select-might.txt
+branch practice4
+z 394 410
+file data/levels/cosmos-trial.txt
+next
+scene data/scenes/story-transition.txt
 end
 
 set         8A_Road-Hyoga
@@ -736,8 +849,8 @@ skipselect  Hyoga
 branch      temple8
 z           620 790
 file        data/levels/temple8A-road.txt
-branch      gameover
-scene       data/scenes/gameover.txt
+next
+scene data/scenes/story-transition.txt
 end
 
 set         8C_Road_Sirius-Hyoga
@@ -752,8 +865,8 @@ skipselect  Hyoga
 branch      temple8
 z           390 484
 file        data/levels/temple8C-road.txt
-branch      gameover
-scene       data/scenes/gameover.txt
+next
+scene data/scenes/story-transition.txt
 end
 
 set         8D_BOSS_Scorpion-Hyoga
@@ -768,8 +881,8 @@ skipselect  hyoga
 branch      temple8BOSS
 z           378 484
 file        data/levels/temple8D-boss.txt
-branch      gameover
-scene       data/scenes/gameover.txt
+next
+scene data/scenes/story-transition.txt
 end
 
 set         9_Sagitarius-Hyoga
@@ -784,211 +897,24 @@ skipselect  hyoga
 branch      temple9
 z           390 484
 file        data/levels/temple9.txt
-branch      gameover
-scene       data/scenes/gameover.txt
+next
+scene data/scenes/story-transition.txt
 end
 
-set         10C_Road-Shiryu
-maxplayers  4
-lives       3
-credits     10
-cansave     2
-disablehof  0
-typemp      1
-custfade	100
-skipselect  shiryu
-branch      temple10
-z           340 484
-file        data/levels/temple10C-road.txt
-branch      gameover
-scene       data/scenes/gameover.txt
-end
-
-set         10D_BOSS_Capricorne-Shiryu
-maxplayers  4
-lives       3
-credits     10
-cansave     2
-disablehof  0
-typemp      1
-custfade	100
-skipselect  shiryu
-branch      temple10BOSS
-z           378 484
-file        data/levels/temple10D-boss.txt
-branch      gameover
-scene       data/scenes/gameover.txt
-end
-
-set         11A_Road-Hyoga
-maxplayers  4
-lives       3
-credits     10
-cansave     2
-disablehof  0
-typemp      1
-custfade	100
-skipselect  Hyoga
-branch      temple11
-z           325 484
-file        data/levels/temple11A-road.txt
-branch      gameover
-scene       data/scenes/gameover.txt
-end
-
-set         11C_Road-Hyoga
-maxplayers  4
-lives       3
-credits     10
-cansave     2
-disablehof  0
-typemp      1
-custfade	100
-skipselect  Hyoga
-branch      temple11
-z           385 484
-file        data/levels/temple11C-road.txt
-branch      gameover
-scene       data/scenes/gameover.txt
-end
-
-set         11D_BOSS_Verseau-Hyoga
-maxplayers  4
-lives       3
-credits     10
-cansave     2
-disablehof  0
-typemp      1
-custfade	100
-skipselect  hyoga
-branch      temple11BOSS
-z           378 484
-file        data/levels/temple11D-boss.txt
-branch      gameover
-scene       data/scenes/gameover.txt
-end
-
-set         12C_Road_Shun
-maxplayers  4
-lives       3
-credits     10
-cansave     2
-disablehof  0
-typemp      1
-custfade	100
-skipselect  shun
-branch      temple12
-z           388 484
-file        data/levels/temple12C-road.txt
-branch      gameover
-scene       data/scenes/gameover.txt
-end
-
-set         12D_BOSS_Poissons-Shun
-maxplayers  4
-lives       3
-credits     10
-cansave     2
-disablehof  0
-typemp      1
-custfade	100
-skipselect  shun
-branch      temple12BOSS
-z           395 484
-file        data/levels/temple12D-boss.txt
-branch      gameover
-scene       data/scenes/gameover.txt
-end
-
-set         13A_Road_Marin-Seiya
-maxplayers  4
-lives       3
-credits     10
-cansave     2
-disablehof  0
-typemp      1
-custfade	100
-skipselect  seiya
-branch      temple13
-z           388 484
-file        data/levels/temple13A-road.txt
-branch      gameover
-scene       data/scenes/gameover.txt
-end
-
-set         13C_Road_Seiya
-maxplayers  4
-lives       3
-credits     10
-cansave     2
-disablehof  0
-typemp      1
-custfade	100
-skipselect  seiya
-branch      temple12
-z           288 444
-file        data/levels/temple13C-road.txt
-branch      gameover
-scene       data/scenes/gameover.txt
-end
-
-set         13D_BOSS_Grand_PopeSeiya
-maxplayers  4
-lives       3
-credits     10
-cansave     2
-disablehof  0
-typemp      1
-custfade	100
-skipselect  seiya
-branch      temple13BOSS
-z           378 430
-file        data/levels/temple13D-boss.txt
-scene       data/bgs/temple13D-boss/temple13D-boss-video.txt
-branch      gameover
-scene       data/scenes/gameover.txt
-end
-
-# Local duel prototype. Appended to preserve existing save slots and mode IDs.
-set         Versus
-maxplayers  2
-lives       3
-credits     0
-disablehof  1
-noshowcomplete 1
-disablegameover 1
-typemp      0
-skipselect
-select      data/select-versus.txt
-branch      versus_ring
-z           412 416
-file        data/levels/versus-ring.txt
-# Keep a following entry so OpenBOR can resolve the next round's branch jump.
-branch      versus_round_fallback
-file        data/levels/versus-ring.txt
-end
-
-set         Versus_Training
-maxplayers  1
-lives       3
-disablehof  1
-noshowcomplete 1
-disablegameover 1
-typemp      0
-skipselect
-select      data/select-versus.txt
-branch      versus_training
-z           412 416
-file        data/levels/versus-ring.txt
-end
-
-set 2A_Prototype
+set 9E_Test_Your_Might
 maxplayers 4
 lives 3
-credits 10
-skipselect seiya
-z 350 455
-file data/levels/temple2A-prototype.txt
+credits 0
+disablehof 0
+disablegameover 1
+typemp 0
+skipselect
+select data/select-might.txt
+branch practice5
+z 394 410
+file data/levels/cosmos-trial.txt
+next
+scene data/scenes/story-transition.txt
 end
 
 set         10A_Road-Shiryu
@@ -1003,24 +929,55 @@ skipselect  shiryu
 branch      temple10
 z           390 480
 file        data/levels/temple10A-road.txt
-branch      gameover
-scene       data/scenes/gameover.txt
+next
+scene data/scenes/story-transition.txt
 end
-# Standalone bonus. Keep all existing set indices intact.
-set Test_Your_Might
-maxplayers 4
-lives 3
-credits 0
-disablehof 1
-noshowcomplete 1
-disablegameover 1
-typemp 0
-skipselect
-select data/select-might.txt
-branch cosmos_trial
-z 394 410
-file data/levels/cosmos-trial.txt
-branch trial_end
+
+set         10C_Road-Shiryu
+maxplayers  4
+lives       3
+credits     10
+cansave     2
+disablehof  0
+typemp      1
+custfade	100
+skipselect  shiryu
+branch      temple10
+z           340 484
+file        data/levels/temple10C-road.txt
+next
+scene data/scenes/story-transition.txt
+end
+
+set         10D_BOSS_Capricorne-Shiryu
+maxplayers  4
+lives       3
+credits     10
+cansave     2
+disablehof  0
+typemp      1
+custfade	100
+skipselect  shiryu
+branch      temple10BOSS
+z           378 484
+file        data/levels/temple10D-boss.txt
+next
+scene data/scenes/story-transition.txt
+end
+
+set         11A_Road-Hyoga
+maxplayers  4
+lives       3
+credits     10
+cansave     2
+disablehof  0
+typemp      1
+custfade	100
+skipselect  Hyoga
+branch      temple11
+z           325 484
+file        data/levels/temple11A-road.txt
+next
 scene data/scenes/story-transition.txt
 end
 
@@ -1036,6 +993,135 @@ skipselect  Hyoga
 branch      temple11
 z           350 440
 file        data/levels/temple11B-midboss.txt
-branch      gameover
-scene       data/scenes/gameover.txt
+next
+scene data/scenes/story-transition.txt
+end
+
+set         11C_Road-Hyoga
+maxplayers  4
+lives       3
+credits     10
+cansave     2
+disablehof  0
+typemp      1
+custfade	100
+skipselect  Hyoga
+branch      temple11
+z           385 484
+file        data/levels/temple11C-road.txt
+next
+scene data/scenes/story-transition.txt
+end
+
+set         11D_BOSS_Verseau-Hyoga
+maxplayers  4
+lives       3
+credits     10
+cansave     2
+disablehof  0
+typemp      1
+custfade	100
+skipselect  hyoga
+branch      temple11BOSS
+z           378 484
+file        data/levels/temple11D-boss.txt
+next
+scene data/scenes/story-transition.txt
+end
+
+set 11E_Test_Your_Might
+maxplayers 4
+lives 3
+credits 0
+disablehof 0
+disablegameover 1
+typemp 0
+skipselect
+select data/select-might.txt
+branch practice6
+z 394 410
+file data/levels/cosmos-trial.txt
+next
+scene data/scenes/story-transition.txt
+end
+
+set         12C_Road_Shun
+maxplayers  4
+lives       3
+credits     10
+cansave     2
+disablehof  0
+typemp      1
+custfade	100
+skipselect  shun
+branch      temple12
+z           388 484
+file        data/levels/temple12C-road.txt
+next
+scene data/scenes/story-transition.txt
+end
+
+set         12D_BOSS_Poissons-Shun
+maxplayers  4
+lives       3
+credits     10
+cansave     2
+disablehof  0
+typemp      1
+custfade	100
+skipselect  shun
+branch      temple12BOSS
+z           395 484
+file        data/levels/temple12D-boss.txt
+next
+scene data/scenes/story-transition.txt
+end
+
+set         13A_Road_Marin-Seiya
+maxplayers  4
+lives       3
+credits     10
+cansave     2
+disablehof  0
+typemp      1
+custfade	100
+skipselect  seiya
+branch      temple13
+z           388 484
+file        data/levels/temple13A-road.txt
+next
+scene data/scenes/story-transition.txt
+end
+
+set         13C_Road_Seiya
+maxplayers  4
+lives       3
+credits     10
+cansave     2
+disablehof  0
+typemp      1
+custfade	100
+skipselect  seiya
+branch      temple12
+z           288 444
+file        data/levels/temple13C-road.txt
+next
+scene data/scenes/story-transition.txt
+end
+
+set         13D_BOSS_Grand_PopeSeiya
+maxplayers  4
+lives       3
+credits     10
+cansave     2
+disablehof  0
+typemp      1
+custfade	100
+skipselect  seiya
+branch      temple13BOSS
+z           378 430
+file        data/levels/temple13D-boss.txt
+scene       data/bgs/temple13D-boss/temple13D-boss-video.txt
+next
+scene data/scenes/story-transition.txt
 end

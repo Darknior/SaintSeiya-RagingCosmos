@@ -116,12 +116,6 @@ void scrollLevelClouds()
         scrollCloudLayer("fglayer", 0, 1380, 0, (camera + travel * 0.5) * 1.0);
         scrollCloudLayer("fglayer", 4, 1380, 0, (camera + travel * 1.1) * 1.0);
     } else
-    if (levelName == "data/levels/temple3A-road.txt"){
-        float travel = ticks * 4.0 / 30.0 * 1.0;
-        scrollCloudLayer("bglayer", 0, 900, 0, (camera + travel * 1.0) * 0.25);
-        scrollCloudLayer("fglayer", 2, 900, 0, (camera + travel * 2.0) * 0.4);
-        scrollCloudLayer("fglayer", 6, 1380, 0, (camera + travel * 1.0) * 1.4);
-    } else
     if (levelName == "data/levels/temple3B-midboss.txt"){
         float travel = ticks * 4.0 / 30.0 * 1.0;
         scrollCloudLayer("bglayer", 0, 900, 0, (camera + travel * 0.5) * 0.6);

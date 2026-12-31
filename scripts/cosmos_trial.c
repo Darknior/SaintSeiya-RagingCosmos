@@ -1,13 +1,14 @@
+#import "data/scripts/library/live_entity.c"
 #import "data/scripts/library/sanctuary_stars.c"
 #import "data/scripts/library/dialog_players.c"
 
-// Story branches play one material. Standalone practice plays all six.
+// Each E entry replays its own material. Story continues to the next temple.
 int trialMaterial()
 {
     void branch=openborvariant("current_branch");
     int n;
     for(n=1;n<=6;n++){
-        if(branch=="trial"+n)return n;
+        if(branch=="trial"+n || branch=="practice"+n)return n;
     }
     return 0;
 }
@@ -923,22 +924,18 @@ void main()
         for(i=0;i<4;i++){
             if(getlocalvar("pts"+i)!=NULL())trialText(175+i*47,7,"P"+(i+1)+"   "+getlocalvar("pts"+i)+" PTS");
         }
-        if(material){
-            if(now>=start){
-                int destination=material*2;
-
-                jumptobranch("temple"+destination,1);
-            }
-            return;
-        }
-        trialText(395,0,fr ? "ATTAQUE : rejouer    START : menu pause" : "ATTACK : retry    START : pause menu");
-        if(now>=start){
+        if(openborvariant("current_set")!=1 && now<start){
+            trialText(395,0,fr ? "ATTAQUE : rejouer" : "ATTACK : retry");
             for(i=0;i<4;i++){
                 if(getplayerproperty(i,"entity")!=NULL() && playerkeys(i,1,"attack")){
-                    jumptobranch("cosmos_trial",1);
+                    jumptobranch("practice"+material,1);
                     return;
                 }
             }
+        }
+        if(now>=start && !getlocalvar("trialFinished")){
+            setlocalvar("trialFinished",1);
+            finishlevel();
         }
         return;
     }
@@ -989,7 +986,8 @@ void ondestroy()
     int i;
     for(i=0;i<4;i++){
         void fighter=getplayerproperty(i,"entity");
-        if(fighter!=NULL() && getentityvar(fighter,"trialInputOnly")){
+        if(liveEntity(fighter)==NULL())continue;
+        if(getentityvar(fighter,"trialInputOnly")){
             setentityvar(fighter,"trialInputOnly",NULL());
             changeentityproperty(fighter,"freezetime",0);
             changeentityproperty(fighter,"aiflag","frozen",0);

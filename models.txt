@@ -776,3 +776,10 @@ load debris_statue_taureau data/chars/misc/statue_taureau/debris_statue_taureau.
 load debris_brasero_taureau data/chars/misc/taureau_ambient/brasero_taureau/debris_brasero_taureau.txt
 load coffre_taureau data/chars/misc/coffre_taureau/coffre_taureau.txt
 load coffre_ouvert_taureau data/chars/misc/coffre_taureau/coffre_ouvert_taureau.txt
+
+# Gemini mirror room
+know echo_shun data/bgs/temple3A-road/echo_shun.txt
+know echo_seiya data/bgs/temple3A-road/echo_seiya.txt
+know echo_shiryu data/bgs/temple3A-road/echo_shiryu.txt
+know echo_ikki data/bgs/temple3A-road/echo_ikki.txt
+know echo_hyoga data/bgs/temple3A-road/echo_hyoga.txt

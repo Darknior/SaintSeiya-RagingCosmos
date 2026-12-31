@@ -1,3 +1,4 @@
+#import "data/scripts/library/bronze_selection.c"
 #import "data/scripts/library/live_entity.c"
 
 void main()
@@ -6,7 +7,7 @@ void main()
 	
 	if(player==NULL() || player<0 || player>=openborvariant("maxplayers"))return;
     if(openborvariant("in_selectscreen")){
-        if(openborvariant("current_set") <= 2 || openborvariant("current_set") == 44)menuSelect(player);
+        if(usesBronzeSelection())menuSelect(player);
     }
 }
 
@@ -29,7 +30,7 @@ void menuSelect(int player)
 				int add		= 1;
 
 				//STORY MODE
-				if(openborvariant("current_set") <= 2 || openborvariant("current_set") == 44){
+				if(usesBronzeSelection()){
 					maxCols		= 1;
 					maxLines	= 1;
 
@@ -76,7 +77,7 @@ void changeModel(int player, void preview)
 		if(!getentityvar(preview, "selection_confirmed")){ //THE CURRENT HIGHLIGHTED CHARACTER IS NOT CONFIRMED YET?? EXECUTE ALL TASKS BELOW
 
 			//USED TO TRANSLATE MODELS - STORY MODE
-			if(openborvariant("current_set") <= 2 || openborvariant("current_set") == 44){
+			if(usesBronzeSelection()){
 				if(getglobalvar("previewLine"+player) == 0){
 					if(getglobalvar("previewCol"+player) == 0){setglobalvar("previewModel"+player, "shiryu");}else
 					if(getglobalvar("previewCol"+player) == 1){setglobalvar("previewModel"+player, "hyoga");}

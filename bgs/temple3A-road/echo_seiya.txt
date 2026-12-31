@@ -1,0 +1,125 @@
+name echo_seiya
+type enemy
+health 110
+speed 13
+gfxshadow 1 4
+riseinv 1 1
+risetime -120
+nodieblink 1
+death 1
+jugglepoints 5
+atchain 1 2
+hostile player
+candamage player
+icon data/chars/seiya/palettes/icon1.png
+palette data/chars/seiya/palettes/palette1.png
+
+anim idle
+    loop 1
+    delay 10
+    offset 45 112
+    bbox 34 0 30 112
+    frame data/chars/seiya/idle1.png
+    frame data/chars/seiya/idle2.png
+    frame data/chars/seiya/idle3.png
+    frame data/chars/seiya/idle4.png
+    frame data/chars/seiya/idle5.png
+    frame data/chars/seiya/idle6.png
+    frame data/chars/seiya/idle7.png
+    frame data/chars/seiya/idle8.png
+    frame data/chars/seiya/idle9.png
+    frame data/chars/seiya/idle10.png
+    frame data/chars/seiya/idle11.png
+
+anim walk
+    loop 1
+    delay 14
+    offset 45 112
+    bbox 34 0 30 112
+    frame data/chars/seiya/walk1.png
+    frame data/chars/seiya/walk2.png
+    frame data/chars/seiya/walk3.png
+    frame data/chars/seiya/walk4.png
+    frame data/chars/seiya/walk5.png
+    frame data/chars/seiya/walk6.png
+    frame data/chars/seiya/walk7.png
+
+anim pain
+    bbox 21 0 51 112
+    offset 51 111
+    delay 3
+    sound data/chars/seiya/sounds/hurt.wav
+    frame data/chars/seiya/pain1.png
+    frame data/chars/seiya/pain2.png
+    frame data/chars/seiya/pain3.png
+    offset 51 111
+    frame data/chars/seiya/pain4.png
+    offset 49 111
+    frame data/chars/seiya/pain4.png
+    offset 51 111
+    frame data/chars/seiya/pain4.png
+    offset 49 111
+    frame data/chars/seiya/pain4.png
+    offset 51 111
+    frame data/chars/seiya/pain4.png
+    offset 49 111
+    frame data/chars/seiya/pain4.png
+    offset 51 111
+    frame data/chars/seiya/pain3.png
+    frame data/chars/seiya/pain2.png
+    frame data/chars/seiya/pain1.png
+
+anim fall
+    landframe 4
+    offset 114 110
+    delay 10
+    sound data/chars/seiya/sounds/hurt.wav
+    frame data/chars/seiya/fall1.png
+    frame data/chars/seiya/fall2.png
+    delay -1000
+    frame data/chars/seiya/fall3.png
+    delay 10
+    frame data/chars/seiya/fall4.png
+    sound data/chars/seiya/sounds/hurt2.wav
+    frame data/chars/seiya/fall4.png
+
+anim rise
+    offset 114 110
+    delay 10
+    frame data/chars/seiya/rise1.png
+    frame data/chars/seiya/rise2.png
+    frame data/chars/seiya/rise1.png
+    sound data/chars/seiya/sounds/rise.wav
+    frame data/chars/seiya/rise2.png
+    frame data/chars/seiya/rise3.png
+    frame data/chars/seiya/rise4.png
+    frame data/chars/seiya/rise5.png
+
+anim attack1
+    range 0 78
+    rangez -18 18
+    delay 6
+    offset 45 119
+    bbox 36 7 30 112
+    hitflash flash
+    frame data/chars/seiya/attack1.png
+    frame data/chars/seiya/attack2.png
+    attack1 62 21 67 26 10 0 0 0 2 20
+    frame data/chars/seiya/attack3.png
+    frame data/chars/seiya/attack2.png
+
+anim attack2
+    range 0 78
+    rangez -18 18
+    delay 7
+    offset 45 119
+    bbox 26 7 30 112
+    offset 45 119
+    bbox 26 7 30 112
+    hitflash flash
+    frame data/chars/seiya/attack21.png
+    frame data/chars/seiya/attack22.png
+    frame data/chars/seiya/attack23.png
+    attack1 62 21 67 26 10 0 0 0 3 20
+    frame data/chars/seiya/attack24.png
+    attack1 0

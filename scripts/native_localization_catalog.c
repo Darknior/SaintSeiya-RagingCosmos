@@ -2677,7 +2677,7 @@ int nativeDialogPage(void a,void b,void c,void d){
  if(a=="my brother, you sacrificed" && b=="yourself for us..." && c=="" && d=="")return 105;
  if(a=="rest assured that we will continue" && b=="the battle for you, and for" && c=="Athena!" && d=="")return 106;
  return -1;}
-int nativeTranslationLines(){return 564;}
+int nativeTranslationLines(){return 580;}
 void nativeSoldierLabel(void model){
  if(model=="malesoldier")return nativeText("Soldier");
  if(model=="Comboman")return nativeText("Soldier");

@@ -1,0 +1,127 @@
+name echo_hyoga
+type enemy
+health 110
+speed 13
+gfxshadow 1 4
+riseinv 1 1
+risetime -120
+nodieblink 1
+death 1
+jugglepoints 5
+atchain 1 2
+hostile player
+candamage player
+icon data/chars/hyoga/palettes/icon1.png
+palette data/chars/hyoga/palettes/palette1.png
+
+anim idle
+    loop 1
+    delay 12
+    offset 45 140
+    bbox 29 28 30 112
+    frame data/chars/hyoga/idle1.png
+    frame data/chars/hyoga/idle2.png
+    frame data/chars/hyoga/idle3.png
+    frame data/chars/hyoga/idle4.png
+    frame data/chars/hyoga/idle5.png
+    frame data/chars/hyoga/idle6.png
+    frame data/chars/hyoga/idle7.png
+
+anim walk
+    loop 1
+    delay 14
+    offset 47 126
+    bbox 35 14 30 112
+    frame data/chars/hyoga/walk21.png
+    frame data/chars/hyoga/walk22.png
+    frame data/chars/hyoga/walk23.png
+    frame data/chars/hyoga/walk24.png
+    frame data/chars/hyoga/walk25.png
+    frame data/chars/hyoga/walk26.png
+    frame data/chars/hyoga/walk27.png
+    frame data/chars/hyoga/walk28.png
+
+anim pain
+    bbox 21 28 51 112
+    delay 5
+    offset 45 141
+    sound data/chars/hyoga/sounds/hurt.wav
+    frame data/chars/hyoga/pain1.png
+    frame data/chars/hyoga/pain2.png
+    offset 43 141
+    delay 3
+    frame data/chars/hyoga/pain3.png
+    offset 45 141
+    frame data/chars/hyoga/pain3.png
+    offset 43 141
+    frame data/chars/hyoga/pain3.png
+    offset 45 141
+    frame data/chars/hyoga/pain3.png
+    offset 43 141
+    frame data/chars/hyoga/pain3.png
+    offset 45 141
+    delay 5
+    frame data/chars/hyoga/pain3.png
+    frame data/chars/hyoga/pain2.png
+    frame data/chars/hyoga/pain1.png
+
+anim fall
+    landframe 6
+    offset 69 142
+    delay 10
+    sound data/chars/hyoga/sounds/fall2.wav
+    frame data/chars/hyoga/fall1.png
+    frame data/chars/hyoga/fall2.png
+    frame data/chars/hyoga/fall3.png
+    frame data/chars/hyoga/fall4.png
+    delay -1000
+    frame data/chars/hyoga/fall5.png
+    delay 15
+    frame data/chars/hyoga/fall6.png
+    sound data/chars/hyoga/sounds/hurt4.wav
+    frame data/chars/hyoga/fall7.png
+    frame data/chars/hyoga/fall8.png
+
+anim rise
+    delay 10
+    offset 113 139
+    bbox 86 42 40 100
+    frame data/chars/hyoga/rise1.png
+    frame data/chars/hyoga/rise2.png
+    frame data/chars/hyoga/rise1.png
+    frame data/chars/hyoga/rise2.png
+    frame data/chars/hyoga/rise3.png
+    frame data/chars/hyoga/rise4.png
+    sound data/chars/hyoga/sounds/rise1.wav
+    frame data/chars/hyoga/rise5.png
+
+anim attack1
+    range 0 78
+    rangez -18 18
+    delay 6
+    offset 45 140
+    bbox 30 28 35 112
+    frame data/chars/hyoga/attack1.png
+    frame data/chars/hyoga/attack2.png
+    attack1 60 40 60 20 10 0 0 0 2 20
+    frame data/chars/hyoga/attack3.png
+    frame data/chars/hyoga/attack2.png
+    frame data/chars/hyoga/attack1.png
+
+anim attack2
+    range 0 78
+    rangez -18 18
+    delay 6
+    offset 70 140
+    bbox 55 28 35 112
+    frame data/chars/hyoga/attack21.png
+    frame data/chars/hyoga/attack22.png
+    frame data/chars/hyoga/attack23.png
+    frame data/chars/hyoga/attack24.png
+    attack1 116 50 90 20 10 0 0 0 3 20
+    bbox 115 37 35 100
+    frame data/chars/hyoga/attack25.png
+    frame data/chars/hyoga/attack26.png
+    frame data/chars/hyoga/attack27.png
+    bbox 63 23 35 120
+    frame data/chars/hyoga/attack28.png

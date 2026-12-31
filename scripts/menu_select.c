@@ -1,3 +1,4 @@
+#import "data/scripts/library/bronze_selection.c"
 #import "data/scripts/library/live_entity.c"
 #import "data/scripts/native_localization_catalog.c"
 #import "data/scripts/library/safe_expire.c"
@@ -6,7 +7,7 @@ void main()
 	void self = getlocalvar("self");
 	
 	if(openborvariant("in_selectscreen")){
-		if(openborvariant("current_set") <= 2 || openborvariant("current_set") == 44){
+		if(usesBronzeSelection()){
             int clock = 0;
             if(getglobalvar("ss_cursor_clock") != NULL()){clock = getglobalvar("ss_cursor_clock");}
             setglobalvar("ss_cursor_clock", (clock + 1) % 96);

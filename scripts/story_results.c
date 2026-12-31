@@ -3,14 +3,42 @@
 #import "data/scripts/library/sanctuary_temple_light.c"
 #import "data/scripts/library/sanctuary_stars.c"
 
+void stageTimePair(int value)
+{
+    if(value < 10)return "0"+value;
+    return ""+value;
+}
+
 void rememberStoryTemple()
 {
-    if(openborvariant("current_set") != 1)return;
+    // Level-local simulation ticks stop during pause. Save before unloading.
+    int hz = openborvariant("game_speed");
+    int tick = openborvariant("elapsed_time");
+    int seconds = tick / hz;
+    int hundredths = (tick % hz) * 100 / hz;
+    void duration = stageTimePair(seconds / 60)+":"+stageTimePair(seconds % 60)+"."+stageTimePair(hundredths);
+    setglobalvar("story_clear_duration", duration);
+
     void path = get_level_property(NULL(), openborconstant("LEVEL_PROPERTY_NAME"));
     int temple;
     for(temple = 13; temple > 0; temple--){
         if(strinfirst(path, "data/levels/temple" + temple) == path)break;
     }
+    void part = "";
+    if(path=="data/levels/cosmos-trial.txt"){
+        void branch=openborvariant("current_branch");
+        int n;
+        for(n=1;n<=6;n++){
+            if(branch=="trial"+n || branch=="practice"+n)temple=n*2-1;
+        }
+        part="E";
+    }else{
+        void base="data/levels/temple"+temple;
+        if(strinfirst(path,base+"A-")==path)part="A";
+        if(strinfirst(path,base+"B-")==path)part="B";
+        if(strinfirst(path,base+"C-")==path)part="C";
+    }
+    setglobalvar("story_clear_part",part);
     setglobalvar("story_clear_temple", temple);
     int i;
     for(i = 0; i < 4; i++){
@@ -34,6 +62,9 @@ void rememberStoryTemple()
 
 void storyClearTitle(int temple, int french)
 {
+    void part=getglobalvar("story_clear_part");
+    if(part=="E")return "Test Your Might "+temple+"E";
+    if(part=="A" || part=="B" || part=="C")return french ? "Niveau "+temple+part+" termine" : "Stage "+temple+part+" Clear";
     if(temple == 0)return french ? "Prologue termine" : "Prologue Clear";
     if(temple == 13)return french ? "Palais du Grand Pope termine" : "Grand Pope's Palace Clear";
     void name = "";
@@ -63,14 +94,14 @@ void drawStoryClearTitle(int center, int y, int temple, int french, int layer)
     void title = storyClearTitle(temple, french);
     int left = center - strwidth(title, font) / 2;
     drawstring(left, y, font, title, layer);
-    if(!french)return;
+    if(!french || getglobalvar("story_clear_part")=="E")return;
 
     // The pixel font has no accented glyphs. Draw the acute accents above its e's.
     int color = rgbcolor(236, 237, 248);
     int accent = left + strwidth(title, font) - strwidth("e", font) / 2;
     drawbox(accent, y-2, 2, 1, layer+1, color, 0);
     drawbox(accent+1, y-3, 2, 1, layer+1, color, 0);
-    if(temple == 1 || temple == 3){
+    if((temple == 1 || temple == 3) && getglobalvar("story_clear_part")==""){
         void prefix = temple == 1 ? "Temple du B" : "Temple des G";
         accent = left + strwidth(prefix, font) + strwidth("e", font) / 2;
         drawbox(accent, y-2, 2, 1, layer+1, color, 0);
@@ -161,7 +192,7 @@ void drawStoryResultsStars(int x, int y, int layer)
 
 int drawStoryResults()
 {
-    if(openborvariant("current_set") != 1 || !openborvariant("in_showcomplete")){
+    if(!openborvariant("in_showcomplete")){
         setglobalvar("story_clear_music_started", NULL());
         return 0;
     }
@@ -207,6 +238,17 @@ int drawStoryResults()
     drawStoryScoreBorder(originX+169, originY+35, 526, 45, layer+8);
     drawbox(originX+181, originY+75, 502, 1, layer+12, gold, 0);
     drawStoryClearTitle(w/2, originY+49, temple, french, layer+13);
+
+    drawbox(x, y-39, 317, 35, layer+7, dark, 0);
+    drawStoryScoreBorder(x, y-39, 317, 35, layer+8);
+    drawstring(x+22, y-26, 0, french ? "TEMPS" : "TIME", layer+13);
+    drawbox(x+105, y-31, 1, 19, layer+12, gold, 0);
+    void duration = getglobalvar("story_clear_duration");
+    storyClearCentered(x+211, y-30, 7, duration, layer+13);
+    // Font 7 has no colon. Align two dots to the fixed seconds suffix.
+    int dots = x+211+(strwidth(duration,7)+1)/2-strwidth("00.00",7)-5;
+    drawbox(dots, y-27, 3, 3, layer+14, rgbcolor(255,255,255), 0);
+    drawbox(dots, y-20, 3, 3, layer+14, rgbcolor(255,255,255), 0);
 
     drawbox(x, y, 317, 315, layer+7, dark, 0);
     drawStoryScoreBorder(x, y, 317, 315, layer+8);

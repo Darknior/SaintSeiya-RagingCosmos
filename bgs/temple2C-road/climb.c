@@ -86,11 +86,48 @@ void main()
                     if(z<390)z=390;
                     setentityvar(actor,"landing_z",z);
                     setentityvar(actor,"landing_x",ascentBound(x,z));
+                    void model=getentityproperty(actor,"defaultname");
+                    if(model=="soldier_basic" || model=="sticksoldier"){
+                        setentityvar(actor,"leapArt",model=="sticksoldier" ? 4 : 1);
+                        changeentityproperty(actor,"noaicontrol",1);
+                    }
                     if(z<scroll+164)changeentityproperty(actor,"noaicontrol",1);
                 }
                 z=getentityvar(actor,"landing_z");
                 x=getentityvar(actor,"landing_x");
-                if(z<scroll+164){
+                if(getentityvar(actor,"leapArt")){
+                    int ms=trunc(openborvariant("elapsed_time")*1000.0/openborvariant("game_speed"));
+                    void start=getentityvar(actor,"leapStart");
+                    if(start==NULL() && z>=scroll+164){
+                        start=ms;
+                        if(scroll>7500)start+=600;
+                        setentityvar(actor,"leapStart",start);
+                    }
+                    if(z<scroll+164 && start!=NULL())z=scroll+164;
+                    if(z>scroll+442)z=scroll+442;
+                    if(z>7910)z=7910;
+                    x=ascentBound(x,z);
+                    if(start==NULL() || ms-start<1550){
+                        changeentityproperty(actor,"velocity",0,0,0);
+                        changeentityproperty(actor,"position",x,z,950);
+                        continue;
+                    }
+                    if(!getentityvar(actor,"leapDone")){
+                        changeentityproperty(actor,"position",x,z,0);
+                        changeentityproperty(actor,"velocity",0,0,0);
+                        changeentityproperty(actor,"direction",x<openborvariant("xpos")+432);
+                        changeentityproperty(actor,"takeaction",NULL());
+                        changeentityproperty(actor,"aiflag","jumping",0);
+                        changeentityproperty(actor,"aiflag","drop",0);
+                        changeentityproperty(actor,"aiflag","attacking",0);
+                        changeentityproperty(actor,"animation",openborconstant("ANI_IDLE"));
+                        changeentityproperty(actor,"aiflag","idling",1);
+                        setentityvar(actor,"leapDone",1);
+                    }
+                    if(ms-start<1750)continue;
+                    x=getentityproperty(actor,"x");
+                    z=getentityproperty(actor,"z");
+                }else if(z<scroll+164){
                     changeentityproperty(actor,"x",x);
                     changeentityproperty(actor,"z",z);
                     continue;
