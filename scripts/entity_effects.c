@@ -3,6 +3,37 @@
 #import "data/scripts/player.c"
 #import "data/scripts/library/live_entity.c"
 
+// autoLand can leave projectile targeting active after an interrupted knockdown.
+// Only combat bosses use this recovery. Some encounter scripts omit the boss flag.
+void restoreBossHits(void actor)
+{
+    if(getentityproperty(actor,"aiflag","projectile")!=2)return;
+    {
+        void model=getentityproperty(actor,"defaultname");
+        if(model!="great_pope" && model!="marin" && model!="shaina" &&
+           model!="sirius" && model!="june" && model!="mu2" &&
+           model!="aldebaran" && model!="gemini" && model!="deathmask" &&
+           model!="aiolia" && model!="shaka" && model!="milo" &&
+           model!="Shura" && model!="camus" && model!="aphrodite" &&
+           model!="saga" && model!="tremi" && model!="jaki" &&
+           model!="asterion" && model!="cassios" && model!="shiva" &&
+           model!="agora")return;
+    }
+    if(getentityproperty(actor,"dead") || getentityproperty(actor,"link") ||
+       getentityproperty(actor,"aiflag","frozen") ||
+       getentityproperty(actor,"aiflag","falling") ||
+       getentityproperty(actor,"aiflag","jumping") ||
+       getentityproperty(actor,"tossv")!=0 ||
+       getentityproperty(actor,"y")>getentityproperty(actor,"base"))return;
+
+    int anim=getentityproperty(actor,"animationID");
+    if(anim==openborconstant("ANI_IDLE") || anim==openborconstant("ANI_IDLE2") ||
+       anim==openborconstant("ANI_WALK") || anim==openborconstant("ANI_RUN") ||
+       getentityproperty(actor,"attacking")){
+        changeentityproperty(actor,"aiflag","projectile",0);
+    }
+}
+
 void main()
 {
     void self = getlocalvar("self");
@@ -22,6 +53,7 @@ void main()
 	}
 
 	if(openborvariant("in_level")){
+        if(getentityproperty(self,"type")==openborconstant("TYPE_ENEMY"))restoreBossHits(self);
 		blinkDamage();
 		blinkCharge();
 	}
