@@ -132,7 +132,47 @@ void zoom()
 }
 
 
+// Render above the HUD. The intro textbox expires at black, so the reveal
+// runs here, independently of the timeline and of the chosen fighter.
+void drawBossIntroFade()
+{
+    void start=getglobalvar("intro_fade_out");
+    void reveal=getglobalvar("intro_fade_in");
+    if(start==NULL() && reveal==NULL())return;
+    int now=openborvariant("elapsed_time");
+    int hz=openborvariant("game_speed");
+    int duration=hz*2/5;
+    int light=0;
+    if(reveal!=NULL()){
+        // Player creation may follow the textbox by a few ticks. Suppress only
+        // the spawn blink during this handoff, keeping native invulnerability.
+        int i;
+        for(i=0;i<openborvariant("maxplayers");i++){
+            void fighter=getplayerproperty(i,"entity");
+            if(fighter==NULL() || !getentityproperty(fighter,"exists"))continue;
+            if(now-reveal<=hz/10 && getentityproperty(fighter,"aiflag","blink"))
+                changeentityproperty(fighter,"aiflag","blink",0);
+        }
+        light=(now-reveal-hz/10)*255/duration;
+    }
+    else light=255-(now-start)*255/duration;
+    if(!openborvariant("in_level") || (light>=255 && reveal!=NULL()) ||
+       (start!=NULL() && (now<start || now-start>hz*2)) ||
+       (reveal!=NULL() && now<reveal)){
+        setglobalvar("intro_fade_out",NULL());
+        setglobalvar("intro_fade_in",NULL());
+        return;
+    }
+    if(light>=255)return;
+    int layer=2000000000;
+    int w=openborvariant("hresolution");
+    int h=openborvariant("vresolution");
+    if(light<=0)drawbox(0,0,w,h,layer,rgbcolor(0,0,0),0);
+    else drawbox(0,0,w,h,layer,rgbcolor(light,light,light),2);
+}
+
 void main(){//MAIN START
+    if(!openborvariant("in_new_game") && getlocalvar("mode_count")!=NULL())freeModePage();
     if(drawStoryResults())return;
     scrollLevelClouds();
     pauseSanctuaryMusic();
@@ -288,6 +328,7 @@ if(openborvariant("in_menuscreen")) // Check if the game is in menu screen
 		quakeEffect();
 	}
 	
+    drawBossIntroFade();
 }// MAIN END
 
 // The native mode picker centres five rows at an 11-pixel pitch.
@@ -308,6 +349,109 @@ int modeRowStart(void screen, int top)
     return -1;
 }
 
+void freeModePage()
+{
+    int i;
+    for(i=0;i<getlocalvar("mode_count");i++){
+        void item=getlocalvar("mode_item"+i);
+        if(item!=NULL())free(item);
+        setlocalvar("mode_item"+i,NULL());
+    }
+    setlocalvar("mode_count",NULL());
+    setlocalvar("mode_first_visible",NULL());
+    setlocalvar("mode_page",NULL());
+}
+
+// The engine only renders five entries. Read adjacent labels in native order.
+void loadModeLabels()
+{
+    int lang=getglobalvar("ui_lang");
+    int file=openfilestream("data/levels.txt",0);
+    int count=0;int pos=0;int i;
+    if(file<0)return;
+    while(pos>=0){
+        if(getfilestreamargument(file,0,"string")=="set"){
+            void key=getfilestreamargument(file,1,"string");
+            setlocalvar("mode_key_"+key,count+1);
+            setlocalvar("mode_label"+count,key);
+            count++;
+        }
+        filestreamnextline(file);
+        int next=getfilestreamposition(file);
+        if(next==pos)break;
+        pos=next;
+    }
+    closefilestream(file);
+    file=openfilestream("data/translations/native/"+locCode(lang)+"/translation.txt",0);
+    if(file<0)return;
+    if(!count){closefilestream(file);return;}
+    int lines=nativeTranslationLines();
+    for(i=0;i<lines;i+=2){
+        void id=strright(getfilestreamline(file),7);
+        int slot=getlocalvar("mode_key_"+strleft(id,strlength(id)-1));
+        filestreamnextline(file);
+        if(slot){
+            void label=strright(getfilestreamline(file),8);
+            setlocalvar("mode_label"+(slot-1),strleft(label,strlength(label)-1));
+        }
+        filestreamnextline(file);
+    }
+    closefilestream(file);
+    // Keep both colours in a short buffer per entry. Scaling a tall atlas
+    // introduces rounding drift and can expose pixels from adjacent lines.
+    for(i=0;i<count;i++){
+        void item=allocscreen(432,32);
+        if(item==NULL()){
+            setlocalvar("mode_count",i);
+            freeModePage();
+            return;
+        }
+        clearscreen(item);
+        void text=getlocalvar("mode_label"+i);
+        drawstringtoscreen(item,0,2,0,text);
+        drawstringtoscreen(item,0,18,1,text);
+        setlocalvar("mode_item"+i,item);
+        setlocalvar("mode_left"+i,(864-strwidth(text,0))/2);
+    }
+    setlocalvar("mode_count",count);
+}
+
+int modeSelection(void screen)
+{
+    int rm=rgbcolor(255,0,0);int gm=rgbcolor(0,255,0);int bm=rgbcolor(0,0,255);
+    int common=rm & gm & bm;rm-=common;gm-=common;bm-=common;
+    int row;int x;int y;
+    for(row=0;row<5;row++){
+        int start=getlocalvar("mode_x"+row);
+        if(start>=0){
+            for(x=start;x<start+12;x+=2){
+                for(y=243+row*11;y<250+row*11;y+=2){
+                    if(uiRootHighlight(screen,x,y,rm,gm,bm))return row;
+                }
+            }
+        }
+    }
+    return -1;
+}
+
+int modePageIndex(int count)
+{
+    int base;int best=-1;int score=20;int row;
+    for(base=0;base<count;base+=5){
+        int error=0;
+        for(row=0;row<5;row++){
+            int left=getlocalvar("mode_x"+row);
+            if(base+row>=count){if(left>=0)error+=100;}
+            else {
+                int diff=left-getlocalvar("mode_left"+(base+row));
+                error+=diff*diff;
+            }
+        }
+        if(error<score){best=base;score=error;}
+    }
+    return best;
+}
+
 void drawModeRows(void screen, int layer)
 {
     int row;
@@ -316,21 +460,88 @@ void drawModeRows(void screen, int layer)
         drawscreen(screen,-405,-129,layer);
         return;
     }
-    changedrawmethod(NULL(),"clip",0,0,864,232);
-    drawscreen(screen,-405,-129,layer);
+    if(getlocalvar("mode_count")==NULL())loadModeLabels();
+    int count=getlocalvar("mode_count");
+    void page="rows";
     for(row=0;row<5;row++){
         int start=first;
         if(row>0)start=modeRowStart(screen,241+row*11);
-        int top=232+row*33/2;
-        int bottom=232+(row+1)*33/2;
-        changedrawmethod(NULL(),"clip",0,top,864,bottom-top);
-        drawscreen(screen,start<0 ? -405 : 56-(start*3+1)/2,-129,layer);
+        setlocalvar("mode_x"+row,start);
+        page=page+"_"+start;
     }
-    changedrawmethod(NULL(),"clip",0,314,864,172);
-    drawscreen(screen,-405,-129,layer);
+    if(page!=getlocalvar("mode_page")){
+        setlocalvar("mode_base",modePageIndex(count));
+        setlocalvar("mode_page",page);
+    }
+    int base=getlocalvar("mode_base");
+    int selected=modeSelection(screen);
+    int active=selected>=0;
+    int expanded=count>0 && base>=0;
+    // Keep the list in place while the native Back entry is highlighted.
+    if(expanded && !active){
+        selected=base==0 ? 0 : count-1-base;
+        if(selected<0 || selected>4)expanded=0;
+    }
+    int index=base+selected;
+    // Pin the nine-row window at both ends. Only animate changes of window.
+    int firstVisible=index-4;
+    if(firstVisible>count-9)firstVisible=count-9;
+    if(firstVisible<0)firstVisible=0;
+    int cursor=index-firstVisible;
+    int cursorTop=199+cursor*33/2;
+    int cursorBottom=199+(cursor+1)*33/2;
+    int shift=0;
+    if(expanded){
+        int now=openborvariant("ticks");
+        int prev=getlocalvar("mode_first_visible");
+        if(prev==NULL() || prev!=firstVisible){
+            int delta=firstVisible-prev;
+            if(prev==NULL() || delta>1 || delta< -1)delta=0;
+            setlocalvar("mode_delta",delta);
+            setlocalvar("mode_begin",now);
+            setlocalvar("mode_first_visible",firstVisible);
+        }
+        int elapsed=now-getlocalvar("mode_begin");
+        if(elapsed>=0 && elapsed<60)shift=getlocalvar("mode_delta")*(60-elapsed)*9/60;
+    }else setlocalvar("mode_first_visible",NULL());
+
+    // Extend the native five rows by two on either side of the cursor.
+    int extra=expanded ? 33 : 0;
+    int listTop=232-extra;
+    int listBottom=314+extra;
+    changedrawmethod(NULL(),"clip",0,0,864,listTop);
+    drawscreen(screen,-405,expanded ? -151 : -129,layer);
+    for(row=-1;row<=9;row++){
+        int top=listTop+row*33/2;
+        int bottom=listTop+(row+1)*33/2;
+        if(!expanded && row>=5)break;
+        if(expanded){
+            if(row==cursor && active)continue;
+            top+=shift;bottom+=shift;
+            if(active && row<cursor && bottom>cursorTop)bottom=cursorTop;
+            if(active && row>cursor && top<cursorBottom)top=cursorBottom;
+        }
+        if(top<listTop)top=listTop;
+        if(bottom>listBottom)bottom=listBottom;
+        if(bottom>top){
+            changedrawmethod(NULL(),"clip",0,top,864,bottom-top);
+            if(expanded){
+                int line=firstVisible+row;
+                if(line>=0 && line<count)drawscreen(getlocalvar("mode_item"+line),55,listTop+row*33/2+shift,layer);
+            }else{
+                int left=getlocalvar("mode_x"+row);
+                if(left>=0)drawscreen(screen,56-(left*3+1)/2,-129,layer);
+            }
+        }
+    }
+    if(expanded && active){
+        changedrawmethod(NULL(),"clip",0,cursorTop,864,cursorBottom-cursorTop);
+        drawscreen(getlocalvar("mode_item"+index),55,cursorTop-24,layer);
+    }
+    changedrawmethod(NULL(),"clip",0,listBottom,864,486-listBottom);
+    drawscreen(screen,-405,-129+extra,layer);
     changedrawmethod(NULL(),"clip",0,0,0,0);
 }
-
 
 void menuScreen()
 {//Draw a menu screen with and allow to customize positions
@@ -782,6 +993,7 @@ void tintEntities()
 
 void ondestroy()
 {
+    freeModePage();
     void staffBuffer=getlocalvar("ascent_staff");
     if(staffBuffer!=NULL())free(staffBuffer);
 }

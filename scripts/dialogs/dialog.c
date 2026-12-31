@@ -7,7 +7,7 @@
 
 #import "data/scripts/library/safe_expire.c"
 
-// Intro timelines release the fighters immediately.
+// Only intro skips swap the cast under a blackout.
 int bossIntro(void name)
 {
     return name=="dialog_tremi1" || name=="dialog_jaki1" ||
@@ -124,7 +124,12 @@ int holdBossSkip(void self)
         if(ending){
             setentityvar(self,"skip_ending",1);
             changeentityproperty(self,"nextanim",now+1);
-        }else beginBossFight(self,name);
+        }else{
+            // Hold the current pose until the outgoing scene is fully black.
+            changeentityproperty(self,"nextanim",now+duration);
+            setentityvar(self,"intro_fade_start",now);
+            setglobalvar("intro_fade_out",now);
+        }
         return 1;
     }
     drawSkipButton(held*360/duration);
@@ -143,6 +148,16 @@ void main()
     }
 
     if(dialoguePanelPaused())return;
+    void fadeStart=getentityvar(self,"intro_fade_start");
+    if(fadeStart!=NULL()){
+        int now=openborvariant("elapsed_time");
+        if(now-fadeStart>=openborvariant("game_speed")*2/5){
+            setglobalvar("intro_fade_out",NULL());
+            setglobalvar("intro_fade_in",now);
+            beginBossFight(self,getentityproperty(self,"defaultname"));
+        }
+        return;
+    }
     if(textbox && holdBossSkip(self))return;
 
     void a = getglobalvar("line1");

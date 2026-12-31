@@ -60,6 +60,7 @@ void uiRepeatMenuDirection(int player)
         return;
     }
 
+    int picker=openborvariant("in_new_game");
     int previous=getglobalvar("ui_repeat_dir_"+player);
     int released=getglobalvar("ui_repeat_release_"+player);
     int now=openborvariant("ticks");
@@ -72,9 +73,9 @@ void uiRepeatMenuDirection(int player)
     int keys=getplayerproperty(player,"newkeys");
     if(released!=NULL())setglobalvar("ui_repeat_release_"+player,NULL());
     // A brief neutral reading must not restart the initial repeat delay.
-    if(direction!=previous || (released!=NULL() && now-released>=120)){
+    if(direction!=previous || (released!=NULL() && ((picker && (keys & direction)) || now-released>=120))){
         setglobalvar("ui_repeat_dir_"+player,direction);
-        setglobalvar("ui_repeat_at_"+player,now+475);
+        setglobalvar("ui_repeat_at_"+player,now+(picker ? 250 : 475));
         return;
     }
 
@@ -87,13 +88,14 @@ void uiRepeatMenuDirection(int player)
         return;
     }
 
-    int interval=150;
+    // Four frames per row at 60 Hz. Keep time across frame boundaries.
+    int interval=picker ? 67 : 150;
     if(!keys){
         changeplayerproperty(player,"newkeys",direction);
         // Keep a steady cadence and discard elapsed repeats after a slow frame.
         setglobalvar("ui_repeat_at_"+player,next+((now-next)/interval+1)*interval);
     }else if(keys & direction){
-        setglobalvar("ui_repeat_at_"+player,now+interval);
+        setglobalvar("ui_repeat_at_"+player,picker ? next+((now-next)/interval+1)*interval : now+interval);
     }
 }
 
@@ -331,6 +333,48 @@ void uiTitleLogo(int y, int z)
     }
 }
 
+// Screen-blended highlights on the painted stars, below the logo and prompts.
+void uiSkyStar(int x,int y,int radius,int phase,int z)
+{
+    float pulse=0.5+0.5*sin(phase);
+    int power=trunc(255*pulse*pulse*pulse);
+    if(power<3)return;
+    int i;
+    for(i=1;i<=12;i++){
+        int k=power*(13-i)/12;
+        int r=1+i*radius/30;
+        int h=r*2/3;
+        int glow=rgbcolor(k/24,k/11,k/5);
+        drawbox(x-r,y-h,2*r+1,2*h+1,z,glow,1);
+        drawbox(x-h,y-r,2*h+1,2*r+1,z,glow,1);
+        int ray=rgbcolor(k/4,k/2,k);
+        int len=i*radius/12;
+        drawbox(x-len,y,2*len+1,1,z,ray,1);
+        drawbox(x,y-len,1,2*len+1,z,ray,1);
+        if(i<=radius/3){
+            int glint=rgbcolor(k/3,k/2,k);
+            drawbox(x-i,y-i,1,1,z,glint,1);
+            drawbox(x+i,y-i,1,1,z,glint,1);
+            drawbox(x-i,y+i,1,1,z,glint,1);
+            drawbox(x+i,y+i,1,1,z,glint,1);
+        }
+    }
+}
+
+void uiTitleStars(int z)
+{
+    int ms=openborvariant("ticks");
+    uiSkyStar(66,28,40,(ms%2300)*360/2300+38,z);
+    uiSkyStar(422,45,29,(ms%1940)*360/1940+176,z);
+    uiSkyStar(452,87,24,(ms%2760)*360/2760+295,z);
+    uiSkyStar(463,137,19,(ms%2180)*360/2180+78,z);
+    uiSkyStar(442,228,27,(ms%2410)*360/2410+235,z);
+    uiSkyStar(31,250,22,(ms%1820)*360/1820+120,z);
+    uiSkyStar(69,271,17,(ms%2520)*360/2520+5,z);
+    uiSkyStar(98,306,30,(ms%2090)*360/2090+260,z);
+    uiSkyStar(342,384,19,(ms%1990)*360/1990+25,z);
+}
+
 int interfaceDraw()
 {
     uiInit();
@@ -356,6 +400,7 @@ int interfaceDraw()
         // changes language immediately, before native Tr reloads on menu entry.
         setdrawmethod(NULL(),0,256,256,0,0,0,0);
         uiSprite("data/bgs/title/title"+(frame+1)+".png",0,0,1000000200);
+        uiTitleStars(1000000201);
         uiTitleLogo(138,1000000201);
         // Localized bitmap text: full Unicode glyph coverage, native placement.
         changedrawmethod(NULL(),"reset",1);
