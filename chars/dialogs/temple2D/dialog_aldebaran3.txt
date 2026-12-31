@@ -26,7 +26,7 @@ anim idle
 	@cmd setVar "portraitName" "aldebaran2"
 	@cmd setVar "portraitSide" "right"
 	delay 500
-	sound	data/chars/dialogs/temple2D/voices-ja/aldebaran3-01-aldebaran.wav
+	@cmd playEndingVoice "data/chars/dialogs/temple2D/voices-ja/aldebaran3-01-aldebaran.wav"
 	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "Mwahaha!! You blew me away!!"
@@ -43,7 +43,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "aldebaran4"
 	@cmd setVar "portraitSide" "right"
-	sound	data/chars/dialogs/temple2D/voices-ja/aldebaran3-03-aldebaran.wav
+	@cmd playEndingVoice "data/chars/dialogs/temple2D/voices-ja/aldebaran3-03-aldebaran.wav"
 	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" NULL()

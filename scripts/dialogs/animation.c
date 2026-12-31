@@ -57,6 +57,8 @@ void spawnDialog(void entity, float fX, float fY)
 
 	changeentityproperty(vSpawn, "position", fX, fY, 0);
 	changeentityproperty(vSpawn, "direction", iDir);
+    // Carry a confirmed skip only into a directly chained dialogue.
+    if(getentityvar(self,"skip_ending")==1)setentityvar(vSpawn,"skip_ending",1);
     idlePlayersAtDialogueStart(vSpawn);
     faceDefeatedDialogueBoss(self);
     clearDialogueCombatEffects();
@@ -89,10 +91,32 @@ void spawnScreen(void entity, float fX, float fY, float fZ, int dir, void anim)
 	return vSpawn;
 }
 
+// Native frame sounds would all play while fast-forwarding the speech frames.
+void releaseEndingVoice(void self)
+{
+    void sample=getentityvar(self,"ending_voice");
+    if(sample!=NULL()){
+        unloadsample(sample);
+        setentityvar(self,"ending_voice",NULL());
+    }
+}
+
+void playEndingVoice(void path)
+{
+    void self=getlocalvar("self");
+    if(getentityvar(self,"skip_ending")==1)return;
+    int sample=loadsample(path);
+    if(sample>=0){
+        setentityvar(self,"ending_voice",sample);
+        playsample(sample,0,100,100,100,0);
+    }
+}
+
 void setVar(void variable, float value)
 {//Set generic global variable for further use
 	
-	setglobalvar(variable, value);
+	if(variable=="line1")releaseEndingVoice(getlocalvar("self"));
+    setglobalvar(variable, value);
 }
 
 void removEntity(void entity)

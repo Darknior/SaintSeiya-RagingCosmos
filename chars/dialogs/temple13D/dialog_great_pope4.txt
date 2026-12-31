@@ -10,7 +10,6 @@ anim idle
     @script
     if(frame == 0){
         setentityvar(getlocalvar("self"), "keep_dialog_combatants", 1);
-        setentityvar(getlocalvar("self"), "dialog_test_fast", 1);
     }
     @end_script
 	loop	0
@@ -27,7 +26,7 @@ anim idle
 	@cmd setVar "portraitName" "seiya7"
 	@cmd setVar "portraitSide" "left"
 	delay 500
-	sound	data/chars/dialogs/temple13D/voices-ja/great_pope4-01-seiya.wav
+	@cmd playEndingVoice "data/chars/dialogs/temple13D/voices-ja/great_pope4-01-seiya.wav"
 	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" NULL()

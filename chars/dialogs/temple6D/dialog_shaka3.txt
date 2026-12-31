@@ -28,7 +28,7 @@ anim idle
 	@cmd setVar "portraitName" "shaka2"
 	@cmd setVar "portraitSide" "right"
 	delay 500
-	sound	data/chars/dialogs/temple6D/voices-ja/shaka3-01-shaka.wav
+	@cmd playEndingVoice "data/chars/dialogs/temple6D/voices-ja/shaka3-01-shaka.wav"
 	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "But..."
@@ -37,7 +37,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "shaka2"
 	@cmd setVar "portraitSide" "right"
-	sound	data/chars/dialogs/temple6D/voices-ja/shaka3-02-shaka.wav
+	@cmd playEndingVoice "data/chars/dialogs/temple6D/voices-ja/shaka3-02-shaka.wav"
 	frame	data/chars/dialogs/empty.png
 
 	delay	250

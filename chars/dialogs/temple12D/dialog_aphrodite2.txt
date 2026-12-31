@@ -12,7 +12,6 @@ anim idle
     @script
     if(frame == 0){
         setentityvar(getlocalvar("self"), "keep_dialog_combatants", 1);
-        setentityvar(getlocalvar("self"), "dialog_test_fast", 1);
     }
     @end_script
 	loop	0
@@ -30,7 +29,7 @@ anim idle
 	@cmd setVar "portraitName" "aphrodite1"
 	@cmd setVar "portraitSide" "right"
 	delay 100
-	sound	data/chars/dialogs/temple12D/voices-ja/aphrodite2-01-aphrodite.wav
+	@cmd playEndingVoice "data/chars/dialogs/temple12D/voices-ja/aphrodite2-01-aphrodite.wav"
 	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "I don't want to kill you,"
@@ -39,7 +38,7 @@ anim idle
 	@cmd setVar "line4" "case, you leave me no choices!"
 	@cmd setVar "portraitName" "shun1"
 	@cmd setVar "portraitSide" "left"
-	sound	data/chars/dialogs/temple12D/voices-ja/aphrodite2-02-shun.wav
+	@cmd playEndingVoice "data/chars/dialogs/temple12D/voices-ja/aphrodite2-02-shun.wav"
 	frame	data/chars/dialogs/empty.png
 
 		delay	250

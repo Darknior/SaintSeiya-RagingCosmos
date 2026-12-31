@@ -43,7 +43,7 @@ void drawPopeEntranceActor()
     }
     int age=0;
     if(walkStart!=NULL())age=now-walkStart;
-    if(age>=1150){
+    if(age>=1150 || getentityvar(pope,"skip_entrance")==1){
         finishPopeEntrance(pope);
         return;
     }

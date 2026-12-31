@@ -21,7 +21,7 @@ anim idle
 	@cmd setVar "portraitName" "shun1"
 	@cmd setVar "portraitSide" "left"
 	delay 500
-	sound	data/chars/dialogs/temple6D/voices-ja/shaka4-01-shun.wav
+	@cmd playEndingVoice "data/chars/dialogs/temple6D/voices-ja/shaka4-01-shun.wav"
 	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" "rest assured that we will continue"
@@ -30,7 +30,7 @@ anim idle
 	@cmd setVar "line4" ""
 	@cmd setVar "portraitName" "shun1"
 	@cmd setVar "portraitSide" "left"
-	sound	data/chars/dialogs/temple6D/voices-ja/shaka4-02-shun.wav
+	@cmd playEndingVoice "data/chars/dialogs/temple6D/voices-ja/shaka4-02-shun.wav"
 	frame	data/chars/dialogs/empty.png
 
 	@cmd setVar "line1" NULL()
