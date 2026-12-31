@@ -31,6 +31,12 @@ spawn horloge-flame
 coords 430 44
 at 0
 
+# The update script finishes the level after combat and docking.
+# Reuse the invisible endlevel anchor from versus/trial, outside the raft.
+spawn versus_ring_anchor
+coords 1050 400
+at 0
+
 group 2 2
 at 0
 
