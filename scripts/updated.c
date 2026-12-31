@@ -290,6 +290,48 @@ if(openborvariant("in_menuscreen")) // Check if the game is in menu screen
 	
 }// MAIN END
 
+// The native mode picker centres five rows at an 11-pixel pitch.
+// Read the rendered glyphs so translations and the selection tint stay native.
+int modeRowStart(void screen, int top)
+{
+    int x;int y;
+    for(x=264;x<432;x+=3){
+        if(getgfxproperty(screen,"pixel",x,top+5) || getgfxproperty(screen,"pixel",x,top+3)){
+            int col;
+            for(col=x-12;col<=x;col++){
+                for(y=top+1;y<top+10;y++){
+                    if(getgfxproperty(screen,"pixel",col,y))return col;
+                }
+            }
+        }
+    }
+    return -1;
+}
+
+void drawModeRows(void screen, int layer)
+{
+    int row;
+    int first=modeRowStart(screen,241);
+    if(first<0){
+        drawscreen(screen,-405,-129,layer);
+        return;
+    }
+    changedrawmethod(NULL(),"clip",0,0,864,232);
+    drawscreen(screen,-405,-129,layer);
+    for(row=0;row<5;row++){
+        int start=first;
+        if(row>0)start=modeRowStart(screen,241+row*11);
+        int top=232+row*33/2;
+        int bottom=232+(row+1)*33/2;
+        changedrawmethod(NULL(),"clip",0,top,864,bottom-top);
+        drawscreen(screen,start<0 ? -405 : 56-(start*3+1)/2,-129,layer);
+    }
+    changedrawmethod(NULL(),"clip",0,314,864,172);
+    drawscreen(screen,-405,-129,layer);
+    changedrawmethod(NULL(),"clip",0,0,0,0);
+}
+
+
 void menuScreen()
 {//Draw a menu screen with and allow to customize positions
 	void vScreen	= openborvariant("vscreen");
@@ -300,7 +342,7 @@ void menuScreen()
 	float yMenu		= 0;
     if(openborvariant("in_options")){yMenu=30;xMenu=-170;}
     if(openborvariant("in_control_options"))yMenu=60;
-	float xBar		= -100;
+	float xBar = openborvariant("in_new_game") ? -146 : -100;
 	float yBar		= 0;
 	int z			= 1000000001;
 
@@ -330,9 +372,12 @@ void menuScreen()
         }else if(openborvariant("in_options")){
             drawscreen(getglobalvar("menu_text_screen"),-405,-132,z+2);
         }else{
-            drawscreen(getglobalvar("menu_text_screen"),-405,rootMenu ? -185 : -129,z+2);
+            if(openborvariant("in_new_game"))drawModeRows(getglobalvar("menu_text_screen"),z+2);
+            else drawscreen(getglobalvar("menu_text_screen"),-405,rootMenu ? -185 : -129,z+2);
         }
         drawspriteq(vScreen,0,z+1,z+2,0,0);
+        uiTitleLogo(137,z+3);
+        drawspriteq(vScreen,0,z+3,z+10,0,0);
 
 
     changedrawmethod(NULL(),"reset",1);

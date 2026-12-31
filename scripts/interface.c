@@ -19,7 +19,16 @@ void uiSave()
     int file=createfilestream();filestreamappend(file,getglobalvar("ui_lang"),2);
     savefilestream(file,"ragingcosmos-language.txt");closefilestream(file);localizationExport();
 }
-void uiRelease(){localizationRelease();if(getglobalvar("title_text_screen")!=NULL()){free(getglobalvar("title_text_screen"));setglobalvar("title_text_screen",NULL());}}
+void uiRelease()
+{
+    localizationRelease();
+    if(getglobalvar("ui_logo_light")!=NULL())free(getglobalvar("ui_logo_light"));
+    setglobalvar("ui_logo_light",NULL());
+    if(getglobalvar("ui_gold_letters")!=NULL())free(getglobalvar("ui_gold_letters"));
+    setglobalvar("ui_gold_letters",NULL());
+    if(getglobalvar("title_text_screen")!=NULL())free(getglobalvar("title_text_screen"));
+    setglobalvar("title_text_screen",NULL());
+}
 void uiSprite(void path,int x,int y,int layer){localizationSprite(path,x,y,layer);}
 void uiText(void name,int x,int y,int layer){uiSprite("data/sprites/interface/"+locCode(getglobalvar("ui_lang"))+"/"+name+".png",x,y,layer);}
 void uiClearKeys()
@@ -166,6 +175,162 @@ void uiPlayLocalizedOpening()
     playmusic("data/music/remix", 1, 0);
 }
 
+// Build a transparent glyph layer once. Keep the credits sky and the logo above it out.
+void uiGoldLetters()
+{
+    void letters=getglobalvar("ui_gold_letters");
+    if(letters!=NULL())return letters;
+    void plate=localizationCachedSprite("data/bgs/logo.png",NULL());
+    if(plate==NULL())return NULL();
+    void sample=allocscreen(282,20);
+    letters=allocscreen(282,20);
+    if(sample==NULL() || letters==NULL()){
+        if(sample!=NULL())free(sample);
+        if(letters!=NULL())free(letters);
+        return NULL();
+    }
+    clearscreen(sample);
+    clearscreen(letters);
+    drawspritetoscreen(plate,sample,-293,-90);
+    int rm=rgbcolor(255,0,0);
+    int gm=rgbcolor(0,255,0);
+    int bm=rgbcolor(0,0,255);
+    int common=rm & gm & bm;
+    rm=rm-common;gm=gm-common;bm=bm-common;
+    int x;int row;
+    for(row=0;row<20;row++){
+        // Exclude the credits flare touching the outer curve of the C.
+        int cEdge=140;
+        if(row<4)cEdge=148-row*2;
+        else if(row<6)cEdge=141;
+        else if(row>=17)cEdge=144+(row-17);
+        else if(row>=15)cEdge=142+(row-15);
+        else if(row>=13)cEdge=141;
+        for(x=0;x<282;x++){
+            if(x>=134 && x<cEdge)continue;
+            if((x<18 || x>=264) && (row<9 || row>15))continue;
+            if(x>=260 && x<264 && row<5)continue;
+            if(x>=261 && x<264)continue;
+            int pixel=getgfxproperty(sample,"pixel",x,row);
+            int red=trunc((pixel & rm)*255.0/rm);
+            int blue=trunc((pixel & bm)*255.0/bm);
+            int green=trunc((pixel & gm)*255.0/gm);
+            if(red>=76 && (red>blue+18 || green>155) && (row<16 || green>blue || green>155)){
+                drawboxtoscreen(letters,x,row,1,1,pixel,0);
+            }
+        }
+    }
+    free(sample);
+    setglobalvar("ui_gold_letters",letters);
+    return letters;
+}
+
+// Add light only where the logo has colour. The black keyline stays dark.
+void uiLogoLight(void logo, int top, int ms, int z)
+{
+    int center=ms*210/1000;
+    if(center>485)return;
+    void light=getglobalvar("ui_logo_light");
+    if(light==NULL()){
+        light=allocscreen(358,122);
+        if(light==NULL())return;
+        clearscreen(light);
+        drawspritetoscreen(logo,light,0,0);
+        setglobalvar("ui_logo_light",light);
+    }
+    changedrawmethod(NULL(),"enabled",1);
+    changedrawmethod(NULL(),"alpha",1);
+    changedrawmethod(NULL(),"tintmode",2);
+    int i;
+    for(i=0;i<61;i++){
+        int x=center+9-i;
+        if(x<40 || x>444)continue;
+        int line=top+i*2;
+        changedrawmethod(NULL(),"clip",x-22,line,44,2);
+        changedrawmethod(NULL(),"tintcolor",rgbcolor(52,57,70));
+        drawscreen(light,64,top,z);
+        changedrawmethod(NULL(),"clip",x-11,line,22,2);
+        changedrawmethod(NULL(),"tintcolor",rgbcolor(100,109,130));
+        drawscreen(light,64,top,z);
+        changedrawmethod(NULL(),"clip",x-3,line,7,2);
+        changedrawmethod(NULL(),"tintcolor",rgbcolor(240,250,255));
+        drawscreen(light,64,top,z);
+    }
+    changedrawmethod(NULL(),"reset",1);
+
+    // The red star is at (225,28) in the native 358 x 122 logo.
+    int age=ms-1400;
+    if(age < -180 || age>=500)return;
+    int peak=age<0 ? 255+age*255/180 : 255-age*255/500;
+    int power=peak*peak/255;
+    int sx=289;
+    int sy=top+28;
+    for(i=1;i<=14;i++){
+        int k=power*(15-i)/14;
+        int radius=i*2;
+        int glow=rgbcolor(k/8,k/16,k/28);
+        drawbox(sx-i,sy-i/2,2*i+1,1+2*(i/2),z+1,glow,1);
+        drawbox(sx-i/2,sy-i,1+2*(i/2),2*i+1,z+1,glow,1);
+        drawbox(sx-radius,sy,2*radius+1,1,z+1,rgbcolor(k/3,k/4,k/5),1);
+        drawbox(sx,sy-i-3,1,2*i+7,z+1,rgbcolor(k/4,k/5,k/6),1);
+        if(i<9){
+            int ray=rgbcolor(k/2,k/2,k/3);
+            drawbox(sx-i,sy-i,1,1,z+1,ray,1);
+            drawbox(sx+i,sy+i,1,1,z+1,ray,1);
+            drawbox(sx-i,sy+i,1,1,z+1,ray,1);
+            drawbox(sx+i,sy-i,1,1,z+1,ray,1);
+        }
+    }
+    drawbox(sx-1,sy-1,3,3,z+1,rgbcolor(peak,peak,peak),1);
+}
+
+
+void uiTitleLogo(int y, int z)
+{
+    changedrawmethod(NULL(),"reset",1);
+    void letters=uiGoldLetters();
+    void sky=localizationCachedSprite("data/bgs/title/title1.png",NULL());
+    if(letters==NULL() || sky==NULL())return;
+    changedrawmethod(NULL(),"enabled",1);
+    // Clear the previous outline under the lower bevel and the notch above the star.
+    changedrawmethod(NULL(),"clip",82,y-26,293,64);
+    drawsprite(sky,0,y-202,z);
+    changedrawmethod(NULL(),"clip",278,y-114,34,17);
+    drawsprite(sky,0,y-310,z);
+    changedrawmethod(NULL(),"reset",1);
+    changedrawmethod(NULL(),"enabled",1);
+    changedrawmethod(NULL(),"transbg",1);
+    drawscreen(letters,98,y+3,z+1);
+    changedrawmethod(NULL(),"reset",1);
+
+    changedrawmethod(NULL(),"enabled",1);
+    changedrawmethod(NULL(),"alpha",1);
+
+    int ms=openborvariant("ticks")%4200;
+    int pos=52+ms*175/1000;
+    int i;
+    if(pos<424){
+        changedrawmethod(NULL(),"transbg",1);
+        for(i=0;i<10;i++){
+            int left=pos-i;
+            if(left>84 && left<394){
+                changedrawmethod(NULL(),"clip",left-13,y+3+i*2,26,2);
+                drawscreen(letters,98,y+3,z+3);
+                changedrawmethod(NULL(),"clip",left-3,y+3+i*2,7,2);
+                drawscreen(letters,98,y+3,z+4);
+            }
+        }
+
+    }
+    changedrawmethod(NULL(),"reset",1);
+    // Native-size indexed logo with a separate edge coverage mask.
+    void logo=localizationCachedSprite("data/bgs/title/saint-hd.png","data/bgs/title/saint-hd-mask.png");
+    if(logo!=NULL()){
+        drawsprite(logo,64,y-118,z+5);
+        uiLogoLight(logo,y-118,ms,z+6);
+    }
+}
+
 int interfaceDraw()
 {
     uiInit();
@@ -191,6 +356,7 @@ int interfaceDraw()
         // changes language immediately, before native Tr reloads on menu entry.
         setdrawmethod(NULL(),0,256,256,0,0,0,0);
         uiSprite("data/bgs/title/title"+(frame+1)+".png",0,0,1000000200);
+        uiTitleLogo(138,1000000201);
         // Localized bitmap text: full Unicode glyph coverage, native placement.
         changedrawmethod(NULL(),"reset",1);
         if(openborvariant("elapsed_time")%200<100)uiText("title-prompt-v2",0,228,1000000202);
