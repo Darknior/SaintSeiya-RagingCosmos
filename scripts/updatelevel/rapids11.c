@@ -1,3 +1,8 @@
+// Keep in sync with the fourteen combat spawns in temple11B-midboss.txt.
+#define RAFT_CREW_COUNT 14
+#define RAFT_DOCK_MS 5400
+#define RAFT_DOCK_HOLD_MS 300
+
 int poolClip(int x,int y,int w,int h)
 {
     int right=x+w;
@@ -18,10 +23,12 @@ void poolAmbience()
     void channel=getlocalvar("poolChannel");
     if(channel!=NULL()){
         if(isactivesample(channel)){
-            if(volume>0)return;
+            // A looping sample does not follow changes to the effect volume.
+            if(volume>0 && getlocalvar("poolVolume")==volume)return;
             stopchannel(channel);
         }
         setlocalvar("poolChannel",NULL());
+        setlocalvar("poolVolume",NULL());
     }
     if(volume<=0)return;
     void sample=getlocalvar("poolSample");
@@ -31,7 +38,10 @@ void poolAmbience()
     }
     if(sample<0)return;
     int played=playsample(sample,1,volume,volume,100,1);
-    if(played>=0)setlocalvar("poolChannel",played);
+    if(played>=0){
+        setlocalvar("poolChannel",played);
+        setlocalvar("poolVolume",volume);
+    }
 }
 
 void riverStar(int x,int y,int ms,int layer)
@@ -79,12 +89,9 @@ int ferryX(int age,int left)
     return left ? 864-x : x;
 }
 
-void riverFerry(int ms,int dy,int layer)
+void riverFerry(int ms,int dy,int layer,int launch,int left)
 {
-    void launch=getlocalvar("ferryStart");
-    if(launch==NULL())return;
     int age=ms-launch;
-    int left=getlocalvar("ferryLeft");
     int cx=ferryX(age,left);
     if(cx< -120 || cx>984)return;
     int y=294+dy+trunc(2*sin(ms*0.42));
@@ -103,6 +110,52 @@ void riverFerry(int ms,int dy,int layer)
     }
 }
 
+// Each staff soldier owns a separate boat trajectory. Keep drawing previous
+// boats until they leave the screen, even if another wave has already spawned.
+void riverFerries(int ms,int dy,int layer)
+{
+    int i;
+    void count=getlocalvar("ferryCount");
+    if(count==NULL())return;
+    for(i=0;i<count;i++){
+        void launch=getlocalvar("ferryStart"+i);
+        if(launch!=NULL())riverFerry(ms,dy,layer,launch,getlocalvar("ferryLeft"+i));
+    }
+}
+
+// Save only the properties that this sequence temporarily overrides.
+void protectBoarding(void actor)
+{
+    setentityvar(actor,"raftInvincible",getentityproperty(actor,"invincible"));
+    setentityvar(actor,"raftInvUntil",getentityproperty(actor,"invinctime"));
+    setentityvar(actor,"raftNoGrab",getentityproperty(actor,"nograb"));
+    changeentityproperty(actor,"noaicontrol",1);
+}
+
+void holdBoarding(void actor)
+{
+    int now=openborvariant("elapsed_time");
+    int until=now+openborvariant("game_speed");
+    int saved=getentityvar(actor,"raftInvUntil");
+    if(saved>until)until=saved;
+    changeentityproperty(actor,"invincible",1);
+    changeentityproperty(actor,"invinctime",until);
+    changeentityproperty(actor,"nograb",1);
+}
+
+void releaseBoarding(void actor)
+{
+    int until=getentityvar(actor,"raftInvUntil");
+    int inv=getentityvar(actor,"raftInvincible");
+    if(until>0 && until<=openborvariant("elapsed_time")){
+        until=0;
+        inv=0;
+    }
+    changeentityproperty(actor,"invincible",inv);
+    changeentityproperty(actor,"invinctime",until);
+    changeentityproperty(actor,"nograb",getentityvar(actor,"raftNoGrab"));
+}
+
 // The combat entity waits above the playfield while the foreground sprite jumps.
 int riverBoard(void actor,int ms,int dy,int sway,int bob)
 {
@@ -114,6 +167,20 @@ int riverBoard(void actor,int ms,int dy,int sway,int bob)
     int tx=getentityvar(actor,"deckX")+sway;
     int tz=getentityvar(actor,"lane")+bob;
     int paused=openborvariant("game_paused");
+    // Never force a dead or removed fighter back into an idle animation.
+    if(getentityproperty(actor,"dead") || getentityproperty(actor,"health")<=0){
+        if(!paused){
+            if(getentityvar(actor,"ready")==NULL()){
+                releaseBoarding(actor);
+                // A scripted hit may bypass protection. Let the corpse finish
+                // its death sequence on the deck instead of stranding it at a=950.
+                changeentityproperty(actor,"position",tx,tz,0);
+            }
+            changeentityproperty(actor,"noaicontrol",0);
+            setentityvar(actor,"boarding",-1);
+        }
+        return 0;
+    }
     if(age>=1550){
         if(!paused){
             if(getentityvar(actor,"ready")==NULL()){
@@ -126,6 +193,7 @@ int riverBoard(void actor,int ms,int dy,int sway,int bob)
                 changeentityproperty(actor,"aiflag","attacking",0);
                 changeentityproperty(actor,"animation",openborconstant("ANI_IDLE"));
                 changeentityproperty(actor,"aiflag","idling",1);
+                releaseBoarding(actor);
                 setentityvar(actor,"ready",1);
             }
             if(age>=1750){
@@ -136,6 +204,7 @@ int riverBoard(void actor,int ms,int dy,int sway,int bob)
         return 0;
     }
     if(!paused){
+        holdBoarding(actor);
         changeentityproperty(actor,"velocity",0,0,0);
         changeentityproperty(actor,"position",tx,tz,950);
     }
@@ -214,7 +283,7 @@ void riverCrew(int ms,int dy,int sway,int bob)
     int i;
     for(i=0;i<openborvariant("ent_max");i++){
         void actor=getentity(i);
-        if(actor==NULL())continue;
+        if(actor==NULL() || !getentityproperty(actor,"exists"))continue;
         int type=getentityproperty(actor,"type");
         int item=type==openborconstant("TYPE_ITEM");
         int enemy=type==openborconstant("TYPE_ENEMY");
@@ -254,17 +323,20 @@ void riverCrew(int ms,int dy,int sway,int bob)
             if(total<2)start+=600;
             if(getentityproperty(actor,"defaultname")=="sticksoldier"){
                 start=ms+1250;
-                setlocalvar("ferryStart",start);
-                setlocalvar("ferryLeft",left);
+                void ferry=getlocalvar("ferryCount");
+                if(ferry==NULL())ferry=0;
+                setlocalvar("ferryStart"+ferry,start);
+                setlocalvar("ferryLeft"+ferry,left);
+                setlocalvar("ferryCount",ferry+1);
             }
             setentityvar(actor,"boarding",start);
             setentityvar(actor,"lane",lane);
             setentityvar(actor,"side",left);
             setentityvar(actor,"deckX",left ? distance : 864-distance);
             setentityvar(actor,"staff",getentityproperty(actor,"defaultname")=="sticksoldier");
-            changeentityproperty(actor,"noaicontrol",1);
+            protectBoarding(actor);
             setlocalvar("crew",total+1);
-            if(total==11)setlocalvar("dock",ms);
+            if(total+1==RAFT_CREW_COUNT)setlocalvar("dock",ms);
         }
         if(enemy && getentityvar(actor,"boarding")!=-1){
             int waiting=getentityvar(actor,"ready")==NULL();
@@ -310,6 +382,23 @@ void riverCrew(int ms,int dy,int sway,int bob)
     }
 }
 
+// The off-screen endlevel anchor suppresses native automatic completion.
+// Finish only after the last group has spawned and combat has ended.
+int raftCleared()
+{
+    int i;
+    int playerAlive=0;
+    for(i=0;i<openborvariant("ent_max");i++){
+        void actor=getentity(i);
+        if(actor==NULL() || !getentityproperty(actor,"exists"))continue;
+        int type=getentityproperty(actor,"type");
+        if(getentityproperty(actor,"dead") || getentityproperty(actor,"health")<=0)continue;
+        if(type==openborconstant("TYPE_ENEMY"))return 0;
+        if(type==openborconstant("TYPE_PLAYER"))playerAlive=1;
+    }
+    return playerAlive;
+}
+
 void main()
 {
     int ms=trunc(openborvariant("elapsed_time")*1000.0/openborvariant("game_speed"));
@@ -326,8 +415,8 @@ void main()
     int progress=0;
     if(dock!=NULL()){
         progress=ms-dock;
-        if(progress>5400)progress=5400;
-        travel=trunc((dock+progress*(1.0-progress/10800.0))*0.095);
+        if(progress>RAFT_DOCK_MS)progress=RAFT_DOCK_MS;
+        travel=trunc((dock+progress*(1.0-progress/(2.0*RAFT_DOCK_MS)))*0.095);
     }
     riverArt(1,"sky",0,dy,layer);
     riverStar(13,8+dy,ms,layer);
@@ -410,17 +499,17 @@ void main()
         if(drift>46)riverArt(9,"torrent",910-drift,286+dy,layer+6);
     }
     changedrawmethod(NULL(),"reset",1);
-    float motion=1.0-progress/5400.0;
+    float motion=1.0-progress/(RAFT_DOCK_MS*1.0);
     int bob=trunc(motion*(2.4*sin(ms*0.29)+1.4*sin(ms*0.52)));
     int sway=trunc(motion*4*sin(ms*0.14));
     if(!openborvariant("game_paused"))riverCrew(ms,dy,sway,bob);
     else{
         for(i=0;i<openborvariant("ent_max");i++){
             void guard=getentity(i);
-            if(guard!=NULL())riverBoard(guard,ms,dy,sway,bob);
+            if(guard!=NULL() && getentityproperty(guard,"exists"))riverBoard(guard,ms,dy,sway,bob);
         }
     }
-    riverFerry(ms,dy,layer);
+    riverFerries(ms,dy,layer);
     changedrawmethod(NULL(),"enabled",1);
     changedrawmethod(NULL(),"scalex",179);
     changedrawmethod(NULL(),"scaley",179);
@@ -462,6 +551,12 @@ void main()
         riverArt(17,"quayWet",dockX,316+dy,layer+8);
         changedrawmethod(NULL(),"reset",1);
         if(dockX<864)riverArt(10,"quay",dockX,316+dy,layer+7);
+    }
+    if(!openborvariant("game_paused") && dock!=NULL() &&
+       ms-dock>=RAFT_DOCK_MS+RAFT_DOCK_HOLD_MS &&
+       getlocalvar("raftFinished")==NULL() && raftCleared()){
+        setlocalvar("raftFinished",1);
+        finishlevel();
     }
 }
 

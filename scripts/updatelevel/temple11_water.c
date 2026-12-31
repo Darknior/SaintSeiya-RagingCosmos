@@ -436,10 +436,12 @@ void poolAmbience()
     void channel=getlocalvar("poolChannel");
     if(channel!=NULL()){
         if(isactivesample(channel)){
-            if(volume>0)return;
+            // A looping sample does not follow changes to the effect volume.
+            if(volume>0 && getlocalvar("poolVolume")==volume)return;
             stopchannel(channel);
         }
         setlocalvar("poolChannel",NULL());
+        setlocalvar("poolVolume",NULL());
     }
     if(volume<=0)return;
     void sample=getlocalvar("poolSample");
@@ -449,7 +451,10 @@ void poolAmbience()
     }
     if(sample<0)return;
     int played=playsample(sample,1,volume,volume,100,1);
-    if(played>=0)setlocalvar("poolChannel",played);
+    if(played>=0){
+        setlocalvar("poolChannel",played);
+        setlocalvar("poolVolume",volume);
+    }
 }
 
 void main()
@@ -576,6 +581,18 @@ void wake(void actor,int cx,int cy,int ms)
 void quayStep(void actor,int type,int x,int z)
 {
     if(x<330 || (x>560 && x<3880) || (x>4125 && x<4515) || (x>4760 && x<7840) || x>8100 || getentityproperty(actor,"dead") || getentityproperty(actor,"attacking"))return;
+    // Stair assistance is locomotion only, never a substitute for hit/grab physics.
+    if(getentityproperty(actor,"link") ||
+       getentityproperty(actor,"aiflag","inpain") ||
+       getentityproperty(actor,"aiflag","frozen") ||
+       getentityproperty(actor,"aiflag","falling") ||
+       getentityproperty(actor,"aiflag","jumping") ||
+       getentityproperty(actor,"aiflag","drop"))return;
+    int anim=getentityproperty(actor,"animationid");
+    if(anim!=openborconstant("ANI_IDLE") && anim!=openborconstant("ANI_IDLE2") &&
+       anim!=openborconstant("ANI_WALK") && anim!=openborconstant("ANI_WALK2") &&
+       anim!=openborconstant("ANI_RUN") && anim!=openborconstant("ANI_BACKWALK") &&
+       anim!=openborconstant("ANI_UP") && anim!=openborconstant("ANI_DOWN"))return;
     float a=getentityproperty(actor,"a");
     if(a>getentityproperty(actor,"base")+1)return;
     int dx=0;
@@ -667,6 +684,11 @@ void waterSplash(void pool,int cx,int cy,int ms)
         int sy=wz-cy;
         if(sx< -100 || sx>964)continue;
         quayStep(actor,type,wx,wz);
+        // Draw the water effects at the new stair position, not one tick behind.
+        wx=trunc(getentityproperty(actor,"x"));
+        wz=trunc(getentityproperty(actor,"z"));
+        sx=wx-cx;
+        sy=wz-cy;
         int high=getentityproperty(actor,"a")>=POOL_DEPTH;
         poolShadowAndMirror(actor,sx,sy,ms);
         int landing=!high && getentityvar(actor,"poolAir")==1;
