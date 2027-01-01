@@ -35,7 +35,7 @@ light 0 -64            # Direction de l ombre x, y
 at 0
 shadowalpha  6                   # Alpha de l ombre
 at 0
-shadowopacity 80                 # Opacité de l ombre
+shadowopacity 160                 # Opacité de l ombre
 at 0
 
 bgspeed      1 0                 # Vitesse de deplacement du background / Direction gauche

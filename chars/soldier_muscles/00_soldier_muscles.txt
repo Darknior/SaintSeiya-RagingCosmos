@@ -43,6 +43,8 @@ bflash      tremi_block # Flash pendant un blocage (animation)
 
 hostile     player      # Determine qui il va attaquer (enemy, player, npc, obstacle, none, shot)
 candamage   player npc  # Determine qui il peut attaquer (enemy, player, npc, obstacle, shot)
+load guard_grenade
+thinkscript data/chars/soldier_muscles/grenade.c
 aimove      chase       # IA de l enemi (chase, wander, avoid, boomerang)
 aggression  -150           # Valeur positive + agressif / valeur negative - aggressif
 
@@ -171,6 +173,53 @@ anim attack3
    frame    data/chars/soldier_muscles/attackC3.png
    frame    data/chars/soldier_muscles/attackC4.png
    frame    data/chars/soldier_muscles/attackC1.png
+
+# Lock the landing point during the wind-up. The bomb does not home.
+anim follow2
+    loop 0
+    @script
+    {
+        void guard = getlocalvar("self");
+        if(frame == 3){
+            int facing = getentityproperty(guard, "direction");
+            float handX = getentityproperty(guard, "x") - 87;
+            float handZ = getentityproperty(guard, "z");
+            if(facing) handX += 174;
+            clearspawnentry();
+            setspawnentry("name", "guard_grenade");
+            void grenade = spawn();
+            if(grenade != NULL()){
+                changeentityproperty(grenade, "owner", guard);
+                changeentityproperty(grenade, "direction", facing);
+                changeentityproperty(grenade, "position", handX, handZ, 83);
+                setentityvar(grenade, "launch_x", handX);
+                setentityvar(grenade, "launch_z", handZ);
+                setentityvar(grenade, "impact_x", getentityvar(guard, "grenade_x"));
+                setentityvar(grenade, "impact_z", getentityvar(guard, "grenade_z"));
+                setentityvar(grenade, "launch_time", openborvariant("elapsed_time"));
+            }
+        }
+    }
+    @end_script
+    offset 29 132
+    bbox 6 0 50 130
+    delay 14
+    frame data/chars/soldier_muscles/attackA0.png
+    offset 28 123
+    bbox 19 -5 50 130
+    delay 36
+    frame data/chars/soldier_muscles/attackB1.png
+    delay 7
+    frame data/chars/soldier_muscles/attackB2.png
+    delay 16
+    sound data/chars/soldier_muscles/sounds/m1throw.wav
+    frame data/chars/soldier_muscles/attackB3.png
+    delay 14
+    frame data/chars/soldier_muscles/attackB2.png
+    offset 29 132
+    bbox 6 0 50 130
+    delay 42
+    frame data/chars/soldier_muscles/attackA0.png
 
 #// Grab animations /////////////////////////////////////////////////
 

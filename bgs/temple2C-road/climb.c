@@ -87,8 +87,8 @@ void main()
                     setentityvar(actor,"landing_z",z);
                     setentityvar(actor,"landing_x",ascentBound(x,z));
                     void model=getentityproperty(actor,"defaultname");
-                    if(model=="soldier_basic" || model=="sticksoldier"){
-                        setentityvar(actor,"leapArt",model=="sticksoldier" ? 4 : 1);
+                    if(model=="guard3c" || model=="staff3c"){
+                        setentityvar(actor,"leapArt",model=="staff3c" ? 4 : 1);
                         changeentityproperty(actor,"noaicontrol",1);
                     }
                     if(z<scroll+164)changeentityproperty(actor,"noaicontrol",1);

@@ -142,15 +142,40 @@ anim idle
 
 #// Walk/Run animations /////////////////////////////////////////////////
 
+anim run
+    loop 1
+    delay 5
+    offset 70 125
+    bbox 46 12 60 112
+    frame data/chars/soldier_blue/rc-sprint0.png
+    frame data/chars/soldier_blue/rc-sprint1.png
+    frame data/chars/soldier_blue/rc-sprint2.png
+    frame data/chars/soldier_blue/rc-sprint3.png
+    frame data/chars/soldier_blue/rc-sprint4.png
+    frame data/chars/soldier_blue/rc-sprint5.png
+    frame data/chars/soldier_blue/rc-sprint6.png
+    frame data/chars/soldier_blue/rc-sprint7.png
+
 anim walk
     loop    1
-    delay    15
     offset    65 125
     bbox 41 10 70 115
-    frame    data/chars/soldier_blue/run1.png
-    frame    data/chars/soldier_blue/run2.png
-    frame    data/chars/soldier_blue/run3.png
-    frame    data/chars/soldier_blue/run4.png
+    delay    7
+    frame    data/chars/soldier_blue/rc-stride0.png
+    delay    8
+    frame    data/chars/soldier_blue/rc-stride1.png
+    delay    7
+    frame    data/chars/soldier_blue/rc-stride2.png
+    delay    8
+    frame    data/chars/soldier_blue/rc-stride3.png
+    delay    7
+    frame    data/chars/soldier_blue/rc-stride4.png
+    delay    8
+    frame    data/chars/soldier_blue/rc-stride5.png
+    delay    7
+    frame    data/chars/soldier_blue/rc-stride6.png
+    delay    8
+    frame    data/chars/soldier_blue/rc-stride7.png
 
 #// Pain/Fall/Death/Rise animations /////////////////////////////////////////////////
 
@@ -484,13 +509,40 @@ anim fall30# Shock PAIN Ground
 #//Basic Attacks animations/////////////////////////////////////////////////
 
 anim attack1
-    delay    10
-    offset    44 125
-    bbox 30 10 50 115
-    frame    data/chars/soldier_blue/attack1.png
-	attack1 65 26 63 25 10 0 0 0 5 12
-    frame    data/chars/soldier_blue/attack2.png
-    frame    data/chars/soldier_blue/attack3.png
+    range 0 60
+    fastattack 1
+    offset 70 125
+    bbox 46 16 53 109
+    delay 12
+    attack1 0 0 0 0 0 0 0 0 0 0
+    frame data/chars/soldier_blue/rc-combo0.png
+    delay 6
+    attack1 82 37 50 21 3 0 0 0 5 12
+    frame data/chars/soldier_blue/rc-combo1.png
+    delay 6
+    attack1 0 0 0 0 0 0 0 0 0 0
+    frame data/chars/soldier_blue/rc-combo2.png
+    delay 6
+    attack1 83 37 52 21 3 0 0 0 5 12
+    frame data/chars/soldier_blue/rc-combo3.png
+    delay 4
+    attack1 0 0 0 0 0 0 0 0 0 0
+    frame data/chars/soldier_blue/rc-combo2.png
+    delay 5
+    attack1 0 0 0 0 0 0 0 0 0 0
+    frame data/chars/soldier_blue/rc-combo4.png
+    delay 3
+    attack1 0 0 0 0 0 0 0 0 0 0
+    frame data/chars/soldier_blue/rc-combo5.png
+    delay 8
+    attack1 84 44 60 24 5 1 0 0 5 12
+    frame data/chars/soldier_blue/rc-combo6.png
+    delay 7
+    attack1 0 0 0 0 0 0 0 0 0 0
+    frame data/chars/soldier_blue/rc-combo7.png
+    delay 9
+    attack1 0 0 0 0 0 0 0 0 0 0
+    frame data/chars/soldier_blue/rc-combo0.png
 
 anim attack2
     delay    10

@@ -1,6 +1,6 @@
 #import "data/bgs/temple2A-road/fauna/render.c"
 
-void drawLeap(int age,int tx,int tz,int depth,int kind)
+void drawLeap(int age,int tx,int tz,int depth,int kind,void guard)
 {
     int left=tx<432;
     int pose=0;
@@ -31,10 +31,20 @@ void drawLeap(int age,int tx,int tz,int depth,int kind)
     if(pose!=1)feet=kind ? (pose==0 ? 152 : 145) : 143;
     int half=trunc(80*zoom/256);
     int id=kind+pose;
+    // Final recovery frame at native scale and with the actor's palette.
+    if(age>=1390){
+        id=kind ? 7 : 6;
+        zoom=256;
+        half=kind ? 68 : 98;
+        feet=125;
+    }
     void key="leapSprite"+id;
     void art=getlocalvar(key);
     if(art==NULL()){
-        art=loadsprite("data/bgs/temple11B-midboss/guard"+id+".png");
+        if(id==6)art=loadsprite("data/chars/soldier_basic/rise6.png");
+        else if(id==7)art=loadsprite("data/chars/soldier_stick/get.png");
+        else if(kind==0)art=loadsprite("data/chars/soldier_basic/leap"+pose+".png");
+        else art=loadsprite("data/bgs/temple11B-midboss/guard"+id+".png");
         if(art==NULL())return;
         setlocalvar(key,art);
     }
@@ -42,6 +52,7 @@ void drawLeap(int age,int tx,int tz,int depth,int kind)
     changedrawmethod(NULL(),"scalex",zoom);
     changedrawmethod(NULL(),"scaley",zoom);
     changedrawmethod(NULL(),"flipx",!left);
+    if(id>=6)changedrawmethod(NULL(),"table",getentityproperty(guard,"colourmap"));
     drawsprite(art,left ? px-half : px+half,py-trunc(feet*zoom/256),layer);
     changedrawmethod(NULL(),"reset",1);
 }
@@ -56,7 +67,9 @@ void encounterSprite(int id,int x,int y,int depth,int flip,int scale,int alpha)
         if(id==6)path="data/bgs/temple3-0-road/hearth.png";
         if(id>=7 && id<15)path="data/bgs/temple5D-boss/torch-halos/fire-"+(id-7)+".png";
         if(id>=15 && id<27)path="data/bgs/temple5D-boss/torch-halos/halo-"+(id-15)+".png";
-        if(id>=27)path="data/bgs/temple3-0-road/guard"+(id-21)+".png";
+        if(id>=31 && id<=33)path="data/bgs/temple3-0-road/camp-0-"+(id-31)+".png";
+        else if(id>=34)path="data/bgs/temple3-0-road/camp-1-"+(id-34)+".png";
+        else if(id>=27)path="data/bgs/temple3-0-road/guard"+(id-21)+".png";
         art=loadsprite(path);
         if(art==NULL())return;
         setlocalvar(key,art);
@@ -89,17 +102,21 @@ void gemHearth(int ms,int cx,int cy)
     }
 }
 
-void gemAmbush(int scene,int gold,int age,int ms,int tx,int ty,int depth,int cx,int cy)
+void gemAmbush(int scene,int gold,int age,int ms,int tx,int ty,int depth,int cx,int cy,int facingRight)
 {
     int kneel=27+gold;
-    int flip=scene==3 ? gold : tx>432;
+    int flip=scene==3 ? !facingRight : tx>432;
     if(scene==2){
         if(age>=440)return;
         drawbox(tx-35,ty-3,70,5,depth-1,rgbcolor(27,14,32),6);
-        if(age<180){
-            int bob=trunc(1.7*sin(ms*0.004+gold*2));
-            encounterSprite(gold*3,tx+(gold ? 56 : -56),ty-128+bob,depth,gold,256,0);
-        }else encounterSprite(kneel,tx+(flip ? 110 : -110),ty-184,depth,flip,256,0);
+        // Camp only. Keep the seated pair facing the fire until they turn to fight.
+        int phase=0;
+        int bob=0;
+        if(age<100)bob=trunc(1.7*sin(ms*0.004+gold*2));
+        else if(age<260)phase=1;
+        else phase=2;
+        if(phase<2)flip=gold;
+        encounterSprite(31+gold*3+phase,tx+(flip ? 56 : -56),ty-128+bob,depth,flip,256,0);
         return;
     }
     if(age<0 || age>=1780)return;
@@ -138,7 +155,7 @@ void drawGemEntrances()
         if(scene>=2){
             if(!getentityvar(guard,"landed")){
                 int z=trunc(getentityvar(guard,"entryZ"));
-                gemAmbush(scene,getentityvar(guard,"goldGuard"),start==NULL() ? -1 : ms-start,ms,trunc(getentityvar(guard,"entryX"))-cx,z-cy,z,cx,cy);
+                gemAmbush(scene,getentityvar(guard,"goldGuard"),start==NULL() ? -1 : ms-start,ms,trunc(getentityvar(guard,"entryX"))-cx,z-cy,z,cx,cy,getentityvar(guard,"faceRight"));
             }
             continue;
         }
@@ -146,7 +163,7 @@ void drawGemEntrances()
         int depth=trunc(getentityproperty(guard,"z"));
         int tx=trunc(getentityproperty(guard,"x")-openborvariant("xpos"))+openborvariant("gfx_x_offset");
         int tz=depth-trunc(openborvariant("ypos"))+openborvariant("gfx_y_offset");
-        drawLeap(ms-start,tx,tz,depth,getentityvar(guard,"leapArt")-1);
+        drawLeap(ms-start,tx,tz,depth,getentityvar(guard,"leapArt")-1,guard);
     }
 }
 
@@ -202,24 +219,64 @@ void gemOpeningFlare()
     changedrawmethod(NULL(), "reset", 1);
 }
 
-// Project the moving cloud banks across the path and the fighters.
+// Project the moving cloud banks onto the near scenery and fighters.
 void gemCloudShade()
 {
     void shade=getlocalvar("gemShade");
     if(shade==NULL()){
-        shade=loadsprite("data/bgs/temple3-0-road/cloud-shade.png");
+        shade=loadsprite("data/bgs/temple3-0-road/cloud-shade-130.png");
         if(shade==NULL())return;
         setlocalvar("gemShade",shade);
     }
-    // Same wind as the near clouds, with a larger footprint on the ground.
-    float wind=openborvariant("elapsed_time")*4.0/30.0*0.55;
-    int x=trunc(openborvariant("xpos")+wind*1536.0/900+365)%1536;
-    int depth=openborvariant("PLAYER_MAX_Z")+1200;
+    // Anchor the shade to the same whole-pixel camera as the stonework.
+    int cx=trunc(openborvariant("xpos"))-openborvariant("gfx_x_offset");
+    int cy=trunc(openborvariant("ypos"))-openborvariant("gfx_y_offset");
+    float wind=openborvariant("elapsed_time")*4.0/30.0*1.2375;
+    int drift=trunc(wind*1536.0/900);
+    void canvas=getlocalvar("gemShadeCanvas");
+    if(canvas==NULL()){
+        canvas=allocscreen(864,486);
+        if(canvas==NULL())return;
+        setlocalvar("gemShadeCanvas",canvas);
+    }
+    drawboxtoscreen(canvas,0,0,864,486,rgbcolor(255,255,255),0);
+    int bank;
     changedrawmethod(NULL(),"reset",1);
     changedrawmethod(NULL(),"enabled",1);
+
+    // Join the dense edges at the centre. Both outer edges fade to clear.
+    for(bank=0;bank<5;bank++){
+        int seam=2878-bank*720-cy;
+        if(seam<=-360 || seam>=846)continue;
+        int x=(cx+drift+365+bank*587)%1536;
+        if(seam>0){
+            changedrawmethod(NULL(),"flipy",0);
+            drawspritetoscreen(shade,canvas,-x,seam-360);
+            if(x>672)drawspritetoscreen(shade,canvas,1536-x,seam-360);
+        }
+        if(seam<486){
+            changedrawmethod(NULL(),"flipy",1);
+            drawspritetoscreen(shade,canvas,-x,seam+360);
+            if(x>672)drawspritetoscreen(shade,canvas,1536-x,seam+360);
+        }
+    }
+    changedrawmethod(NULL(),"reset",1);
+    // White is neutral in multiply mode. Exclude every gap in the panel and rim.
+    int panel;
+    for(panel=0;panel<6;panel++){
+        int left=panel*2280-cx;
+        if(left>=864 || left<=-2280)continue;
+        void cut=getlocalvar("gemShadeCut"+panel);
+        if(cut==NULL()){
+            cut=loadsprite("data/bgs/temple3-0-road/shade-cut"+panel+".png");
+            if(cut==NULL())return;
+            setlocalvar("gemShadeCut"+panel,cut);
+        }
+        drawspritetoscreen(cut,canvas,left,-cy);
+    }
+    changedrawmethod(NULL(),"enabled",1);
     changedrawmethod(NULL(),"alpha",2);
-    drawsprite(shade,-x,130,depth);
-    if(x>672)drawsprite(shade,1536-x,130,depth);
+    drawscreen(canvas,0,0,openborvariant("PLAYER_MAX_Z")+1200);
     changedrawmethod(NULL(),"reset",1);
 }
 
@@ -228,7 +285,8 @@ void main()
 {
     geminiBirds();
     drawGemEntrances();
-    if(!getglobalvar("special_covers_scenery")){
+    // The paused frame already contains both blends. Do not accumulate them.
+    if(!openborvariant("game_paused") && !getglobalvar("special_covers_scenery")){
         gemCloudShade();
         gemOpeningFlare();
     }
@@ -246,14 +304,21 @@ void ondestroy()
 {
     void shade=getlocalvar("gemShade");
     if(shade!=NULL())free(shade);
+    void canvas=getlocalvar("gemShadeCanvas");
+    if(canvas!=NULL())free(canvas);
+    int panel;
+    for(panel=0;panel<6;panel++){
+        void cut=getlocalvar("gemShadeCut"+panel);
+        if(cut!=NULL())free(cut);
+    }
     void flare=getlocalvar("gemFlare");
     if(flare!=NULL())free(flare);
     int j;
-    for(j=0;j<6;j++){
+    for(j=0;j<8;j++){
         void art=getlocalvar("leapSprite"+j);
         if(art!=NULL())free(art);
     }
-    for(j=0;j<31;j++){
+    for(j=0;j<37;j++){
         void sprite=getlocalvar("campArt"+j);
         if(sprite!=NULL())free(sprite);
     }

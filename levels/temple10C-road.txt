@@ -58,7 +58,7 @@ at          0
 wait
 at 100
 
-spawn soldier_shield_dress
+spawn soldier_shield
 alias konstantinos
 item diamantecd
 coords    850 440

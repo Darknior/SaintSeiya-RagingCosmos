@@ -124,7 +124,7 @@ wait
 at 8550
 
 # Landing 5
-spawn soldier_shield_dress
+spawn soldier_shield
 coords 990 740
 at 10330
 

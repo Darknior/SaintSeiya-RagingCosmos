@@ -22,8 +22,12 @@ jugglepoints 4          # Nombre de fois que l on peut etre combo dans les airs
 noquake     0 0         # Secoue l’écran qd on tombe au sol / enemi ne tremble pas
 bounce 1                # rebondit au sol quand il est projetté
 mprate      1           # Nombre de MP gagné (Réglé dans "level.txt" si on frappe un ennemi "typemp 1")
-throwdamage 10          # Degats recus si on est projetés
-grabdistance 36         # Distance à partir de laquelle on peut chopper l ennemi
+throwdamage 16          # Degats recus si on est projetés
+throwframewait 10
+grabforce 10
+grabfinish 1
+grabflip 3
+grabdistance 39         # Distance à partir de laquelle on peut chopper l ennemi
 offense all 1.5           # puissance d attaque du perso, 2 signifie 200% de degats en plus
 defense     all 1 0 1 0 0 0.25 0    # La valeur 0.25 correspond à 1/4 des dommages totaux (le 0 à la fin permet de réduire directement la vie sans drainer la magie)
 holdblock   1           # Permet de pouvoir maintenir la parade
@@ -58,6 +62,8 @@ projectilehit enemy
 #ondrawscript       data/scripts/_debugs/DEBUG_GRAB.c   # DEBUG GRAB
 
 script              data/scripts/entity_effects.c       # Permet d'avoir un effet de teinte quand on est attaqué
+thinkscript         data/chars/soldier_big/grab_ai.c
+ondrawscript        data/chars/soldier_big/carry_hand.c
 animationscript     data/scripts/player.c               # Améliore la maniabilité du joueur
 didhitscript        data/scripts/didhit/tint_gold.c     # Effets de teinte sur sprite : OR
 ondeathscript       data/scripts/timer_reset.c          # Mort du Timer à zéro
@@ -121,36 +127,58 @@ anim    block
     offset    120 190
     delay    10
 	 bbox 74 49 95 150
+    drawmethod scale 1 0.90
     frame    data/chars/soldier_big/02.png
+    drawmethod scale 1 0.90
     frame    data/chars/soldier_big/02.png
+    drawmethod scale 1 0.90
     frame    data/chars/soldier_big/02.png
+    drawmethod scale 1 0.90
     frame    data/chars/soldier_big/02.png
 
 #// Walk/Run animations /////////////////////////////////////////////////
 
 anim walk
     loop    1
-    delay    15
     offset    120 191
 	 bbox 81 49 85 150
-    frame    data/chars/soldier_big/07.png
-    frame    data/chars/soldier_big/08.png
-    frame    data/chars/soldier_big/09.png
-    frame    data/chars/soldier_big/10.png
-    frame    data/chars/soldier_big/11.png
-    frame    data/chars/soldier_big/12.png
+    delay    12
+    frame    data/chars/soldier_big/rc-advance0.png
+    delay    11
+    frame    data/chars/soldier_big/rc-advance1.png
+    delay    11
+    frame    data/chars/soldier_big/rc-advance2.png
+    delay    11
+    frame    data/chars/soldier_big/rc-advance3.png
+    delay    12
+    frame    data/chars/soldier_big/rc-advance4.png
+    delay    11
+    frame    data/chars/soldier_big/rc-advance5.png
+    delay    11
+    frame    data/chars/soldier_big/rc-advance6.png
+    delay    11
+    frame    data/chars/soldier_big/rc-advance7.png
 
 anim BACKWALK
     loop    1
-    delay    15
     offset    120 190
 	 bbox 80 48 85 150
-    frame    data/chars/soldier_big/13.png
-    frame    data/chars/soldier_big/14.png
-    frame    data/chars/soldier_big/15.png
-    frame    data/chars/soldier_big/16.png
-    frame    data/chars/soldier_big/17.png
-    frame    data/chars/soldier_big/18.png
+    delay    12
+    frame    data/chars/soldier_big/rc-retreat0.png
+    delay    11
+    frame    data/chars/soldier_big/rc-retreat1.png
+    delay    11
+    frame    data/chars/soldier_big/rc-retreat2.png
+    delay    11
+    frame    data/chars/soldier_big/rc-retreat3.png
+    delay    12
+    frame    data/chars/soldier_big/rc-retreat4.png
+    delay    11
+    frame    data/chars/soldier_big/rc-retreat5.png
+    delay    11
+    frame    data/chars/soldier_big/rc-retreat6.png
+    delay    11
+    frame    data/chars/soldier_big/rc-retreat7.png
 
 #// Pain/Fall/Death/Rise animations /////////////////////////////////////////////////
 
@@ -466,6 +494,52 @@ anim fall30# Shock PAIN Ground
 #//Basic Attacks animations/////////////////////////////////////////////////
 
 anim attack1
+    loop 0
+    range 0 39
+    rangez -24 24
+    offset 120 190
+    bbox 74 49 95 150
+    delay 18
+    frame data/chars/soldier_big/rc-guard0.png
+    delay 16
+    frame data/chars/soldier_big/rc-grab.png
+    delay 24
+    frame data/chars/soldier_big/rc-guard0.png
+
+anim throw
+    loop 0
+    offset 120 190
+    bbox 74 49 95 150
+    delay 11
+    frame data/chars/soldier_big/rc-grab.png
+    delay 12
+    frame data/chars/soldier_big/rc-lift.png
+    delay 12
+    frame data/chars/soldier_big/rc-carry_contact.png
+    delay 13
+    frame data/chars/soldier_big/rc-carry_pass.png
+    delay 12
+    frame data/chars/soldier_big/rc-carry_stride.png
+    delay 13
+    frame data/chars/soldier_big/rc-carry_pass.png
+    delay 12
+    frame data/chars/soldier_big/rc-carry_contact.png
+    delay 13
+    frame data/chars/soldier_big/rc-carry_pass.png
+    delay 12
+    frame data/chars/soldier_big/rc-carry_stride.png
+    delay 13
+    frame data/chars/soldier_big/rc-carry_pass.png
+    delay 14
+    frame data/chars/soldier_big/rc-throw.png
+    delay 23
+    frame data/chars/soldier_big/rc-guard0.png
+
+
+
+anim attack2
+    range 40 95
+    rangez -24 24
     loop    0
     delay    10
     offset    120 195
@@ -473,10 +547,12 @@ anim attack1
 
     attack 0 0 0 0 0
     delay 8
+    drawmethod scale 1 1
     frame data/chars/soldier_big/rc-guard0.png
     attack 140 86 80 40 10 0 0 0 12 20
     delay 10
 
+    drawmethod scale 1 0.94
     frame    data/chars/soldier_big/06.png
 
 #//Jump animations/////////////////////////////////////////////////
@@ -494,5 +570,7 @@ anim attack1
 
     attack 0 0 0 0 0
     delay 6
+    drawmethod scale 1 1
     frame data/chars/soldier_big/rc-guard0.png
+    drawmethod scale 1 1
     frame data/chars/soldier_big/rc-guard0.png

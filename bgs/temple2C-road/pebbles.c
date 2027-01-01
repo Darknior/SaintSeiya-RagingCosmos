@@ -3,7 +3,7 @@
 #import "data/bgs/temple2C-road/bounds.c"
 #import "data/scripts/library/ground_pebbles.c"
 
-void drawLeap(int age,int tx,int tz,int depth,int kind)
+void drawLeap(int age,int tx,int tz,int depth,int kind,void guard)
 {
     int left=tx<432;
     int pose=0;
@@ -34,10 +34,19 @@ void drawLeap(int age,int tx,int tz,int depth,int kind)
     if(pose!=1)feet=kind ? (pose==0 ? 152 : 145) : 143;
     int half=trunc(80*zoom/256);
     int id=kind+pose;
+    // Final recovery frame at native scale and with the actor's palette.
+    if(age>=1390){
+        id=kind ? 7 : 6;
+        zoom=256;
+        half=kind ? 68 : 98;
+        feet=125;
+    }
     void key="leapSprite"+id;
     void art=getlocalvar(key);
     if(art==NULL()){
-        art=loadsprite("data/bgs/temple11B-midboss/guard"+id+".png");
+        if(id==6)art=loadsprite("data/chars/guards3c/guard3c/rise6.png");
+        else if(id==7)art=loadsprite("data/chars/guards3c/staff3c/get.png");
+        else art=loadsprite("data/bgs/temple2C-road/entry-guard"+id+".png");
         if(art==NULL())return;
         setlocalvar(key,art);
     }
@@ -45,7 +54,64 @@ void drawLeap(int age,int tx,int tz,int depth,int kind)
     changedrawmethod(NULL(),"scalex",zoom);
     changedrawmethod(NULL(),"scaley",zoom);
     changedrawmethod(NULL(),"flipx",!left);
+    if(id>=6)changedrawmethod(NULL(),"table",getentityproperty(guard,"colourmap"));
     drawsprite(art,left ? px-half : px+half,py-trunc(feet*zoom/256),layer);
+    changedrawmethod(NULL(),"reset",1);
+}
+
+// Use world coordinates so each shadow follows the stairs and impact shake.
+void drawAscentClouds(int cx, int cy, int now)
+{
+    if(getglobalvar("special_covers_scenery"))return;
+    void shade=getlocalvar("ascentShade");
+    if(shade==NULL()){
+        shade=loadsprite("data/bgs/temple1/ground-pebbles/aries-cloud-banks.png");
+        if(shade==NULL())return;
+        setlocalvar("ascentShade",shade);
+    }
+    void canvas=getlocalvar("ascentShadowMap");
+    if(canvas==NULL()){
+        canvas=allocscreen(864,486);
+        if(canvas==NULL())return;
+        setlocalvar("ascentShadowMap",canvas);
+    }
+    int white=rgbcolor(255,255,255);
+    changedrawmethod(NULL(),"reset",1);
+    drawboxtoscreen(canvas,0,0,864,486,white,0);
+    int drift=trunc(now*4.0/30.0*1.2375*1536.0/900);
+    int bank;
+    changedrawmethod(NULL(),"enabled",1);
+    // Pair each 360px band with its reflection at the dense edge.
+    for(bank=0;bank<12;bank++){
+        int seam=7820-bank*720-cy;
+        if(seam<=-360 || seam>=846)continue;
+        int x=(cx+drift+1280+bank*587)%2560;
+        if(seam>0){
+            changedrawmethod(NULL(),"flipy",0);
+            drawspritetoscreen(shade,canvas,-x,seam-360);
+            if(x>1696)drawspritetoscreen(shade,canvas,2560-x,seam-360);
+        }
+        if(seam<486){
+            changedrawmethod(NULL(),"flipy",1);
+            drawspritetoscreen(shade,canvas,-x,seam+360);
+            if(x>1696)drawspritetoscreen(shade,canvas,2560-x,seam+360);
+        }
+    }
+    changedrawmethod(NULL(),"reset",1);
+    // Only the summit exposes the distant valley through the panel.
+    if(cy<227){
+        void cut=getlocalvar("ascentSkyCut");
+        if(cut==NULL()){
+            cut=loadsprite("data/bgs/temple2C-road/summit-shade-cut.png");
+            if(cut==NULL())return;
+            setlocalvar("ascentSkyCut",cut);
+        }
+        drawspritetoscreen(cut,canvas,-cx,-cy);
+        if(cy<0)drawboxtoscreen(canvas,0,0,864,-cy,white,0);
+    }
+    changedrawmethod(NULL(),"enabled",1);
+    changedrawmethod(NULL(),"alpha",2);
+    drawscreen(canvas,0,0,openborvariant("PLAYER_MAX_Z")+1200);
     changedrawmethod(NULL(),"reset",1);
 }
 
@@ -61,7 +127,7 @@ void main()
         int depth=trunc(getentityproperty(guard,"z"));
         int tx=trunc(getentityproperty(guard,"x")-openborvariant("xpos"))+openborvariant("gfx_x_offset");
         int tz=depth-trunc(openborvariant("ypos"))+openborvariant("gfx_y_offset");
-        drawLeap(ms-start,tx,tz,depth,getentityvar(guard,"leapArt")-1);
+        drawLeap(ms-start,tx,tz,depth,getentityvar(guard,"leapArt")-1,guard);
     }
     if(openborvariant("game_paused"))return;
     int now=openborvariant("elapsed_time");
@@ -83,6 +149,7 @@ void main()
     changedrawmethod(NULL(),"reset",1);
     drawAscentGrass(cx,cy,now,layer);
     drawPlateauFauna(now,cx,cy);
+    drawAscentClouds(cx,cy,now);
     // Stable world-space slots. Only sample the visible part of the climb.
     int i;
     for(i=trunc(cy/14);i<=trunc((cy+510)/14);i++){
@@ -119,10 +186,16 @@ void main()
 void ondestroy()
 {
     int j;
-    for(j=0;j<6;j++){
+    for(j=0;j<8;j++){
         void art=getlocalvar("leapSprite"+j);
         if(art!=NULL())free(art);
     }
+    void shade=getlocalvar("ascentShade");
+    void mapBuffer=getlocalvar("ascentShadowMap");
+    void cut=getlocalvar("ascentSkyCut");
+    if(shade!=NULL())free(shade);
+    if(mapBuffer!=NULL())free(mapBuffer);
+    if(cut!=NULL())free(cut);
     freePlateauFauna();
     freeAscentGrass();
     freeGroundPebbles();

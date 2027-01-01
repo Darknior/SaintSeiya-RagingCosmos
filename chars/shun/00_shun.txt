@@ -712,7 +712,7 @@ anim jumpland # Aterrissage du saut
     offset    62 131
     @cmd     spawnbind "round_dust" "ANI_IDLE" 0 0 0 0 1
     bbox 38 28 51 107
-    sound data/chars/shun/sounds/forward_punch.wav
+    sound data/chars/seiya/sounds/jump2.wav
     frame    data/chars/shun/get1.png
     frame    data/chars/shun/get2.png
     frame    data/chars/shun/get3.png

@@ -634,7 +634,7 @@ at 1500
 
 
 
-spawn soldier_shield_dress
+spawn soldier_shield
 health 150
 spawnscript data/bgs/temple2A-road/align-road-spawn.c
 alias Swan
@@ -772,7 +772,7 @@ alias Aris
 coords 980 300
 at 6700
 
-spawn soldier_shield_dress
+spawn soldier_shield
 health 150
 spawnscript data/bgs/temple2A-road/align-road-spawn.c
 alias Theron

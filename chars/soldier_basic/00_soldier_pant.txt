@@ -89,20 +89,20 @@ anim    waiting # Animation d'attente dans l'écran de sélection
    loop     1
    delay    25
    offset    30 122
-   frame    data/chars/soldier_basic/idle1.png
-   frame    data/chars/soldier_basic/idle2.png
-   frame    data/chars/soldier_basic/idle3.png
-   frame    data/chars/soldier_basic/idle4.png
-   frame    data/chars/soldier_basic/idle5.png
-   frame    data/chars/soldier_basic/idle4.png
-   frame    data/chars/soldier_basic/idle3.png
-   frame    data/chars/soldier_basic/idle2.png
+   frame    data/chars/soldier_basic/pant/head-v2/idle1.png
+   frame    data/chars/soldier_basic/pant/head-v2/idle2.png
+   frame    data/chars/soldier_basic/pant/head-v2/idle3.png
+   frame    data/chars/soldier_basic/pant/head-v2/idle4.png
+   frame    data/chars/soldier_basic/pant/head-v2/idle5.png
+   frame    data/chars/soldier_basic/pant/head-v2/idle4.png
+   frame    data/chars/soldier_basic/pant/head-v2/idle3.png
+   frame    data/chars/soldier_basic/pant/head-v2/idle2.png
 
 anim    select  # Personnage sélectionné
    delay    150
    offset    30 122
    sound    data/sounds/select-short.wav
-   frame    data/chars/soldier_basic/idle1.png
+   frame    data/chars/soldier_basic/pant/head-v2/idle1.png
 
 
 #// Static animations /////////////////////////////////////////////////
@@ -110,27 +110,27 @@ anim    select  # Personnage sélectionné
 anim spawn
    delay    10
    offset    42 122
-   frame    data/chars/soldier_basic/spawn1.png
-   frame    data/chars/soldier_basic/spawn2.png
-   frame    data/chars/soldier_basic/spawn3.png
-   frame    data/chars/soldier_basic/spawn2.png
-   frame    data/chars/soldier_basic/spawn1.png
-   frame    data/chars/soldier_basic/spawn2.png
-   frame    data/chars/soldier_basic/spawn3.png
+   frame    data/chars/soldier_basic/pant/head-v2/spawn1.png
+   frame    data/chars/soldier_basic/pant/head-v2/spawn2.png
+   frame    data/chars/soldier_basic/pant/head-v2/spawn3.png
+   frame    data/chars/soldier_basic/pant/head-v2/spawn2.png
+   frame    data/chars/soldier_basic/pant/head-v2/spawn1.png
+   frame    data/chars/soldier_basic/pant/head-v2/spawn2.png
+   frame    data/chars/soldier_basic/pant/head-v2/spawn3.png
 
 anim idle
    loop    1
    offset    30 122
    bbox 16 10 43 112
     delay    15
-    frame    data/chars/soldier_basic/rc-guard0.png
-    frame    data/chars/soldier_basic/rc-guard1.png
-    frame    data/chars/soldier_basic/rc-guard2.png
-    frame    data/chars/soldier_basic/rc-guard3.png
-    frame    data/chars/soldier_basic/rc-guard4.png
-    frame    data/chars/soldier_basic/rc-guard3.png
-    frame    data/chars/soldier_basic/rc-guard2.png
-    frame    data/chars/soldier_basic/rc-guard1.png
+    frame    data/chars/soldier_basic/pant/head-v2/rc-guard0.png
+    frame    data/chars/soldier_basic/pant/head-v2/rc-guard1.png
+    frame    data/chars/soldier_basic/pant/head-v2/rc-guard2.png
+    frame    data/chars/soldier_basic/pant/head-v2/rc-guard3.png
+    frame    data/chars/soldier_basic/pant/head-v2/rc-guard4.png
+    frame    data/chars/soldier_basic/pant/head-v2/rc-guard3.png
+    frame    data/chars/soldier_basic/pant/head-v2/rc-guard2.png
+    frame    data/chars/soldier_basic/pant/head-v2/rc-guard1.png
 
 #// Walk/Run animations /////////////////////////////////////////////////
 
@@ -139,21 +139,21 @@ anim walk
    offset    30 122
    bbox 16 10 43 112
    delay    12
-   frame    data/chars/soldier_basic/rc-step0.png
+   frame    data/chars/soldier_basic/pant/head-v2/rc-step0.png
    delay    11
-   frame    data/chars/soldier_basic/rc-step1.png
+   frame    data/chars/soldier_basic/pant/head-v2/rc-step1.png
    delay    11
-   frame    data/chars/soldier_basic/rc-step2.png
+   frame    data/chars/soldier_basic/pant/head-v2/rc-step2.png
    delay    11
-   frame    data/chars/soldier_basic/rc-step4.png
+   frame    data/chars/soldier_basic/pant/head-v2/rc-step4.png
    delay    12
-   frame    data/chars/soldier_basic/rc-step5.png
+   frame    data/chars/soldier_basic/pant/head-v2/rc-step5.png
    delay    11
-   frame    data/chars/soldier_basic/rc-step4.png
+   frame    data/chars/soldier_basic/pant/head-v2/rc-step4.png
    delay    11
-   frame    data/chars/soldier_basic/rc-step3.png
+   frame    data/chars/soldier_basic/pant/head-v2/rc-step3.png
    delay    11
-   frame    data/chars/soldier_basic/rc-step1.png
+   frame    data/chars/soldier_basic/pant/head-v2/rc-step1.png
 
 anim run
     loop    1 1
@@ -162,23 +162,23 @@ anim run
     summonframe  0 0 0 0
     subentity    dash_dustB
     delay    15
-    frame    data/chars/soldier_basic/rc-stride7.png
+    frame    data/chars/soldier_basic/pant/head-v2/rc-stride7.png
     delay    9
-    frame    data/chars/soldier_basic/rc-stride0.png
+    frame    data/chars/soldier_basic/pant/head-v2/rc-stride0.png
     delay    10
-    frame    data/chars/soldier_basic/rc-stride1.png
+    frame    data/chars/soldier_basic/pant/head-v2/rc-stride1.png
     delay    9
-    frame    data/chars/soldier_basic/rc-stride2.png
+    frame    data/chars/soldier_basic/pant/head-v2/rc-stride2.png
     delay    10
-    frame    data/chars/soldier_basic/rc-stride3.png
+    frame    data/chars/soldier_basic/pant/head-v2/rc-stride3.png
     delay    9
-    frame    data/chars/soldier_basic/rc-stride4.png
+    frame    data/chars/soldier_basic/pant/head-v2/rc-stride4.png
     delay    10
-    frame    data/chars/soldier_basic/rc-stride5.png
+    frame    data/chars/soldier_basic/pant/head-v2/rc-stride5.png
     delay    9
-    frame    data/chars/soldier_basic/rc-stride6.png
+    frame    data/chars/soldier_basic/pant/head-v2/rc-stride6.png
     delay    10
-    frame    data/chars/soldier_basic/rc-stride7.png
+    frame    data/chars/soldier_basic/pant/head-v2/rc-stride7.png
 	
 anim runattack  # Attaque en courant
    fastattack  1
@@ -192,31 +192,31 @@ anim runattack  # Attaque en courant
    spawnframe  0 80 10 0
    subentity    dash_dust
    sound    data/chars/seiya/sounds/07-forward_punch.wav
-   frame    data/chars/soldier_basic/runattack1.png
+   frame    data/chars/soldier_basic/pant/head-v2/runattack1.png
    attack   5 13 90 55 15 0 0 0 0 20
 	dropv 3.0 2.0 0.0
-   frame    data/chars/soldier_basic/runattack2.png
+   frame    data/chars/soldier_basic/pant/head-v2/runattack2.png
    attack  0
-   frame    data/chars/soldier_basic/runattack3.png
+   frame    data/chars/soldier_basic/pant/head-v2/runattack3.png
    attack2  43 35 90 55 15 12 0 0 0 20
 	dropv 3.0 2.0 0.0
-   frame    data/chars/soldier_basic/runattack4.png
+   frame    data/chars/soldier_basic/pant/head-v2/runattack4.png
    attack2  0
-   frame    data/chars/soldier_basic/runattack5.png
+   frame    data/chars/soldier_basic/pant/head-v2/runattack5.png
    attack2  43 35 90 55 15 12 0 0 0 20
 	dropv 3.0 2.0 0.0
-   frame    data/chars/soldier_basic/runattack6.png
+   frame    data/chars/soldier_basic/pant/head-v2/runattack6.png
    attack2  0
-   frame    data/chars/soldier_basic/runattack7.png
+   frame    data/chars/soldier_basic/pant/head-v2/runattack7.png
    attack2  43 35 90 55 15 12 0 0 0 20
-   frame    data/chars/soldier_basic/runattack8.png
-   frame    data/chars/soldier_basic/runattack9.png
+   frame    data/chars/soldier_basic/pant/head-v2/runattack8.png
+   frame    data/chars/soldier_basic/pant/head-v2/runattack9.png
    @cmd     dasher 0 0 0 1
    delay    12
 	attack2 0
 	dropv 3.0 2.0 0.0
-   frame    data/chars/soldier_basic/runattack10.png
-   frame    data/chars/soldier_basic/runattack11.png	
+   frame    data/chars/soldier_basic/pant/head-v2/runattack10.png
+   frame    data/chars/soldier_basic/pant/head-v2/runattack11.png	
 
 #// Basic Attacks animations /////////////////////////////////////////////////
 
@@ -224,57 +224,57 @@ anim attack1
    delay    10
    offset    30 122
    bbox 16 10 43 112
-   frame    data/chars/soldier_basic/attack1.png
-   frame    data/chars/soldier_basic/attack2.png
+   frame    data/chars/soldier_basic/pant/head-v2/attack1.png
+   frame    data/chars/soldier_basic/pant/head-v2/attack2.png
    attack1 42 36 88 25 10 0 0 0 5 12
-   frame    data/chars/soldier_basic/attack3.png
-   frame    data/chars/soldier_basic/attack4.png	
+   frame    data/chars/soldier_basic/pant/head-v2/attack3.png
+   frame    data/chars/soldier_basic/pant/head-v2/attack4.png	
 
 anim attack2
    delay    10
    offset    30 125
    bbox 16 13 43 112
-   frame    data/chars/soldier_basic/attack21.png
-   frame    data/chars/soldier_basic/attack22.png
-   frame    data/chars/soldier_basic/attack23.png
-   frame    data/chars/soldier_basic/attack24.png
+   frame    data/chars/soldier_basic/pant/head-v2/attack21.png
+   frame    data/chars/soldier_basic/pant/head-v2/attack22.png
+   frame    data/chars/soldier_basic/pant/head-v2/attack23.png
+   frame    data/chars/soldier_basic/pant/head-v2/attack24.png
    attack20 37 27 93 30 10 0 0 0 5 12
-   frame    data/chars/soldier_basic/attack25.png
+   frame    data/chars/soldier_basic/pant/head-v2/attack25.png
 	
 anim attack3
    delay    10
    offset    30 125
    bbox 16 13 43 112
-   frame    data/chars/soldier_basic/attack31.png
-   frame    data/chars/soldier_basic/attack32.png
+   frame    data/chars/soldier_basic/pant/head-v2/attack31.png
+   frame    data/chars/soldier_basic/pant/head-v2/attack32.png
    attack1 37 27 97 30 10 0 0 0 5 12
-   frame    data/chars/soldier_basic/attack33.png
+   frame    data/chars/soldier_basic/pant/head-v2/attack33.png
 	
 anim attack4
    delay    10
    offset    30 125
    bbox 16 13 43 112
-   frame    data/chars/soldier_basic/attack41.png
-   frame    data/chars/soldier_basic/attack42.png
+   frame    data/chars/soldier_basic/pant/head-v2/attack41.png
+   frame    data/chars/soldier_basic/pant/head-v2/attack42.png
    attack2 37 28 71 40 10 0 0 0 5 12
-   frame    data/chars/soldier_basic/attack43.png
+   frame    data/chars/soldier_basic/pant/head-v2/attack43.png
 	
 anim attack5
    delay    5
    offset    30 122
    bbox 16 15 43 110
-   frame    data/chars/soldier_basic/attack51.png
-   frame    data/chars/soldier_basic/attack52.png
+   frame    data/chars/soldier_basic/pant/head-v2/attack51.png
+   frame    data/chars/soldier_basic/pant/head-v2/attack52.png
    attack20 37 50 115 32 20 1 0 0 5 12
-   frame    data/chars/soldier_basic/attack55.png
-   frame    data/chars/soldier_basic/attack56.png
-   frame    data/chars/soldier_basic/attack57.png
-   frame    data/chars/soldier_basic/attack58.png
-   frame    data/chars/soldier_basic/attack59.png
+   frame    data/chars/soldier_basic/pant/head-v2/attack55.png
+   frame    data/chars/soldier_basic/pant/head-v2/attack56.png
+   frame    data/chars/soldier_basic/pant/head-v2/attack57.png
+   frame    data/chars/soldier_basic/pant/head-v2/attack58.png
+   frame    data/chars/soldier_basic/pant/head-v2/attack59.png
    attack1 0
-   frame    data/chars/soldier_basic/attack60.png
-   frame    data/chars/soldier_basic/attack61.png
-   frame    data/chars/soldier_basic/attack62.png	
+   frame    data/chars/soldier_basic/pant/head-v2/attack60.png
+   frame    data/chars/soldier_basic/pant/head-v2/attack61.png
+   frame    data/chars/soldier_basic/pant/head-v2/attack62.png	
 
 #// Grab animations /////////////////////////////////////////////////
 
@@ -286,14 +286,14 @@ anim jump # Saut Statique
    delay    10
    offset    24 123
    bbox 3 0 43 80
-   frame    data/chars/soldier_basic/jump1.png
-   frame    data/chars/soldier_basic/jump2.png
-   frame    data/chars/soldier_basic/jump3.png
-   frame    data/chars/soldier_basic/jump4.png
-   frame    data/chars/soldier_basic/jump5.png
-   frame    data/chars/soldier_basic/jump6.png
-   frame    data/chars/soldier_basic/jump7.png
-   frame    data/chars/soldier_basic/jump8.png	
+   frame    data/chars/soldier_basic/pant/head-v2/jump1.png
+   frame    data/chars/soldier_basic/pant/head-v2/jump2.png
+   frame    data/chars/soldier_basic/pant/head-v2/jump3.png
+   frame    data/chars/soldier_basic/pant/head-v2/jump4.png
+   frame    data/chars/soldier_basic/pant/head-v2/jump5.png
+   frame    data/chars/soldier_basic/pant/head-v2/jump6.png
+   frame    data/chars/soldier_basic/pant/head-v2/jump7.png
+   frame    data/chars/soldier_basic/pant/head-v2/jump8.png	
 
 anim    forwardjump # Saut vers l'avant
    summonframe  0 0 0 0
@@ -301,18 +301,18 @@ anim    forwardjump # Saut vers l'avant
    delay    10
    offset   67 137
    bbox     43 14 30 97
-   frame    data/chars/soldier_basic/forwardjump1.png
-   frame    data/chars/soldier_basic/forwardjump2.png
-   frame    data/chars/soldier_basic/forwardjump3.png
-   frame    data/chars/soldier_basic/forwardjump4.png
-   frame    data/chars/soldier_basic/forwardjump5.png
-   frame    data/chars/soldier_basic/forwardjump6.png
+   frame    data/chars/soldier_basic/pant/head-v2/forwardjump1.png
+   frame    data/chars/soldier_basic/pant/head-v2/forwardjump2.png
+   frame    data/chars/soldier_basic/pant/head-v2/forwardjump3.png
+   frame    data/chars/soldier_basic/pant/head-v2/forwardjump4.png
+   frame    data/chars/soldier_basic/pant/head-v2/forwardjump5.png
+   frame    data/chars/soldier_basic/pant/head-v2/forwardjump6.png
 
 anim jumpdelay # Animation de saut intermédiaire
    delay    10
    offset    24 123
    bbox 3 0 43 80
-   frame    data/chars/soldier_basic/jump2.png
+   frame    data/chars/soldier_basic/pant/head-v2/jump2.png
 
 anim jumpland # Aterrissage du saut
    summonframe  0 0 0 0
@@ -320,95 +320,95 @@ anim jumpland # Aterrissage du saut
    delay    10
    offset    30 122
    bbox 16 10 43 112
-   frame    data/chars/soldier_basic/get1.png
-   frame    data/chars/soldier_basic/get2.png
+   frame    data/chars/soldier_basic/pant/head-v2/get1.png
+   frame    data/chars/soldier_basic/pant/head-v2/get2.png
 
 anim jumpattack #Attaque sautée statique
    delay    10
    offset    24 123
    bbox 3 0 43 80
    sound data/sounds/punch.wav
-   frame    data/chars/soldier_basic/jumpattack1.png
-   frame    data/chars/soldier_basic/jumpattack2.png
+   frame    data/chars/soldier_basic/pant/head-v2/jumpattack1.png
+   frame    data/chars/soldier_basic/pant/head-v2/jumpattack2.png
    attack20 12 22 94 67 10 1 0 0 5 12
-   frame    data/chars/soldier_basic/jumpattack3.png
+   frame    data/chars/soldier_basic/pant/head-v2/jumpattack3.png
 
 #// Pain/Fall/Death/Rise animations /////////////////////////////////////////////////
 
 anim death
    delay    10
    offset    98 125
-   frame    data/chars/soldier_basic/death1.png
+   frame    data/chars/soldier_basic/pant/head-v2/death1.png
    @cmd dropRandomGroundBlood
     delay    150
-   frame    data/chars/soldier_basic/death1.png
+   frame    data/chars/soldier_basic/pant/head-v2/death1.png
     drawmethod remap 2
     @cmd applyCorpsePalette 2
     delay    10
-    frame    data/chars/soldier_basic/death1.png
+    frame    data/chars/soldier_basic/pant/head-v2/death1.png
     drawmethod remap 3
     @cmd applyCorpsePalette 3
     delay    10
-    frame    data/chars/soldier_basic/death1.png
+    frame    data/chars/soldier_basic/pant/head-v2/death1.png
     drawmethod remap 4
     @cmd applyCorpsePalette 4
     delay    10
-    frame    data/chars/soldier_basic/death1.png
+    frame    data/chars/soldier_basic/pant/head-v2/death1.png
     drawmethod remap 5
     @cmd applyCorpsePalette 5
     delay    10
-    frame    data/chars/soldier_basic/death1.png
+    frame    data/chars/soldier_basic/pant/head-v2/death1.png
     drawmethod remap 1
     @cmd applyCorpsePalette 1
     delay    200
-    frame    data/chars/soldier_basic/death1.png
+    frame    data/chars/soldier_basic/pant/head-v2/death1.png
     delay    10
     frame    data/chars/dialogs/empty.png
-    frame    data/chars/soldier_basic/death1.png
+    frame    data/chars/soldier_basic/pant/head-v2/death1.png
     frame    data/chars/dialogs/empty.png
-    frame    data/chars/soldier_basic/death1.png
+    frame    data/chars/soldier_basic/pant/head-v2/death1.png
     frame    data/chars/dialogs/empty.png
-    frame    data/chars/soldier_basic/death1.png
+    frame    data/chars/soldier_basic/pant/head-v2/death1.png
     frame    data/chars/dialogs/empty.png
 
 anim pain
    offset    44 122
    bbox 21 10 43 112
    delay    3
-   frame    data/chars/soldier_basic/pain1.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain1.png
    offset    42 121
-   frame    data/chars/soldier_basic/pain2.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain2.png
    offset    44 121
-   frame    data/chars/soldier_basic/pain3.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain3.png
    offset    42 121
-   frame    data/chars/soldier_basic/pain4.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain4.png
    offset    44 121
-   frame    data/chars/soldier_basic/pain4.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain4.png
    offset    42 121
-   frame    data/chars/soldier_basic/pain4.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain4.png
    offset    44 121
    delay    8
-   frame    data/chars/soldier_basic/pain4.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain4.png
 	
 anim pain2
    offset    42 121
    bbox 21 10 43 112
    delay    3
    @cmd     dasher -0.5 0 0 1
-   frame    data/chars/soldier_basic/pain21.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain21.png
    offset    40 121
-   frame    data/chars/soldier_basic/pain22.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain22.png
    offset    42 121
-   frame    data/chars/soldier_basic/pain23.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain23.png
    offset    40 121
-   frame    data/chars/soldier_basic/pain24.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain24.png
    offset    42 121
-   frame    data/chars/soldier_basic/pain24.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain24.png
    offset    40 121
-   frame    data/chars/soldier_basic/pain24.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain24.png
    offset    42 121
    delay    8
-   frame    data/chars/soldier_basic/pain24.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain24.png
 
 anim fall
     bouncefactor 1.9
@@ -417,14 +417,14 @@ anim fall
 	 landframe 4
 	 bbox 20 34 65 70
     @cmd     spawnbind "dash_dustB" "ANI_IDLE" 0 1 1 1 1 10
-    frame    data/chars/soldier_basic/fall1.png
-    frame    data/chars/soldier_basic/fall2.png
+    frame    data/chars/soldier_basic/pant/head-v2/fall1.png
+    frame    data/chars/soldier_basic/pant/head-v2/fall2.png
     delay    -1000
-    frame    data/chars/soldier_basic/fall3.png
+    frame    data/chars/soldier_basic/pant/head-v2/fall3.png
     delay    15
-    frame    data/chars/soldier_basic/fall4.png
+    frame    data/chars/soldier_basic/pant/head-v2/fall4.png
 	 bbox 6 93 90 35
-    frame    data/chars/soldier_basic/fall8.png	
+    frame    data/chars/soldier_basic/pant/head-v2/fall8.png	
     
 anim fall8 # touche les enemis quand il est projetté
     bouncefactor 1.9
@@ -434,14 +434,14 @@ anim fall8 # touche les enemis quand il est projetté
     attack 20 34 65 70 4 1 0 0 10 12
     bbox 20 34 65 70
     @cmd     spawnbind "dash_dustB" "ANI_IDLE" 0 1 1 1 1 10
-    frame    data/chars/soldier_basic/fall1.png
-    frame    data/chars/soldier_basic/fall2.png
+    frame    data/chars/soldier_basic/pant/head-v2/fall1.png
+    frame    data/chars/soldier_basic/pant/head-v2/fall2.png
     delay    -1000
-    frame    data/chars/soldier_basic/fall3.png
+    frame    data/chars/soldier_basic/pant/head-v2/fall3.png
     delay    15
-    frame    data/chars/soldier_basic/fall4.png
+    frame    data/chars/soldier_basic/pant/head-v2/fall4.png
     bbox 6 93 90 35
-    frame    data/chars/soldier_basic/fall8.png	
+    frame    data/chars/soldier_basic/pant/head-v2/fall8.png	
 
 anim fall9 # touche les enemis quand il est projetté
     bouncefactor 1.9
@@ -451,42 +451,42 @@ anim fall9 # touche les enemis quand il est projetté
     attack 20 34 65 70 4 1 0 0 10 12
     bbox 20 34 65 70
     @cmd     spawnbind "dash_dustB" "ANI_IDLE" 0 1 1 1 1 10
-    frame    data/chars/soldier_basic/fall1.png
-    frame    data/chars/soldier_basic/fall2.png
+    frame    data/chars/soldier_basic/pant/head-v2/fall1.png
+    frame    data/chars/soldier_basic/pant/head-v2/fall2.png
     delay    -1000
-    frame    data/chars/soldier_basic/fall3.png
+    frame    data/chars/soldier_basic/pant/head-v2/fall3.png
     delay    15
-    frame    data/chars/soldier_basic/fall4.png
+    frame    data/chars/soldier_basic/pant/head-v2/fall4.png
     bbox 6 93 90 35
-    frame    data/chars/soldier_basic/fall8.png	
+    frame    data/chars/soldier_basic/pant/head-v2/fall8.png	
 
 anim rise # Se releve avec compteur de chuttes
    offset    98 125
    delay    10
-   frame    data/chars/soldier_basic/rise1.png
-   frame    data/chars/soldier_basic/rise2.png
-   frame    data/chars/soldier_basic/rise3.png
-   frame    data/chars/soldier_basic/rise4.png
-   frame    data/chars/soldier_basic/rise5.png
+   frame    data/chars/soldier_basic/pant/head-v2/rise1.png
+   frame    data/chars/soldier_basic/pant/head-v2/rise2.png
+   frame    data/chars/soldier_basic/pant/head-v2/rise3.png
+   frame    data/chars/soldier_basic/pant/head-v2/rise4.png
+   frame    data/chars/soldier_basic/pant/head-v2/rise5.png
    @cmd stunCounter -5 100 1 3
-   frame    data/chars/soldier_basic/rise6.png	
+   frame    data/chars/soldier_basic/pant/head-v2/rise6.png	
    
 anim follow1 # Stun aprés X chuttes
    offset    98 125
    delay    50
 	bbox 69 24 50 100
-   frame    data/chars/soldier_basic/stun1.png
-   frame    data/chars/soldier_basic/stun2.png
-   frame    data/chars/soldier_basic/stun1.png
-   frame    data/chars/soldier_basic/stun2.png
-   frame    data/chars/soldier_basic/stun1.png
-   frame    data/chars/soldier_basic/stun2.png
-   frame    data/chars/soldier_basic/stun1.png
-   frame    data/chars/soldier_basic/stun2.png
-   frame    data/chars/soldier_basic/stun1.png
-   frame    data/chars/soldier_basic/stun2.png
-   frame    data/chars/soldier_basic/stun1.png
-   frame    data/chars/soldier_basic/stun2.png
+   frame    data/chars/soldier_basic/pant/head-v2/stun1.png
+   frame    data/chars/soldier_basic/pant/head-v2/stun2.png
+   frame    data/chars/soldier_basic/pant/head-v2/stun1.png
+   frame    data/chars/soldier_basic/pant/head-v2/stun2.png
+   frame    data/chars/soldier_basic/pant/head-v2/stun1.png
+   frame    data/chars/soldier_basic/pant/head-v2/stun2.png
+   frame    data/chars/soldier_basic/pant/head-v2/stun1.png
+   frame    data/chars/soldier_basic/pant/head-v2/stun2.png
+   frame    data/chars/soldier_basic/pant/head-v2/stun1.png
+   frame    data/chars/soldier_basic/pant/head-v2/stun2.png
+   frame    data/chars/soldier_basic/pant/head-v2/stun1.png
+   frame    data/chars/soldier_basic/pant/head-v2/stun2.png
 
 #// FIRE / ICE / BLOOD / SHOCK animations /////////////////////////////////////////////////
  
@@ -496,20 +496,20 @@ anim pain20 # Blood pain
    bbox 21 10 43 112
    @cmd     spawnbind "blood_projection_big" "ANI_IDLE" -5 0 5 0 0
    delay    3
-   frame    data/chars/soldier_basic/pain1.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain1.png
    offset    42 121
-   frame    data/chars/soldier_basic/pain2.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain2.png
    offset    44 121
-   frame    data/chars/soldier_basic/pain3.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain3.png
    offset    42 121
-   frame    data/chars/soldier_basic/pain4.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain4.png
    offset    44 121
-   frame    data/chars/soldier_basic/pain4.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain4.png
    offset    42 121
-   frame    data/chars/soldier_basic/pain4.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain4.png
    offset    44 121
    delay    8
-   frame    data/chars/soldier_basic/pain4.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain4.png
     
 anim fall20 # blood fall
     delay    10
@@ -518,14 +518,14 @@ anim fall20 # blood fall
     @cmd     spawnbind "dash_dustB" "ANI_IDLE" 0 1 1 1 1 10
     @cmd     spawnbind "blood_projection_big" "ANI_IDLE" -60 0 10 0 0
 	 bbox 20 34 65 70
-    frame    data/chars/soldier_basic/fall1.png
-    frame    data/chars/soldier_basic/fall2.png
+    frame    data/chars/soldier_basic/pant/head-v2/fall1.png
+    frame    data/chars/soldier_basic/pant/head-v2/fall2.png
     delay    -1000
-    frame    data/chars/soldier_basic/fall3.png
+    frame    data/chars/soldier_basic/pant/head-v2/fall3.png
     delay    15
-    frame    data/chars/soldier_basic/fall4.png
+    frame    data/chars/soldier_basic/pant/head-v2/fall4.png
 	 bbox 6 93 90 35
-    frame    data/chars/soldier_basic/fall8.png	
+    frame    data/chars/soldier_basic/pant/head-v2/fall8.png	
  
 anim pain15# BURN PAIN
    loop    0
@@ -533,20 +533,20 @@ anim pain15# BURN PAIN
    bbox 21 10 43 112
    @cmd     spawnbind "shaka_flame" "ANI_IDLE" -10 1 60 0 0
    delay    3
-   frame    data/chars/soldier_basic/pain1.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain1.png
    offset    42 121
-   frame    data/chars/soldier_basic/pain2.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain2.png
    offset    44 121
-   frame    data/chars/soldier_basic/pain3.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain3.png
    offset    42 121
-   frame    data/chars/soldier_basic/pain4.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain4.png
    offset    44 121
-   frame    data/chars/soldier_basic/pain4.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain4.png
    offset    42 121
-   frame    data/chars/soldier_basic/pain4.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain4.png
    offset    44 121
    delay    8
-   frame    data/chars/soldier_basic/pain4.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain4.png
   
 anim fall15# BURN PAIN Ground
     loop    0
@@ -556,15 +556,15 @@ anim fall15# BURN PAIN Ground
 	 landframe 4
     @cmd     spawnbind "dash_dustB" "ANI_IDLE" 0 1 1 1 1 10
     @cmd     spawnbind "shaka_flame" "ANI_IDLE" -40 1 50 0 0
-    frame    data/chars/soldier_basic/fall1.png
-    frame    data/chars/soldier_basic/fall2.png
+    frame    data/chars/soldier_basic/pant/head-v2/fall1.png
+    frame    data/chars/soldier_basic/pant/head-v2/fall2.png
     delay    -1000
-    frame    data/chars/soldier_basic/fall3.png
+    frame    data/chars/soldier_basic/pant/head-v2/fall3.png
     delay    10
-    frame    data/chars/soldier_basic/fall4.png
+    frame    data/chars/soldier_basic/pant/head-v2/fall4.png
 	 bbox 6 93 90 35
     @cmd     spawnbind "shaka_flame" "ANI_IDLE" -60 1 0 0 0
-    frame    data/chars/soldier_basic/fall8.png	
+    frame    data/chars/soldier_basic/pant/head-v2/fall8.png	
     
 anim pain10# ICE PAIN
    loop    0
@@ -572,15 +572,15 @@ anim pain10# ICE PAIN
    offset    44 122
    bbox 21 10 43 112
    @cmd     spawnbind "hyoga_iceA" "ANI_IDLE" 0 1 1 1 1
-   frame    data/chars/soldier_basic/pain1.png
-   frame    data/chars/soldier_basic/pain2.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain1.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain2.png
    @cmd     spawnbind "hyoga_iceB" "ANI_IDLE" 5 1 1 1 1
-   frame    data/chars/soldier_basic/pain3.png
-   frame    data/chars/soldier_basic/pain4.png
-   frame    data/chars/soldier_basic/pain3.png
-   frame    data/chars/soldier_basic/pain2.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain3.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain4.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain3.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain2.png
    delay    300
-   frame    data/chars/soldier_basic/pain1.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain1.png
    
 anim pain11# ICE PAIN Big
    loop    0
@@ -589,14 +589,14 @@ anim pain11# ICE PAIN Big
    bbox 21 10 43 112
    @cmd     spawnbind "hyoga_iceA" "ANI_IDLE" 0 1 1 1 1
    @cmd     spawnbind "hyoga_pike" "ANI_IDLE" 20 1 1 1 1
-   frame    data/chars/soldier_basic/pain1.png
-   frame    data/chars/soldier_basic/pain2.png
-   frame    data/chars/soldier_basic/pain3.png
-   frame    data/chars/soldier_basic/pain4.png
-   frame    data/chars/soldier_basic/pain3.png
-   frame    data/chars/soldier_basic/pain2.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain1.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain2.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain3.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain4.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain3.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain2.png
    delay    500
-   frame    data/chars/soldier_basic/pain1.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain1.png
 
 anim pain12# ICE PAIN Small
    loop    0
@@ -605,14 +605,14 @@ anim pain12# ICE PAIN Small
    bbox 21 10 43 112
    @cmd     spawnbind "hyoga_iceA" "ANI_IDLE" 0 1 1 1 1
    @cmd     spawnbind "hyoga_iceD" "ANI_IDLE" 0 1 1 1 1
-   frame    data/chars/soldier_basic/pain1.png
-   frame    data/chars/soldier_basic/pain2.png
-   frame    data/chars/soldier_basic/pain3.png
-   frame    data/chars/soldier_basic/pain4.png
-   frame    data/chars/soldier_basic/pain3.png
-   frame    data/chars/soldier_basic/pain2.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain1.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain2.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain3.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain4.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain3.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain2.png
    delay    500
-   frame    data/chars/soldier_basic/pain1.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain1.png
 
 anim pain30# Shock Pain
    loop    0
@@ -620,20 +620,20 @@ anim pain30# Shock Pain
    bbox 21 10 43 112
    @cmd     spawnbind "shock1" "ANI_IDLE" 10 1 60 0 0
    delay    3
-   frame    data/chars/soldier_basic/pain1.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain1.png
    offset    42 121
-   frame    data/chars/soldier_basic/pain2.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain2.png
    offset    44 121
-   frame    data/chars/soldier_basic/pain3.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain3.png
    offset    42 121
-   frame    data/chars/soldier_basic/pain4.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain4.png
    offset    44 121
-   frame    data/chars/soldier_basic/pain4.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain4.png
    offset    42 121
-   frame    data/chars/soldier_basic/pain4.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain4.png
    offset    44 121
    delay    8
-   frame    data/chars/soldier_basic/pain4.png
+   frame    data/chars/soldier_basic/pant/head-v2/pain4.png
   
 anim fall30# Shock PAIN Ground
     loop    0
@@ -643,15 +643,15 @@ anim fall30# Shock PAIN Ground
 	 landframe 4
     @cmd     spawnbind "dash_dustB" "ANI_IDLE" 0 1 1 1 1 10
     @cmd     spawnbind "shock1" "ANI_IDLE" -30 1 45 0 0
-    frame    data/chars/soldier_basic/fall1.png
-    frame    data/chars/soldier_basic/fall2.png
+    frame    data/chars/soldier_basic/pant/head-v2/fall1.png
+    frame    data/chars/soldier_basic/pant/head-v2/fall2.png
     delay    -1000
-    frame    data/chars/soldier_basic/fall3.png
+    frame    data/chars/soldier_basic/pant/head-v2/fall3.png
     delay    15
-    frame    data/chars/soldier_basic/fall4.png
+    frame    data/chars/soldier_basic/pant/head-v2/fall4.png
 	 bbox 6 93 90 35
     @cmd     spawnbind "shock1" "ANI_IDLE" -60 1 5 0 0
-    frame    data/chars/soldier_basic/fall8.png	
+    frame    data/chars/soldier_basic/pant/head-v2/fall8.png	
 
 #// Block animations /////////////////////////////////////////////////
 
@@ -659,6 +659,6 @@ anim    block
    delay    10
    offset    25 122
    bbox 8 10 43 112
-   frame    data/chars/soldier_basic/block1.png
-   frame    data/chars/soldier_basic/block2.png
-   frame    data/chars/soldier_basic/block3.png	
+   frame    data/chars/soldier_basic/pant/head-v2/block1.png
+   frame    data/chars/soldier_basic/pant/head-v2/block2.png
+   frame    data/chars/soldier_basic/pant/head-v2/block3.png	

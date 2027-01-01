@@ -142,7 +142,7 @@ at 5540
 wait
 at 5790
 
-spawn soldier_shield_dress
+spawn soldier_shield
 health 150
 coords 930 405 0
 at 6650

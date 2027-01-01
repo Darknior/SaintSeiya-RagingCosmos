@@ -8,8 +8,15 @@ void carryWrestlerTarget(void wrestler,int frame)
         if(frame >= 10 && getentityvar(wrestler,"wrestler_carried")){
             void released = liveEntity(getentityvar(wrestler,"wrestler_carried"));
             setentityvar(wrestler,"wrestler_carried",NULL());
-            // Only replace ATTACK_FORCE_LAND_AUTO for the wrestler's own throw.
+            // Handle ATTACK_FORCE_LAND_AUTO for the wrestler's own throw.
             if(released != NULL() && getentityproperty(released,"damage_on_landing") == -1){
+                // Native throws go backwards. Release in front of the hands, keeping the arc.
+                int forward = getentityproperty(wrestler,"direction") ? 1 : -1;
+                float launchSpeed = getentityproperty(released,"xdir");
+                if(launchSpeed < 0)launchSpeed = -launchSpeed;
+                changeentityproperty(released,"x",getentityproperty(wrestler,"x") + 24*forward);
+                changeentityproperty(released,"direction",forward < 0);
+                changeentityproperty(released,"velocity",launchSpeed*forward,getentityproperty(released,"zdir"),getentityproperty(released,"tossv"));
                 changeentityproperty(released,"damage_on_landing",getentityproperty(wrestler,"throwdamage"));
             }
         }

@@ -289,7 +289,7 @@ void main(){
     if(!paused && ((wave==0 && travel>=2688) || (wave==2 && travel>=5376))){
         for(i=0;i<live+1;i++){
             clearspawnentry();
-            setspawnentry("name",i%2 ? "sticksoldier" : "soldier_basic");
+            setspawnentry("name",i%2 ? "staff3c" : "guard3c");
             setspawnentry("coords",670+i*32,348+(i*45)%88,100+i*26);
             setspawnentry("flip",1);
             spawn();

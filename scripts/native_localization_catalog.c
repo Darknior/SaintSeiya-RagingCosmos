@@ -2701,7 +2701,7 @@ void nativeSoldierLabel(void model){
  if(model=="grabman")return nativeText("Soldier");
  if(model=="Invincibleman")return nativeText("Soldier");
  if(model=="soldier_short")return nativeText("Light Soldier");
- if(model=="soldier_basic")return nativeText("Guard");
+ if(model=="soldier_basic" || model=="guard3c")return nativeText("Guard");
  if(model=="soldier_pant")return nativeText("Guard");
  if(model=="soldier_shield")return nativeText("Shield Guard");
  if(model=="soldier_shield_dress")return nativeText("Shield Guard");
@@ -2712,7 +2712,7 @@ void nativeSoldierLabel(void model){
  if(model=="SOLDIER1-1")return nativeText("Soldier");
  if(model=="SOLDIER2")return nativeText("Elite Soldier");
  if(model=="SOLDIERTRAINING")return nativeText("Elite Soldier");
- if(model=="sticksoldier")return nativeText("Staff Guard");
+ if(model=="sticksoldier" || model=="staff3c")return nativeText("Staff Guard");
  if(model=="SOLDIER3")return nativeText("Giant Soldier");
  if(model=="soldier_mud")return nativeText("Mud Soldier");
  if(model=="soldier_troll")return nativeText("Troll Soldier");

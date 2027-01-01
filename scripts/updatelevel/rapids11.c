@@ -73,7 +73,9 @@ void riverArt(int slot,void name,int x,int y,int layer)
         if(slot==0)path="data/bgs/temple11B-midboss/deck.png";
         if(slot>=11 && slot<=16)path="data/chars/misc/splash/splash0"+(slot-8)+".png";
         if(slot>=24)path="data/bgs/temple2A-road/fauna/bird-"+(slot-24)+".png";
-        if(slot>=30)path="data/chars/soldier_stick/"+name+".png";
+        if(slot==34)path="data/chars/soldier_blue/rise3.png";
+        else if(slot==35)path="data/chars/soldier_stick/get.png";
+        else if(slot>=30)path="data/chars/soldier_stick/"+name+".png";
         art=loadsprite(path);
         if(art==NULL())return;
         setlocalvar(slot,art);
@@ -269,6 +271,17 @@ int riverBoard(void actor,int ms,int dy,int sway,int bob)
     if(pose!=1)feet=kind ? (pose==0 ? 152 : 145) : 143;
     int half=trunc(80*zoom/256);
     int id=kind+pose;
+    // Finish the landing with the actual fighter's recovery frame.
+    if(age>=1390){
+        int anchor=kind ? 68 : 120;
+        changedrawmethod(NULL(),"reset",1);
+        changedrawmethod(NULL(),"enabled",1);
+        changedrawmethod(NULL(),"table",getentityproperty(actor,"colourmap"));
+        changedrawmethod(NULL(),"flipx",!left);
+        riverArt(kind ? 35 : 34,"",left ? px-anchor : px+anchor,py+dy-125,layer);
+        changedrawmethod(NULL(),"reset",1);
+        return 1;
+    }
     changedrawmethod(NULL(),"enabled",1);
     changedrawmethod(NULL(),"scalex",zoom);
     changedrawmethod(NULL(),"scaley",zoom);
@@ -563,7 +576,7 @@ void main()
 void ondestroy()
 {
     int i;
-    for(i=0;i<=33;i++){
+    for(i=0;i<=35;i++){
         void art=getlocalvar(i);
         if(art!=NULL())free(art);
     }
