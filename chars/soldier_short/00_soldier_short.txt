@@ -224,7 +224,41 @@ anim attack1
     delay    10
     offset    37 109
     bbox 22 10 43 99
-    frame    data/chars/soldier_short/attack1.png
+    # Wind-up: 70 cs to impact, fixed world bbox.
+    delay 7
+    offset 36 109
+    bbox 21 10 43 99
+    frame data/chars/soldier_short/attack1.png
+    offset 38 109
+    bbox 23 10 43 99
+    frame data/chars/soldier_short/attack1.png
+    offset 36 109
+    bbox 21 10 43 99
+    frame data/chars/soldier_short/attack1.png
+    offset 38 109
+    bbox 23 10 43 99
+    frame data/chars/soldier_short/attack1.png
+    offset 36 109
+    bbox 21 10 43 99
+    frame data/chars/soldier_short/attack1.png
+    offset 38 109
+    bbox 23 10 43 99
+    frame data/chars/soldier_short/attack1.png
+    offset 36 109
+    bbox 21 10 43 99
+    frame data/chars/soldier_short/attack1.png
+    offset 38 109
+    bbox 23 10 43 99
+    frame data/chars/soldier_short/attack1.png
+    offset 36 109
+    bbox 21 10 43 99
+    frame data/chars/soldier_short/attack1.png
+    offset 38 109
+    bbox 23 10 43 99
+    frame data/chars/soldier_short/attack1.png
+    offset 37 109
+    bbox 22 10 43 99
+    delay 10
     attack1 42 19 63 25 10 0 0 0 5 12
     frame    data/chars/soldier_short/attack2.png
 
@@ -232,7 +266,42 @@ anim attack2
     delay    10
     offset    37 109
     bbox 22 10 43 99
-    frame    data/chars/soldier_short/attack21.png
+    # Wind-up: 70 cs to impact, fixed world bbox.
+    delay 8
+    offset 36 109
+    bbox 21 10 43 99
+    frame data/chars/soldier_short/attack21.png
+    delay 7
+    offset 38 109
+    bbox 23 10 43 99
+    frame data/chars/soldier_short/attack21.png
+    delay 8
+    offset 36 109
+    bbox 21 10 43 99
+    frame data/chars/soldier_short/attack21.png
+    delay 7
+    offset 38 109
+    bbox 23 10 43 99
+    frame data/chars/soldier_short/attack21.png
+    delay 8
+    offset 36 109
+    bbox 21 10 43 99
+    frame data/chars/soldier_short/attack21.png
+    delay 7
+    offset 38 109
+    bbox 23 10 43 99
+    frame data/chars/soldier_short/attack21.png
+    delay 8
+    offset 36 109
+    bbox 21 10 43 99
+    frame data/chars/soldier_short/attack21.png
+    delay 7
+    offset 38 109
+    bbox 23 10 43 99
+    frame data/chars/soldier_short/attack21.png
+    offset 37 109
+    bbox 22 10 43 99
+    delay 10
     frame    data/chars/soldier_short/attack22.png
     attack1 37 70 66 40 20 1 0 0 5 12
     frame    data/chars/soldier_short/attack23.png

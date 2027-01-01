@@ -144,7 +144,7 @@ next
 z           420 484
 file        data/levels/temple2B-midboss.txt
 next
-z           100 7999
+z           100 5782
 file        data/levels/temple2C-road.txt
 next
 branch      temple2BOSS
@@ -481,7 +481,7 @@ typemp      1
 custfade	100
 skipselect  seiya
 branch      temple2
-z           100 7999
+z           100 5782
 file        data/levels/temple2C-road.txt
 next
 scene data/scenes/story-transition.txt

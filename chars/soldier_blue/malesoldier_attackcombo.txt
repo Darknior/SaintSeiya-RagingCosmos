@@ -31,7 +31,7 @@ death       1           # Active l'animation de mort
 nolife      0           # Masque la petite barre de vie si on frappe un autre joueur
 sleepwait   1000        # Temps en centisecondes avant de jouer l'anim sleep
 
-atchain     1 1 2 # Attaque combo de base (anim attack 1, puis 2...)
+atchain     1 3 2 # Attaque combo de base (anim attack 1, puis 2...)
 
 dust        round_dustB # Effet de poussière quand on tombe (animation)
 bflash      tremi_block # Flash pendant un blocage (animation)
@@ -259,6 +259,76 @@ anim rise
 #//Basic Attacks animations/////////////////////////////////////////////////
 
 anim attack1
+    range 0 60
+    fastattack 1
+    offset 70 125
+    bbox 46 16 53 109
+    delay 12
+    attack1 0 0 0 0 0 0 0 0 0 0
+    # Wind-up: 70 cs to impact, fixed world bbox.
+    delay 7
+    offset 69 125
+    bbox 45 16 53 109
+    frame data/chars/soldier_blue/rc-combo0.png
+    offset 71 125
+    bbox 47 16 53 109
+    frame data/chars/soldier_blue/rc-combo0.png
+    offset 69 125
+    bbox 45 16 53 109
+    frame data/chars/soldier_blue/rc-combo0.png
+    offset 71 125
+    bbox 47 16 53 109
+    frame data/chars/soldier_blue/rc-combo0.png
+    offset 69 125
+    bbox 45 16 53 109
+    frame data/chars/soldier_blue/rc-combo0.png
+    offset 71 125
+    bbox 47 16 53 109
+    frame data/chars/soldier_blue/rc-combo0.png
+    offset 69 125
+    bbox 45 16 53 109
+    frame data/chars/soldier_blue/rc-combo0.png
+    offset 71 125
+    bbox 47 16 53 109
+    frame data/chars/soldier_blue/rc-combo0.png
+    offset 69 125
+    bbox 45 16 53 109
+    frame data/chars/soldier_blue/rc-combo0.png
+    offset 71 125
+    bbox 47 16 53 109
+    frame data/chars/soldier_blue/rc-combo0.png
+    offset 70 125
+    bbox 46 16 53 109
+    delay 12
+    delay 6
+    attack1 82 37 50 21 3 0 0 0 5 12
+    frame data/chars/soldier_blue/rc-combo1.png
+    delay 6
+    attack1 0 0 0 0 0 0 0 0 0 0
+    frame data/chars/soldier_blue/rc-combo2.png
+    delay 6
+    attack1 83 37 52 21 3 0 0 0 5 12
+    frame data/chars/soldier_blue/rc-combo3.png
+    delay 4
+    attack1 0 0 0 0 0 0 0 0 0 0
+    frame data/chars/soldier_blue/rc-combo2.png
+    delay 5
+    attack1 0 0 0 0 0 0 0 0 0 0
+    frame data/chars/soldier_blue/rc-combo4.png
+    delay 3
+    attack1 0 0 0 0 0 0 0 0 0 0
+    frame data/chars/soldier_blue/rc-combo5.png
+    delay 8
+    attack1 84 44 60 24 5 1 0 0 5 12
+    frame data/chars/soldier_blue/rc-combo6.png
+    delay 7
+    attack1 0 0 0 0 0 0 0 0 0 0
+    frame data/chars/soldier_blue/rc-combo7.png
+    delay 9
+    attack1 0 0 0 0 0 0 0 0 0 0
+    frame data/chars/soldier_blue/rc-combo0.png
+
+anim attack3
     range 0 60
     fastattack 1
     offset 70 125

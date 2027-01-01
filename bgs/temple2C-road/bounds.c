@@ -1,17 +1,17 @@
 float ascentBound(float x, float z)
 {
-        float rise=7790-z;
+        float rise=5585-z;
         if(rise<0)rise=0;
-        if(rise>7350)rise=7350;
+        if(rise>5145)rise=5145;
         int tier=trunc(rise/735.0);
         float dz=rise-tier*735;
-        int sign=1;
-        if(tier%2==1)sign=-1;
+        int sign=-1;
+        if(tier%2==1)sign=1;
         float origin=1000+sign*550;
         float offset=(origin-x)*sign;
         float nearEdge=370;
         float farEdge=-370;
-        if(tier<10){
+        if(tier<7){
             // Same centre line and radius as the marble strips in ascent.png.
             // Their inner edges lie 35 and 18 pixels inside the outer radius.
             float ratio=(dz-165)/405.0;

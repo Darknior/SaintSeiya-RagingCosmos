@@ -13,18 +13,56 @@ void main()
 
 	if(text == NULL()){text = "";}
 	if(font == NULL()){font = 8;}
-    if(font == 4 && getglobalvar("ui_lang") == 1 &&
-       strinfirst(text, "HEALTH + ") == text){
-        // Use the green glyph sheet as a masked sprite for accented bonuses.
-        void amount = strright(text, 9);
-        void path = "data/sprites/localization/fr-text/bonus-energy-" + amount;
-        void label = localizationCachedSprite(path + ".png",path + "-mask.png");
-        if(label != NULL()){
-            int width = getgfxproperty(label, "width");
-            drawsprite(label,x-xPos-width/2,z-y-yPos,z);
-            return;
-        }
+    if(text=="")return;
+    void label=NULL();
+    if(font==4 && getglobalvar("ui_lang")==1 && strinfirst(text,"HEALTH + ")==text){
+        void path="data/sprites/localization/fr-text/bonus-energy-"+strright(text,9);
+        label=localizationCachedSprite(path+".png",path+"-mask.png");
     }
-	text=nativeText(text);
-	drawstring(x-xPos-(strwidth(text, font)/2), z-y-yPos, font, text, z);
+    void canvas=NULL();
+    int width;
+    if(label!=NULL())width=getgfxproperty(label,"width");
+    else{
+        text=nativeText(text);
+        width=strwidth(text,font);
+    }
+    if(width<1)return;
+    // Composite the French accent mask at native size before scaling.
+    void key="bonus:"+font+":"+text;
+    canvas=getlocalvar(key);
+    if(canvas==NULL()){
+        canvas=allocscreen(width+4,24);
+        if(canvas==NULL())return;
+        clearscreen(canvas);
+        changedrawmethod(NULL(),"reset",1);
+        if(label!=NULL())drawspritetoscreen(label,canvas,0,0);
+        else drawstringtoscreen(canvas,0,0,font,text);
+        int count=getlocalvar("bonusCount");
+        if(count==NULL())count=0;
+        setlocalvar("bonusCanvas"+count,canvas);
+        setlocalvar("bonusCount",count+1);
+        setlocalvar(key,canvas);
+    }
+    int scale=343;
+    int scaledWidth=trunc(width*scale/256);
+    int left=trunc(x-xPos-scaledWidth/2);
+    if(left>860-scaledWidth)left=860-scaledWidth;
+    if(left<4)left=4;
+    int top=trunc(z-y-yPos-5);
+    changedrawmethod(NULL(),"reset",1);
+    changedrawmethod(NULL(),"enabled",1);
+    changedrawmethod(NULL(),"scalex",scale);
+    changedrawmethod(NULL(),"scaley",scale);
+    changedrawmethod(NULL(),"transbg",1);
+    drawscreen(canvas,left,top,z);
+    changedrawmethod(NULL(),"reset",1);
+}
+
+void ondestroy()
+{
+    int i;
+    for(i=0;i<getlocalvar("bonusCount");i++){
+        void buffer=getlocalvar("bonusCanvas"+i);
+        if(buffer!=NULL())free(buffer);
+    }
 }

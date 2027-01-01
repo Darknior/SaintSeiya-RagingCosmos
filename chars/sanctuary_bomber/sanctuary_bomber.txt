@@ -62,7 +62,42 @@ anim attack1
     delay 18
     frame data/chars/sanctuary_bomber/idle.png
     delay 38
+    # Wind-up: 70 cs to impact, fixed world bbox.
+    delay 7
+    offset 122 190
+    bbox 86 93 71 97
     frame data/chars/sanctuary_bomber/lift.png
+    delay 6
+    offset 124 190
+    bbox 88 93 71 97
+    frame data/chars/sanctuary_bomber/lift.png
+    delay 7
+    offset 122 190
+    bbox 86 93 71 97
+    frame data/chars/sanctuary_bomber/lift.png
+    delay 6
+    offset 124 190
+    bbox 88 93 71 97
+    frame data/chars/sanctuary_bomber/lift.png
+    delay 7
+    offset 122 190
+    bbox 86 93 71 97
+    frame data/chars/sanctuary_bomber/lift.png
+    delay 6
+    offset 124 190
+    bbox 88 93 71 97
+    frame data/chars/sanctuary_bomber/lift.png
+    delay 7
+    offset 122 190
+    bbox 86 93 71 97
+    frame data/chars/sanctuary_bomber/lift.png
+    delay 6
+    offset 124 190
+    bbox 88 93 71 97
+    frame data/chars/sanctuary_bomber/lift.png
+    offset 123 190
+    bbox 87 93 71 97
+    delay 38
     delay 13
     @cmd launchSanctuaryBomb
     frame data/chars/sanctuary_bomber/throw.png
@@ -76,7 +111,41 @@ anim attack2
     offset 123 190
     bbox 87 93 71 97
     delay 22
+    # Wind-up: 70 cs to impact, fixed world bbox.
+    delay 7
+    offset 122 190
+    bbox 86 93 71 97
     frame data/chars/sanctuary_bomber/idle.png
+    offset 124 190
+    bbox 88 93 71 97
+    frame data/chars/sanctuary_bomber/idle.png
+    offset 122 190
+    bbox 86 93 71 97
+    frame data/chars/sanctuary_bomber/idle.png
+    offset 124 190
+    bbox 88 93 71 97
+    frame data/chars/sanctuary_bomber/idle.png
+    offset 122 190
+    bbox 86 93 71 97
+    frame data/chars/sanctuary_bomber/idle.png
+    offset 124 190
+    bbox 88 93 71 97
+    frame data/chars/sanctuary_bomber/idle.png
+    offset 122 190
+    bbox 86 93 71 97
+    frame data/chars/sanctuary_bomber/idle.png
+    offset 124 190
+    bbox 88 93 71 97
+    frame data/chars/sanctuary_bomber/idle.png
+    offset 122 190
+    bbox 86 93 71 97
+    frame data/chars/sanctuary_bomber/idle.png
+    offset 124 190
+    bbox 88 93 71 97
+    frame data/chars/sanctuary_bomber/idle.png
+    offset 123 190
+    bbox 87 93 71 97
+    delay 22
     delay 10
     attack 149 101 44 31 8 0 0 0 8 11
     frame data/chars/sanctuary_bomber/grab.png

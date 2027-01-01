@@ -182,7 +182,34 @@ anim attack1 # Attaque combo 1
     delay    5
     offset    129 144
     bbox 108 13 45 137
-    frame    data/chars/gemini/attack1.png
+    # Wind-up: 45 cs to impact, fixed world bbox.
+    delay 8
+    offset 128 144
+    bbox 107 13 45 137
+    frame data/chars/gemini/attack1.png
+    delay 7
+    offset 130 144
+    bbox 109 13 45 137
+    frame data/chars/gemini/attack1.png
+    delay 8
+    offset 128 144
+    bbox 107 13 45 137
+    frame data/chars/gemini/attack1.png
+    delay 7
+    offset 130 144
+    bbox 109 13 45 137
+    frame data/chars/gemini/attack1.png
+    delay 8
+    offset 128 144
+    bbox 107 13 45 137
+    frame data/chars/gemini/attack1.png
+    delay 7
+    offset 130 144
+    bbox 109 13 45 137
+    frame data/chars/gemini/attack1.png
+    offset 129 144
+    bbox 108 13 45 137
+    delay 5
 	 attack1 132 27 60 25 10 0 0 0 5 12
     frame    data/chars/gemini/attack2.png
     frame    data/chars/gemini/attack1.png

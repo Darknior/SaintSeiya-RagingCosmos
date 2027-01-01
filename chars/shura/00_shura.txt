@@ -189,7 +189,34 @@ anim    attack1
     delay    8
     offset    72 153
     bbox    63 39 17 117
-    frame    data/chars/shura/atk1.png
+    # Wind-up: 45 cs to impact, fixed world bbox.
+    delay 8
+    offset 71 153
+    bbox 62 39 17 117
+    frame data/chars/shura/atk1.png
+    delay 7
+    offset 73 153
+    bbox 64 39 17 117
+    frame data/chars/shura/atk1.png
+    delay 8
+    offset 71 153
+    bbox 62 39 17 117
+    frame data/chars/shura/atk1.png
+    delay 7
+    offset 73 153
+    bbox 64 39 17 117
+    frame data/chars/shura/atk1.png
+    delay 8
+    offset 71 153
+    bbox 62 39 17 117
+    frame data/chars/shura/atk1.png
+    delay 7
+    offset 73 153
+    bbox 64 39 17 117
+    frame data/chars/shura/atk1.png
+    offset 72 153
+    bbox 63 39 17 117
+    delay 8
     sound data/chars/shura/sounds/attack4.wav
 	attack 73 53 80 67 15 0 0 0 15 20
     delay    15

@@ -108,15 +108,16 @@ anim    select  # Personnage sélectionné
 #// Static animations /////////////////////////////////////////////////
 
 anim spawn
-   delay    10
-   offset    42 122
-   frame    data/chars/soldier_basic/pant/head-v2/spawn1.png
-   frame    data/chars/soldier_basic/pant/head-v2/spawn2.png
-   frame    data/chars/soldier_basic/pant/head-v2/spawn3.png
-   frame    data/chars/soldier_basic/pant/head-v2/spawn2.png
-   frame    data/chars/soldier_basic/pant/head-v2/spawn1.png
-   frame    data/chars/soldier_basic/pant/head-v2/spawn2.png
-   frame    data/chars/soldier_basic/pant/head-v2/spawn3.png
+    loop 0
+    offset 37 84
+    delay 20
+    frame data/chars/soldier_basic/entry-soldier_pant/land.png
+    offset 28 107
+    delay 14
+    frame data/chars/soldier_basic/entry-soldier_pant/recover.png
+    offset 30 122
+    delay 8
+    frame data/chars/soldier_basic/pant/head-v2/rc-guard0.png
 
 anim idle
    loop    1
@@ -224,7 +225,42 @@ anim attack1
    delay    10
    offset    30 122
    bbox 16 10 43 112
-   frame    data/chars/soldier_basic/pant/head-v2/attack1.png
+    # Wind-up: 70 cs to impact, fixed world bbox.
+    delay 8
+    offset 29 122
+    bbox 15 10 43 112
+    frame data/chars/soldier_basic/pant/head-v2/attack1.png
+    delay 7
+    offset 31 122
+    bbox 17 10 43 112
+    frame data/chars/soldier_basic/pant/head-v2/attack1.png
+    delay 8
+    offset 29 122
+    bbox 15 10 43 112
+    frame data/chars/soldier_basic/pant/head-v2/attack1.png
+    delay 7
+    offset 31 122
+    bbox 17 10 43 112
+    frame data/chars/soldier_basic/pant/head-v2/attack1.png
+    delay 8
+    offset 29 122
+    bbox 15 10 43 112
+    frame data/chars/soldier_basic/pant/head-v2/attack1.png
+    delay 7
+    offset 31 122
+    bbox 17 10 43 112
+    frame data/chars/soldier_basic/pant/head-v2/attack1.png
+    delay 8
+    offset 29 122
+    bbox 15 10 43 112
+    frame data/chars/soldier_basic/pant/head-v2/attack1.png
+    delay 7
+    offset 31 122
+    bbox 17 10 43 112
+    frame data/chars/soldier_basic/pant/head-v2/attack1.png
+    offset 30 122
+    bbox 16 10 43 112
+    delay 10
    frame    data/chars/soldier_basic/pant/head-v2/attack2.png
    attack1 42 36 88 25 10 0 0 0 5 12
    frame    data/chars/soldier_basic/pant/head-v2/attack3.png

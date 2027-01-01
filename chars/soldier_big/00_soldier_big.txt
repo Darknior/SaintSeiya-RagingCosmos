@@ -106,6 +106,18 @@ anim    select  # Personnage sélectionné
 
 #// Static animations /////////////////////////////////////////////////
 
+anim spawn
+    loop 0
+    offset 46 90
+    delay 20
+    frame data/chars/soldier_big/entry-soldier3/land.png
+    offset 35 117
+    delay 14
+    frame data/chars/soldier_big/entry-soldier3/recover.png
+    offset 120 190
+    delay 8
+    frame data/chars/soldier_big/rc-guard0.png
+
 anim idle
     loop    1
     offset    120 190
@@ -548,7 +560,41 @@ anim attack2
     attack 0 0 0 0 0
     delay 8
     drawmethod scale 1 1
+    # Wind-up: 70 cs to impact, fixed world bbox.
+    delay 7
+    offset 119 195
+    bbox 61 49 93 150
     frame data/chars/soldier_big/rc-guard0.png
+    offset 121 195
+    bbox 63 49 93 150
+    frame data/chars/soldier_big/rc-guard0.png
+    offset 119 195
+    bbox 61 49 93 150
+    frame data/chars/soldier_big/rc-guard0.png
+    offset 121 195
+    bbox 63 49 93 150
+    frame data/chars/soldier_big/rc-guard0.png
+    offset 119 195
+    bbox 61 49 93 150
+    frame data/chars/soldier_big/rc-guard0.png
+    offset 121 195
+    bbox 63 49 93 150
+    frame data/chars/soldier_big/rc-guard0.png
+    offset 119 195
+    bbox 61 49 93 150
+    frame data/chars/soldier_big/rc-guard0.png
+    offset 121 195
+    bbox 63 49 93 150
+    frame data/chars/soldier_big/rc-guard0.png
+    offset 119 195
+    bbox 61 49 93 150
+    frame data/chars/soldier_big/rc-guard0.png
+    offset 121 195
+    bbox 63 49 93 150
+    frame data/chars/soldier_big/rc-guard0.png
+    offset 120 195
+    bbox 62 49 93 150
+    delay 8
     attack 140 86 80 40 10 0 0 0 12 20
     delay 10
 

@@ -107,16 +107,24 @@ anim    select  # Personnage sélectionné
 
 #// Static animations /////////////////////////////////////////////////
 
+# 2C draws the entrance separately. No native sprite or projected shadow.
+anim follow2
+    loop 1
+    offset 0 0
+    delay 100
+    frame data/chars/dialogs/empty.png
+
 anim spawn
-   delay    10
-   offset    42 122
-   frame    data/chars/guards3c/guard3c/spawn1.png
-   frame    data/chars/guards3c/guard3c/spawn2.png
-   frame    data/chars/guards3c/guard3c/spawn3.png
-   frame    data/chars/guards3c/guard3c/spawn2.png
-   frame    data/chars/guards3c/guard3c/spawn1.png
-   frame    data/chars/guards3c/guard3c/spawn2.png
-   frame    data/chars/guards3c/guard3c/spawn3.png
+    loop 0
+    offset 37 79
+    delay 20
+    frame data/chars/guards3c/guard3c/entry-guard3c/land.png
+    offset 26 101
+    delay 14
+    frame data/chars/guards3c/guard3c/entry-guard3c/recover.png
+    offset 30 122
+    delay 8
+    frame data/chars/guards3c/guard3c/rc-guard0.png
 
 anim idle
    loop    1
@@ -224,7 +232,42 @@ anim attack1
    delay    10
    offset    30 122
    bbox 16 10 43 112
-   frame    data/chars/guards3c/guard3c/attack1.png
+    # Wind-up: 70 cs to impact, fixed world bbox.
+    delay 8
+    offset 29 122
+    bbox 15 10 43 112
+    frame data/chars/guards3c/guard3c/attack1.png
+    delay 7
+    offset 31 122
+    bbox 17 10 43 112
+    frame data/chars/guards3c/guard3c/attack1.png
+    delay 8
+    offset 29 122
+    bbox 15 10 43 112
+    frame data/chars/guards3c/guard3c/attack1.png
+    delay 7
+    offset 31 122
+    bbox 17 10 43 112
+    frame data/chars/guards3c/guard3c/attack1.png
+    delay 8
+    offset 29 122
+    bbox 15 10 43 112
+    frame data/chars/guards3c/guard3c/attack1.png
+    delay 7
+    offset 31 122
+    bbox 17 10 43 112
+    frame data/chars/guards3c/guard3c/attack1.png
+    delay 8
+    offset 29 122
+    bbox 15 10 43 112
+    frame data/chars/guards3c/guard3c/attack1.png
+    delay 7
+    offset 31 122
+    bbox 17 10 43 112
+    frame data/chars/guards3c/guard3c/attack1.png
+    offset 30 122
+    bbox 16 10 43 112
+    delay 10
    frame    data/chars/guards3c/guard3c/attack2.png
    attack1 42 36 88 25 10 0 0 0 5 12
    frame    data/chars/guards3c/guard3c/attack3.png

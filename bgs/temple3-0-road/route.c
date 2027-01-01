@@ -34,7 +34,7 @@ int gemEntrance(void guard, float x, float z)
         if(scene==3)x=gold ? 9100 : 8885;
         setentityvar(guard,"entryX",x);
         setentityvar(guard,"entryZ",z);
-        setentityvar(guard,"leapArt",getentityproperty(guard,"defaultname")=="sticksoldier" ? 4 : 1);
+        setentityvar(guard,"leapArt",getentityproperty(guard,"defaultname")=="staff3c" ? 4 : 1);
         changeentityproperty(guard,"noaicontrol",1);
     }
     if(start==NULL()){
@@ -44,7 +44,15 @@ int gemEntrance(void guard, float x, float z)
             void hero=getplayerproperty(slot,"entity");
             if(hero!=NULL() && !getentityproperty(hero,"dead") && getentityproperty(hero,"x")>lead)lead=getentityproperty(hero,"x");
         }
-        if(scene==1 || (scene==2 && (lead>=4250 || openborvariant("xpos")>=3870)) ||
+        // Wait for the scrolling stop on this landing, even if a player pauses mid-flight.
+        int stop=1710+2280*trunc((x-1515)/2280.0);
+        int delta=trunc(openborvariant("xpos"))-stop;
+        int ready=0;
+        if(scene==1 && delta>=-3 && delta<=3){
+            if(getentityvar(guard,"stillSince")==NULL())setentityvar(guard,"stillSince",now);
+            if(now-getentityvar(guard,"stillSince")>=200)ready=1;
+        }else if(scene==1)setentityvar(guard,"stillSince",NULL());
+        if(ready || (scene==2 && (lead>=4250 || openborvariant("xpos")>=3870)) ||
            (scene==3 && (lead>=8720 || openborvariant("xpos")>=8310))){
             start=now;
             if(scene==2 && gold)start+=270;
@@ -81,6 +89,9 @@ int gemEntrance(void guard, float x, float z)
     if(scene==2)duration=440;
     if(scene==3)duration=1780;
     if(start==NULL() || now-start<duration){
+        if(getentityproperty(guard,"animationID")!=openborconstant("ANI_FOLLOW2")){
+            changeentityproperty(guard,"animation",openborconstant("ANI_FOLLOW2"));
+        }
         changeentityproperty(guard,"velocity",0,0,0);
         changeentityproperty(guard,"position",getentityvar(guard,"entryX"),getentityvar(guard,"entryZ"),950);
         return 1;

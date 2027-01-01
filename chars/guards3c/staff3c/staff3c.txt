@@ -105,11 +105,24 @@ anim    select  # Personnage sélectionné
 
 #// Static animations /////////////////////////////////////////////////
 
+# 2C draws the entrance separately. No native sprite or projected shadow.
+anim follow2
+    loop 1
+    offset 0 0
+    delay 100
+    frame data/chars/dialogs/empty.png
+
 anim spawn
-    delay    40
-    offset    58 123
-    frame    data/chars/guards3c/staff3c/spawn.png
-    frame    data/chars/guards3c/staff3c/spawn.png
+    loop 0
+    offset 37 79
+    delay 20
+    frame data/chars/guards3c/staff3c/entry-staff3c/land.png
+    offset 35 102
+    delay 14
+    frame data/chars/guards3c/staff3c/entry-staff3c/recover.png
+    offset 44 118
+    delay 8
+    frame data/chars/guards3c/staff3c/rc-guard0.png
 
 anim idle
     loop    1
@@ -157,7 +170,41 @@ anim attack1
     delay    10
     offset    44 125
     bbox 30 10 35 115
-    frame    data/chars/guards3c/staff3c/attack1.png
+    # Wind-up: 70 cs to impact, fixed world bbox.
+    delay 7
+    offset 43 125
+    bbox 29 10 35 115
+    frame data/chars/guards3c/staff3c/attack1.png
+    offset 45 125
+    bbox 31 10 35 115
+    frame data/chars/guards3c/staff3c/attack1.png
+    offset 43 125
+    bbox 29 10 35 115
+    frame data/chars/guards3c/staff3c/attack1.png
+    offset 45 125
+    bbox 31 10 35 115
+    frame data/chars/guards3c/staff3c/attack1.png
+    offset 43 125
+    bbox 29 10 35 115
+    frame data/chars/guards3c/staff3c/attack1.png
+    offset 45 125
+    bbox 31 10 35 115
+    frame data/chars/guards3c/staff3c/attack1.png
+    offset 43 125
+    bbox 29 10 35 115
+    frame data/chars/guards3c/staff3c/attack1.png
+    offset 45 125
+    bbox 31 10 35 115
+    frame data/chars/guards3c/staff3c/attack1.png
+    offset 43 125
+    bbox 29 10 35 115
+    frame data/chars/guards3c/staff3c/attack1.png
+    offset 45 125
+    bbox 31 10 35 115
+    frame data/chars/guards3c/staff3c/attack1.png
+    offset 44 125
+    bbox 30 10 35 115
+    delay 10
     attack1 65 30 164 25 10 0 0 0 5 12
     frame    data/chars/guards3c/staff3c/attack2.png
 
@@ -166,6 +213,41 @@ anim attack2
     offset    44 125
     bbox 30 10 35 115
     fastattack 1
+    # Wind-up: 70 cs to impact, fixed world bbox.
+    delay 7
+    offset 43 125
+    bbox 29 10 35 115
+    frame data/chars/guards3c/staff3c/attack1.png
+    offset 45 125
+    bbox 31 10 35 115
+    frame data/chars/guards3c/staff3c/attack1.png
+    offset 43 125
+    bbox 29 10 35 115
+    frame data/chars/guards3c/staff3c/attack1.png
+    offset 45 125
+    bbox 31 10 35 115
+    frame data/chars/guards3c/staff3c/attack1.png
+    offset 43 125
+    bbox 29 10 35 115
+    frame data/chars/guards3c/staff3c/attack1.png
+    offset 45 125
+    bbox 31 10 35 115
+    frame data/chars/guards3c/staff3c/attack1.png
+    offset 43 125
+    bbox 29 10 35 115
+    frame data/chars/guards3c/staff3c/attack1.png
+    offset 45 125
+    bbox 31 10 35 115
+    frame data/chars/guards3c/staff3c/attack1.png
+    offset 43 125
+    bbox 29 10 35 115
+    frame data/chars/guards3c/staff3c/attack1.png
+    offset 45 125
+    bbox 31 10 35 115
+    frame data/chars/guards3c/staff3c/attack1.png
+    offset 44 125
+    bbox 30 10 35 115
+    delay 5
     attack1 65 30 180 35 10 0 0 0 5 12
     frame    data/chars/guards3c/staff3c/attack21.png
     attack1 0

@@ -152,7 +152,41 @@ anim attack1
     delay    10
     offset    44 125
     bbox 30 10 35 115
-    frame    data/chars/soldier_stick/attack1.png
+    # Wind-up: 70 cs to impact, fixed world bbox.
+    delay 7
+    offset 43 125
+    bbox 29 10 35 115
+    frame data/chars/soldier_stick/attack1.png
+    offset 45 125
+    bbox 31 10 35 115
+    frame data/chars/soldier_stick/attack1.png
+    offset 43 125
+    bbox 29 10 35 115
+    frame data/chars/soldier_stick/attack1.png
+    offset 45 125
+    bbox 31 10 35 115
+    frame data/chars/soldier_stick/attack1.png
+    offset 43 125
+    bbox 29 10 35 115
+    frame data/chars/soldier_stick/attack1.png
+    offset 45 125
+    bbox 31 10 35 115
+    frame data/chars/soldier_stick/attack1.png
+    offset 43 125
+    bbox 29 10 35 115
+    frame data/chars/soldier_stick/attack1.png
+    offset 45 125
+    bbox 31 10 35 115
+    frame data/chars/soldier_stick/attack1.png
+    offset 43 125
+    bbox 29 10 35 115
+    frame data/chars/soldier_stick/attack1.png
+    offset 45 125
+    bbox 31 10 35 115
+    frame data/chars/soldier_stick/attack1.png
+    offset 44 125
+    bbox 30 10 35 115
+    delay 10
     attack1 65 30 164 25 10 0 0 0 5 12
     frame    data/chars/soldier_stick/attack2.png
 
@@ -161,6 +195,41 @@ anim attack2
     offset    44 125
     bbox 30 10 35 115
     fastattack 1
+    # Wind-up: 70 cs to impact, fixed world bbox.
+    delay 7
+    offset 43 125
+    bbox 29 10 35 115
+    frame data/chars/soldier_stick/attack1.png
+    offset 45 125
+    bbox 31 10 35 115
+    frame data/chars/soldier_stick/attack1.png
+    offset 43 125
+    bbox 29 10 35 115
+    frame data/chars/soldier_stick/attack1.png
+    offset 45 125
+    bbox 31 10 35 115
+    frame data/chars/soldier_stick/attack1.png
+    offset 43 125
+    bbox 29 10 35 115
+    frame data/chars/soldier_stick/attack1.png
+    offset 45 125
+    bbox 31 10 35 115
+    frame data/chars/soldier_stick/attack1.png
+    offset 43 125
+    bbox 29 10 35 115
+    frame data/chars/soldier_stick/attack1.png
+    offset 45 125
+    bbox 31 10 35 115
+    frame data/chars/soldier_stick/attack1.png
+    offset 43 125
+    bbox 29 10 35 115
+    frame data/chars/soldier_stick/attack1.png
+    offset 45 125
+    bbox 31 10 35 115
+    frame data/chars/soldier_stick/attack1.png
+    offset 44 125
+    bbox 30 10 35 115
+    delay 5
     attack1 65 30 180 35 10 0 0 0 5 12
     frame    data/chars/soldier_stick/attack21.png
     attack1 0

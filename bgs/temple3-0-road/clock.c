@@ -7,6 +7,7 @@ void drawLeap(int age,int tx,int tz,int depth,int kind,void guard)
     int zoom=768;
     int px=left ? 144 : 720;
     int py=610;
+    // Above all rock strips until contact, still below the HUD and cloud shade.
     int layer=openborvariant("PLAYER_MAX_Z")+900;
     if(age<240)py+=trunc(215*(240-age)/240.0);
     if(age>=450 && age<1170){
@@ -18,46 +19,81 @@ void drawLeap(int age,int tx,int tz,int depth,int kind,void guard)
     }
     if(age>=1170){
         pose=2;
-        zoom=kind ? 200 : 192; // Match helmet and shoulder proportions to idle.
+        zoom=256;
         px=tx;
         py=tz;
         layer=depth;
     }
-    if(age>=900){
-        int radius=age<1170 ? 9+(age-900)/16 : 26;
-        drawbox(tx-radius,tz-2,radius*2,4,depth-1,rgbcolor(18,9,24),6);
-    }
-    int feet=kind ? 131 : 132;
-    if(pose!=1)feet=kind ? (pose==0 ? 152 : 145) : 143;
-    int half=trunc(80*zoom/256);
-    int id=kind+pose;
-    // Final recovery frame at native scale and with the actor's palette.
-    if(age>=1390){
-        id=kind ? 7 : 6;
-        zoom=256;
-        half=kind ? 68 : 98;
-        feet=125;
-    }
+
+    if(age>=1390)pose=3;
+    int id=pose;
+    if(kind)id+=4;
+    int feet=0;
+    int width=0;
     void key="leapSprite"+id;
     void art=getlocalvar(key);
-    if(art==NULL()){
-        if(id==6)art=loadsprite("data/chars/soldier_basic/rise6.png");
-        else if(id==7)art=loadsprite("data/chars/soldier_stick/get.png");
-        else if(kind==0)art=loadsprite("data/chars/soldier_basic/leap"+pose+".png");
-        else art=loadsprite("data/bgs/temple11B-midboss/guard"+id+".png");
-        if(art==NULL())return;
-        setlocalvar(key,art);
+    if(id==0){
+        feet=107; width=64;
+        if(art==NULL())art=loadsprite("data/chars/guards3c/guard3c/entry-guard3c/ready.png");
     }
+    if(id==1){
+        feet=88; width=72;
+        if(art==NULL())art=loadsprite("data/chars/guards3c/guard3c/entry-guard3c/jump.png");
+    }
+    if(id==2){
+        feet=82; width=87;
+        if(art==NULL())art=loadsprite("data/chars/guards3c/guard3c/entry-guard3c/land.png");
+    }
+    if(id==3){
+        feet=104; width=65;
+        if(art==NULL())art=loadsprite("data/chars/guards3c/guard3c/entry-guard3c/recover.png");
+    }
+    if(id==4){
+        feet=111; width=104;
+        if(art==NULL())art=loadsprite("data/chars/guards3c/staff3c/entry-staff3c/ready.png");
+    }
+    if(id==5){
+        feet=92; width=108;
+        if(art==NULL())art=loadsprite("data/chars/guards3c/staff3c/entry-staff3c/jump.png");
+    }
+    if(id==6){
+        feet=86; width=101;
+        if(art==NULL())art=loadsprite("data/chars/guards3c/staff3c/entry-staff3c/land.png");
+    }
+    if(id==7){
+        feet=109; width=96;
+        if(art==NULL())art=loadsprite("data/chars/guards3c/staff3c/entry-staff3c/recover.png");
+    }
+    if(art==NULL())return;
+    if(getlocalvar(key)==NULL())setlocalvar(key,art);
+    int half=trunc(width*zoom/512);
+    // Project the current pose onto the ground, independent of the jump arc.
+    if(age>=450){
+        int floorY=tz;
+        if(age<1170 && tz<365)floorY+=trunc((365-tz)*(1170-age)/720.0);
+        if(floorY<py)floorY=py;
+        int flatten=trunc(zoom*44/256);
+        changedrawmethod(NULL(),"reset",1);
+        changedrawmethod(NULL(),"enabled",1);
+        changedrawmethod(NULL(),"fillcolor",rgbcolor(18,9,24));
+        changedrawmethod(NULL(),"alpha",6);
+        changedrawmethod(NULL(),"scalex",zoom);
+        changedrawmethod(NULL(),"scaley",flatten);
+        changedrawmethod(NULL(),"flipx",!left);
+        changedrawmethod(NULL(),"flipy",1);
+        drawsprite(art,left ? px-half : px+half,floorY+trunc(feet*flatten/256),depth-1);
+    }
+    changedrawmethod(NULL(),"reset",1);
     changedrawmethod(NULL(),"enabled",1);
+    changedrawmethod(NULL(),"alpha",0);
     changedrawmethod(NULL(),"scalex",zoom);
     changedrawmethod(NULL(),"scaley",zoom);
     changedrawmethod(NULL(),"flipx",!left);
-    if(id>=6)changedrawmethod(NULL(),"table",getentityproperty(guard,"colourmap"));
+    
     drawsprite(art,left ? px-half : px+half,py-trunc(feet*zoom/256),layer);
     changedrawmethod(NULL(),"reset",1);
 }
 
-// All positions use the same camera and quake offsets as the route.
 void encounterSprite(int id,int x,int y,int depth,int flip,int scale,int alpha)
 {
     void key="campArt"+id;
@@ -137,7 +173,7 @@ void gemAmbush(int scene,int gold,int age,int ms,int tx,int ty,int depth,int cx,
         int dx=trunc(110*size/256.0);
         encounterSprite(29+gold,px+(left ? dx : -dx),py-trunc(184*size/256.0),depth,left,size,0);
     }else encounterSprite(kneel,tx+(flip ? 110 : -110),ty-184,depth,flip,256,0);
-    if(age>1350)drawbox(tx-23,ty-2,46,4,depth-1,rgbcolor(22,12,30),6);
+    if(age>=1600)drawbox(tx-23,ty-2,46,4,depth-1,rgbcolor(22,12,30),6);
 }
 
 void drawGemEntrances()

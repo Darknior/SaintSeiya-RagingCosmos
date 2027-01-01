@@ -40,7 +40,7 @@ float followAscent(void actor, int kind, float x, float z, float scroll)
     int dir;
     for(dir=-1;dir<=1;dir+=2){
         float test=z+dir*step;
-        if(test<390 || test>7910 || test<scroll+164 || test>scroll+442)continue;
+        if(test<390 || test>5693 || test<scroll+164 || test>scroll+442)continue;
         float delta=(ascentBound(probe,test)-edge)*side;
         if(delta>gain){
             gain=delta;
@@ -56,9 +56,23 @@ void main()
 {
     if(openborvariant("game_paused"))return;
     if(!getlocalvar("initial_camera")){
-        changeopenborvariant("xpos",1136);
+        changeopenborvariant("xpos",0);
         setlocalvar("initial_camera",1);
     }
+    // Only settle at actual 2C wave stops, never on a staircase.
+    int cameraX=trunc(openborvariant("xpos"));
+    int cameraY=trunc(openborvariant("ypos"));
+    int tick=openborvariant("elapsed_time");
+    int rise=5297-cameraY;
+    int landing=trunc((rise+367)/735.0);
+    int stop=735*landing;
+    int settled=0;
+    if(getlocalvar("landingTick")==NULL() || cameraX!=getlocalvar("landingCamX") || cameraY!=getlocalvar("landingCamY")){
+        setlocalvar("landingTick",tick);
+        setlocalvar("landingCamX",cameraX);
+        setlocalvar("landingCamY",cameraY);
+    }
+    if(rise>=stop-8 && rise<=stop+8 && tick-getlocalvar("landingTick")>=openborvariant("game_speed")/5)settled=1;
     setSeiyaRoadOffense(10);
     int i;
     for(i=0; i<openborvariant("ent_max"); i++){
@@ -70,10 +84,10 @@ void main()
         float x=getentityproperty(actor,"x");
         if(kind==openborconstant("TYPE_PLAYER") && !getentityvar(actor,"ascent_spawn")){
             setentityvar(actor,"ascent_spawn",1);
-            if(openborvariant("ypos")>7500){
-                changeopenborvariant("xpos",1136);
-                x=1780-getentityproperty(actor,"playerindex")*45;
-                changeentityproperty(actor,"direction",0);
+            if(openborvariant("ypos")>5283){
+                changeopenborvariant("xpos",0);
+                x=220+getentityproperty(actor,"playerindex")*45;
+                changeentityproperty(actor,"direction",1);
             }else{
                 x=openborvariant("xpos")+432;
             }
@@ -98,16 +112,20 @@ void main()
                 if(getentityvar(actor,"leapArt")){
                     int ms=trunc(openborvariant("elapsed_time")*1000.0/openborvariant("game_speed"));
                     void start=getentityvar(actor,"leapStart");
-                    if(start==NULL() && z>=scroll+164){
+                    if(start==NULL() && settled && z>=scroll+164 && z<=scroll+450){
                         start=ms;
-                        if(scroll>7500)start+=600;
+                        if((landing==3 || landing==4 || (landing==7 && x>1750)) && getentityvar(actor,"leapArt")==4)start+=400;
                         setentityvar(actor,"leapStart",start);
                     }
                     if(z<scroll+164 && start!=NULL())z=scroll+164;
                     if(z>scroll+442)z=scroll+442;
-                    if(z>7910)z=7910;
+                    if(z>5693)z=5693;
                     x=ascentBound(x,z);
                     if(start==NULL() || ms-start<1550){
+                        // Height alone leaves a gfxshadow on the landing.
+                        if(getentityproperty(actor,"animationID")!=openborconstant("ANI_FOLLOW2")){
+                            changeentityproperty(actor,"animation",openborconstant("ANI_FOLLOW2"));
+                        }
                         changeentityproperty(actor,"velocity",0,0,0);
                         changeentityproperty(actor,"position",x,z,950);
                         continue;
@@ -138,7 +156,7 @@ void main()
         }
         if(z<scroll+164)z=scroll+164;
         if(z>scroll+442)z=scroll+442;
-        if(z>7910)z=7910;
+        if(z>5693)z=5693;
         if(z<390)z=390;
         // Keep the party in view during a turn, including multiplayer.
         if(kind==openborconstant("TYPE_PLAYER")){

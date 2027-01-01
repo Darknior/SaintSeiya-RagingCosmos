@@ -173,7 +173,41 @@ anim attack1
 
     attack 0 0 0 0 0
     delay 8
+    # Wind-up: 70 cs to impact, fixed world bbox.
+    delay 7
+    offset 109 180
+    bbox 69 68 80 120
     frame data/chars/soldier_base/02.png
+    offset 111 180
+    bbox 71 68 80 120
+    frame data/chars/soldier_base/02.png
+    offset 109 180
+    bbox 69 68 80 120
+    frame data/chars/soldier_base/02.png
+    offset 111 180
+    bbox 71 68 80 120
+    frame data/chars/soldier_base/02.png
+    offset 109 180
+    bbox 69 68 80 120
+    frame data/chars/soldier_base/02.png
+    offset 111 180
+    bbox 71 68 80 120
+    frame data/chars/soldier_base/02.png
+    offset 109 180
+    bbox 69 68 80 120
+    frame data/chars/soldier_base/02.png
+    offset 111 180
+    bbox 71 68 80 120
+    frame data/chars/soldier_base/02.png
+    offset 109 180
+    bbox 69 68 80 120
+    frame data/chars/soldier_base/02.png
+    offset 111 180
+    bbox 71 68 80 120
+    frame data/chars/soldier_base/02.png
+    offset 110 180
+    bbox 70 68 80 120
+    delay 8
     attack 132 80 50 25 0 0 0 0 0 0
     delay 10
 
@@ -328,6 +362,20 @@ anim rise
     delay    10
     @cmd stunCounter -20 110 1 3
     frame    data/chars/soldier_base/08.png
+
+# 3-0 draws the entrance separately. No native sprite or projected shadow.
+
+anim follow2
+
+    loop 1
+
+    offset 0 0
+
+    delay 100
+
+    frame data/chars/dialogs/empty.png
+
+
 
 anim follow1 #STUN
     offset    110 180

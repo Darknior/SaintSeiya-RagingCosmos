@@ -15,12 +15,12 @@ void drawGoScepter()
     int ascent=get_level_property(NULL(),openborconstant("LEVEL_PROPERTY_NAME"))=="data/levels/temple2C-road.txt";
     int left=0;
     if(ascent){
-        // The ascent starts on the right, with a landing every 735 pixels.
-        int travel=7514-trunc(openborvariant("ypos"));
+        // The ascent starts on the left, with a landing every 735 pixels.
+        int travel=5297-trunc(openborvariant("ypos"));
         int landing=trunc((travel+175)/735);
-        if(landing>=10 || travel-landing*735>300 || openborvariant("textbox") ||
+        if(landing>=7 || travel-landing*735>300 || openborvariant("textbox") ||
            openborvariant("count_enemies")>0 || openborvariant("elapsed_time")<20)return;
-        left=(landing%2)==0;
+        left=(landing%2)==1;
     }else{
         if(!openborvariant("showgo"))return;
         int direction=get_level_property(NULL(),openborconstant("LEVEL_PROPERTY_SCROLL_DIRECTION"));
@@ -853,29 +853,34 @@ void rushFunction(void player)
 		int divider		= 40;
 
 		if(rush >= minRush){
-			int scale = 256;
-
-			if(getentityvar(player, "rushScreen") == NULL()){
-				setentityvar(player, "rushScreen", allocscreen(100, 100));
-			}
-
-			if(getentityvar(player, "rushFont") > time){
-				scale = scale*(getentityvar(player, "rushFont") - time)/divider;
-				if(scale < 256){scale = 256;}
-			}
-
-			text = rush+"__"+nativeText("HITS");
-			x = x-xPos-(strwidth(text, font)/2);
-			y = z-yPos+screen-y-yDif;
-
-			clearscreen(getentityvar(player, "rushScreen"));
-			changedrawmethod(NULL(),"reset", 1);
-			changedrawmethod(NULL(),"enabled", 1);
-			changedrawmethod(NULL(),"scalex", scale);
-			changedrawmethod(NULL(),"scaley", scale);
-			changedrawmethod(NULL(),"transbg", 1);
-			drawstringtoscreen(getentityvar(player, "rushScreen"), 0, 0, font, text);
-			drawscreen(getentityvar(player, "rushScreen"), x-(scale/divider), y-(scale/divider), openborvariant("PLAYER_MAX_Z"));
+			int baseScale = 343; int scale = baseScale;
+            int slot=getentityproperty(player,"playerindex");
+            void canvas=getlocalvar("rushCanvas"+slot);
+            if(canvas==NULL()){
+                canvas=allocscreen(208,24);
+                if(canvas==NULL())return;
+                setlocalvar("rushCanvas"+slot,canvas);
+            }
+            if(getentityvar(player,"rushFont")>time){
+                scale=trunc(baseScale*(getentityvar(player,"rushFont")-time)/divider);
+                if(scale<baseScale)scale=baseScale;
+            }
+            text=rush+"__"+nativeText("HITS");
+            int width=trunc(strwidth(text,font)*scale/256);
+            x=trunc(x-xPos-width/2);
+            if(x>860-width)x=860-width;
+            if(x<4)x=4;
+            y=trunc(z-yPos+screen-y-yDif-scale/divider);
+            if(y<4)y=4;
+            clearscreen(canvas);
+            changedrawmethod(NULL(),"reset",1);
+            drawstringtoscreen(canvas,0,0,font,text);
+            changedrawmethod(NULL(),"enabled",1);
+            changedrawmethod(NULL(),"scalex",scale);
+            changedrawmethod(NULL(),"scaley",scale);
+            changedrawmethod(NULL(),"transbg",1);
+            drawscreen(canvas,x,y,openborvariant("PLAYER_MAX_Z"));
+            changedrawmethod(NULL(),"reset",1);
 		}
 	}
 }
@@ -993,6 +998,11 @@ void tintEntities()
 
 void ondestroy()
 {
+    int slot;
+    for(slot=0;slot<4;slot++){
+        void buffer=getlocalvar("rushCanvas"+slot);
+        if(buffer!=NULL())free(buffer);
+    }
     freeModePage();
     void staffBuffer=getlocalvar("ascent_staff");
     if(staffBuffer!=NULL())free(staffBuffer);

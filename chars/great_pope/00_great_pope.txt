@@ -287,7 +287,34 @@ anim attack1 # Attaque combo 1
     delay    5
     offset    56 136
     bbox 33 13 38 132
-    frame    data/chars/great_pope/attack1.png
+    # Wind-up: 45 cs to impact, fixed world bbox.
+    delay 8
+    offset 55 136
+    bbox 32 13 38 132
+    frame data/chars/great_pope/attack1.png
+    delay 7
+    offset 57 136
+    bbox 34 13 38 132
+    frame data/chars/great_pope/attack1.png
+    delay 8
+    offset 55 136
+    bbox 32 13 38 132
+    frame data/chars/great_pope/attack1.png
+    delay 7
+    offset 57 136
+    bbox 34 13 38 132
+    frame data/chars/great_pope/attack1.png
+    delay 8
+    offset 55 136
+    bbox 32 13 38 132
+    frame data/chars/great_pope/attack1.png
+    delay 7
+    offset 57 136
+    bbox 34 13 38 132
+    frame data/chars/great_pope/attack1.png
+    offset 56 136
+    bbox 33 13 38 132
+    delay 5
     attack1 56 40 75 25 10 0 0 0 5 12
     frame    data/chars/great_pope/attack2.png
     frame    data/chars/great_pope/attack3.png

@@ -105,12 +105,16 @@ anim    select  # Personnage sélectionné
 #// Static animations /////////////////////////////////////////////////
 
 anim spawn
-   delay    10
-   offset    30 134
-   frame    data/chars/soldier_muscles/idle1.png
-   frame    data/chars/soldier_muscles/idle2.png
-   frame    data/chars/soldier_muscles/idle3.png
-   frame    data/chars/soldier_muscles/idle2.png
+    loop 0
+    offset 43 96
+    delay 20
+    frame data/chars/soldier_muscles/entry-soldier_muscles/land.png
+    offset 31 123
+    delay 14
+    frame data/chars/soldier_muscles/entry-soldier_muscles/recover.png
+    offset 30 134
+    delay 8
+    frame data/chars/soldier_muscles/rc-guard0.png
 
 anim idle
    loop    1
@@ -146,7 +150,42 @@ anim attack1
    delay    10
    offset    29 132
 	bbox 6 0 50 130
-   frame    data/chars/soldier_muscles/attackA0.png
+    # Wind-up: 70 cs to impact, fixed world bbox.
+    delay 8
+    offset 28 132
+    bbox 5 0 50 130
+    frame data/chars/soldier_muscles/attackA0.png
+    delay 7
+    offset 30 132
+    bbox 7 0 50 130
+    frame data/chars/soldier_muscles/attackA0.png
+    delay 8
+    offset 28 132
+    bbox 5 0 50 130
+    frame data/chars/soldier_muscles/attackA0.png
+    delay 7
+    offset 30 132
+    bbox 7 0 50 130
+    frame data/chars/soldier_muscles/attackA0.png
+    delay 8
+    offset 28 132
+    bbox 5 0 50 130
+    frame data/chars/soldier_muscles/attackA0.png
+    delay 7
+    offset 30 132
+    bbox 7 0 50 130
+    frame data/chars/soldier_muscles/attackA0.png
+    delay 8
+    offset 28 132
+    bbox 5 0 50 130
+    frame data/chars/soldier_muscles/attackA0.png
+    delay 7
+    offset 30 132
+    bbox 7 0 50 130
+    frame data/chars/soldier_muscles/attackA0.png
+    offset 29 132
+    bbox 6 0 50 130
+    delay 10
    frame    data/chars/soldier_muscles/attackA1.png
 	attack1 42 36 88 25 10 0 0 0 5 12
    frame    data/chars/soldier_muscles/attackA2.png

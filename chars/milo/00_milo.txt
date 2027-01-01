@@ -201,7 +201,34 @@ anim attack1 # Attaque combo 1
     delay    5
     offset    47 126
     bbox 32 16 38 114
-    frame    data/chars/milo/attack1.png
+    # Wind-up: 45 cs to impact, fixed world bbox.
+    delay 8
+    offset 46 126
+    bbox 31 16 38 114
+    frame data/chars/milo/attack1.png
+    delay 7
+    offset 48 126
+    bbox 33 16 38 114
+    frame data/chars/milo/attack1.png
+    delay 8
+    offset 46 126
+    bbox 31 16 38 114
+    frame data/chars/milo/attack1.png
+    delay 7
+    offset 48 126
+    bbox 33 16 38 114
+    frame data/chars/milo/attack1.png
+    delay 8
+    offset 46 126
+    bbox 31 16 38 114
+    frame data/chars/milo/attack1.png
+    delay 7
+    offset 48 126
+    bbox 33 16 38 114
+    frame data/chars/milo/attack1.png
+    offset 47 126
+    bbox 32 16 38 114
+    delay 5
     attack1 56 26 66 25 10 0 0 0 5 12
     frame    data/chars/milo/attack2.png
     frame    data/chars/milo/attack2.png

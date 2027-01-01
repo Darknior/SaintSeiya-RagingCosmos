@@ -108,14 +108,19 @@ anim    select  # Personnage sélectionné
 #// Static animations /////////////////////////////////////////////////
 
 anim spawn
-   delay    15
-   offset    60 122
-   bbox 47 10 50 112
-   frame    data/chars/soldier_shield/idle1.png
-   frame    data/chars/soldier_shield/idle2.png
-   frame    data/chars/soldier_shield/idle3.png
-   frame    data/chars/soldier_shield/idle4.png
-   frame    data/chars/soldier_shield/idle5.png
+    loop 0
+    offset 47 81
+    delay 20
+    bbox 33 5 50 76
+    frame data/chars/soldier_shield/entry-soldier_shield/land.png
+    offset 36 104
+    delay 14
+    bbox 22 5 50 99
+    frame data/chars/soldier_shield/entry-soldier_shield/recover.png
+    offset 60 122
+    delay 8
+    bbox 46 10 50 112
+    frame data/chars/soldier_shield/rc-guard0.png
 
 anim idle
    loop    1
@@ -176,7 +181,42 @@ anim attack1
    delay    10
    offset    60 122
    bbox 46 10 50 112
-   frame    data/chars/soldier_shield/attack1.png
+    # Wind-up: 70 cs to impact, fixed world bbox.
+    delay 8
+    offset 59 122
+    bbox 45 10 50 112
+    frame data/chars/soldier_shield/attack1.png
+    delay 7
+    offset 61 122
+    bbox 47 10 50 112
+    frame data/chars/soldier_shield/attack1.png
+    delay 8
+    offset 59 122
+    bbox 45 10 50 112
+    frame data/chars/soldier_shield/attack1.png
+    delay 7
+    offset 61 122
+    bbox 47 10 50 112
+    frame data/chars/soldier_shield/attack1.png
+    delay 8
+    offset 59 122
+    bbox 45 10 50 112
+    frame data/chars/soldier_shield/attack1.png
+    delay 7
+    offset 61 122
+    bbox 47 10 50 112
+    frame data/chars/soldier_shield/attack1.png
+    delay 8
+    offset 59 122
+    bbox 45 10 50 112
+    frame data/chars/soldier_shield/attack1.png
+    delay 7
+    offset 61 122
+    bbox 47 10 50 112
+    frame data/chars/soldier_shield/attack1.png
+    offset 60 122
+    bbox 46 10 50 112
+    delay 10
    frame    data/chars/soldier_shield/attack2.png
 	attack1 80 36 80 25 10 0 0 0 5 12
    frame    data/chars/soldier_shield/attack3.png

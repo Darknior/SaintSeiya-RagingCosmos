@@ -515,7 +515,41 @@ anim attack1
     bbox 46 16 53 109
     delay 12
     attack1 0 0 0 0 0 0 0 0 0 0
+    # Wind-up: 70 cs to impact, fixed world bbox.
+    delay 7
+    offset 69 125
+    bbox 45 16 53 109
     frame data/chars/soldier_blue/rc-combo0.png
+    offset 71 125
+    bbox 47 16 53 109
+    frame data/chars/soldier_blue/rc-combo0.png
+    offset 69 125
+    bbox 45 16 53 109
+    frame data/chars/soldier_blue/rc-combo0.png
+    offset 71 125
+    bbox 47 16 53 109
+    frame data/chars/soldier_blue/rc-combo0.png
+    offset 69 125
+    bbox 45 16 53 109
+    frame data/chars/soldier_blue/rc-combo0.png
+    offset 71 125
+    bbox 47 16 53 109
+    frame data/chars/soldier_blue/rc-combo0.png
+    offset 69 125
+    bbox 45 16 53 109
+    frame data/chars/soldier_blue/rc-combo0.png
+    offset 71 125
+    bbox 47 16 53 109
+    frame data/chars/soldier_blue/rc-combo0.png
+    offset 69 125
+    bbox 45 16 53 109
+    frame data/chars/soldier_blue/rc-combo0.png
+    offset 71 125
+    bbox 47 16 53 109
+    frame data/chars/soldier_blue/rc-combo0.png
+    offset 70 125
+    bbox 46 16 53 109
+    delay 12
     delay 6
     attack1 82 37 50 21 3 0 0 0 5 12
     frame data/chars/soldier_blue/rc-combo1.png
@@ -548,7 +582,41 @@ anim attack2
     delay    10
     offset    44 125
     bbox 42 10 50 115
-    frame    data/chars/soldier_blue/attack21.png
+    # Wind-up: 70 cs to impact, fixed world bbox.
+    delay 7
+    offset 43 125
+    bbox 41 10 50 115
+    frame data/chars/soldier_blue/attack21.png
+    offset 45 125
+    bbox 43 10 50 115
+    frame data/chars/soldier_blue/attack21.png
+    offset 43 125
+    bbox 41 10 50 115
+    frame data/chars/soldier_blue/attack21.png
+    offset 45 125
+    bbox 43 10 50 115
+    frame data/chars/soldier_blue/attack21.png
+    offset 43 125
+    bbox 41 10 50 115
+    frame data/chars/soldier_blue/attack21.png
+    offset 45 125
+    bbox 43 10 50 115
+    frame data/chars/soldier_blue/attack21.png
+    offset 43 125
+    bbox 41 10 50 115
+    frame data/chars/soldier_blue/attack21.png
+    offset 45 125
+    bbox 43 10 50 115
+    frame data/chars/soldier_blue/attack21.png
+    offset 43 125
+    bbox 41 10 50 115
+    frame data/chars/soldier_blue/attack21.png
+    offset 45 125
+    bbox 43 10 50 115
+    frame data/chars/soldier_blue/attack21.png
+    offset 44 125
+    bbox 42 10 50 115
+    delay 10
 	attack1 65 88 86 29 10 1 0 0 5 12
     frame    data/chars/soldier_blue/attack22.png
     frame    data/chars/soldier_blue/attack23.png

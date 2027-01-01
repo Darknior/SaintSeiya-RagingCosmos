@@ -241,7 +241,34 @@ anim attack1 # Attaque combo 1
     delay    5
     offset    35 134
     bbox 19 17 38 117
-    frame    data/chars/aiolia/attack1.png
+    # Wind-up: 45 cs to impact, fixed world bbox.
+    delay 8
+    offset 34 134
+    bbox 18 17 38 117
+    frame data/chars/aiolia/attack1.png
+    delay 7
+    offset 36 134
+    bbox 20 17 38 117
+    frame data/chars/aiolia/attack1.png
+    delay 8
+    offset 34 134
+    bbox 18 17 38 117
+    frame data/chars/aiolia/attack1.png
+    delay 7
+    offset 36 134
+    bbox 20 17 38 117
+    frame data/chars/aiolia/attack1.png
+    delay 8
+    offset 34 134
+    bbox 18 17 38 117
+    frame data/chars/aiolia/attack1.png
+    delay 7
+    offset 36 134
+    bbox 20 17 38 117
+    frame data/chars/aiolia/attack1.png
+    offset 35 134
+    bbox 19 17 38 117
+    delay 5
     attack30 36 37 72 25 10 0 0 0 20 12
     frame    data/chars/aiolia/attack2.png
     frame    data/chars/aiolia/attack3.png

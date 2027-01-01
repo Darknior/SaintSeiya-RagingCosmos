@@ -229,7 +229,34 @@ anim attack1 # Attaque combo 1
     delay    5
     offset    55 130
     bbox 32 16 38 114
-    frame    data/chars/deathmask/attack1.png
+    # Wind-up: 45 cs to impact, fixed world bbox.
+    delay 8
+    offset 54 130
+    bbox 31 16 38 114
+    frame data/chars/deathmask/attack1.png
+    delay 7
+    offset 56 130
+    bbox 33 16 38 114
+    frame data/chars/deathmask/attack1.png
+    delay 8
+    offset 54 130
+    bbox 31 16 38 114
+    frame data/chars/deathmask/attack1.png
+    delay 7
+    offset 56 130
+    bbox 33 16 38 114
+    frame data/chars/deathmask/attack1.png
+    delay 8
+    offset 54 130
+    bbox 31 16 38 114
+    frame data/chars/deathmask/attack1.png
+    delay 7
+    offset 56 130
+    bbox 33 16 38 114
+    frame data/chars/deathmask/attack1.png
+    offset 55 130
+    bbox 32 16 38 114
+    delay 5
     attack1 56 37 72 25 10 0 0 0 5 12
     frame    data/chars/deathmask/attack2.png
     frame    data/chars/deathmask/attack3.png

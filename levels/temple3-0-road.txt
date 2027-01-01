@@ -61,7 +61,11 @@ item apple
 coords 990 2426
 at 1210
 
-spawn soldier_basic
+spawn soldier_pant
+coords 1010 2350
+at 1410
+
+spawn guard3c
 coords 746 2360 950
 at 1535
 
@@ -77,7 +81,11 @@ spawn soldier1
 coords 1170 1976 1200
 at 3380
 
-spawn sticksoldier
+spawn staff3c
+coords 347 2030 950
+at 3815
+
+spawn mu_patrol
 item time
 coords 990 2021
 at 3930
@@ -95,7 +103,11 @@ item cosmos-stars
 coords 1020 1616
 at 5859
 
-spawn soldier_basic
+spawn soldier_muscles
+coords 990 1530
+at 6010
+
+spawn guard3c
 coords 347 1584 950
 at 6095
 
@@ -116,7 +128,7 @@ spawn soldier_muscles
 coords 990 1145
 at 8380
 
-spawn sticksoldier
+spawn staff3c
 coords 1030 1179
 at 8530
 
@@ -137,9 +149,14 @@ spawn soldier3
 coords 1050 774
 at 10508
 
-spawn sticksoldier
+spawn staff3c
 coords 746 815 950
 at 10655
+
+spawn mu_patrol
+item time
+coords 1000 732
+at 10790
 
 wait
 at 10830

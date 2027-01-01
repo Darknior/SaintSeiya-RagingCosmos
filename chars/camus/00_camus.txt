@@ -192,7 +192,33 @@ anim attack1 # Attaque combo 2
     delay    5
     offset    56 146
     bbox 32 32 45 114
-    frame    data/chars/camus/attack21.png
+    # Wind-up: 45 cs to impact, fixed world bbox.
+    delay 7
+    offset 55 146
+    bbox 31 32 45 114
+    frame data/chars/camus/attack21.png
+    delay 6
+    offset 57 146
+    bbox 33 32 45 114
+    frame data/chars/camus/attack21.png
+    delay 7
+    offset 55 146
+    bbox 31 32 45 114
+    frame data/chars/camus/attack21.png
+    offset 57 146
+    bbox 33 32 45 114
+    frame data/chars/camus/attack21.png
+    delay 6
+    offset 55 146
+    bbox 31 32 45 114
+    frame data/chars/camus/attack21.png
+    delay 7
+    offset 57 146
+    bbox 33 32 45 114
+    frame data/chars/camus/attack21.png
+    offset 56 146
+    bbox 32 32 45 114
+    delay 5
     frame    data/chars/camus/attack22.png
 	 attack1 59 44 85 29 10 0 0 0 5 20
     frame    data/chars/camus/attack23.png

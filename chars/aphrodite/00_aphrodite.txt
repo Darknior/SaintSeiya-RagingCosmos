@@ -202,7 +202,34 @@ anim attack1 # Attaque combo 1
     delay    5
     offset    37 174
     bbox 21 42 38 132
-    frame    data/chars/aphrodite/attack1.png
+    # Wind-up: 45 cs to impact, fixed world bbox.
+    delay 8
+    offset 36 174
+    bbox 20 42 38 132
+    frame data/chars/aphrodite/attack1.png
+    delay 7
+    offset 38 174
+    bbox 22 42 38 132
+    frame data/chars/aphrodite/attack1.png
+    delay 8
+    offset 36 174
+    bbox 20 42 38 132
+    frame data/chars/aphrodite/attack1.png
+    delay 7
+    offset 38 174
+    bbox 22 42 38 132
+    frame data/chars/aphrodite/attack1.png
+    delay 8
+    offset 36 174
+    bbox 20 42 38 132
+    frame data/chars/aphrodite/attack1.png
+    delay 7
+    offset 38 174
+    bbox 22 42 38 132
+    frame data/chars/aphrodite/attack1.png
+    offset 37 174
+    bbox 21 42 38 132
+    delay 5
     attack1 56 68 75 25 10 0 0 0 5 12
     frame    data/chars/aphrodite/attack2.png
     frame    data/chars/aphrodite/attack2.png

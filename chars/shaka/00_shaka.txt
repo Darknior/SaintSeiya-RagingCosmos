@@ -214,7 +214,33 @@ anim attack1 # Attaque combo 1
     offset    84 127
     bbox 64 4 38 126
     sound data/chars/shaka/sounds/attack1.wav
-    frame    data/chars/shaka/attack1.png
+    # Wind-up: 45 cs to impact, fixed world bbox.
+    delay 7
+    offset 83 127
+    bbox 63 4 38 126
+    frame data/chars/shaka/attack1.png
+    delay 6
+    offset 85 127
+    bbox 65 4 38 126
+    frame data/chars/shaka/attack1.png
+    delay 7
+    offset 83 127
+    bbox 63 4 38 126
+    frame data/chars/shaka/attack1.png
+    offset 85 127
+    bbox 65 4 38 126
+    frame data/chars/shaka/attack1.png
+    delay 6
+    offset 83 127
+    bbox 63 4 38 126
+    frame data/chars/shaka/attack1.png
+    delay 7
+    offset 85 127
+    bbox 65 4 38 126
+    frame data/chars/shaka/attack1.png
+    offset 84 127
+    bbox 64 4 38 126
+    delay 5
     frame    data/chars/shaka/attack2.png
     attack1 100 25 71 25 10 0 0 0 5 12
     frame    data/chars/shaka/attack3.png

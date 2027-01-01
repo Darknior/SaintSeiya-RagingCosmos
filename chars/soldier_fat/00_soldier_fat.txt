@@ -247,7 +247,17 @@ anim attack3
 	delay	10
 	offset	64 146
 	bbox	49 53 35 100
-	frame	data/chars/soldier_fat/spe1
+    # Wind-up: 70 cs to impact, fixed world bbox.
+    delay 10
+    offset 63 146
+    bbox 48 53 35 100
+    frame data/chars/soldier_fat/spe1
+    offset 65 146
+    bbox 50 53 35 100
+    frame data/chars/soldier_fat/spe1
+    offset 64 146
+    bbox 49 53 35 100
+    delay 10
 	frame	data/chars/soldier_fat/spe2
 	frame	data/chars/soldier_fat/spe3
    sound data/chars/soldier_fat/sounds/hit3.wav

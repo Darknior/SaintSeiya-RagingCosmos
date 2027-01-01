@@ -156,7 +156,42 @@ anim attack1
 	offset  146 205
 	bbox 	113 112 60 92
 	sound	data/sounds/silence.wav
-	frame	data/chars/soldier_mud/atk1.gif
+    # Wind-up: 70 cs to impact, fixed world bbox.
+    delay 8
+    offset 145 205
+    bbox 112 112 60 92
+    frame data/chars/soldier_mud/atk1.gif
+    delay 7
+    offset 147 205
+    bbox 114 112 60 92
+    frame data/chars/soldier_mud/atk1.gif
+    delay 8
+    offset 145 205
+    bbox 112 112 60 92
+    frame data/chars/soldier_mud/atk1.gif
+    delay 7
+    offset 147 205
+    bbox 114 112 60 92
+    frame data/chars/soldier_mud/atk1.gif
+    delay 8
+    offset 145 205
+    bbox 112 112 60 92
+    frame data/chars/soldier_mud/atk1.gif
+    delay 7
+    offset 147 205
+    bbox 114 112 60 92
+    frame data/chars/soldier_mud/atk1.gif
+    delay 8
+    offset 145 205
+    bbox 112 112 60 92
+    frame data/chars/soldier_mud/atk1.gif
+    delay 7
+    offset 147 205
+    bbox 114 112 60 92
+    frame data/chars/soldier_mud/atk1.gif
+    offset 146 205
+    bbox 113 112 60 92
+    delay 10
 	frame	data/chars/soldier_mud/atk2.gif
 	attack	147 114 67 86 10 0 0 0 14
 	frame	data/chars/soldier_mud/atk3.gif
