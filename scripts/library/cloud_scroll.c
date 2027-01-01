@@ -106,27 +106,19 @@ void scrollLevelClouds()
         scrollCloudLayer("fglayer", 0, 1380, 0, (camera + travel * 1.0) * 1.7);
         scrollCloudLayer("fglayer", 4, 900, 0, (camera + travel * 2.0) * 0.6);
     } else
-    if (levelName == "data/levels/temple2C-road.txt"){
+    if (levelName == "data/levels/temple2C-road.txt" || levelName == "data/levels/temple3-0-road.txt"){
         float travel = ticks * 4.0 / 30.0 * 1.0;
         scrollCloudLayer("bglayer", 0, 1380, 0, (camera + travel * 1.1) * 0.25);
+        if(levelName == "data/levels/temple3-0-road.txt"){
+            // Four subpixel phases in front of the valley, behind the stairs.
+            scrollCloudLayer("bglayer", 5, 900, 0, camera*0.32 + travel*0.55);
+        }
     } else
     if (levelName == "data/levels/temple2D-boss.txt"){
         float travel = ticks * 4.0 / 30.0 * 1.0;
         scrollCloudLayer("bglayer", 0, 900, 0, (camera + travel * 0.9) * 0.35);
         scrollCloudLayer("fglayer", 0, 1380, 0, (camera + travel * 0.5) * 1.0);
         scrollCloudLayer("fglayer", 4, 1380, 0, (camera + travel * 1.1) * 1.0);
-    } else
-    if (levelName == "data/levels/temple3B-midboss.txt"){
-        float travel = ticks * 4.0 / 30.0 * 1.0;
-        scrollCloudLayer("bglayer", 0, 900, 0, (camera + travel * 0.5) * 0.6);
-        scrollCloudLayer("fglayer", 0, 1380, 0, (camera + travel * 1.0) * 1.7);
-        scrollCloudLayer("fglayer", 4, 900, 0, (camera + travel * 2.0) * 0.6);
-    } else
-    if (levelName == "data/levels/temple3C-road.txt"){
-        float travel = ticks * 4.0 / 30.0 * 1.0;
-        scrollCloudLayer("bglayer", 0, 900, 0, (camera + travel * 0.5) * 0.6);
-        scrollCloudLayer("fglayer", 0, 900, 0, (camera + travel * 2.0) * 0.6);
-        scrollCloudLayer("fglayer", 4, 1380, 0, (camera + travel * 1.0) * 1.4);
     } else
     if (levelName == "data/levels/temple4A-road.txt"){
         float travel = ticks * 4.0 / 30.0 * 1.0;

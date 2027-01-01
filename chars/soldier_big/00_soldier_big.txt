@@ -90,22 +90,29 @@ anim    waiting # Animation d'attente dans l'écran de sélection
     delay    10
     offset   120 195
 	 bbox 62 57 93 132
-    frame    data/chars/soldier_big/01.png
+    frame    data/chars/soldier_big/rc-guard0.png
 
 anim    select  # Personnage sélectionné
     delay    150
     offset   120 195
     sound    data/sounds/select-short.wav
-    frame    data/chars/soldier_big/01.png
+    frame    data/chars/soldier_big/rc-guard0.png
 
 #// Static animations /////////////////////////////////////////////////
 
 anim idle
     loop    1
-    delay    10
     offset    120 190
 	 bbox 82 68 93 132
-    frame    data/chars/soldier_big/01.png
+    delay    15
+    frame    data/chars/soldier_big/rc-guard0.png
+    frame    data/chars/soldier_big/rc-guard1.png
+    frame    data/chars/soldier_big/rc-guard2.png
+    frame    data/chars/soldier_big/rc-guard3.png
+    frame    data/chars/soldier_big/rc-guard4.png
+    frame    data/chars/soldier_big/rc-guard3.png
+    frame    data/chars/soldier_big/rc-guard2.png
+    frame    data/chars/soldier_big/rc-guard1.png
 
 #// Block animations /////////////////////////////////////////////////
 
@@ -466,7 +473,7 @@ anim attack1
 
     attack 0 0 0 0 0
     delay 8
-    frame data/chars/soldier_big/01.png
+    frame data/chars/soldier_big/rc-guard0.png
     attack 140 86 80 40 10 0 0 0 12 20
     delay 10
 
@@ -487,5 +494,5 @@ anim attack1
 
     attack 0 0 0 0 0
     delay 6
-    frame data/chars/soldier_big/01.png
-    frame data/chars/soldier_big/01.png
+    frame data/chars/soldier_big/rc-guard0.png
+    frame data/chars/soldier_big/rc-guard0.png

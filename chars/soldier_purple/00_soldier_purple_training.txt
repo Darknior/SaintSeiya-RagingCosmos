@@ -93,24 +93,31 @@ anim    waiting # Animation d'attente dans l'écran de sélection
     offset   110 180
     dropv    4 1 0
     bbox     87 63 40 120
-    frame    data/chars/soldier_purple/01.png
+    frame    data/chars/soldier_purple/rc-guard0.png
 
 anim    select  # Personnage sélectionné
     delay    150
     offset   110 180
     sound    data/sounds/select-short.wav
-    frame    data/chars/soldier_purple/01.png
+    frame    data/chars/soldier_purple/rc-guard0.png
 
 
 #// Static animations /////////////////////////////////////////////////
 
 anim idle
     loop    1
-    delay    10
     offset    110 180
     dropv 4 1 0
     bbox 75 66 80 120
-    frame    data/chars/soldier_purple/01.png
+    delay    15
+    frame    data/chars/soldier_purple/rc-guard0.png
+    frame    data/chars/soldier_purple/rc-guard1.png
+    frame    data/chars/soldier_purple/rc-guard2.png
+    frame    data/chars/soldier_purple/rc-guard3.png
+    frame    data/chars/soldier_purple/rc-guard4.png
+    frame    data/chars/soldier_purple/rc-guard3.png
+    frame    data/chars/soldier_purple/rc-guard2.png
+    frame    data/chars/soldier_purple/rc-guard1.png
 
 #// Block animations /////////////////////////////////////////////////
 
@@ -130,13 +137,24 @@ frame    data/chars/soldier_purple/04.png
 
 anim walk
     loop    1
-    delay    15
     offset    110 180
     bbox 67 71 80 111
-    frame    data/chars/soldier_purple/09.png
-    frame    data/chars/soldier_purple/10.png
-    frame    data/chars/soldier_purple/11.png
-    frame    data/chars/soldier_purple/12.png
+    delay    7
+    frame    data/chars/soldier_purple/rc-stride0.png
+    delay    8
+    frame    data/chars/soldier_purple/rc-stride1.png
+    delay    7
+    frame    data/chars/soldier_purple/rc-stride2.png
+    delay    8
+    frame    data/chars/soldier_purple/rc-stride3.png
+    delay    7
+    frame    data/chars/soldier_purple/rc-stride4.png
+    delay    8
+    frame    data/chars/soldier_purple/rc-stride5.png
+    delay    7
+    frame    data/chars/soldier_purple/rc-stride6.png
+    delay    8
+    frame    data/chars/soldier_purple/rc-stride7.png
 
 anim BACKWALK
     loop    1
@@ -171,7 +189,7 @@ anim attack1
     attack 0 0 0 0 0
     delay 6
     frame data/chars/soldier_purple/02.png
-    frame data/chars/soldier_purple/01.png
+    frame data/chars/soldier_purple/rc-guard0.png
 
 anim pain
     loop    0

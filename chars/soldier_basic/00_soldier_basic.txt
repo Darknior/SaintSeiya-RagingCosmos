@@ -120,45 +120,65 @@ anim spawn
 
 anim idle
    loop    1
-   delay    25
    offset    30 122
    bbox 16 10 43 112
-   frame    data/chars/soldier_basic/idle1.png
-   frame    data/chars/soldier_basic/idle2.png
-   frame    data/chars/soldier_basic/idle3.png
-   frame    data/chars/soldier_basic/idle4.png
-   frame    data/chars/soldier_basic/idle5.png
-   frame    data/chars/soldier_basic/idle4.png
-   frame    data/chars/soldier_basic/idle3.png
-   frame    data/chars/soldier_basic/idle2.png
+    delay    15
+    frame    data/chars/soldier_basic/rc-guard0.png
+    frame    data/chars/soldier_basic/rc-guard1.png
+    frame    data/chars/soldier_basic/rc-guard2.png
+    frame    data/chars/soldier_basic/rc-guard3.png
+    frame    data/chars/soldier_basic/rc-guard4.png
+    frame    data/chars/soldier_basic/rc-guard3.png
+    frame    data/chars/soldier_basic/rc-guard2.png
+    frame    data/chars/soldier_basic/rc-guard1.png
 
 #// Walk/Run animations /////////////////////////////////////////////////
 
 anim walk
    loop    1
-   delay    15
    offset    30 122
    bbox 16 10 43 112
-   frame    data/chars/soldier_basic/walk1.png
-   frame    data/chars/soldier_basic/walk2.png
-   frame    data/chars/soldier_basic/walk3.png
-   frame    data/chars/soldier_basic/walk4.png
-   frame    data/chars/soldier_basic/walk5.png
-   frame    data/chars/soldier_basic/walk6.png	
+   delay    12
+   frame    data/chars/soldier_basic/rc-step0.png
+   delay    11
+   frame    data/chars/soldier_basic/rc-step1.png
+   delay    11
+   frame    data/chars/soldier_basic/rc-step2.png
+   delay    11
+   frame    data/chars/soldier_basic/rc-step4.png
+   delay    12
+   frame    data/chars/soldier_basic/rc-step5.png
+   delay    11
+   frame    data/chars/soldier_basic/rc-step4.png
+   delay    11
+   frame    data/chars/soldier_basic/rc-step3.png
+   delay    11
+   frame    data/chars/soldier_basic/rc-step1.png
 
 anim run
     loop    1 1
-    delay    15
     offset    80 125
     bbox 61 13 43 112
     summonframe  0 0 0 0
     subentity    dash_dustB
-    frame    data/chars/soldier_basic/run5.png
-    frame    data/chars/soldier_basic/run1.png
-    frame    data/chars/soldier_basic/run2.png
-    frame    data/chars/soldier_basic/run3.png
-    frame    data/chars/soldier_basic/run4.png
-    frame    data/chars/soldier_basic/run5.png
+    delay    15
+    frame    data/chars/soldier_basic/rc-stride7.png
+    delay    9
+    frame    data/chars/soldier_basic/rc-stride0.png
+    delay    10
+    frame    data/chars/soldier_basic/rc-stride1.png
+    delay    9
+    frame    data/chars/soldier_basic/rc-stride2.png
+    delay    10
+    frame    data/chars/soldier_basic/rc-stride3.png
+    delay    9
+    frame    data/chars/soldier_basic/rc-stride4.png
+    delay    10
+    frame    data/chars/soldier_basic/rc-stride5.png
+    delay    9
+    frame    data/chars/soldier_basic/rc-stride6.png
+    delay    10
+    frame    data/chars/soldier_basic/rc-stride7.png
 	
 anim runattack  # Attaque en courant
    fastattack  1

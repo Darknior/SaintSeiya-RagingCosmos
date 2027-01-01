@@ -1,0 +1,149 @@
+noslow 1
+updatedscript data/bgs/temple3-0-road/clock.c
+loadingbg data/sprites/loading/loading_temple3.png 1 -51 405 460 999 999 0
+music data/music/7sens.ogg
+updatescript data/bgs/temple3-0-road/route.c
+background data/bgs/temple1/temple1-day-sun.png 1 1 -103 0 0 0 -1 1 1 0
+alphamask data/bgs/temple2C-road/taurus-clouds-alpha.png
+bglayer data/bgs/temple2C-road/taurus-clouds.png 1 1 0 0 0 0 -1 1 1 0 0 0 0 0 1.1 0
+alphamask data/bgs/temple2C-road/taurus-clouds-scroll-1-alpha.png
+bglayer data/bgs/temple2C-road/taurus-clouds-scroll-1.png 1 1 0 0 0 0 -1 1 1 0 0 0 0 0 1.1 0
+alphamask data/bgs/temple2C-road/taurus-clouds-scroll-2-alpha.png
+bglayer data/bgs/temple2C-road/taurus-clouds-scroll-2.png 1 1 0 0 0 0 -1 1 1 0 0 0 0 0 1.1 0
+alphamask data/bgs/temple2C-road/taurus-clouds-scroll-3-alpha.png
+bglayer data/bgs/temple2C-road/taurus-clouds-scroll-3.png 1 1 0 0 0 0 -1 1 1 0 0 0 0 0 1.1 0
+bglayer data/bgs/temple2C-road/ascent-valley.png 0.85 1 0 -100 0 0 -1 1 1 0 0 0 0 0 0 1
+alphamask data/bgs/temple1/temple1-ridge-clouds-alpha.png
+bglayer data/bgs/temple1/temple1-ridge-clouds.png 1 1 0 -49 0 0 -1 1 1 0
+alphamask data/bgs/temple1/temple1-ridge-clouds-scroll-1-alpha.png
+bglayer data/bgs/temple1/temple1-ridge-clouds-scroll-1.png 1 1 0 -49 0 0 -1 1 1 0
+alphamask data/bgs/temple1/temple1-ridge-clouds-scroll-2-alpha.png
+bglayer data/bgs/temple1/temple1-ridge-clouds-scroll-2.png 1 1 0 -49 0 0 -1 1 1 0
+alphamask data/bgs/temple1/temple1-ridge-clouds-scroll-3-alpha.png
+bglayer data/bgs/temple1/temple1-ridge-clouds-scroll-3.png 1 1 0 -49 0 0 -1 1 1 0
+panel data/bgs/temple3-0-road/rise0.png
+panel data/bgs/temple3-0-road/rise1.png
+panel data/bgs/temple3-0-road/rise2.png
+panel data/bgs/temple3-0-road/rise3.png
+panel data/bgs/temple3-0-road/rise4.png
+panel data/bgs/temple3-0-road/rise5.png
+fglayer data/bgs/temple3-0-road/rim0.png 0 0 0 0 2391 0 0 1 1 1 0 0 0 0 0 0 1
+fglayer data/bgs/temple3-0-road/rim1.png 0 0 0 2280 1986 0 0 1 1 1 0 0 0 0 0 0 1
+fglayer data/bgs/temple3-0-road/rim2.png 0 0 0 4560 1581 0 0 1 1 1 0 0 0 0 0 0 1
+fglayer data/bgs/temple3-0-road/rim3.png 0 0 0 6840 1176 0 0 1 1 1 0 0 0 0 0 0 1
+fglayer data/bgs/temple3-0-road/rim4.png 0 0 0 9120 771 0 0 1 1 1 0 0 0 0 0 0 1
+fglayer data/bgs/temple3-0-road/rim5.png 0 0 0 11400 366 0 0 1 1 1 0 0 0 0 0 0 1
+order abcdef
+direction right
+settime 99
+noreset 2
+cameratype 1
+light 256 -44
+at 0
+shadowalpha 2
+shadowopacity 80
+spawn1 155 2796 0
+spawn2 108 2762 0
+spawn3 75 2820 0
+spawn4 215 2799 0
+
+spawn horloge-segment
+coords 411 89
+at 0
+spawn horloge-flame
+coords 430 44
+at 0
+
+# Height 950 reserves a guard for the foreground entrance.
+# Landing 1
+spawn soldier3
+item apple
+coords 990 2426
+at 1210
+
+spawn soldier_basic
+coords 746 2360 950
+at 1535
+
+wait
+at 1710
+
+# Landing 2 - camp sentries (height 1200) and a late patrol
+spawn soldier2
+coords 990 1976 1200
+at 3380
+
+spawn soldier1
+coords 1170 1976 1200
+at 3380
+
+spawn sticksoldier
+item time
+coords 990 2021
+at 3930
+
+wait
+at 3990
+
+# Landing 3
+spawn soldier_shield
+coords 990 1550
+at 5770
+
+spawn soldier3
+item cosmos-stars
+coords 1020 1616
+at 5859
+
+spawn soldier_basic
+coords 347 1584 950
+at 6095
+
+wait
+at 6270
+
+# Landing 4 - cliff ambush (height 1500)
+spawn soldier2
+item time
+coords 990 1150 1500
+at 8050
+
+spawn soldier1
+coords 1050 1200 1500
+at 8050
+
+spawn soldier_muscles
+coords 990 1145
+at 8380
+
+spawn sticksoldier
+coords 1030 1179
+at 8530
+
+wait
+at 8550
+
+# Landing 5
+spawn soldier_shield_dress
+coords 990 740
+at 10330
+
+spawn soldier_muscles
+item apple
+coords 1020 806
+at 10419
+
+spawn soldier3
+coords 1050 774
+at 10508
+
+spawn sticksoldier
+coords 746 815 950
+at 10655
+
+wait
+at 10830
+
+# Summit
+scrollz 0 0
+at 12816

@@ -128,13 +128,17 @@ anim follow2 #Entrée en jeu custom
 
 anim idle
     loop    1
-    delay    25
     offset    44 125
     bbox 19 13 65 115
-    frame    data/chars/soldier_blue/idle1.png
-    frame    data/chars/soldier_blue/idle2.png
-    frame    data/chars/soldier_blue/idle3.png
-    frame    data/chars/soldier_blue/idle2.png
+    delay    15
+    frame    data/chars/soldier_blue/rc-guard0.png
+    frame    data/chars/soldier_blue/rc-guard1.png
+    frame    data/chars/soldier_blue/rc-guard2.png
+    frame    data/chars/soldier_blue/rc-guard3.png
+    frame    data/chars/soldier_blue/rc-guard4.png
+    frame    data/chars/soldier_blue/rc-guard3.png
+    frame    data/chars/soldier_blue/rc-guard2.png
+    frame    data/chars/soldier_blue/rc-guard1.png
 
 #// Walk/Run animations /////////////////////////////////////////////////
 

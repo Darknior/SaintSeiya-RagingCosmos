@@ -112,13 +112,17 @@ anim spawn
 
 anim idle
    loop    1
-   delay    25
    offset    30 134
    bbox 13 5 50 130
-   frame    data/chars/soldier_muscles/idle1.png
-   frame    data/chars/soldier_muscles/idle2.png
-   frame    data/chars/soldier_muscles/idle3.png
-   frame    data/chars/soldier_muscles/idle2.png
+    delay    15
+    frame    data/chars/soldier_muscles/rc-guard0.png
+    frame    data/chars/soldier_muscles/rc-guard1.png
+    frame    data/chars/soldier_muscles/rc-guard2.png
+    frame    data/chars/soldier_muscles/rc-guard3.png
+    frame    data/chars/soldier_muscles/rc-guard4.png
+    frame    data/chars/soldier_muscles/rc-guard3.png
+    frame    data/chars/soldier_muscles/rc-guard2.png
+    frame    data/chars/soldier_muscles/rc-guard1.png
 
 #// Walk/Run animations /////////////////////////////////////////////////
 

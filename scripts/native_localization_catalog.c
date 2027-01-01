@@ -263,6 +263,15 @@ void nativeText(void text){if(text==NULL())return "";int n=getglobalvar("ui_lang
   if(n==5)return "ÄÆÄ≈ÄµÄ¡ 2D - ÄõÄ√Ä∆Ä∆";
   if(n==6)return "á¢Ü¶ 2D - Å—Åµ";
  }
+ if(text=="30_Approach-Shun"){
+  if(n==0)return "Temple 3-0 - Road";
+  if(n==1)return "Temple 3-0 - Chemin";
+  if(n==2)return "Templo 3-0 - Camino";
+  if(n==3)return "Templo 3-0 - Caminho";
+  if(n==4)return "á¢Ü¶ 3-0 - âñàÓ";
+  if(n==5)return "ÄÆÄ≈ÄµÄ¡ 3-0 - Ä®Ä»Ä«Ä—";
+  if(n==6)return "á¢Ü¶ 3-0 - âñÅÒ";
+ }
  if(text=="3A_Road-Shun"){
   if(n==0)return "Temple 3A - Road";
   if(n==1)return "Temple 3A - Chemin";
@@ -2677,7 +2686,7 @@ int nativeDialogPage(void a,void b,void c,void d){
  if(a=="my brother, you sacrificed" && b=="yourself for us..." && c=="" && d=="")return 105;
  if(a=="rest assured that we will continue" && b=="the battle for you, and for" && c=="Athena!" && d=="")return 106;
  return -1;}
-int nativeTranslationLines(){return 580;}
+int nativeTranslationLines(){return 582;}
 void nativeSoldierLabel(void model){
  if(model=="malesoldier")return nativeText("Soldier");
  if(model=="Comboman")return nativeText("Soldier");

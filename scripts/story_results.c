@@ -34,6 +34,7 @@ void rememberStoryTemple()
         part="E";
     }else{
         void base="data/levels/temple"+temple;
+        if(strinfirst(path,base+"-0-")==path)part="-0";
         if(strinfirst(path,base+"A-")==path)part="A";
         if(strinfirst(path,base+"B-")==path)part="B";
         if(strinfirst(path,base+"C-")==path)part="C";
@@ -64,7 +65,7 @@ void storyClearTitle(int temple, int french)
 {
     void part=getglobalvar("story_clear_part");
     if(part=="E")return "Test Your Might "+temple+"E";
-    if(part=="A" || part=="B" || part=="C")return french ? "Niveau "+temple+part+" termine" : "Stage "+temple+part+" Clear";
+    if(part=="-0" || part=="A" || part=="B" || part=="C")return french ? "Niveau "+temple+part+" termine" : "Stage "+temple+part+" Clear";
     if(temple == 0)return french ? "Prologue termine" : "Prologue Clear";
     if(temple == 13)return french ? "Palais du Grand Pope termine" : "Grand Pope's Palace Clear";
     void name = "";

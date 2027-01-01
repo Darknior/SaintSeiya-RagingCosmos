@@ -126,13 +126,17 @@ anim follow1 #Entrée en jeu custom
 
 anim idle
     loop    1
-    delay    25
     offset    37 109
     bbox 22 10 43 99
-    frame    data/chars/soldier_short/idle1.png
-    frame    data/chars/soldier_short/idle2.png
-    frame    data/chars/soldier_short/idle3.png
-    frame    data/chars/soldier_short/idle2.png
+    delay    15
+    frame    data/chars/soldier_short/rc-guard0.png
+    frame    data/chars/soldier_short/rc-guard1.png
+    frame    data/chars/soldier_short/rc-guard2.png
+    frame    data/chars/soldier_short/rc-guard3.png
+    frame    data/chars/soldier_short/rc-guard4.png
+    frame    data/chars/soldier_short/rc-guard3.png
+    frame    data/chars/soldier_short/rc-guard2.png
+    frame    data/chars/soldier_short/rc-guard1.png
 
 anim walk
     loop    1

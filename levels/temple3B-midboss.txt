@@ -1,60 +1,41 @@
 noslow 1
 loadingbg		data/sprites/loading/loading_temple3.png 1 -51 405 460 999 999 0
 
-music           data/music/coliseum.ogg
-background  	data/bgs/temple3B-midboss/background.png		0.4 0 0 0 0 0 -1 -1 1 1 0 0 0 0 0.5
-panel		data/bgs/temple3B-midboss/null.png
-bglayer data/bgs/temple3B-midboss/clouds-back.png 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 0.5 0
-bglayer data/bgs/temple3B-midboss/clouds-back-scroll-1.png 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 0.5 0
-bglayer data/bgs/temple3B-midboss/clouds-back-scroll-2.png 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 0.5 0
-bglayer data/bgs/temple3B-midboss/clouds-back-scroll-3.png 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 0.5 0
-fglayer data/bgs/temple3B-midboss/temple2_cloud.png -25 1 0 0 -484 0 0 -1 -1 1 1 0 0 0 0 1 0
-fglayer data/bgs/temple3B-midboss/temple2_cloud-scroll-1.png -25 1 0 0 -484 0 0 -1 -1 1 1 0 0 0 0 1 0
-fglayer data/bgs/temple3B-midboss/temple2_cloud-scroll-2.png -25 1 0 0 -484 0 0 -1 -1 1 1 0 0 0 0 1 0
-fglayer data/bgs/temple3B-midboss/temple2_cloud-scroll-3.png -25 1 0 0 -484 0 0 -1 -1 1 1 0 0 0 0 1 0
-bglayer      data/bgs/temple3B-midboss/temple2-mountains.png 0.8 1 0 0 0 0 1 1 1 0
-fglayer data/bgs/temple3B-midboss/clouds-front.png -5000 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
-fglayer data/bgs/temple3B-midboss/clouds-front-scroll-1.png -5000 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
-fglayer data/bgs/temple3B-midboss/clouds-front-scroll-2.png -5000 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
-fglayer data/bgs/temple3B-midboss/clouds-front-scroll-3.png -5000 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
-bgspeed 1 0
-order           a
-direction       both
-settime         99
+music		data/music/7sens.ogg
+background  data/bgs/temple3D-boss/gemini-parallax-stars.png  1 1 0 0 0 0 -1 1 0 0 0 0 0 0 0
+bglayer     data/bgs/temple3D-boss/gemini-cosmos.png          1 1 0 0 0 0 -1 1 1 1 0 0 0 0 0
+panel data/bgs/temple11B-midboss/panel.png
+updatedscript data/bgs/temple3B-midboss/telepathy.c
+order a
+direction both
+settime 99
 noreset 2
+cameratype 1
+light 100 -100
+at 0
 shadowalpha 6
-shadowopacity 0
-cameratype      0
-light        256 -44
+shadowopacity 80
 
+spawn1 95 44 0
+spawn2 139 60 0
+spawn3 183 76 0
+spawn4 227 92 0
 
-#-------- Players spawn position -----------------------------------------------
-spawn1 50 25 0 # position du joueur1 (x, z, Y)
-spawn2 80 40 0 # position du joueur2 (x, z, Y)
-spawn3 90 55 0 # position du joueur3 (x, z, Y)
-spawn4 110 59 0 # position du joueur4 (x, z, Y)
+spawn horloge-segment
+coords 411 89
+at 0
 
-#-- HUD ------------------------------------------------------------------------
+spawn horloge-gemeau
+coords 411 89
+at 0
 
-spawn       horloge-segment
-coords      411 89
-at          0
-
-spawn       horloge-taureau
-coords      411 89
-at          0
-
-spawn       horloge-flame
-coords      430 44
-at          0
-
-spawn       temple2B_coliseum
-coords      0 0
-at          0
+spawn horloge-flame
+coords 430 44
+at 0
 
 spawn       asterion
 boss 			1
-coords          720 430
+coords          700 387
 at              0
 
 group			1 1

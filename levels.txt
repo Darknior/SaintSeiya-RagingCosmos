@@ -156,13 +156,16 @@ next
 
 #skipselect ANDROMEDA-SHUN
 branch      temple3
+z           0 2885
+file        data/levels/temple3-0-road.txt
+next
 z           320 444
 file        data/levels/temple3A-road.txt
 next
-z           420 484
+z           330 444
 file        data/levels/temple3B-midboss.txt
 next
-z           378 484
+z           330 444
 file        data/levels/temple3C-road.txt
 next
 branch      temple3BOSS
@@ -500,6 +503,22 @@ next
 scene data/scenes/story-transition.txt
 end
 
+set         30_Approach-Shun
+maxplayers  4
+lives       3
+credits     10
+cansave     2
+disablehof  0
+typemp      1
+custfade	100
+skipselect  shun
+branch      temple3
+z           0 2885
+file        data/levels/temple3-0-road.txt
+next
+scene data/scenes/story-transition.txt
+end
+
 set         3A_Road-Shun
 maxplayers  4
 lives       3
@@ -526,7 +545,7 @@ typemp      1
 custfade	100
 skipselect  shun
 branch      temple3
-z           420 484
+z           330 444
 file        data/levels/temple3B-midboss.txt
 next
 scene data/scenes/story-transition.txt
@@ -542,7 +561,7 @@ typemp      1
 custfade	100
 skipselect  shun
 branch      temple3
-z           378 484
+z           330 444
 file        data/levels/temple3C-road.txt
 next
 scene data/scenes/story-transition.txt
