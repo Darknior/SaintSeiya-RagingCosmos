@@ -29,9 +29,22 @@ void showText(void cosmos)
 	clearspawnentry();
 	setspawnentry("name", "text");
 	vSpawn = spawn();
+	if(vSpawn==NULL())return;
 	changeentityproperty(vSpawn, "position", x, z, y+height);
-	changeentityproperty(vSpawn, "lifespancountdown", duration*200);
-	tossentity(vSpawn, yVel, xVel, zVel);
+	if(cosmos){
+		changeentityproperty(vSpawn, "lifespancountdown", duration*200);
+		tossentity(vSpawn, yVel, xVel, zVel);
+	}else{
+		// Follow the collector while the label rises and holds above their head.
+		bindentity(vSpawn,target,0,0,height,0,0);
+		int ticks=openborvariant("game_speed");
+		int riseTicks=trunc(ticks*0.65);
+		int holdTicks=ticks*2;
+		setentityvar(vSpawn,"pickupHold",holdTicks);
+		setentityvar(vSpawn,"pickupStart",openborvariant("elapsed_time"));
+		setentityvar(vSpawn,"pickupRise",riseTicks);
+		changeentityproperty(vSpawn,"lifespancountdown",riseTicks+holdTicks+1);
+	}
 	setentityvar(vSpawn, "text", getentityvar(self, "text"));
 	setentityvar(vSpawn, "font", getentityvar(self, "font"));
 }

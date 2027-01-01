@@ -49,6 +49,17 @@ void main()
     if(left>860-scaledWidth)left=860-scaledWidth;
     if(left<4)left=4;
     int top=trunc(z-y-yPos-5);
+    int riseTicks=getentityvar(self,"pickupRise");
+    if(riseTicks>0){
+        int riseHeight=50;
+        int age=openborvariant("elapsed_time")-getentityvar(self,"pickupStart");
+        if(age>=riseTicks+getentityvar(self,"pickupHold"))return;
+        if(age<riseTicks){
+            float remaining=(riseTicks-age)*1.0/riseTicks;
+            top-=trunc(riseHeight*(1-remaining*remaining)+0.5);
+        }else top-=riseHeight;
+        if(top<4)top=4;
+    }
     changedrawmethod(NULL(),"reset",1);
     changedrawmethod(NULL(),"enabled",1);
     changedrawmethod(NULL(),"scalex",scale);
