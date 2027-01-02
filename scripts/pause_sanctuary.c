@@ -226,7 +226,11 @@ void pauseSanctuaryClock(int x, int y, int temple, int z)
     if(lightingTemple<1)lightingTemple=1;
     // The base is cut to the foreground ridge in every lighting version.
     void tower="data/bgs/sanctuary-map/clock/tower-temple-"+lightingTemple+".png";
+    // Hide the sloping roof surface: keep only the front-facing cornice.
+    changedrawmethod(NULL(),"enabled",1);
+    changedrawmethod(NULL(),"clip",x,y+8,83,140);
     localizationSprite(tower,x,y,z);
+    changedrawmethod(NULL(),"reset",1);
     localizationSprite("data/bgs/sanctuary-map/clock/zodiac-dial-temple-"+lightingTemple+".png",x+18,y+21,z+1);
 
     int lit=0;

@@ -6,7 +6,7 @@ void drawLeap(int age,int tx,int tz,int depth,int kind,void guard)
     int pose=0;
     int zoom=768;
     // Match the thicker entrance poses to the native combat sprites.
-    int landingZoom=192;
+    int landingZoom=kind ? 256 : 192; // Staff guard kneels at its native combat scale.
     int px=left ? 144 : 720;
     int py=610;
     // Above all rock strips until contact, still below the HUD and cloud shade.

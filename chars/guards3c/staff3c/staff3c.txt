@@ -114,9 +114,9 @@ anim follow2
 
 anim spawn
     loop 0
-    offset 37 79
+    offset 50 86
     delay 20
-    drawmethod scale 0.75 0.75
+    drawmethod scale 1 1
     frame data/chars/guards3c/staff3c/entry-staff3c/land.png
     offset 44 118
     delay 22

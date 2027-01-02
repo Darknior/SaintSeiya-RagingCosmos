@@ -108,41 +108,10 @@ at 285
 wait
 at 735
 
-spawn colonne_2c
-item apple
-coords 718 -172
-at 1020
-
-spawn soldier1-1
-alias Swan
-coords 240 -159
-at 1020
-
-spawn staff3c
-alias Neo
-item time
-coords 610 -113
-at 1020
-
-spawn soldier2
-alias Greg
-coords 370 -142
-at 1020
-
-spawn soldier1
-alias Achille
-item cosmos-stars
-coords 520 -88
-at 1020
-
-spawn roc2c1
-item cosmos-stars
-coords 165 -210
-at 1020
-
-spawn mu_patrol
-alias konstantinos
-coords 445 -194
+# Third landing: Kiki bonus encounter, no other enemies or obstacles.
+spawn kiki_bonus
+alias Kiki
+coords 445 -142
 at 1020
 
 wait

@@ -1,6 +1,7 @@
 #import "data/bgs/temple2A-road/seiya-test-offense.c"
 
 #import "data/bgs/temple2C-road/bounds.c"
+#import "data/bgs/temple2C-road/kiki-bonus.c"
 
 // Follow a sloping boundary only while trying to walk through it.
 float followAscent(void actor, int kind, float x, float z, float scroll)
@@ -93,6 +94,11 @@ void main()
             }
         }
         float scroll=openborvariant("ypos");
+        // Kiki has a dedicated patrol; do not let the generic enemy bounds or AI pin him in a corner.
+        if(kind==openborconstant("TYPE_ENEMY") && getentityproperty(actor,"defaultname")=="kiki_bonus"){
+            updateKikiBonus(actor,tick,scroll);
+            continue;
+        }
         // Keep incoming guards on their own landing until the camera reaches it.
         if(kind==openborconstant("TYPE_ENEMY")){
             if(!getentityvar(actor,"landing_ready")){

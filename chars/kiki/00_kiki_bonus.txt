@@ -1,0 +1,76 @@
+name        kiki_bonus
+type        enemy
+subtype     notgrab
+health      10000
+speed       20
+score       0 -1
+gfxshadow   1 4
+nolife      1
+nodrop      2
+cantgrab    1
+hostile     player
+candamage   none
+aimove      wander
+aggression  500
+blockodds   0
+subject_to_screen 0
+offscreenkill 2000
+
+palette     data/chars/kiki/palettes/palette2.png
+animationscript data/scripts/player.c
+takedamagescript data/chars/kiki/bonus_hit.c
+
+anim idle
+    loop 1
+    delay 10
+    offset 54 92
+    bbox 17 26 52 68
+    frame data/chars/kiki/01.png
+
+anim walk
+    loop 1
+    delay 8
+    offset 54 92
+    bbox 17 26 52 68
+    frame data/chars/kiki/02.png
+    frame data/chars/kiki/03.png
+    frame data/chars/kiki/02.png
+    frame data/chars/kiki/01.png
+
+anim pain
+    loop 0
+    delay 9
+    offset 54 92
+    bbox 0 0 0 0
+    frame data/chars/kiki/04.png
+    frame data/chars/kiki/04.png
+
+anim fall
+    loop 0
+    delay 9
+    offset 54 92
+    frame data/chars/kiki/04.png
+
+anim rise
+    loop 0
+    delay 6
+    offset 54 92
+    frame data/chars/kiki/01.png
+
+# Running escape, followed by a leap beyond the screen edge.
+anim follow1
+    loop 1
+    delay 5
+    offset 54 92
+    bbox 0 0 0 0
+    frame data/chars/kiki/02.png
+    frame data/chars/kiki/03.png
+    frame data/chars/kiki/02.png
+    frame data/chars/kiki/01.png
+
+anim follow2
+    loop 1
+    delay 8
+    offset 54 92
+    bbox 0 0 0 0
+    frame data/chars/kiki/04.png
