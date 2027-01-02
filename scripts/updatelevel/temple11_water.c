@@ -1,3 +1,4 @@
+#import "data/scripts/library/temple_exit_draw.c"
 #define POOL_DEPTH 39
 
 void poolRing(int x,int y,int z,int phase)
@@ -459,6 +460,15 @@ void poolAmbience()
 
 void main()
 {
+    int doorMs=trunc(openborvariant("elapsed_time")*1000.0/openborvariant("game_speed"));
+    retireTempleExitArt(doorMs);
+    if(openborvariant("xpos")>7300){
+        int i;
+        for(i=0;i<openborvariant("ent_max");i++){
+            void guard=getentity(i);
+            if(guard!=NULL() && getentityvar(guard,"doorSide"))drawTempleExit(guard,doorMs,11);
+        }
+    }
     if(openborvariant("game_paused"))return;
     poolAmbience();
     int now=openborvariant("elapsed_time");
@@ -543,6 +553,7 @@ void main()
 
 void ondestroy()
 {
+    freeTempleExitArt();
     void channel=getlocalvar("poolChannel");
     void sample=getlocalvar("poolSample");
     if(channel!=NULL()){
@@ -683,6 +694,7 @@ void waterSplash(void pool,int cx,int cy,int ms)
         int sx=wx-cx;
         int sy=wz-cy;
         if(sx< -100 || sx>964)continue;
+        if(getentityvar(actor,"doorSide") && !getentityvar(actor,"doorLanded"))continue;
         quayStep(actor,type,wx,wz);
         // Draw the water effects at the new stair position, not one tick behind.
         wx=trunc(getentityproperty(actor,"x"));

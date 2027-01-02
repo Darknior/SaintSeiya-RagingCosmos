@@ -184,7 +184,7 @@ next
 
 #skipselect DRAGON-SHIRYU
 branch      temple4
-z           378 484
+z           255 369
 file        data/levels/temple4A-road.txt
 next
 z           420 484
@@ -609,7 +609,7 @@ typemp      1
 custfade	100
 skipselect  Shiryu
 branch      temple4
-z           378 484
+z           255 369
 file        data/levels/temple4A-road.txt
 next
 scene data/scenes/story-transition.txt

@@ -1,3 +1,4 @@
+#import "data/scripts/library/temple_exit_draw.c"
 #import "data/bgs/temple2C-road/fauna/render.c"
 #import "data/bgs/temple2C-road/grass.c"
 #import "data/bgs/temple2C-road/bounds.c"
@@ -165,10 +166,12 @@ void drawAscentClouds(int cx, int cy, int now)
 void main()
 {
     int ms=trunc(openborvariant("elapsed_time")*1000.0/openborvariant("game_speed"));
+    retireTempleExitArt(ms);
     int j;
     for(j=0;j<openborvariant("ent_max");j++){
         void guard=getentity(j);
         if(guard==NULL() || getentityproperty(guard,"type")!=openborconstant("TYPE_ENEMY"))continue;
+        if(getentityvar(guard,"doorSide")){drawTempleExit(guard,ms,2);continue;}
         void start=getentityvar(guard,"leapStart");
         if(start==NULL() || ms<start || ms-start>=1550)continue;
         int depth=trunc(getentityproperty(guard,"z"));
@@ -232,6 +235,7 @@ void main()
 
 void ondestroy()
 {
+    freeTempleExitArt();
     int j;
     for(j=0;j<8;j++){
         void art=getlocalvar("leapSprite"+j);

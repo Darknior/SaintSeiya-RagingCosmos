@@ -11,6 +11,7 @@ noreset 2
 nosave 1
 shadowcolor -1
 shadowalpha 1
+updatescript data/scripts/updatelevel/temple11_doors.c
 updatedscript data/scripts/updatelevel/temple11_water.c
 
 wall 0 525 -100 -100 465 355 220 49
@@ -155,17 +156,22 @@ at 6650
 wait
 at 6900
 
-spawn soldier3
-coords 930 405 49
-at 7510
-
 spawn soldier2
 coords -96 457 0
 at 7510
 
-spawn soldier1
-coords 1000 433 49
-at 7510
+# Stagger both exits once the rotunda and the raised quay are in view.
+spawn guard3c
+alias SOLDIER
+health 100
+coords 423 405 1500
+at 7770
+
+spawn guard3c
+alias SOLDIER
+health 60
+coords 648 433 1700
+at 7770
 
 wait
 at 7770

@@ -121,10 +121,10 @@ void scrollLevelClouds()
         scrollCloudLayer("fglayer", 4, 1380, 0, (camera + travel * 1.1) * 1.0);
     } else
     if (levelName == "data/levels/temple4A-road.txt"){
-        float travel = ticks * 4.0 / 30.0 * 1.0;
-        scrollCloudLayer("bglayer", 0, 900, 0, (camera + travel * 0.4) * 0.6);
-        scrollCloudLayer("fglayer", 0, 900, 0, (camera + travel * 2.0) * 0.6);
-        scrollCloudLayer("fglayer", 4, 1380, 0, (camera + travel * 1.0) * 1.4);
+        float travel = ticks * 4.0 / 30.0;
+        scrollCloudLayer("bglayer", 0, 1380, 0, (camera + travel * 1.1) * 0.25);
+        // 4A has two valley layers at 4 and 5. Only cycle the four cloud phases at 6-9.
+        scrollCloudLayer("bglayer", 6, 900, 0, camera*0.32 + travel*0.55);
     } else
     if (levelName == "data/levels/temple4C-road.txt"){
         float travel = ticks * 4.0 / 30.0 * 1.0;

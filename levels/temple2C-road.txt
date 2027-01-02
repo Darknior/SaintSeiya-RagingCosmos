@@ -302,15 +302,18 @@ alias Vangelis
 coords 1710 -113
 at 4695
 
-spawn soldier3
+# Hold the two temple guards until the camera settles on the upper landing.
+spawn guard3c
 alias Milan
-coords 1470 -142
+health 100
+coords 1470 -142 1500
 at 4695
 
-spawn soldier3
+spawn guard3c
 alias Doryan
+health 100
 item colarcd
-coords 1620 -88
+coords 1620 -88 1700
 at 4695
 
 spawn soldier2

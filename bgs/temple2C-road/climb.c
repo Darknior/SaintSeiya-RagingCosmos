@@ -1,3 +1,4 @@
+#import "data/scripts/library/temple_exit.c"
 #import "data/bgs/temple2A-road/seiya-test-offense.c"
 
 #import "data/bgs/temple2C-road/bounds.c"
@@ -101,6 +102,7 @@ void main()
         }
         // Keep incoming guards on their own landing until the camera reaches it.
         if(kind==openborconstant("TYPE_ENEMY")){
+            if(updateTempleExit(actor,trunc(tick*1000.0/openborvariant("game_speed")),2,settled && landing==7))continue;
             if(!getentityvar(actor,"landing_ready")){
                 if(getentityvar(actor,"landing_z")==NULL()){
                     if(z<390)z=390;

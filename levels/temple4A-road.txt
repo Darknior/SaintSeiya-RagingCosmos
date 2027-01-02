@@ -1,214 +1,246 @@
 noslow 1
-loadingbg		data/sprites/loading/loading_temple4.png 1 -51 405 460 999 999 0
-
+loadingbg data/sprites/loading/loading_temple4.png 1 -51 405 460 999 999 0
 music		data/music/Pegasus_Fantasy_instrumental.ogg
+updatescript data/bgs/temple4A-road/route.c
+updatedscript data/bgs/temple4A-road/entrances.c
 
-panel		data/bgs/temple4A-road/temple4A-road.png 
-frontpanel  data/bgs/temple4A-road/layer1.png 
-background  	data/bgs/temple4A-road/background.png		1 1 0 0 0 0 1 1 1 0
-bglayer data/bgs/temple4A-road/clouds-back.png 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 0.4 0
-bglayer data/bgs/temple4A-road/clouds-back-scroll-1.png 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 0.4 0
-bglayer data/bgs/temple4A-road/clouds-back-scroll-2.png 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 0.4 0
-bglayer data/bgs/temple4A-road/clouds-back-scroll-3.png 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 0.4 0
-bglayer  	data/bgs/temple4A-road/sun.png		 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2
-bglayer     data/bgs/temple4A-road/temple4-mountains.png   	0.8 1 0 0 0 0 1 1 1 0
-bglayer     data/bgs/temple4A-road/temple4-temple.png  	0.5 1 0 0 0 0 1 9999 1 0
-fglayer data/bgs/temple4A-road/clouds-front.png -5000 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
-fglayer data/bgs/temple4A-road/clouds-front-scroll-1.png -5000 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
-fglayer data/bgs/temple4A-road/clouds-front-scroll-2.png -5000 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
-fglayer data/bgs/temple4A-road/clouds-front-scroll-3.png -5000 1 0 0 0 0 0 -1 -1 1 1 0 0 0 0 2 0
-fglayer data/bgs/temple4A-road/clouds-road.png -25 1 0 0 -484 0 0 -1 -1 1 1 0 0 0 0 1 0
-fglayer data/bgs/temple4A-road/clouds-road-scroll-1.png -25 1 0 0 -484 0 0 -1 -1 1 1 0 0 0 0 1 0
-fglayer data/bgs/temple4A-road/clouds-road-scroll-2.png -25 1 0 0 -484 0 0 -1 -1 1 1 0 0 0 0 1 0
-fglayer data/bgs/temple4A-road/clouds-road-scroll-3.png -25 1 0 0 -484 0 0 -1 -1 1 1 0 0 0 0 1 0
-bgspeed 1 0
+# The five-panel route uses the same mountain atmosphere as Gemini 3-0.
+background data/bgs/temple1/temple1-day-sun.png 1 1 -103 0 0 0 -1 1 1 0
+alphamask data/bgs/temple2C-road/taurus-clouds-alpha.png
+bglayer data/bgs/temple2C-road/taurus-clouds.png 1 1 0 0 0 0 -1 1 1 0 0 0 0 0 1.1 0
+alphamask data/bgs/temple2C-road/taurus-clouds-scroll-1-alpha.png
+bglayer data/bgs/temple2C-road/taurus-clouds-scroll-1.png 1 1 0 0 0 0 -1 1 1 0 0 0 0 0 1.1 0
+alphamask data/bgs/temple2C-road/taurus-clouds-scroll-2-alpha.png
+bglayer data/bgs/temple2C-road/taurus-clouds-scroll-2.png 1 1 0 0 0 0 -1 1 1 0 0 0 0 0 1.1 0
+alphamask data/bgs/temple2C-road/taurus-clouds-scroll-3-alpha.png
+bglayer data/bgs/temple2C-road/taurus-clouds-scroll-3.png 1 1 0 0 0 0 -1 1 1 0 0 0 0 0 1.1 0
+# Keep rock behind the arches, including the 12 px camera shake margin.
+bglayer data/bgs/temple2C-road/ascent-valley.png 0.58 1 0 14 0 0 -1 1 1 0 0 0 0 0 1
+bglayer data/bgs/temple2C-road/ascent-valley.png 0.58 1 0 -100 0 0 -1 1 1 0 0 0 0 0 1
+alphamask data/bgs/temple1/temple1-ridge-clouds-alpha.png
+bglayer data/bgs/temple1/temple1-ridge-clouds.png 1 1 0 0 0 0 -1 1 1 0
+alphamask data/bgs/temple1/temple1-ridge-clouds-scroll-1-alpha.png
+bglayer data/bgs/temple1/temple1-ridge-clouds-scroll-1.png 1 1 0 0 0 0 -1 1 1 0
+alphamask data/bgs/temple1/temple1-ridge-clouds-scroll-2-alpha.png
+bglayer data/bgs/temple1/temple1-ridge-clouds-scroll-2.png 1 1 0 0 0 0 -1 1 1 0
+alphamask data/bgs/temple1/temple1-ridge-clouds-scroll-3-alpha.png
+bglayer data/bgs/temple1/temple1-ridge-clouds-scroll-3.png 1 1 0 0 0 0 -1 1 1 0
 
-light        256 -44
-at        0
-shadowalpha 6
-shadowopacity 0
+# Three mountain landings joined by two ruined stone viaducts.
+panel data/bgs/temple4A-road/route-0.png
+panel data/bgs/temple4A-road/route-1.png
+panel data/bgs/temple4A-road/route-2.png
+panel data/bgs/temple4A-road/route-3.png
+panel data/bgs/temple4A-road/route-4.png
+order abcde
+
 direction right
-
 settime 99
 noreset 2
 cameratype 1
-
-order	a
-
 nofadeout 0
 nosave 1
 blocked 1
+light 256 -44
+at 0
+shadowalpha 2
+shadowopacity 80
 
-#-------- Players spawn position -----------------------------------------------
-spawn1 50 25 0 # position du joueur1 (x, z, Y)
-spawn2 80 40 0 # position du joueur2 (x, z, Y)
-spawn3 90 55 0 # position du joueur3 (x, z, Y)
-spawn4 110 70 0 # position du joueur4 (x, z, Y)
+# Native holes use the rear and front edges of the paving (Z 246..378).
+# Jump the full break at 2640. The other three openings have a walkable side.
+hole 1805 378 66 0 111 170 40 10
+hole 2610 378 0 0 60 60 132 10
+hole 3312 268 24 20 117 115 22 10
+hole 3663 378 45 0 56 64 40 10
+# Mirrored crossing. The second full break at 7250 is slightly wider.
+hole 6163 378 8 0 19 64 40 10
+hole 6461 268 0 2 93 97 22 10
+hole 7216 378 0 0 68 68 132 10
+hole 7915 378 59 0 104 170 40 10
 
-#-- HUD ------------------------------------------------------------------------
+spawn1 155 54 0
+spawn2 108 30 0
+spawn3 75 78 0
+spawn4 215 55 0
 
-spawn       horloge-segment
-coords      411 89
-at          0
+spawn horloge-segment
+coords 411 89
+at 0
+spawn horloge-cancer
+coords 411 89
+at 0
+spawn horloge-flame
+coords 430 44
+at 0
 
-spawn       horloge-cancer
-coords      411 89
-at          0
-
-spawn       horloge-flame
-coords      430 44
-at          0
-
-
-spawn soldier1
+# X is relative to the 864 px camera. Stagger walking entrances beyond each edge.
+# Entry heights: 950 for a foreground leap, 1200 to climb up the front wall.
+# First mountain: two sentry waves before the bridge.
+spawn guard3c
 alias SOLDIER
-coords	920 400 0
-at 400
-
+health 60
+coords 635 285 950
+at 180
 spawn soldier3
 alias SOLDIER
-coords	-120 480 0
-at 400
-
+coords -140 350 0
+at 180
 spawn soldier2
 alias SOLDIER
 item ourocd
-coords	-120 400 0
-at 400
-
-
+coords 1070 330 0
+at 180
 wait
-at 400
-
+at 180
 
 spawn soldier3
 alias SOLDIER
-coords	920 400 0
-at 1000
-
+coords 992 285 0
+at 420
 spawn soldier2
 alias SOLDIER
-coords	-120 400 0
-at 1000
-
+coords -112 320 0
+at 420
 spawn soldier3
 alias SOLDIER
 item diamondff
-coords	-120 470 0
-at 1000
-
-
+coords -218 350 0
+at 420
 wait
-at 1000
+at 420
 
-spawn soldier1
-alias SOLDIER
-coords	920 400 0
-at 1500
-
+# Bridge 1. Both encounters stop on solid stone, keeping the gap off camera.
 spawn soldier2
 alias SOLDIER
-coords	-120 400 0
-at 1500
+coords -126 307 0
+at 1560
+spawn guard3c
+alias SOLDIER
+coords 765 358 1200
+at 1560
+wait
+at 1560
 
+spawn soldier3
+alias SOLDIER
+coords 974 292 0
+at 2820
+spawn guard3c
+alias SOLDIER
+coords 143 358 1200
+at 2820
+wait
+at 2820
+
+# Middle mountain: two waves, with room for all players.
+spawn soldier1
+alias SOLDIER
+coords 980 285 0
+at 4290
+spawn staff3c
+alias SOLDIER
+health 60
+coords 232 320 950
+at 4290
 spawn soldier3
 alias SOLDIER
 item apple
-coords	-120 470 0
-at 1500
-
-
+coords 1058 350 0
+at 4290
 wait
-at 1500
-
-
+at 4290
 
 spawn soldier1-1
 alias SOLDIER
-coords	920 400 0
-at 2000
-
+coords 1000 285 0
+at 4660
 spawn soldier2
 alias SOLDIER
-coords	-120 400 0
-at 2000
-
+coords -116 320 0
+at 4660
 spawn soldier1
 alias SOLDIER
 item laranjaff
-coords	-120 450 0
-at 2000
-
-
+coords -214 345 0
+at 4660
 wait
-at 2000
+at 4660
 
-
-spawn soldier3
-alias SOLDIER
-coords	920 400 0
-at 2400
-
+# Bridge 2. One climber on each side of the second broken span.
 spawn soldier1-1
 alias SOLDIER
-coords	-120 400 0
-at 2400
-
-spawn soldier1-1
+coords -128 298 0
+at 6180
+spawn guard3c
 alias SOLDIER
-item 1up-gold
-coords	-120 470 0
-at 2400
-
-
+coords 745 358 1200
+at 6180
 wait
-at 2400
-
-
-spawn soldier1-1
-alias SOLDIER
-item 1up-silver
-coords	920 400 0
-at 2800
+at 6180
 
 spawn soldier2
 alias SOLDIER
-coords	-120 400 0
-at 2800
+coords 982 310 0
+at 7450
+spawn guard3c
+alias SOLDIER
+coords 113 358 1200
+at 7450
+wait
+at 7450
 
+# Cancer sanctuary forecourt.
+spawn soldier3
+alias SOLDIER
+coords 970 285 0
+at 8580
+spawn guard3c
+alias SOLDIER
+health 50
+coords 612 320 950
+at 8580
+spawn soldier1-1
+alias SOLDIER
+item 1up-gold
+coords 1068 350 0
+at 8580
+wait
+at 8580
+
+# Doorway, left side of the main staircase.
+spawn guard3c
+alias SOLDIER
+health 50
+item 1up-silver
+coords 676 285 1500
+at 8920
+spawn soldier2
+alias SOLDIER
+coords -116 320 0
+at 8920
 spawn soldier1-1
 alias SOLDIER
 item ourocd
-coords	-120 470 0
-at 2800
-
-
+coords -214 345 0
+at 8920
 wait
-at 2800
+at 8920
 
-spawn soldier3
+# The second guard comes down the opposite side.
+spawn guard3c
 alias SOLDIER
+health 100
 item cosmos-stars
-coords	920 400 0
-at 3800
-
+coords 684 285 1700
+at 9180
 spawn soldier3
 alias SOLDIER
-coords	-120 400 0
-at 3800
-
-spawn soldier3
+coords -115 320 0
+at 9180
+spawn staff3c
 alias SOLDIER
-coords	-120 470 0
-at 3800
-
-
+health 100
+coords 265 350 950
+at 9180
 wait
-at 3800
-
-
-
-
-
-
-
+at 9180
