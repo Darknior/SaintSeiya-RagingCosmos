@@ -182,34 +182,7 @@ anim attack1 # Attaque combo 1
     delay    5
     offset    129 144
     bbox 108 13 45 137
-    # Wind-up: 45 cs to impact, fixed world bbox.
-    delay 8
-    offset 128 144
-    bbox 107 13 45 137
-    frame data/chars/gemini/attack1.png
-    delay 7
-    offset 130 144
-    bbox 109 13 45 137
-    frame data/chars/gemini/attack1.png
-    delay 8
-    offset 128 144
-    bbox 107 13 45 137
-    frame data/chars/gemini/attack1.png
-    delay 7
-    offset 130 144
-    bbox 109 13 45 137
-    frame data/chars/gemini/attack1.png
-    delay 8
-    offset 128 144
-    bbox 107 13 45 137
-    frame data/chars/gemini/attack1.png
-    delay 7
-    offset 130 144
-    bbox 109 13 45 137
-    frame data/chars/gemini/attack1.png
-    offset 129 144
-    bbox 108 13 45 137
-    delay 5
+    frame    data/chars/gemini/attack1.png
 	 attack1 132 27 60 25 10 0 0 0 5 12
     frame    data/chars/gemini/attack2.png
     frame    data/chars/gemini/attack1.png
@@ -790,12 +763,38 @@ anim special # Défense spéciale Melee
 
 anim freespecial2 # Attaque en courant
     range 250 350
-    delay    7
-    offset    94 144
     hitflash aldebaran_swing
     forcedirection -1
     range     80 175
     rangea     0 100
+    # Wind-up: 50 cs warning, fixed world bbox.
+    delay 8
+    offset 65 144
+    bbox 45 13 45 137
+    frame data/chars/gemini/idle1.png
+    delay 9
+    offset 67 144
+    bbox 47 13 45 137
+    frame data/chars/gemini/idle1.png
+    delay 8
+    offset 65 144
+    bbox 45 13 45 137
+    frame data/chars/gemini/idle1.png
+    delay 8
+    offset 67 144
+    bbox 47 13 45 137
+    frame data/chars/gemini/idle1.png
+    delay 9
+    offset 65 144
+    bbox 45 13 45 137
+    frame data/chars/gemini/idle1.png
+    delay 8
+    offset 67 144
+    bbox 47 13 45 137
+    frame data/chars/gemini/idle1.png
+    bbox 0 0 0 0
+    delay    7
+    offset    94 144
     @cmd    dasher 5.5 0 0 1
     @cmd     spawnbind "shura_rundust" "ANI_IDLE" 0 10 0 1 0
     frame    data/chars/gemini/runattack1.png
@@ -819,6 +818,31 @@ anim freespecial4 #Attaque spéciale Punch combo
     fastattack 1
     forcedirection -1
     hitflash aldebaran_swing
+    # Wind-up: 50 cs warning, fixed world bbox.
+    delay 8
+    offset 65 144
+    bbox 45 13 45 137
+    frame data/chars/gemini/idle1.png
+    delay 9
+    offset 67 144
+    bbox 47 13 45 137
+    frame data/chars/gemini/idle1.png
+    delay 8
+    offset 65 144
+    bbox 45 13 45 137
+    frame data/chars/gemini/idle1.png
+    delay 8
+    offset 67 144
+    bbox 47 13 45 137
+    frame data/chars/gemini/idle1.png
+    delay 9
+    offset 65 144
+    bbox 45 13 45 137
+    frame data/chars/gemini/idle1.png
+    delay 8
+    offset 67 144
+    bbox 47 13 45 137
+    frame data/chars/gemini/idle1.png
     delay    6
     offset    66 144
     bbox 21 11 38 151
@@ -826,9 +850,9 @@ anim freespecial4 #Attaque spéciale Punch combo
     sound data/chars/gemini/sounds/11-multihits.wav
     attack1 70 39 77 44 5 0 0 0 12 12
     frame    data/chars/gemini/special21.png
-    summonframe 0 0 0 0 0
+    summonframe 6 0 0 0 0
     subentity gemini_multihits
-    unsummonframe 20
+    unsummonframe 26
     attack1 0
     frame    data/chars/gemini/special22.png
     attack1 59 30 97 35 5 0 0 0 12 12
@@ -880,8 +904,34 @@ anim freespecial4 #Attaque spéciale Punch combo
 
 anim freespecial5    #Teleportation
     range 250 800
-    jumpframe    2 0 0 0
     loop    0
+    # Wind-up: 50 cs warning, fixed world bbox.
+    delay 8
+    offset 65 144
+    bbox 45 13 45 137
+    frame data/chars/gemini/idle1.png
+    delay 9
+    offset 67 144
+    bbox 47 13 45 137
+    frame data/chars/gemini/idle1.png
+    delay 8
+    offset 65 144
+    bbox 45 13 45 137
+    frame data/chars/gemini/idle1.png
+    delay 8
+    offset 67 144
+    bbox 47 13 45 137
+    frame data/chars/gemini/idle1.png
+    delay 9
+    offset 65 144
+    bbox 45 13 45 137
+    frame data/chars/gemini/idle1.png
+    delay 8
+    offset 67 144
+    bbox 47 13 45 137
+    frame data/chars/gemini/idle1.png
+    bbox 0 0 0 0
+    jumpframe    8 0 0 0
     delay    5
     offset    66 144
     frame    data/chars/gemini/riseattack1.png
@@ -908,18 +958,51 @@ anim freespecial5    #Teleportation
     frame    data/chars/gemini/riseattack1.png
 
 anim freespecial6 # Another dimension
-    delay    25
-    offset    66 144
-    energycost  50 1 0
+    energycost  9999 1 0
     fastattack 1
     attack.damage.lethal.disable 1
+    hitflash flashbig
+    # Wind-up: 50 cs warning; invulnerable throughout ultra.
+    delay 8
+    offset 65 144
+    bbox 0 0 0 0
+    @cmd goldUltraBegin
+    frame data/chars/gemini/idle1.png
+    delay 9
+    offset 67 144
+    bbox 0 0 0 0
+    frame data/chars/gemini/idle1.png
+    delay 8
+    offset 65 144
+    bbox 0 0 0 0
+    frame data/chars/gemini/idle1.png
+    delay 8
+    offset 67 144
+    bbox 0 0 0 0
+    frame data/chars/gemini/idle1.png
+    delay 9
+    offset 65 144
+    bbox 0 0 0 0
+    frame data/chars/gemini/idle1.png
+    delay 8
+    offset 67 144
+    bbox 0 0 0 0
+    frame data/chars/gemini/idle1.png
+    # Extra golden aura charge: 100 cs before original ultra effects.
+    delay 100
+    offset 66 144
+    bbox 0 0 0 0
+    @cmd     spawnbind "aldebaran_aura" "ANI_FOLLOW1" 0 10 0 1 0
     sound data/chars/deathmask/sounds/78-cosmos.wav
-    @cmd     spawnbind "aldebaran_aura" "ANI_IDLE" 0 10 0 1 0
+    frame data/chars/gemini/special1.png
+    delay 25
+    bbox 0 0 0 0
+    delay    25
+    offset    66 144
     @cmd     spawnScreen "aldebaran_super_lights" 0 0 0 0
     @cmd     spawnScreen "gemini_constellation" 0 0 0 0
-    summonframe 0 0 0 0 1
+    summonframe 7 0 0 0 1
     subentity gemini_dimension_back
-    hitflash flashbig
     frame    data/chars/gemini/special1.png
     delay    10
     sound data/chars/gemini/sounds/01-dimension.wav

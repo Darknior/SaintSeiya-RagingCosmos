@@ -113,12 +113,8 @@ anim spawn
     delay 20
     bbox 33 5 50 76
     frame data/chars/soldier_shield/entry-soldier_shield/land.png
-    offset 36 104
-    delay 14
-    bbox 22 5 50 99
-    frame data/chars/soldier_shield/entry-soldier_shield/recover.png
     offset 60 122
-    delay 8
+    delay 22
     bbox 46 10 50 112
     frame data/chars/soldier_shield/rc-guard0.png
 

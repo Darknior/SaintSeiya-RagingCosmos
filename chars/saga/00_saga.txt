@@ -185,12 +185,37 @@ anim run
     frame    data/chars/saga/run6.png
 
 anim runattack # Attaque en courant
+    forcedirection -1
+    # Wind-up: 50 cs warning, fixed world bbox.
+    delay 8
+    offset 34 135
+    bbox 14 2 38 137
+    frame data/chars/saga/idle1.png
+    delay 9
+    offset 36 135
+    bbox 16 2 38 137
+    frame data/chars/saga/idle1.png
+    delay 8
+    offset 34 135
+    bbox 14 2 38 137
+    frame data/chars/saga/idle1.png
+    delay 8
+    offset 36 135
+    bbox 16 2 38 137
+    frame data/chars/saga/idle1.png
+    delay 9
+    offset 34 135
+    bbox 14 2 38 137
+    frame data/chars/saga/idle1.png
+    delay 8
+    offset 36 135
+    bbox 16 2 38 137
+    frame data/chars/saga/idle1.png
     delay    7
     offset    35 144
     bbox 15 8 38 137
-    forcedirection -1
     @cmd    dasher 3.5 0 0 1
-    summonframe  0 0 0 0
+    summonframe  6 0 0 0
     subentity    dash_dust
     frame    data/chars/saga/runattack1.png
     frame    data/chars/saga/runattack2.png
@@ -208,12 +233,37 @@ anim runattack # Attaque en courant
     frame    data/chars/saga/runattack10.png
 
 anim freespecial # Attaque en courant
-    delay    7
-    offset    35 144
-    bbox 15 8 38 137
     forcedirection -1
     range     80 175
     rangea     0 100
+    # Wind-up: 50 cs warning, fixed world bbox.
+    delay 8
+    offset 34 135
+    bbox 14 2 38 137
+    frame data/chars/saga/idle1.png
+    delay 9
+    offset 36 135
+    bbox 16 2 38 137
+    frame data/chars/saga/idle1.png
+    delay 8
+    offset 34 135
+    bbox 14 2 38 137
+    frame data/chars/saga/idle1.png
+    delay 8
+    offset 36 135
+    bbox 16 2 38 137
+    frame data/chars/saga/idle1.png
+    delay 9
+    offset 34 135
+    bbox 14 2 38 137
+    frame data/chars/saga/idle1.png
+    delay 8
+    offset 36 135
+    bbox 16 2 38 137
+    frame data/chars/saga/idle1.png
+    delay    7
+    offset    35 144
+    bbox 15 8 38 137
     @cmd    dasher 3.5 0 0 1
     frame    data/chars/saga/runattack1.png
     frame    data/chars/saga/runattack2.png
@@ -293,33 +343,7 @@ anim attack1 # Attaque combo 1
     delay    5
     offset    53 138
     bbox 33 2 38 137
-    # Wind-up: 45 cs to impact, fixed world bbox.
-    delay 7
-    offset 52 138
-    bbox 32 2 38 137
-    frame data/chars/saga/attack1.png
-    delay 6
-    offset 54 138
-    bbox 34 2 38 137
-    frame data/chars/saga/attack1.png
-    delay 7
-    offset 52 138
-    bbox 32 2 38 137
-    frame data/chars/saga/attack1.png
-    offset 54 138
-    bbox 34 2 38 137
-    frame data/chars/saga/attack1.png
-    delay 6
-    offset 52 138
-    bbox 32 2 38 137
-    frame data/chars/saga/attack1.png
-    delay 7
-    offset 54 138
-    bbox 34 2 38 137
-    frame data/chars/saga/attack1.png
-    offset 53 138
-    bbox 33 2 38 137
-    delay 5
+    frame    data/chars/saga/attack1.png
     frame    data/chars/saga/attack2.png
     attack1 58 27 60 25 10 0 0 0 5 12
     frame    data/chars/saga/attack3.png
@@ -447,6 +471,31 @@ anim special2 #Attaque spéciale Punch combo
     fastattack 1
     forcedirection -1
     energycost  20 1 0
+    # Wind-up: 50 cs warning, fixed world bbox.
+    delay 8
+    offset 34 135
+    bbox 14 2 38 137
+    frame data/chars/saga/idle1.png
+    delay 9
+    offset 36 135
+    bbox 16 2 38 137
+    frame data/chars/saga/idle1.png
+    delay 8
+    offset 34 135
+    bbox 14 2 38 137
+    frame data/chars/saga/idle1.png
+    delay 8
+    offset 36 135
+    bbox 16 2 38 137
+    frame data/chars/saga/idle1.png
+    delay 9
+    offset 34 135
+    bbox 14 2 38 137
+    frame data/chars/saga/idle1.png
+    delay 8
+    offset 36 135
+    bbox 16 2 38 137
+    frame data/chars/saga/idle1.png
     delay    6
     offset    45 154
     bbox 21 11 38 151
@@ -506,6 +555,31 @@ anim freespecial2 # Attaque spéciale Punch combo
     fastattack 1
     forcedirection -1
     energycost  20 1 0
+    # Wind-up: 50 cs warning, fixed world bbox.
+    delay 8
+    offset 34 135
+    bbox 14 2 38 137
+    frame data/chars/saga/idle1.png
+    delay 9
+    offset 36 135
+    bbox 16 2 38 137
+    frame data/chars/saga/idle1.png
+    delay 8
+    offset 34 135
+    bbox 14 2 38 137
+    frame data/chars/saga/idle1.png
+    delay 8
+    offset 36 135
+    bbox 16 2 38 137
+    frame data/chars/saga/idle1.png
+    delay 9
+    offset 34 135
+    bbox 14 2 38 137
+    frame data/chars/saga/idle1.png
+    delay 8
+    offset 36 135
+    bbox 16 2 38 137
+    frame data/chars/saga/idle1.png
     delay    6
     offset    66 144
     bbox 21 11 38 151

@@ -201,34 +201,7 @@ anim attack1 # Attaque combo 1
     delay    5
     offset    47 126
     bbox 32 16 38 114
-    # Wind-up: 45 cs to impact, fixed world bbox.
-    delay 8
-    offset 46 126
-    bbox 31 16 38 114
-    frame data/chars/milo/attack1.png
-    delay 7
-    offset 48 126
-    bbox 33 16 38 114
-    frame data/chars/milo/attack1.png
-    delay 8
-    offset 46 126
-    bbox 31 16 38 114
-    frame data/chars/milo/attack1.png
-    delay 7
-    offset 48 126
-    bbox 33 16 38 114
-    frame data/chars/milo/attack1.png
-    delay 8
-    offset 46 126
-    bbox 31 16 38 114
-    frame data/chars/milo/attack1.png
-    delay 7
-    offset 48 126
-    bbox 33 16 38 114
-    frame data/chars/milo/attack1.png
-    offset 47 126
-    bbox 32 16 38 114
-    delay 5
+    frame    data/chars/milo/attack1.png
     attack1 56 26 66 25 10 0 0 0 5 12
     frame    data/chars/milo/attack2.png
     frame    data/chars/milo/attack2.png
@@ -685,10 +658,36 @@ anim riseattack # Defense Scorpion (attaque en se relevant)
 
 anim freespecial # Defense Scorpion
     range 0 100
+    hitflash flashbig
+    # Wind-up: 50 cs warning, fixed world bbox.
+    delay 8
+    offset 43 126
+    bbox 18 6 50 120
+    frame data/chars/milo/idle1.png
+    delay 9
+    offset 45 126
+    bbox 20 6 50 120
+    frame data/chars/milo/idle1.png
+    delay 8
+    offset 43 126
+    bbox 18 6 50 120
+    frame data/chars/milo/idle1.png
+    delay 8
+    offset 45 126
+    bbox 20 6 50 120
+    frame data/chars/milo/idle1.png
+    delay 9
+    offset 43 126
+    bbox 18 6 50 120
+    frame data/chars/milo/idle1.png
+    delay 8
+    offset 45 126
+    bbox 20 6 50 120
+    frame data/chars/milo/idle1.png
+    bbox 0 0 0 0
     delay    25
     offset    103 140
     sound data/chars/milo/sounds/06-scarlet2.wav
-    hitflash flashbig
     @cmd     spawnbind "milo_scorpion" "ANI_IDLE" 0 10 0 0 0
     frame    data/chars/milo/uppercut1.png
     delay    10
@@ -711,15 +710,40 @@ anim freespecial # Defense Scorpion
 
 anim freespecial2 # Run attack Aiguille écarlate
     range     100 300
+    hitflash milo_blood
+    forcedirection -1
+    # Wind-up: 50 cs warning, fixed world bbox.
+    delay 8
+    offset 43 126
+    bbox 18 6 50 120
+    frame data/chars/milo/idle1.png
+    delay 9
+    offset 45 126
+    bbox 20 6 50 120
+    frame data/chars/milo/idle1.png
+    delay 8
+    offset 43 126
+    bbox 18 6 50 120
+    frame data/chars/milo/idle1.png
+    delay 8
+    offset 45 126
+    bbox 20 6 50 120
+    frame data/chars/milo/idle1.png
+    delay 9
+    offset 43 126
+    bbox 18 6 50 120
+    frame data/chars/milo/idle1.png
+    delay 8
+    offset 45 126
+    bbox 20 6 50 120
+    frame data/chars/milo/idle1.png
     delay    5
     offset    46 130
     bbox 32 16 38 114
-    hitflash milo_blood
     sound data/chars/milo/sounds/10-pierce3.wav
-    summonframe 0 0 0 0
+    summonframe 6 0 0 0
     subentity milo_sting
-    unsummonframe 5
-    forcedirection -1
+    unsummonframe 11
     @cmd     spawnbind "dash_dustB" "ANI_IDLE" 0 7 10 0 1
     @cmd    dasher 4 0 0 1
     attack5 60 16 55 83 10 0 0 0 5 12
@@ -764,19 +788,51 @@ anim freespecial2 # Run attack Aiguille écarlate
 
 anim freespecial5 # Ultra Antares
     range     250 900
-    delay    30
-    offset    41 166
-    energycost  50 1 0
+    energycost  9999 1 0
     hitflash milo_blood
     fastattack 1
-	 bbox 19 6 50 120
-    @cmd     spawnScreen "aldebaran_super_lights" 0 0 0 0
-    @cmd     spawnbind "aldebaran_aura" "ANI_IDLE" 0 10 0 1 0
+    # Wind-up: 50 cs warning; invulnerable throughout ultra.
+    delay 8
+    offset 43 126
+    bbox 0 0 0 0
+    @cmd goldUltraBegin
+    frame data/chars/milo/idle1.png
+    delay 9
+    offset 45 126
+    bbox 0 0 0 0
+    frame data/chars/milo/idle1.png
+    delay 8
+    offset 43 126
+    bbox 0 0 0 0
+    frame data/chars/milo/idle1.png
+    delay 8
+    offset 45 126
+    bbox 0 0 0 0
+    frame data/chars/milo/idle1.png
+    delay 9
+    offset 43 126
+    bbox 0 0 0 0
+    frame data/chars/milo/idle1.png
+    delay 8
+    offset 45 126
+    bbox 0 0 0 0
+    frame data/chars/milo/idle1.png
+    # Extra golden aura charge: 100 cs before original ultra effects.
+    delay 100
+    offset 41 166
+    bbox 0 0 0 0
+    @cmd     spawnbind "aldebaran_aura" "ANI_FOLLOW1" 0 10 0 1 0
     sound data/chars/aldebaran/sounds/78-cosmos.wav
+    frame data/chars/milo/jump1.png
+    delay 30
+    delay    30
+    offset    41 166
+	 bbox 0 0 0 0
+    @cmd     spawnScreen "aldebaran_super_lights" 0 0 0 0
     frame    data/chars/milo/jump1.png
     delay    10
     sound data/chars/milo/sounds/08-antares.wav
-    spawnframe 0 0 0 0 1
+    spawnframe 7 0 0 0 1
     subentity milo_constellation
     frame    data/chars/milo/jump1.png
     offset    41 186
@@ -870,17 +926,49 @@ anim freespecial5 # Ultra Antares
 
 anim freespecial6 # Ultra Scarlet Needle
     range 0 250
-    delay    10
-    offset    44 129
-    energycost  50 1 0
-	 bbox 19 6 50 120
+    energycost  9999 1 0
     hitflash milo_blood
     fastattack 1
-    @cmd     spawnScreen "aldebaran_super_lights" 0 0 0 0
-    @cmd     spawnbind "aldebaran_aura" "ANI_IDLE" 0 10 0 1 0
+    # Wind-up: 50 cs warning; invulnerable throughout ultra.
+    delay 8
+    offset 43 126
+    bbox 0 0 0 0
+    @cmd goldUltraBegin
+    frame data/chars/milo/idle1.png
+    delay 9
+    offset 45 126
+    bbox 0 0 0 0
+    frame data/chars/milo/idle1.png
+    delay 8
+    offset 43 126
+    bbox 0 0 0 0
+    frame data/chars/milo/idle1.png
+    delay 8
+    offset 45 126
+    bbox 0 0 0 0
+    frame data/chars/milo/idle1.png
+    delay 9
+    offset 43 126
+    bbox 0 0 0 0
+    frame data/chars/milo/idle1.png
+    delay 8
+    offset 45 126
+    bbox 0 0 0 0
+    frame data/chars/milo/idle1.png
+    # Extra golden aura charge: 100 cs before original ultra effects.
+    delay 100
+    offset 44 129
+    bbox 0 0 0 0
+    @cmd     spawnbind "aldebaran_aura" "ANI_FOLLOW1" 0 10 0 1 0
     sound data/chars/aldebaran/sounds/78-cosmos.wav
+    frame data/chars/milo/attack41.png
+    delay 10
+    delay    10
+    offset    44 129
+	 bbox 0 0 0 0
+    @cmd     spawnScreen "aldebaran_super_lights" 0 0 0 0
     frame    data/chars/milo/attack41.png
-    spawnframe 0 0 0 0 1
+    spawnframe 7 0 0 0 1
     subentity milo_constellation
     frame    data/chars/milo/attack42.png
     @cmd     spawnbind "milo_antaresA" "ANI_IDLE" 0 10 0 0 0

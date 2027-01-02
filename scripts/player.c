@@ -319,3 +319,51 @@ void runSplash()
     spawnStrongSplash(getlocalvar("self"));
   }
 }
+// Gold boss ultras: protect the complete animation, including its first warning frame.
+// Save and restore existing invulnerability/grab state, even if the animation is interrupted.
+void goldUltraHold(void actor)
+{
+    int until = openborvariant("elapsed_time") + openborvariant("game_speed");
+    int saved = getentityvar(actor, "goldUltraInvUntil");
+    if(saved > until)until = saved;
+    changeentityproperty(actor, "invincible", 1);
+    changeentityproperty(actor, "invinctime", until);
+    changeentityproperty(actor, "nograb", 1);
+}
+
+void goldUltraBegin()
+{
+    void actor = getlocalvar("self");
+    if(!getentityvar(actor, "goldUltraGuard")){
+        setentityvar(actor, "goldUltraInv", getentityproperty(actor, "invincible"));
+        setentityvar(actor, "goldUltraInvUntil", getentityproperty(actor, "invinctime"));
+        setentityvar(actor, "goldUltraNoGrab", getentityproperty(actor, "nograb"));
+    }
+    setentityvar(actor, "goldUltraGuard", 1);
+    setentityvar(actor, "goldUltraAnim", getentityproperty(actor, "animationID"));
+    goldUltraHold(actor);
+}
+
+void goldUltraRefresh(void actor)
+{
+    if(!getentityvar(actor, "goldUltraGuard"))return;
+    if(!getentityproperty(actor, "dead") &&
+       getentityproperty(actor, "animationID") == getentityvar(actor, "goldUltraAnim")){
+        goldUltraHold(actor);
+    }else{
+        int until = getentityvar(actor, "goldUltraInvUntil");
+        int inv = getentityvar(actor, "goldUltraInv");
+        if(until > 0 && until <= openborvariant("elapsed_time")){
+            until = 0;
+            inv = 0;
+        }
+        changeentityproperty(actor, "invincible", inv);
+        changeentityproperty(actor, "invinctime", until);
+        changeentityproperty(actor, "nograb", getentityvar(actor, "goldUltraNoGrab"));
+        setentityvar(actor, "goldUltraGuard", NULL());
+        setentityvar(actor, "goldUltraAnim", NULL());
+        setentityvar(actor, "goldUltraInv", NULL());
+        setentityvar(actor, "goldUltraInvUntil", NULL());
+        setentityvar(actor, "goldUltraNoGrab", NULL());
+    }
+}

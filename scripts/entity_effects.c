@@ -2,6 +2,7 @@
 #import "data/scripts/library/spawn.h"
 #import "data/scripts/player.c"
 #import "data/scripts/library/live_entity.c"
+#import "data/scripts/library/gold_ultra_thresholds.c"
 
 // autoLand can leave projectile targeting active after an interrupted knockdown.
 // Only combat bosses use this recovery. Some encounter scripts omit the boss flag.
@@ -37,6 +38,7 @@ void restoreBossHits(void actor)
 void main()
 {
     void self = getlocalvar("self");
+    goldUltraRefresh(self);
     void scene = getentityvar(self, "libra_hidden_by");
     if(scene != NULL()){
         if(liveEntity(scene) != NULL()){
@@ -53,7 +55,10 @@ void main()
 	}
 
 	if(openborvariant("in_level")){
-        if(getentityproperty(self,"type")==openborconstant("TYPE_ENEMY"))restoreBossHits(self);
+        if(getentityproperty(self,"type")==openborconstant("TYPE_ENEMY")){
+            restoreBossHits(self);
+            goldUltraThresholds(self);
+        }
 		blinkDamage();
 		blinkCharge();
 	}

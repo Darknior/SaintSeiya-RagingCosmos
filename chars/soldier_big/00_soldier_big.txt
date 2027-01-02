@@ -111,11 +111,8 @@ anim spawn
     offset 46 90
     delay 20
     frame data/chars/soldier_big/entry-soldier3/land.png
-    offset 35 117
-    delay 14
-    frame data/chars/soldier_big/entry-soldier3/recover.png
     offset 120 190
-    delay 8
+    delay 22
     frame data/chars/soldier_big/rc-guard0.png
 
 anim idle

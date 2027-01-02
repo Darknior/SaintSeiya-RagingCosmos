@@ -1,7 +1,5 @@
 noslow 1
-updatescript data/scripts/cassios_support.c
 updatedscript data/bgs/temple5D-boss/torch-halos/render.c
-load cassios_support
 loadingbg		data/sprites/loading/loading_temple5.png 1 -51 405 460 999 999 0
 
 music           data/music/ryuseiken.ogg

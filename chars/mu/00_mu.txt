@@ -190,13 +190,38 @@ anim run
     frame    data/chars/mu/run6.png
 
 anim runattack # Attaque en courant
+    hitflash aldebaran_swing
+    fastattack 1
+    forcedirection -1
+    # Wind-up: 50 cs warning, fixed world bbox.
+    delay 8
+    offset 44 123
+    bbox 27 4 38 120
+    frame data/chars/mu/idle1.png
+    delay 9
+    offset 46 123
+    bbox 29 4 38 120
+    frame data/chars/mu/idle1.png
+    delay 8
+    offset 44 123
+    bbox 27 4 38 120
+    frame data/chars/mu/idle1.png
+    delay 8
+    offset 46 123
+    bbox 29 4 38 120
+    frame data/chars/mu/idle1.png
+    delay 9
+    offset 44 123
+    bbox 27 4 38 120
+    frame data/chars/mu/idle1.png
+    delay 8
+    offset 46 123
+    bbox 29 4 38 120
+    frame data/chars/mu/idle1.png
     delay    10
     offset    72 121
     bbox 53 4 38 120
-    hitflash aldebaran_swing
     sound data/chars/mu/sounds/01-roar.wav
-    fastattack 1
-    forcedirection -1
     @cmd    dasher 3.5 0 0 1
     frame    data/chars/mu/runattack1.png
     frame    data/chars/mu/runattack2.png
@@ -212,16 +237,41 @@ anim runattack # Attaque en courant
     frame    data/chars/mu/runattack1.png
 
 anim freespecial # Attaque en courant
-    delay    10
-    offset    72 121
-    bbox 53 4 38 120
     hitflash aldebaran_swing
-    sound data/chars/mu/sounds/01-roar.wav
     forcedirection -1
     range     80 175
     rangea     0 100
     fastattack 1
     forcedirection -1
+    # Wind-up: 50 cs warning, fixed world bbox.
+    delay 8
+    offset 44 123
+    bbox 27 4 38 120
+    frame data/chars/mu/idle1.png
+    delay 9
+    offset 46 123
+    bbox 29 4 38 120
+    frame data/chars/mu/idle1.png
+    delay 8
+    offset 44 123
+    bbox 27 4 38 120
+    frame data/chars/mu/idle1.png
+    delay 8
+    offset 46 123
+    bbox 29 4 38 120
+    frame data/chars/mu/idle1.png
+    delay 9
+    offset 44 123
+    bbox 27 4 38 120
+    frame data/chars/mu/idle1.png
+    delay 8
+    offset 46 123
+    bbox 29 4 38 120
+    frame data/chars/mu/idle1.png
+    delay    10
+    offset    72 121
+    bbox 53 4 38 120
+    sound data/chars/mu/sounds/01-roar.wav
     @cmd    dasher 3.5 0 0 1
     frame    data/chars/mu/runattack1.png
     frame    data/chars/mu/runattack2.png
@@ -423,9 +473,35 @@ anim special # Défense spéciale Cristal Wall
 anim special2 #Attaque spéciale Ram Rush
     fastattack 1
     forcedirection -1
+    energycost  15 1 0
+    # Wind-up: 50 cs warning, fixed world bbox.
+    delay 8
+    offset 44 123
+    bbox 27 4 38 120
+    frame data/chars/mu/idle1.png
+    delay 9
+    offset 46 123
+    bbox 29 4 38 120
+    frame data/chars/mu/idle1.png
+    delay 8
+    offset 44 123
+    bbox 27 4 38 120
+    frame data/chars/mu/idle1.png
+    delay 8
+    offset 46 123
+    bbox 29 4 38 120
+    frame data/chars/mu/idle1.png
+    delay 9
+    offset 44 123
+    bbox 27 4 38 120
+    frame data/chars/mu/idle1.png
+    delay 8
+    offset 46 123
+    bbox 29 4 38 120
+    frame data/chars/mu/idle1.png
+    bbox 0 0 0 0
     delay    10
     offset    116 124
-    energycost  15 1 0
     frame    data/chars/mu/special21.png
     frame    data/chars/mu/special22.png
     frame    data/chars/mu/special23.png
@@ -442,9 +518,35 @@ anim freespecial2 #Attaque spéciale Ram Rush
     fastattack 1
     forcedirection -1
     range 200 400
+    energycost  15 1 0
+    # Wind-up: 50 cs warning, fixed world bbox.
+    delay 8
+    offset 44 123
+    bbox 27 4 38 120
+    frame data/chars/mu/idle1.png
+    delay 9
+    offset 46 123
+    bbox 29 4 38 120
+    frame data/chars/mu/idle1.png
+    delay 8
+    offset 44 123
+    bbox 27 4 38 120
+    frame data/chars/mu/idle1.png
+    delay 8
+    offset 46 123
+    bbox 29 4 38 120
+    frame data/chars/mu/idle1.png
+    delay 9
+    offset 44 123
+    bbox 27 4 38 120
+    frame data/chars/mu/idle1.png
+    delay 8
+    offset 46 123
+    bbox 29 4 38 120
+    frame data/chars/mu/idle1.png
+    bbox 0 0 0 0
     delay    25
     offset    116 124
-    energycost  15 1 0
     frame    data/chars/mu/special21.png
     delay    10
     frame    data/chars/mu/special22.png

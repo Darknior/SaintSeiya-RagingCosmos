@@ -175,10 +175,35 @@ anim run
     frame    data/chars/great_pope/walk2.png
 
 anim runattack # Attaque en courant
+    forcedirection -1
+    # Wind-up: 50 cs warning, fixed world bbox.
+    delay 8
+    offset 49 136
+    bbox 21 13 38 132
+    frame data/chars/great_pope/idle1.png
+    delay 9
+    offset 51 136
+    bbox 23 13 38 132
+    frame data/chars/great_pope/idle1.png
+    delay 8
+    offset 49 136
+    bbox 21 13 38 132
+    frame data/chars/great_pope/idle1.png
+    delay 8
+    offset 51 136
+    bbox 23 13 38 132
+    frame data/chars/great_pope/idle1.png
+    delay 9
+    offset 49 136
+    bbox 21 13 38 132
+    frame data/chars/great_pope/idle1.png
+    delay 8
+    offset 51 136
+    bbox 23 13 38 132
+    frame data/chars/great_pope/idle1.png
     delay    7
     offset    21 159
     bbox 9 27 38 132
-    forcedirection -1
     @cmd    dasher 3.5 0 0 1
     frame    data/chars/great_pope/attack1.png
     frame    data/chars/great_pope/attack2.png
@@ -195,11 +220,36 @@ anim runattack # Attaque en courant
     frame    data/chars/great_pope/attack1.png
 
 anim freespecial # Attaque en courant
+    range     80 150
+    forcedirection -1
+    # Wind-up: 50 cs warning, fixed world bbox.
+    delay 8
+    offset 49 136
+    bbox 21 13 38 132
+    frame data/chars/great_pope/idle1.png
+    delay 9
+    offset 51 136
+    bbox 23 13 38 132
+    frame data/chars/great_pope/idle1.png
+    delay 8
+    offset 49 136
+    bbox 21 13 38 132
+    frame data/chars/great_pope/idle1.png
+    delay 8
+    offset 51 136
+    bbox 23 13 38 132
+    frame data/chars/great_pope/idle1.png
+    delay 9
+    offset 49 136
+    bbox 21 13 38 132
+    frame data/chars/great_pope/idle1.png
+    delay 8
+    offset 51 136
+    bbox 23 13 38 132
+    frame data/chars/great_pope/idle1.png
     delay    7
     offset    21 159
     bbox 9 27 38 132
-    range     80 150
-    forcedirection -1
     @cmd    dasher 3.5 0 0 1
     frame    data/chars/great_pope/attack1.png
     frame    data/chars/great_pope/attack2.png
@@ -287,34 +337,7 @@ anim attack1 # Attaque combo 1
     delay    5
     offset    56 136
     bbox 33 13 38 132
-    # Wind-up: 45 cs to impact, fixed world bbox.
-    delay 8
-    offset 55 136
-    bbox 32 13 38 132
-    frame data/chars/great_pope/attack1.png
-    delay 7
-    offset 57 136
-    bbox 34 13 38 132
-    frame data/chars/great_pope/attack1.png
-    delay 8
-    offset 55 136
-    bbox 32 13 38 132
-    frame data/chars/great_pope/attack1.png
-    delay 7
-    offset 57 136
-    bbox 34 13 38 132
-    frame data/chars/great_pope/attack1.png
-    delay 8
-    offset 55 136
-    bbox 32 13 38 132
-    frame data/chars/great_pope/attack1.png
-    delay 7
-    offset 57 136
-    bbox 34 13 38 132
-    frame data/chars/great_pope/attack1.png
-    offset 56 136
-    bbox 33 13 38 132
-    delay 5
+    frame    data/chars/great_pope/attack1.png
     attack1 56 40 75 25 10 0 0 0 5 12
     frame    data/chars/great_pope/attack2.png
     frame    data/chars/great_pope/attack3.png
@@ -440,6 +463,32 @@ anim special2 #Attaque spéciale Punch combo
     fastattack 1
     forcedirection -1
     energycost 20 2 5
+    # Wind-up: 50 cs warning, fixed world bbox.
+    delay 8
+    offset 49 136
+    bbox 21 13 38 132
+    frame data/chars/great_pope/idle1.png
+    delay 9
+    offset 51 136
+    bbox 23 13 38 132
+    frame data/chars/great_pope/idle1.png
+    delay 8
+    offset 49 136
+    bbox 21 13 38 132
+    frame data/chars/great_pope/idle1.png
+    delay 8
+    offset 51 136
+    bbox 23 13 38 132
+    frame data/chars/great_pope/idle1.png
+    delay 9
+    offset 49 136
+    bbox 21 13 38 132
+    frame data/chars/great_pope/idle1.png
+    delay 8
+    offset 51 136
+    bbox 23 13 38 132
+    frame data/chars/great_pope/idle1.png
+    bbox 0 0 0 0
     delay    6
     offset    56 136
     sound data/chars/great_pope/sounds/arldie.wav
@@ -490,6 +539,31 @@ anim freespecial2 #Attaque spéciale Punch combo
     fastattack 1
     forcedirection -1
     energycost 20 2 5
+    # Wind-up: 50 cs warning, fixed world bbox.
+    delay 8
+    offset 49 136
+    bbox 21 13 38 132
+    frame data/chars/great_pope/idle1.png
+    delay 9
+    offset 51 136
+    bbox 23 13 38 132
+    frame data/chars/great_pope/idle1.png
+    delay 8
+    offset 49 136
+    bbox 21 13 38 132
+    frame data/chars/great_pope/idle1.png
+    delay 8
+    offset 51 136
+    bbox 23 13 38 132
+    frame data/chars/great_pope/idle1.png
+    delay 9
+    offset 49 136
+    bbox 21 13 38 132
+    frame data/chars/great_pope/idle1.png
+    delay 8
+    offset 51 136
+    bbox 23 13 38 132
+    frame data/chars/great_pope/idle1.png
     delay    6
     offset    42 160
     bbox 21 11 38 151
@@ -541,6 +615,31 @@ anim freespecial2 #Attaque spéciale Punch combo
 anim freespecial3 # Attaque spéciale Lancer de couteau
     range     130 300
     rangea     0 100
+    # Wind-up: 50 cs warning, fixed world bbox.
+    delay 8
+    offset 49 136
+    bbox 21 13 38 132
+    frame data/chars/great_pope/idle1.png
+    delay 9
+    offset 51 136
+    bbox 23 13 38 132
+    frame data/chars/great_pope/idle1.png
+    delay 8
+    offset 49 136
+    bbox 21 13 38 132
+    frame data/chars/great_pope/idle1.png
+    delay 8
+    offset 51 136
+    bbox 23 13 38 132
+    frame data/chars/great_pope/idle1.png
+    delay 9
+    offset 49 136
+    bbox 21 13 38 132
+    frame data/chars/great_pope/idle1.png
+    delay 8
+    offset 51 136
+    bbox 23 13 38 132
+    frame data/chars/great_pope/idle1.png
     delay    10
     offset    77 136
     bbox 59 13 38 132

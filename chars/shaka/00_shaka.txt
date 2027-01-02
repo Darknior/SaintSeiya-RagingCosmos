@@ -1,6 +1,6 @@
 name        shaka
 health      700
-mp          0
+mp          100
 type        enemy
 diesound    data/chars/shaka/sounds/die1.wav
 
@@ -214,33 +214,7 @@ anim attack1 # Attaque combo 1
     offset    84 127
     bbox 64 4 38 126
     sound data/chars/shaka/sounds/attack1.wav
-    # Wind-up: 45 cs to impact, fixed world bbox.
-    delay 7
-    offset 83 127
-    bbox 63 4 38 126
-    frame data/chars/shaka/attack1.png
-    delay 6
-    offset 85 127
-    bbox 65 4 38 126
-    frame data/chars/shaka/attack1.png
-    delay 7
-    offset 83 127
-    bbox 63 4 38 126
-    frame data/chars/shaka/attack1.png
-    offset 85 127
-    bbox 65 4 38 126
-    frame data/chars/shaka/attack1.png
-    delay 6
-    offset 83 127
-    bbox 63 4 38 126
-    frame data/chars/shaka/attack1.png
-    delay 7
-    offset 85 127
-    bbox 65 4 38 126
-    frame data/chars/shaka/attack1.png
-    offset 84 127
-    bbox 64 4 38 126
-    delay 5
+    frame    data/chars/shaka/attack1.png
     frame    data/chars/shaka/attack2.png
     attack1 100 25 71 25 10 0 0 0 5 12
     frame    data/chars/shaka/attack3.png
@@ -782,12 +756,38 @@ anim riseattack # Lotus toss (attaque en se relevant)
 
 anim freespecial# Melee
     range 0 100
+    fastattack 1
+    hitflash flashbig
+    # Wind-up: 50 cs warning, fixed world bbox.
+    delay 8
+    offset 24 127
+    bbox 8 4 38 126
+    frame data/chars/shaka/idle1.png
+    delay 9
+    offset 26 127
+    bbox 10 4 38 126
+    frame data/chars/shaka/idle1.png
+    delay 8
+    offset 24 127
+    bbox 8 4 38 126
+    frame data/chars/shaka/idle1.png
+    delay 8
+    offset 26 127
+    bbox 10 4 38 126
+    frame data/chars/shaka/idle1.png
+    delay 9
+    offset 24 127
+    bbox 8 4 38 126
+    frame data/chars/shaka/idle1.png
+    delay 8
+    offset 26 127
+    bbox 10 4 38 126
+    frame data/chars/shaka/idle1.png
+    bbox 0 0 0 0
     delay    7
     offset    66 144
-    fastattack 1
     sound data/chars/shaka/sounds/01-tenmakosen.wav
     @cmd     spawnbind "shaka_aura" "ANI_IDLE" 0 10 0 0 0
-    hitflash flashbig
     frame    data/chars/shaka/special21.png
     frame    data/chars/shaka/special22.png
     frame    data/chars/shaka/special23.png
@@ -855,6 +855,31 @@ anim freespecial3 # Shaka hands
     range 250 900
     fastattack 1
     forcedirection -1
+    # Wind-up: 50 cs warning, fixed world bbox.
+    delay 8
+    offset 24 127
+    bbox 8 4 38 126
+    frame data/chars/shaka/idle1.png
+    delay 9
+    offset 26 127
+    bbox 10 4 38 126
+    frame data/chars/shaka/idle1.png
+    delay 8
+    offset 24 127
+    bbox 8 4 38 126
+    frame data/chars/shaka/idle1.png
+    delay 8
+    offset 26 127
+    bbox 10 4 38 126
+    frame data/chars/shaka/idle1.png
+    delay 9
+    offset 24 127
+    bbox 8 4 38 126
+    frame data/chars/shaka/idle1.png
+    delay 8
+    offset 26 127
+    bbox 10 4 38 126
+    frame data/chars/shaka/idle1.png
     delay    10
     offset    66 149
     sound data/chars/deathmask/sounds/05-spirit.wav
@@ -882,10 +907,35 @@ anim freespecial3 # Shaka hands
 
 anim freespecial4 # Lotus toss (attaque en se relevant)
     range 100 250
+    hitflash aphrodite_rose_explosion
+    # Wind-up: 50 cs warning, fixed world bbox.
+    delay 8
+    offset 24 127
+    bbox 8 4 38 126
+    frame data/chars/shaka/idle1.png
+    delay 9
+    offset 26 127
+    bbox 10 4 38 126
+    frame data/chars/shaka/idle1.png
+    delay 8
+    offset 24 127
+    bbox 8 4 38 126
+    frame data/chars/shaka/idle1.png
+    delay 8
+    offset 26 127
+    bbox 10 4 38 126
+    frame data/chars/shaka/idle1.png
+    delay 9
+    offset 24 127
+    bbox 8 4 38 126
+    frame data/chars/shaka/idle1.png
+    delay 8
+    offset 26 127
+    bbox 10 4 38 126
+    frame data/chars/shaka/idle1.png
     delay    15
     offset    92 129
     bbox 46 16 38 133
-    hitflash aphrodite_rose_explosion
     sound data/chars/shaka/sounds/16-lotus.wav
     @cmd     spawnbind "shaka_lotus" "ANI_IDLE" 0 10 0 0 0
 	 attack1 15 39 100 40 5 0 0 0 12 12
@@ -924,15 +974,48 @@ anim freespecial4 # Lotus toss (attaque en se relevant)
 
 anim freespecial5 # Blood Sea
     range 300 900
-    delay    10
-    offset    66 149
-    energycost  50 1
+    energycost  9999 1
     hitflash shaka_flame
     fastattack 1
+    # Wind-up: 50 cs warning; invulnerable throughout ultra.
+    delay 8
+    offset 24 127
+    bbox 0 0 0 0
+    @cmd goldUltraBegin
+    frame data/chars/shaka/idle1.png
+    delay 9
+    offset 26 127
+    bbox 0 0 0 0
+    frame data/chars/shaka/idle1.png
+    delay 8
+    offset 24 127
+    bbox 0 0 0 0
+    frame data/chars/shaka/idle1.png
+    delay 8
+    offset 26 127
+    bbox 0 0 0 0
+    frame data/chars/shaka/idle1.png
+    delay 9
+    offset 24 127
+    bbox 0 0 0 0
+    frame data/chars/shaka/idle1.png
+    delay 8
+    offset 26 127
+    bbox 0 0 0 0
+    frame data/chars/shaka/idle1.png
+    # Extra golden aura charge: 100 cs before original ultra effects.
+    delay 100
+    offset 66 149
+    bbox 0 0 0 0
+    @cmd     spawnbind "aldebaran_aura" "ANI_FOLLOW1" 0 10 0 1 0
     sound data/chars/deathmask/sounds/78-cosmos.wav
+    frame data/chars/shaka/special21.png
+    delay 10
+    bbox 0 0 0 0
+    delay    10
+    offset    66 149
     @cmd     spawnScreen "aldebaran_super_lights" 0 0 0 0
-    @cmd     spawnbind "aldebaran_aura" "ANI_IDLE" 0 10 0 1 0
-    summonframe 0 0 0 0 1
+    summonframe 7 0 0 0 1
     subentity shaka_constellationB
     @cmd     spawnScreen "shaka_constellationB" 0 0 0 0
     @cmd     spawnScreen "shaka_blood_seaB" 0 0 0 0
@@ -1052,16 +1135,49 @@ anim freespecial5 # Blood Sea
 
 anim freespecial6 # Ten Bu Ho Rin
     range 0 300
-    delay    35
-    offset    66 149
-    energycost  50 1
+    energycost  9999 1
     hitflash shaka_flame
     fastattack 1
     attack.damage.lethal.disable 1
+    # Wind-up: 50 cs warning; invulnerable throughout ultra.
+    delay 8
+    offset 24 127
+    bbox 0 0 0 0
+    @cmd goldUltraBegin
+    frame data/chars/shaka/idle1.png
+    delay 9
+    offset 26 127
+    bbox 0 0 0 0
+    frame data/chars/shaka/idle1.png
+    delay 8
+    offset 24 127
+    bbox 0 0 0 0
+    frame data/chars/shaka/idle1.png
+    delay 8
+    offset 26 127
+    bbox 0 0 0 0
+    frame data/chars/shaka/idle1.png
+    delay 9
+    offset 24 127
+    bbox 0 0 0 0
+    frame data/chars/shaka/idle1.png
+    delay 8
+    offset 26 127
+    bbox 0 0 0 0
+    frame data/chars/shaka/idle1.png
+    # Extra golden aura charge: 100 cs before original ultra effects.
+    delay 100
+    offset 66 149
+    bbox 0 0 0 0
+    @cmd     spawnbind "aldebaran_aura" "ANI_FOLLOW1" 0 10 0 1 0
     sound data/chars/deathmask/sounds/78-cosmos.wav
+    frame data/chars/shaka/special22.png
+    delay 35
+    bbox 0 0 0 0
+    delay    35
+    offset    66 149
     @cmd     spawnScreen "shaka_constellationA" 0 0 0 0
     @cmd     spawnScreen "aldebaran_super_lights" 0 0 0 0
-    @cmd     spawnbind "aldebaran_aura" "ANI_IDLE" 0 10 0 1 0
     sound data/chars/shaka/sounds/13-blood.wav
     @cmd     spawnbind "shaka_circlesB" "ANI_IDLE" 0 10 0 0 0
     @cmd     spawnbind "shaka_cosmos" "ANI_IDLE" 0 0 0 0 0

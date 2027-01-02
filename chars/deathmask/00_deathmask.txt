@@ -229,34 +229,7 @@ anim attack1 # Attaque combo 1
     delay    5
     offset    55 130
     bbox 32 16 38 114
-    # Wind-up: 45 cs to impact, fixed world bbox.
-    delay 8
-    offset 54 130
-    bbox 31 16 38 114
-    frame data/chars/deathmask/attack1.png
-    delay 7
-    offset 56 130
-    bbox 33 16 38 114
-    frame data/chars/deathmask/attack1.png
-    delay 8
-    offset 54 130
-    bbox 31 16 38 114
-    frame data/chars/deathmask/attack1.png
-    delay 7
-    offset 56 130
-    bbox 33 16 38 114
-    frame data/chars/deathmask/attack1.png
-    delay 8
-    offset 54 130
-    bbox 31 16 38 114
-    frame data/chars/deathmask/attack1.png
-    delay 7
-    offset 56 130
-    bbox 33 16 38 114
-    frame data/chars/deathmask/attack1.png
-    offset 55 130
-    bbox 32 16 38 114
-    delay 5
+    frame    data/chars/deathmask/attack1.png
     attack1 56 37 72 25 10 0 0 0 5 12
     frame    data/chars/deathmask/attack2.png
     frame    data/chars/deathmask/attack3.png
@@ -678,11 +651,36 @@ anim riseattack # Defense circles (attaque en se relevant)
     
 anim freespecial # Défense spéciale circles
     range 0 75
+    hitflash flashbig
+    # Wind-up: 50 cs warning, fixed world bbox.
+    delay 8
+    offset 48 130
+    bbox 31 16 38 114
+    frame data/chars/deathmask/idle1.png
+    delay 9
+    offset 50 130
+    bbox 33 16 38 114
+    frame data/chars/deathmask/idle1.png
+    delay 8
+    offset 48 130
+    bbox 31 16 38 114
+    frame data/chars/deathmask/idle1.png
+    delay 8
+    offset 50 130
+    bbox 33 16 38 114
+    frame data/chars/deathmask/idle1.png
+    delay 9
+    offset 48 130
+    bbox 31 16 38 114
+    frame data/chars/deathmask/idle1.png
+    delay 8
+    offset 50 130
+    bbox 33 16 38 114
+    frame data/chars/deathmask/idle1.png
     delay    15
     offset    37 169
     sound data/chars/deathmask/sounds/07-ahah2.wav
     @cmd     spawnbind "deathmask_melee" "ANI_IDLE" 0 7 10 0 1
-    hitflash flashbig
     bbox 9 29 50 140
     frame    data/chars/deathmask/special1.png
     frame    data/chars/deathmask/special1.png
@@ -697,12 +695,37 @@ anim freespecial # Défense spéciale circles
     
 anim freespecial2 # Attaque en courant
     range 100 200
+    forcedirection -1
+    # Wind-up: 50 cs warning, fixed world bbox.
+    delay 8
+    offset 48 130
+    bbox 31 16 38 114
+    frame data/chars/deathmask/idle1.png
+    delay 9
+    offset 50 130
+    bbox 33 16 38 114
+    frame data/chars/deathmask/idle1.png
+    delay 8
+    offset 48 130
+    bbox 31 16 38 114
+    frame data/chars/deathmask/idle1.png
+    delay 8
+    offset 50 130
+    bbox 33 16 38 114
+    frame data/chars/deathmask/idle1.png
+    delay 9
+    offset 48 130
+    bbox 31 16 38 114
+    frame data/chars/deathmask/idle1.png
+    delay 8
+    offset 50 130
+    bbox 33 16 38 114
+    frame data/chars/deathmask/idle1.png
     delay    7
     offset    46 130
     @cmd     spawnbind "dash_dustB" "ANI_IDLE" 0 7 10 0 1
     @cmd     spawnbind "deathmask_claw" "ANI_IDLE" 0 10 0 0 0
     bbox 32 16 38 114
-    forcedirection -1
     @cmd    dasher 3.5 0 0 1
     frame    data/chars/deathmask/runattack1.png
     frame    data/chars/deathmask/runattack2.png
@@ -725,6 +748,31 @@ anim freespecial3 # Spirit hands
     fastattack 1
     forcedirection -1
     range 200 800
+    # Wind-up: 50 cs warning, fixed world bbox.
+    delay 8
+    offset 48 130
+    bbox 31 16 38 114
+    frame data/chars/deathmask/idle1.png
+    delay 9
+    offset 50 130
+    bbox 33 16 38 114
+    frame data/chars/deathmask/idle1.png
+    delay 8
+    offset 48 130
+    bbox 31 16 38 114
+    frame data/chars/deathmask/idle1.png
+    delay 8
+    offset 50 130
+    bbox 33 16 38 114
+    frame data/chars/deathmask/idle1.png
+    delay 9
+    offset 48 130
+    bbox 31 16 38 114
+    frame data/chars/deathmask/idle1.png
+    delay 8
+    offset 50 130
+    bbox 33 16 38 114
+    frame data/chars/deathmask/idle1.png
     delay    10
     offset    35 128
     sound data/chars/deathmask/sounds/05-spirit.wav
@@ -740,16 +788,49 @@ anim freespecial3 # Spirit hands
     frame    data/chars/deathmask/attack1.png
 
 anim freespecial6 # Meikai ha
+    energycost  9999 1 0
+    fastattack 1
+    hitflash flashbig
+    # Wind-up: 50 cs warning; invulnerable throughout ultra.
+    delay 8
+    offset 48 130
+    bbox 0 0 0 0
+    @cmd goldUltraBegin
+    frame data/chars/deathmask/idle1.png
+    delay 9
+    offset 50 130
+    bbox 0 0 0 0
+    frame data/chars/deathmask/idle1.png
+    delay 8
+    offset 48 130
+    bbox 0 0 0 0
+    frame data/chars/deathmask/idle1.png
+    delay 8
+    offset 50 130
+    bbox 0 0 0 0
+    frame data/chars/deathmask/idle1.png
+    delay 9
+    offset 48 130
+    bbox 0 0 0 0
+    frame data/chars/deathmask/idle1.png
+    delay 8
+    offset 50 130
+    bbox 0 0 0 0
+    frame data/chars/deathmask/idle1.png
+    # Extra golden aura charge: 100 cs before original ultra effects.
+    delay 100
+    offset 36 173
+    bbox 0 0 0 0
+    @cmd     spawnbind "aldebaran_aura" "ANI_FOLLOW1" 0 10 0 1 0
+    sound data/chars/deathmask/sounds/78-cosmos.wav
+    frame data/chars/deathmask/special1.png
+    delay 65
+    bbox 0 0 0 0
     delay    65
     offset    36 173
-    energycost  50 1 0
-    fastattack 1
-    summonframe 0 0 0 0 1
+    summonframe 7 0 0 0 1
     subentity deathmask_constellation
-    hitflash flashbig
-    sound data/chars/deathmask/sounds/78-cosmos.wav
     @cmd     spawnScreen "aldebaran_super_lights" 0 0 0 0
-    @cmd     spawnbind "aldebaran_aura" "ANI_IDLE" 0 10 0 1 0
     frame    data/chars/deathmask/special1.png
     delay    50
     frame    data/chars/deathmask/special2.png

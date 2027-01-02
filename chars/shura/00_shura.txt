@@ -189,34 +189,7 @@ anim    attack1
     delay    8
     offset    72 153
     bbox    63 39 17 117
-    # Wind-up: 45 cs to impact, fixed world bbox.
-    delay 8
-    offset 71 153
-    bbox 62 39 17 117
-    frame data/chars/shura/atk1.png
-    delay 7
-    offset 73 153
-    bbox 64 39 17 117
-    frame data/chars/shura/atk1.png
-    delay 8
-    offset 71 153
-    bbox 62 39 17 117
-    frame data/chars/shura/atk1.png
-    delay 7
-    offset 73 153
-    bbox 64 39 17 117
-    frame data/chars/shura/atk1.png
-    delay 8
-    offset 71 153
-    bbox 62 39 17 117
-    frame data/chars/shura/atk1.png
-    delay 7
-    offset 73 153
-    bbox 64 39 17 117
-    frame data/chars/shura/atk1.png
-    offset 72 153
-    bbox 63 39 17 117
-    delay 8
+    frame    data/chars/shura/atk1.png
     sound data/chars/shura/sounds/attack4.wav
 	attack 73 53 80 67 15 0 0 0 15 20
     delay    15
@@ -716,6 +689,31 @@ anim freespecial # Uppercut excalibur
     fastattack 1
     otg 1
     loop    0
+    # Wind-up: 50 cs warning, fixed world bbox.
+    delay 8
+    offset 34 143
+    bbox 10 6 50 140
+    frame data/chars/shura/idle1.png
+    delay 9
+    offset 36 143
+    bbox 12 6 50 140
+    frame data/chars/shura/idle1.png
+    delay 8
+    offset 34 143
+    bbox 10 6 50 140
+    frame data/chars/shura/idle1.png
+    delay 8
+    offset 36 143
+    bbox 12 6 50 140
+    frame data/chars/shura/idle1.png
+    delay 9
+    offset 34 143
+    bbox 10 6 50 140
+    frame data/chars/shura/idle1.png
+    delay 8
+    offset 36 143
+    bbox 12 6 50 140
+    frame data/chars/shura/idle1.png
     delay    8
     offset    39 249
     bbox    22 133 15 116
@@ -742,6 +740,32 @@ anim freespecial4 # Slash simple lame
     range 300 900
     loop    0
     hitflash aldebaran_swing
+    # Wind-up: 50 cs warning, fixed world bbox.
+    delay 8
+    offset 34 143
+    bbox 10 6 50 140
+    frame data/chars/shura/idle1.png
+    delay 9
+    offset 36 143
+    bbox 12 6 50 140
+    frame data/chars/shura/idle1.png
+    delay 8
+    offset 34 143
+    bbox 10 6 50 140
+    frame data/chars/shura/idle1.png
+    delay 8
+    offset 36 143
+    bbox 12 6 50 140
+    frame data/chars/shura/idle1.png
+    delay 9
+    offset 34 143
+    bbox 10 6 50 140
+    frame data/chars/shura/idle1.png
+    delay 8
+    offset 36 143
+    bbox 12 6 50 140
+    frame data/chars/shura/idle1.png
+    bbox 0 0 0 0
 	 sound data/chars/shura/sounds/08-sword.wav
     delay    80
     offset    56 228
@@ -809,9 +833,35 @@ anim freespecial4 # Slash simple lame
 anim freespecial5 # Slash double lame
     range 180 300
     loop    0
-    delay    80
     hitflash aldebaran_swing
-	 quakeframe 1 7 4
+    # Wind-up: 50 cs warning, fixed world bbox.
+    delay 8
+    offset 34 143
+    bbox 10 6 50 140
+    frame data/chars/shura/idle1.png
+    delay 9
+    offset 36 143
+    bbox 12 6 50 140
+    frame data/chars/shura/idle1.png
+    delay 8
+    offset 34 143
+    bbox 10 6 50 140
+    frame data/chars/shura/idle1.png
+    delay 8
+    offset 36 143
+    bbox 12 6 50 140
+    frame data/chars/shura/idle1.png
+    delay 9
+    offset 34 143
+    bbox 10 6 50 140
+    frame data/chars/shura/idle1.png
+    delay 8
+    offset 36 143
+    bbox 12 6 50 140
+    frame data/chars/shura/idle1.png
+    bbox 0 0 0 0
+    delay    80
+	 quakeframe 7 7 4
     offset    55 242
     sound data/chars/aldebaran/sounds/78-cosmos.wav
     @cmd 	spawnbind "aldebaran_aura" "ANI_IDLE" 0 10 0 1 0
@@ -834,19 +884,51 @@ anim freespecial5 # Slash double lame
         
 anim freespecial6 # ULTRA Excalibur
     range 0 900
-    energycost  50 1 0
+    energycost  9999 1 0
     hitflash aldebaran_swing
     fastattack 1
     otg 1
     loop    0
+    # Wind-up: 50 cs warning; invulnerable throughout ultra.
+    delay 8
+    offset 34 143
+    bbox 0 0 0 0
+    @cmd goldUltraBegin
+    frame data/chars/shura/idle1.png
+    delay 9
+    offset 36 143
+    bbox 0 0 0 0
+    frame data/chars/shura/idle1.png
+    delay 8
+    offset 34 143
+    bbox 0 0 0 0
+    frame data/chars/shura/idle1.png
+    delay 8
+    offset 36 143
+    bbox 0 0 0 0
+    frame data/chars/shura/idle1.png
+    delay 9
+    offset 34 143
+    bbox 0 0 0 0
+    frame data/chars/shura/idle1.png
+    delay 8
+    offset 36 143
+    bbox 0 0 0 0
+    frame data/chars/shura/idle1.png
+    # Extra golden aura charge: 100 cs before original ultra effects.
+    delay 100
+    offset 39 249
+    bbox 0 0 0 0
+    @cmd 	spawnbind "aldebaran_aura" "ANI_FOLLOW1" 0 10 0 1 0
+    sound data/chars/aldebaran/sounds/78-cosmos.wav
+    frame data/chars/shura/grat1.png
+    delay 80
     delay    80
     offset    39 249
-    bbox    22 133 15 116
+    bbox 0 0 0 0
     @cmd 	spawnScreen "aldebaran_super_lights" 0 0 0 0
-    @cmd 	spawnbind "aldebaran_aura" "ANI_IDLE" 0 10 0 1 0
     @cmd 	spawnbind "shura_rundust" "ANI_IDLE" 0 10 0 0 0
 	 @cmd 	spawnScreen "shura_constellation" 0 0 0 0
-    sound data/chars/aldebaran/sounds/78-cosmos.wav
     frame    data/chars/shura/grat1.png
     delay    8
     frame    data/chars/shura/grat2.png

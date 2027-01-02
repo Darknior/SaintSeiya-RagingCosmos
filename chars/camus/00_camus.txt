@@ -192,33 +192,7 @@ anim attack1 # Attaque combo 2
     delay    5
     offset    56 146
     bbox 32 32 45 114
-    # Wind-up: 45 cs to impact, fixed world bbox.
-    delay 7
-    offset 55 146
-    bbox 31 32 45 114
-    frame data/chars/camus/attack21.png
-    delay 6
-    offset 57 146
-    bbox 33 32 45 114
-    frame data/chars/camus/attack21.png
-    delay 7
-    offset 55 146
-    bbox 31 32 45 114
-    frame data/chars/camus/attack21.png
-    offset 57 146
-    bbox 33 32 45 114
-    frame data/chars/camus/attack21.png
-    delay 6
-    offset 55 146
-    bbox 31 32 45 114
-    frame data/chars/camus/attack21.png
-    delay 7
-    offset 57 146
-    bbox 33 32 45 114
-    frame data/chars/camus/attack21.png
-    offset 56 146
-    bbox 32 32 45 114
-    delay 5
+    frame    data/chars/camus/attack21.png
     frame    data/chars/camus/attack22.png
 	 attack1 59 44 85 29 10 0 0 0 5 20
     frame    data/chars/camus/attack23.png
@@ -609,10 +583,36 @@ anim riseattack # Ice pike (attaque en se relevant)
 
 anim freespecial # Ice pike
     range 100 200
+    hitflash hyoga_swing
+    # Wind-up: 50 cs warning, fixed world bbox.
+    delay 8
+    offset 55 128
+    bbox 40 1 38 127
+    frame data/chars/camus/idle1.png
+    delay 9
+    offset 57 128
+    bbox 42 1 38 127
+    frame data/chars/camus/idle1.png
+    delay 8
+    offset 55 128
+    bbox 40 1 38 127
+    frame data/chars/camus/idle1.png
+    delay 8
+    offset 57 128
+    bbox 42 1 38 127
+    frame data/chars/camus/idle1.png
+    delay 9
+    offset 55 128
+    bbox 40 1 38 127
+    frame data/chars/camus/idle1.png
+    delay 8
+    offset 57 128
+    bbox 42 1 38 127
+    frame data/chars/camus/idle1.png
+    bbox 0 0 0 0
     delay    15
     offset    68 158
     sound data/chars/camus/sounds/07-icewall.wav
-    hitflash hyoga_swing
     @cmd     spawnbind "camus_icecrystal" "ANI_IDLE" 0 10 10 0 1
     frame    data/chars/camus/special1.png
     frame    data/chars/camus/special2.png
@@ -632,6 +632,31 @@ anim freespecial2 # Attaque en courant
     range 200 330
     hitflash hyoga_swing
     forcedirection -1
+    # Wind-up: 50 cs warning, fixed world bbox.
+    delay 8
+    offset 55 128
+    bbox 40 1 38 127
+    frame data/chars/camus/idle1.png
+    delay 9
+    offset 57 128
+    bbox 42 1 38 127
+    frame data/chars/camus/idle1.png
+    delay 8
+    offset 55 128
+    bbox 40 1 38 127
+    frame data/chars/camus/idle1.png
+    delay 8
+    offset 57 128
+    bbox 42 1 38 127
+    frame data/chars/camus/idle1.png
+    delay 9
+    offset 55 128
+    bbox 40 1 38 127
+    frame data/chars/camus/idle1.png
+    delay 8
+    offset 57 128
+    bbox 42 1 38 127
+    frame data/chars/camus/idle1.png
     delay    5
     offset    65 130
     bbox 49 22 50 108
@@ -643,7 +668,7 @@ anim freespecial2 # Attaque en courant
     frame    data/chars/camus/run3.png
     frame    data/chars/camus/run4.png
     @cmd    dasher 5 0 0 1
-    spawnframe  0 80 10 0
+    spawnframe  6 80 10 0
     subentity    dash_dust
     delay    7
     offset    46 130
@@ -668,6 +693,31 @@ anim freespecial3 #Camus ice star
     fastattack 1
     hitflash hyoga_swing
     forcedirection -1
+    # Wind-up: 50 cs warning, fixed world bbox.
+    delay 8
+    offset 55 128
+    bbox 40 1 38 127
+    frame data/chars/camus/idle1.png
+    delay 9
+    offset 57 128
+    bbox 42 1 38 127
+    frame data/chars/camus/idle1.png
+    delay 8
+    offset 55 128
+    bbox 40 1 38 127
+    frame data/chars/camus/idle1.png
+    delay 8
+    offset 57 128
+    bbox 42 1 38 127
+    frame data/chars/camus/idle1.png
+    delay 9
+    offset 55 128
+    bbox 40 1 38 127
+    frame data/chars/camus/idle1.png
+    delay 8
+    offset 57 128
+    bbox 42 1 38 127
+    frame data/chars/camus/idle1.png
     delay    10
     offset    68 158
     bbox 47 28 50 130
@@ -697,19 +747,51 @@ anim freespecial3 #Camus ice star
 
 anim freespecial6 # Aurora execution ( haut + bouton special)
     range 300 900
-    delay    25
-    bbox 46 26 50 120
-    offset    81 150
     hitflash hyoga_swing
     fastattack 1
+    # Wind-up: 50 cs warning; invulnerable throughout ultra.
+    delay 8
+    offset 55 128
+    bbox 0 0 0 0
+    @cmd goldUltraBegin
+    frame data/chars/camus/idle1.png
+    delay 9
+    offset 57 128
+    bbox 0 0 0 0
+    frame data/chars/camus/idle1.png
+    delay 8
+    offset 55 128
+    bbox 0 0 0 0
+    frame data/chars/camus/idle1.png
+    delay 8
+    offset 57 128
+    bbox 0 0 0 0
+    frame data/chars/camus/idle1.png
+    delay 9
+    offset 55 128
+    bbox 0 0 0 0
+    frame data/chars/camus/idle1.png
+    delay 8
+    offset 57 128
+    bbox 0 0 0 0
+    frame data/chars/camus/idle1.png
+    delay    25
+    bbox 0 0 0 0
+    offset    81 150
     @cmd     spawnScreen "camus_lights" 0 0 0 0
     sound data/chars/camus/sounds/05-constellation.wav
     frame    data/chars/camus/special29.png
+    # Extra golden aura charge: 100 cs before original ultra effects.
+    delay 100
+    offset 81 150
+    bbox 0 0 0 0
+    @cmd     spawnbind "aldebaran_aura" "ANI_FOLLOW1" 0 10 0 1 0
+    frame data/chars/camus/special21.png
+    delay 10
     delay    10
-    spawnframe 0 0 0 0 1
+    spawnframe 6 0 0 0 1
     subentity camus_constellation
-    energycost  50 1 0
-    @cmd     spawnbind "aldebaran_aura" "ANI_IDLE" 0 10 0 1 0
+    energycost  9999 1 0
     frame    data/chars/camus/special21.png
     frame    data/chars/camus/special22.png
     frame    data/chars/camus/special23.png

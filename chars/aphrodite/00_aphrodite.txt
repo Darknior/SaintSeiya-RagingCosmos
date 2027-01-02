@@ -202,34 +202,7 @@ anim attack1 # Attaque combo 1
     delay    5
     offset    37 174
     bbox 21 42 38 132
-    # Wind-up: 45 cs to impact, fixed world bbox.
-    delay 8
-    offset 36 174
-    bbox 20 42 38 132
-    frame data/chars/aphrodite/attack1.png
-    delay 7
-    offset 38 174
-    bbox 22 42 38 132
-    frame data/chars/aphrodite/attack1.png
-    delay 8
-    offset 36 174
-    bbox 20 42 38 132
-    frame data/chars/aphrodite/attack1.png
-    delay 7
-    offset 38 174
-    bbox 22 42 38 132
-    frame data/chars/aphrodite/attack1.png
-    delay 8
-    offset 36 174
-    bbox 20 42 38 132
-    frame data/chars/aphrodite/attack1.png
-    delay 7
-    offset 38 174
-    bbox 22 42 38 132
-    frame data/chars/aphrodite/attack1.png
-    offset 37 174
-    bbox 21 42 38 132
-    delay 5
+    frame    data/chars/aphrodite/attack1.png
     attack1 56 68 75 25 10 0 0 0 5 12
     frame    data/chars/aphrodite/attack2.png
     frame    data/chars/aphrodite/attack2.png
@@ -675,9 +648,34 @@ anim riseattack # rose explosion (attaque en se relevant)
 
 anim freespecial # Attaque en courant
     range 250 400
+    hitflash aphrodite_rose_explosion
+    # Wind-up: 50 cs warning, fixed world bbox.
+    delay 8
+    offset 38 144
+    bbox 16 13 45 132
+    frame data/chars/aphrodite/idle1.png
+    delay 9
+    offset 40 144
+    bbox 18 13 45 132
+    frame data/chars/aphrodite/idle1.png
+    delay 8
+    offset 38 144
+    bbox 16 13 45 132
+    frame data/chars/aphrodite/idle1.png
+    delay 8
+    offset 40 144
+    bbox 18 13 45 132
+    frame data/chars/aphrodite/idle1.png
+    delay 9
+    offset 38 144
+    bbox 16 13 45 132
+    frame data/chars/aphrodite/idle1.png
+    delay 8
+    offset 40 144
+    bbox 18 13 45 132
+    frame data/chars/aphrodite/idle1.png
     delay    6
     offset    30 142
-    hitflash aphrodite_rose_explosion
     bbox 0 0 0 0
     @cmd     spawnbind "dash_dustB" "ANI_IDLE" 0 7 10 0 1
     @cmd    dasher 2 0 0 1
@@ -734,9 +732,34 @@ anim freespecial3 #Blue Rose shot
     fastattack 1
     forcedirection -1
     range 200 400
+    hitflash flashmedium
+    # Wind-up: 50 cs warning, fixed world bbox.
+    delay 8
+    offset 38 144
+    bbox 16 13 45 132
+    frame data/chars/aphrodite/idle1.png
+    delay 9
+    offset 40 144
+    bbox 18 13 45 132
+    frame data/chars/aphrodite/idle1.png
+    delay 8
+    offset 38 144
+    bbox 16 13 45 132
+    frame data/chars/aphrodite/idle1.png
+    delay 8
+    offset 40 144
+    bbox 18 13 45 132
+    frame data/chars/aphrodite/idle1.png
+    delay 9
+    offset 38 144
+    bbox 16 13 45 132
+    frame data/chars/aphrodite/idle1.png
+    delay 8
+    offset 40 144
+    bbox 18 13 45 132
+    frame data/chars/aphrodite/idle1.png
     delay    10
     offset    59 144
-    hitflash flashmedium
     @cmd     spawnbind "aphrodite_poissons" "ANI_IDLE" 0 0 0 0 0
 	 bbox 42 17 45 130
     frame    data/chars/aphrodite/special15.png
@@ -764,6 +787,31 @@ anim freespecial3 #Blue Rose shot
 anim freespecial4 # Rosefield
     range     100 250
     forcedirection -1
+    # Wind-up: 50 cs warning, fixed world bbox.
+    delay 8
+    offset 38 144
+    bbox 16 13 45 132
+    frame data/chars/aphrodite/idle1.png
+    delay 9
+    offset 40 144
+    bbox 18 13 45 132
+    frame data/chars/aphrodite/idle1.png
+    delay 8
+    offset 38 144
+    bbox 16 13 45 132
+    frame data/chars/aphrodite/idle1.png
+    delay 8
+    offset 40 144
+    bbox 18 13 45 132
+    frame data/chars/aphrodite/idle1.png
+    delay 9
+    offset 38 144
+    bbox 16 13 45 132
+    frame data/chars/aphrodite/idle1.png
+    delay 8
+    offset 40 144
+    bbox 18 13 45 132
+    frame data/chars/aphrodite/idle1.png
     delay    10
     offset    30 143
     bbox 12 16 38 127
@@ -816,17 +864,49 @@ anim freespecial4 # Rosefield
 
 anim freespecial6 # Ultra Bloody rose
     range 300 900
+    fastattack 1
+    energycost  9999 1 0
+    # Wind-up: 50 cs warning; invulnerable throughout ultra.
+    delay 8
+    offset 38 144
+    bbox 0 0 0 0
+    @cmd goldUltraBegin
+    frame data/chars/aphrodite/idle1.png
+    delay 9
+    offset 40 144
+    bbox 0 0 0 0
+    frame data/chars/aphrodite/idle1.png
+    delay 8
+    offset 38 144
+    bbox 0 0 0 0
+    frame data/chars/aphrodite/idle1.png
+    delay 8
+    offset 40 144
+    bbox 0 0 0 0
+    frame data/chars/aphrodite/idle1.png
+    delay 9
+    offset 38 144
+    bbox 0 0 0 0
+    frame data/chars/aphrodite/idle1.png
+    delay 8
+    offset 40 144
+    bbox 0 0 0 0
+    frame data/chars/aphrodite/idle1.png
+    # Extra golden aura charge: 100 cs before original ultra effects.
+    delay 100
+    offset 58 144
+    bbox 0 0 0 0
+    @cmd     spawnbind "aldebaran_aura" "ANI_FOLLOW1" 0 10 0 1 0
+    sound data/chars/aldebaran/sounds/78-cosmos.wav
+    frame data/chars/aphrodite/special15.png
+    delay 25
     delay    25
     offset    58 144
-    fastattack 1
     @cmd     spawnScreen "aphrodite_ultra" 0 0 0 0
-    @cmd     spawnbind "aldebaran_aura" "ANI_IDLE" 0 10 0 1 0
-    sound data/chars/aldebaran/sounds/78-cosmos.wav
-    spawnframe 0 0 0 0 1
+    spawnframe 7 0 0 0 1
     subentity aphrodite_constellation
-    energycost  50 1 0
     @cmd     spawnbind "aphrodite_big_roses_white" "ANI_IDLE" 0 10 0 0 0
-	 bbox 42 16 45 130
+	 bbox 0 0 0 0
     frame    data/chars/aphrodite/special15.png
     delay    10
     sound data/chars/aphrodite/sounds/03.wav

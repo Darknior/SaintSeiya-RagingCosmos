@@ -112,11 +112,8 @@ anim spawn
     offset 44 80
     delay 20
     frame data/chars/soldier_blue/entry-mu_patrol/land.png
-    offset 32 102
-    delay 14
-    frame data/chars/soldier_blue/entry-mu_patrol/recover.png
     offset 44 125
-    delay 8
+    delay 22
     frame data/chars/soldier_blue/rc-guard0.png
 
 anim follow2 #Entrée en jeu custom

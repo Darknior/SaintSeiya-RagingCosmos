@@ -252,34 +252,7 @@ anim attack1 # Attaque combo 1
     delay    5
     offset    46 157
     bbox 19 6 38 151
-    # Wind-up: 45 cs to impact, fixed world bbox.
-    delay 8
-    offset 45 157
-    bbox 18 6 38 151
-    frame data/chars/aldebaran/attack1.png
-    delay 7
-    offset 47 157
-    bbox 20 6 38 151
-    frame data/chars/aldebaran/attack1.png
-    delay 8
-    offset 45 157
-    bbox 18 6 38 151
-    frame data/chars/aldebaran/attack1.png
-    delay 7
-    offset 47 157
-    bbox 20 6 38 151
-    frame data/chars/aldebaran/attack1.png
-    delay 8
-    offset 45 157
-    bbox 18 6 38 151
-    frame data/chars/aldebaran/attack1.png
-    delay 7
-    offset 47 157
-    bbox 20 6 38 151
-    frame data/chars/aldebaran/attack1.png
-    offset 46 157
-    bbox 19 6 38 151
-    delay 5
+    frame    data/chars/aldebaran/attack1.png
     attack1 56 37 72 25 10 0 0 0 5 12
     frame    data/chars/aldebaran/attack2.png
     frame    data/chars/aldebaran/attack3.png
@@ -781,10 +754,36 @@ anim riseattack # Earthquake (attaque en se relevant)
 
 anim freespecial # Earthquake
     range 150 200
+    hitflash blue_swing
+    # Wind-up: 50 cs warning, fixed world bbox.
+    delay 8
+    offset 36 157
+    bbox 9 6 50 151
+    frame data/chars/aldebaran/idle1.png
+    delay 9
+    offset 38 157
+    bbox 11 6 50 151
+    frame data/chars/aldebaran/idle1.png
+    delay 8
+    offset 36 157
+    bbox 9 6 50 151
+    frame data/chars/aldebaran/idle1.png
+    delay 8
+    offset 38 157
+    bbox 11 6 50 151
+    frame data/chars/aldebaran/idle1.png
+    delay 9
+    offset 36 157
+    bbox 9 6 50 151
+    frame data/chars/aldebaran/idle1.png
+    delay 8
+    offset 38 157
+    bbox 11 6 50 151
+    frame data/chars/aldebaran/idle1.png
+    bbox 0 0 0 0
     delay    10
     offset    37 163
     sound data/chars/aldebaran/sounds/02-swing.wav
-    hitflash blue_swing
     @cmd     spawnbind "aldebaran_aura" "ANI_IDLE" 0 10 0 0 0
     frame    data/chars/aldebaran/attack60.png
     @cmd     spawnbind "aldebaran_earthquake" "ANI_IDLE" 0 10 0 1 1
@@ -814,7 +813,33 @@ anim freespecial2 # Attaque en courant
     range 200 500
     forcedirection -1
     hitflash blue_swing
-    quakeframe 1 7 4
+    # Wind-up: 50 cs warning, fixed world bbox.
+    delay 8
+    offset 36 157
+    bbox 9 6 50 151
+    frame data/chars/aldebaran/idle1.png
+    delay 9
+    offset 38 157
+    bbox 11 6 50 151
+    frame data/chars/aldebaran/idle1.png
+    delay 8
+    offset 36 157
+    bbox 9 6 50 151
+    frame data/chars/aldebaran/idle1.png
+    delay 8
+    offset 38 157
+    bbox 11 6 50 151
+    frame data/chars/aldebaran/idle1.png
+    delay 9
+    offset 36 157
+    bbox 9 6 50 151
+    frame data/chars/aldebaran/idle1.png
+    delay 8
+    offset 38 157
+    bbox 11 6 50 151
+    frame data/chars/aldebaran/idle1.png
+    bbox 0 0 0 0
+    quakeframe 7 7 4
     delay    10
     offset    65 161
     @cmd     spawnbind "dash_dustB" "ANI_IDLE" 0 7 10 0 1
@@ -854,6 +879,32 @@ anim freespecial4 # Punch combo
     fastattack 1
     forcedirection -1
     hitflash aldebaran_swing
+    # Wind-up: 50 cs warning, fixed world bbox.
+    delay 8
+    offset 36 157
+    bbox 9 6 50 151
+    frame data/chars/aldebaran/idle1.png
+    delay 9
+    offset 38 157
+    bbox 11 6 50 151
+    frame data/chars/aldebaran/idle1.png
+    delay 8
+    offset 36 157
+    bbox 9 6 50 151
+    frame data/chars/aldebaran/idle1.png
+    delay 8
+    offset 38 157
+    bbox 11 6 50 151
+    frame data/chars/aldebaran/idle1.png
+    delay 9
+    offset 36 157
+    bbox 9 6 50 151
+    frame data/chars/aldebaran/idle1.png
+    delay 8
+    offset 38 157
+    bbox 11 6 50 151
+    frame data/chars/aldebaran/idle1.png
+    bbox 0 0 0 0
     delay    6
     offset    42 160
     @cmd     spawnbind "aldebaran_multi" "ANI_IDLE" 0 10 0 1 0
@@ -901,16 +952,49 @@ anim freespecial4 # Punch combo
     frame    data/chars/aldebaran/special30.png
 
 anim freespecial6 # Ultra Great Horn ( haut + bouton special)
+    fastattack 1
+    energycost  9999 1 0
+    # Wind-up: 50 cs warning; invulnerable throughout ultra.
+    delay 8
+    offset 36 157
+    bbox 0 0 0 0
+    @cmd goldUltraBegin
+    frame data/chars/aldebaran/idle1.png
+    delay 9
+    offset 38 157
+    bbox 0 0 0 0
+    frame data/chars/aldebaran/idle1.png
+    delay 8
+    offset 36 157
+    bbox 0 0 0 0
+    frame data/chars/aldebaran/idle1.png
+    delay 8
+    offset 38 157
+    bbox 0 0 0 0
+    frame data/chars/aldebaran/idle1.png
+    delay 9
+    offset 36 157
+    bbox 0 0 0 0
+    frame data/chars/aldebaran/idle1.png
+    delay 8
+    offset 38 157
+    bbox 0 0 0 0
+    frame data/chars/aldebaran/idle1.png
+    # Extra golden aura charge: 100 cs before original ultra effects.
+    delay 100
+    offset 45 160
+    bbox 0 0 0 0
+    @cmd     spawnbind "aldebaran_aura" "ANI_FOLLOW1" 0 10 0 0 0
+    sound data/chars/aldebaran/sounds/78-cosmos.wav
+    frame data/chars/aldebaran/special40.png
+    delay 25
+    bbox 0 0 0 0
     delay    25
     offset    45 160
-    fastattack 1
-    energycost  50 1 0
-    @cmd     spawnbind "aldebaran_aura" "ANI_IDLE" 0 10 0 0 0
     @cmd     spawnScreen "camus_lights" 0 0 0 0
-    sound data/chars/aldebaran/sounds/78-cosmos.wav
     frame    data/chars/aldebaran/special40.png
     delay    10
-    spawnframe 0 0 0 0 1
+    spawnframe 7 0 0 0 1
     subentity aldebaran_ultraGH_back
     frame    data/chars/aldebaran/special41.png
     frame    data/chars/aldebaran/special42.png

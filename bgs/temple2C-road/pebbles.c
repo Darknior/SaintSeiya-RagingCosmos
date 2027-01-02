@@ -8,6 +8,8 @@ void drawLeap(int age,int tx,int tz,int depth,int kind,void guard)
     int left=tx<432;
     int pose=0;
     int zoom=768;
+    // Match the thicker entrance poses to the native combat sprites.
+    int landingZoom=192;
     int px=left ? 144 : 720;
     int py=610;
     // Above all rock strips until contact, still below the HUD and cloud shade.
@@ -16,19 +18,22 @@ void drawLeap(int age,int tx,int tz,int depth,int kind,void guard)
     if(age>=450 && age<1170){
         pose=1;
         float p=(age-450)/720.0;
-        zoom=trunc(256+512*(1-p)*(1-p));
+        zoom=trunc(landingZoom+(768-landingZoom)*(1-p)*(1-p));
         px+=trunc((tx-px)*p);
         py=trunc(610+(tz-610)*p-132*4*p*(1-p));
     }
     if(age>=1170){
         pose=2;
-        zoom=256;
+        zoom=landingZoom;
         px=tx;
         py=tz;
         layer=depth;
     }
 
-    if(age>=1390)pose=3;
+    if(age>=1390){
+        pose=3;
+        zoom=256;
+    }
     int id=pose;
     if(kind)id+=4;
     int feet=0;
@@ -48,8 +53,8 @@ void drawLeap(int age,int tx,int tz,int depth,int kind,void guard)
         if(art==NULL())art=loadsprite("data/chars/guards3c/guard3c/entry-guard3c/land.png");
     }
     if(id==3){
-        feet=104; width=65;
-        if(art==NULL())art=loadsprite("data/chars/guards3c/guard3c/entry-guard3c/recover.png");
+        feet=122; width=74;
+        if(art==NULL())art=loadsprite("data/chars/guards3c/guard3c/rc-guard0.png");
     }
     if(id==4){
         feet=111; width=104;
@@ -64,12 +69,15 @@ void drawLeap(int age,int tx,int tz,int depth,int kind,void guard)
         if(art==NULL())art=loadsprite("data/chars/guards3c/staff3c/entry-staff3c/land.png");
     }
     if(id==7){
-        feet=109; width=96;
-        if(art==NULL())art=loadsprite("data/chars/guards3c/staff3c/entry-staff3c/recover.png");
+        feet=118; width=115;
+        if(art==NULL())art=loadsprite("data/chars/guards3c/staff3c/rc-guard0.png");
     }
     if(art==NULL())return;
     if(getlocalvar(key)==NULL())setlocalvar(key,art);
+    // Both idle poses use their exact native offsets, not the image midpoint.
     int half=trunc(width*zoom/512);
+    if(id==3)half=30;
+    if(id==7)half=44;
     // Project the current pose onto the ground, independent of the jump arc.
     if(age>=450){
         int floorY=tz;

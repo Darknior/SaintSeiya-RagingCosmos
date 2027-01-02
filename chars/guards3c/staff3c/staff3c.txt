@@ -116,12 +116,11 @@ anim spawn
     loop 0
     offset 37 79
     delay 20
+    drawmethod scale 0.75 0.75
     frame data/chars/guards3c/staff3c/entry-staff3c/land.png
-    offset 35 102
-    delay 14
-    frame data/chars/guards3c/staff3c/entry-staff3c/recover.png
     offset 44 118
-    delay 8
+    delay 22
+    drawmethod scale 1 1
     frame data/chars/guards3c/staff3c/rc-guard0.png
 
 anim idle

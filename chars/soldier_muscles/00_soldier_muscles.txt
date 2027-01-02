@@ -109,11 +109,8 @@ anim spawn
     offset 43 96
     delay 20
     frame data/chars/soldier_muscles/entry-soldier_muscles/land.png
-    offset 31 123
-    delay 14
-    frame data/chars/soldier_muscles/entry-soldier_muscles/recover.png
     offset 30 134
-    delay 8
+    delay 22
     frame data/chars/soldier_muscles/rc-guard0.png
 
 anim idle

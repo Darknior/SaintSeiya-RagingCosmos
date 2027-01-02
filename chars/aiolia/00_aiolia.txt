@@ -241,34 +241,7 @@ anim attack1 # Attaque combo 1
     delay    5
     offset    35 134
     bbox 19 17 38 117
-    # Wind-up: 45 cs to impact, fixed world bbox.
-    delay 8
-    offset 34 134
-    bbox 18 17 38 117
-    frame data/chars/aiolia/attack1.png
-    delay 7
-    offset 36 134
-    bbox 20 17 38 117
-    frame data/chars/aiolia/attack1.png
-    delay 8
-    offset 34 134
-    bbox 18 17 38 117
-    frame data/chars/aiolia/attack1.png
-    delay 7
-    offset 36 134
-    bbox 20 17 38 117
-    frame data/chars/aiolia/attack1.png
-    delay 8
-    offset 34 134
-    bbox 18 17 38 117
-    frame data/chars/aiolia/attack1.png
-    delay 7
-    offset 36 134
-    bbox 20 17 38 117
-    frame data/chars/aiolia/attack1.png
-    offset 35 134
-    bbox 19 17 38 117
-    delay 5
+    frame    data/chars/aiolia/attack1.png
     attack30 36 37 72 25 10 0 0 0 20 12
     frame    data/chars/aiolia/attack2.png
     frame    data/chars/aiolia/attack3.png
@@ -752,10 +725,35 @@ anim riseattack # Lion homerun (attaque en se relevant)
     
 anim freespecial2 # Attaque en courant
     range 200 330
-    delay    5
-    offset    51 136
     forcedirection -1
     hitflash blue_swing
+    # Wind-up: 50 cs warning, fixed world bbox.
+    delay 8
+    offset 34 134
+    bbox 18 17 38 117
+    frame data/chars/aiolia/idle1.png
+    delay 9
+    offset 36 134
+    bbox 20 17 38 117
+    frame data/chars/aiolia/idle1.png
+    delay 8
+    offset 34 134
+    bbox 18 17 38 117
+    frame data/chars/aiolia/idle1.png
+    delay 8
+    offset 36 134
+    bbox 20 17 38 117
+    frame data/chars/aiolia/idle1.png
+    delay 9
+    offset 34 134
+    bbox 18 17 38 117
+    frame data/chars/aiolia/idle1.png
+    delay 8
+    offset 36 134
+    bbox 20 17 38 117
+    frame data/chars/aiolia/idle1.png
+    delay    5
+    offset    51 136
     bbox 37 19 38 117
     @cmd     spawnbind "dash_dustB" "ANI_IDLE" 0 7 10 0 1
     @cmd    dasher 2 0 0 1
@@ -790,6 +788,31 @@ anim freespecial3 # Lion star shot (attaque projectile)
     fastattack 1
     forcedirection -1
     hitflash blue_swing
+    # Wind-up: 50 cs warning, fixed world bbox.
+    delay 8
+    offset 34 134
+    bbox 18 17 38 117
+    frame data/chars/aiolia/idle1.png
+    delay 9
+    offset 36 134
+    bbox 20 17 38 117
+    frame data/chars/aiolia/idle1.png
+    delay 8
+    offset 34 134
+    bbox 18 17 38 117
+    frame data/chars/aiolia/idle1.png
+    delay 8
+    offset 36 134
+    bbox 20 17 38 117
+    frame data/chars/aiolia/idle1.png
+    delay 9
+    offset 34 134
+    bbox 18 17 38 117
+    frame data/chars/aiolia/idle1.png
+    delay 8
+    offset 36 134
+    bbox 20 17 38 117
+    frame data/chars/aiolia/idle1.png
     delay    10
     offset    35 128
     bbox 13 7 50 120
@@ -807,12 +830,38 @@ anim freespecial3 # Lion star shot (attaque projectile)
 anim freespecial4 #Attaque spéciale Punch combo
     range 100 200
     fastattack 1
+    fastattack 1
+    hitflash aldebaran_swing
+    # Wind-up: 50 cs warning, fixed world bbox.
+    delay 8
+    offset 34 134
+    bbox 18 17 38 117
+    frame data/chars/aiolia/idle1.png
+    delay 9
+    offset 36 134
+    bbox 20 17 38 117
+    frame data/chars/aiolia/idle1.png
+    delay 8
+    offset 34 134
+    bbox 18 17 38 117
+    frame data/chars/aiolia/idle1.png
+    delay 8
+    offset 36 134
+    bbox 20 17 38 117
+    frame data/chars/aiolia/idle1.png
+    delay 9
+    offset 34 134
+    bbox 18 17 38 117
+    frame data/chars/aiolia/idle1.png
+    delay 8
+    offset 36 134
+    bbox 20 17 38 117
+    frame data/chars/aiolia/idle1.png
+    bbox 0 0 0 0
     delay    5
     offset    28 128
-    fastattack 1
     sound data/chars/aiolia/sounds/02.wav
-    hitflash aldebaran_swing
-    summonframe 0 0 0 0 1
+    summonframe 6 0 0 0 1
     subentity aiolia_multihit
     attack30 -12 16 200 30 6 0 0 0 12 12
     frame    data/chars/aiolia/attack21.png
@@ -886,18 +935,50 @@ anim freespecial4 #Attaque spéciale Punch combo
 
 anim freespecial6 #ULTRA Lightning Plasma
     fastattack 1
-    delay    25
-    offset    29 128
     attack.damage.lethal.disable 1
     hitflash aldebaran_swing
     fastattack 1
-    spawnframe 0 0 0 0 1
-    subentity aiolia_constellation
-    energycost  50 1 0
+    energycost  9999 1 0
+    # Wind-up: 50 cs warning; invulnerable throughout ultra.
+    delay 8
+    offset 34 134
+    bbox 0 0 0 0
+    @cmd goldUltraBegin
+    frame data/chars/aiolia/idle1.png
+    delay 9
+    offset 36 134
+    bbox 0 0 0 0
+    frame data/chars/aiolia/idle1.png
+    delay 8
+    offset 34 134
+    bbox 0 0 0 0
+    frame data/chars/aiolia/idle1.png
+    delay 8
+    offset 36 134
+    bbox 0 0 0 0
+    frame data/chars/aiolia/idle1.png
+    delay 9
+    offset 34 134
+    bbox 0 0 0 0
+    frame data/chars/aiolia/idle1.png
+    delay 8
+    offset 36 134
+    bbox 0 0 0 0
+    frame data/chars/aiolia/idle1.png
+    # Extra golden aura charge: 100 cs before original ultra effects.
+    delay 100
+    offset 29 128
+    bbox 0 0 0 0
+    @cmd     spawnbind "aldebaran_aura" "ANI_FOLLOW1" 0 10 0 1 0
     sound data/chars/deathmask/sounds/78-cosmos.wav
+    frame data/chars/aiolia/special1.png
+    delay 25
+    delay    25
+    offset    29 128
+    spawnframe 7 0 0 0 1
+    subentity aiolia_constellation
     @cmd     spawnScreen "aldebaran_super_lights" 0 0 0 0
-    @cmd     spawnbind "aldebaran_aura" "ANI_IDLE" 0 10 0 1 0
-	 bbox 0 9 50 120
+	 bbox 0 0 0 0
     frame    data/chars/aiolia/special1.png
     delay    10
     sound data/chars/aiolia/sounds/02-plasma1.wav
