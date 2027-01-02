@@ -1,3 +1,4 @@
+#import "data/scripts/library/floor_reflections.c"
 #import "data/scripts/library/cinematic_gfx_actor.c"
 #import "data/bgs/temple6D-boss/storm/render.c"
 #import "data/scripts/library/ground_pebbles.c"
@@ -8,6 +9,7 @@
 void main()
 {
     if(openborvariant("game_paused")) return;
+    drawFloorReflections();
 
     drawVirgoStorm();
     drawLotusLight();
@@ -100,6 +102,7 @@ void drawShakaIntro(void dialogue, int page)
 
 void ondestroy()
 {
+    freeFloorReflections();
     freeVirgoStorm();
     freeGroundPebbles();
     freeLotusLight();

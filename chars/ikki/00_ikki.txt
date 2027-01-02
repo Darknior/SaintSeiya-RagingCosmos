@@ -1403,11 +1403,10 @@ anim freespecial6 # Hoyoku Tensho ( haut + bouton special)
     delay    10
     otg 1
     offset    90 195
-    summonframe 0 0 0 0 1
-    subentity ikki_constellation
     energycost  50 1 0
     hitflash shaka_flame
     sound   data/chars/ikki/sounds/phoenix.wav
+    @cmd     spawnScreen "ikki_constellation" 0 0 0 0
     @cmd     spawnbind "ikki_aura" "ANI_IDLE" 0 5 1 1 0
     frame    data/chars/ikki/sleep1.png
     frame    data/chars/ikki/sleep2.png

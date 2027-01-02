@@ -16,14 +16,12 @@ direction       both
 settime         99
 noreset 2
 cameratype 0
-light        256 -44
-at        0
-shadowcolor 14_19_27
-at          0
-shadowalpha 6
-at          0
-shadowopacity 140
-at          0
+light           100 -100
+at              0
+shadowcolor     -1  # Floor reflections are drawn by the level script
+at              0
+shadowalpha     1   # Enable the blend used by the floor reflections
+at              0
 
 #-------- Players spawn position -----------------------------------------------
 spawn1 50 25 0 # position du joueur1 (x, z, Y)
