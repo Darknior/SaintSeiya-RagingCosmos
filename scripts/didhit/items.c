@@ -39,7 +39,7 @@ void showText(void cosmos)
 		bindentity(vSpawn,target,0,0,height,0,0);
 		int ticks=openborvariant("game_speed");
 		int riseTicks=trunc(ticks*0.65);
-		int holdTicks=ticks*2;
+		int holdTicks=ticks*3;
 		setentityvar(vSpawn,"pickupHold",holdTicks);
 		setentityvar(vSpawn,"pickupStart",openborvariant("elapsed_time"));
 		setentityvar(vSpawn,"pickupRise",riseTicks);
