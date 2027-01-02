@@ -333,13 +333,17 @@ if(openborvariant("in_menuscreen")) // Check if the game is in menu screen
 
 // The native mode picker centres five rows at an 11-pixel pitch.
 // Read the rendered glyphs so translations and the selection tint stay native.
-int modeRowStart(void screen, int top)
+int modeRowStart(void screen, int top, int origin)
 {
     int x;int y;
-    for(x=264;x<432;x+=3){
+    // Run the same scan on the centred native row and its cropped label.
+    // Some translated glyphs have empty leading columns.
+    int first=origin ? (3-trunc(origin)%3)%3 : 264;
+    for(x=first;x<432-origin;x+=3){
         if(getgfxproperty(screen,"pixel",x,top+5) || getgfxproperty(screen,"pixel",x,top+3)){
             int col;
             for(col=x-12;col<=x;col++){
+                if(col<0)continue;
                 for(y=top+1;y<top+10;y++){
                     if(getgfxproperty(screen,"pixel",col,y))return col;
                 }
@@ -356,10 +360,31 @@ void freeModePage()
         void item=getlocalvar("mode_item"+i);
         if(item!=NULL())free(item);
         setlocalvar("mode_item"+i,NULL());
+        setlocalvar("mode_ready"+i,NULL());
     }
     setlocalvar("mode_count",NULL());
     setlocalvar("mode_first_visible",NULL());
     setlocalvar("mode_page",NULL());
+}
+
+// Match stable set names, independent of the language and list order.
+int modeIsReady(void key)
+{
+    int length=strlength(key);
+    if(length>16 && strright(key,length-16)=="_Test_Your_Might")return 1;
+    // Both training entries open temple1.txt.
+    if(key=="Tutorial" || key=="1_BOSS_Mu-Seiya" || key=="1_Road_Tremi-Seiya" ||
+       key=="7_BOSS_Balance-Shiryu")return 1;
+    if(key=="2A_Road-Seiya" || key=="2C_Road-Seiya" || key=="30_Approach-Shun" ||
+       key=="4A_Road-Shiryu" || key=="11B_Raft-Hyoga" || key=="11C_Road-Hyoga")return 1;
+
+    // Gold Saint fights include both Deathmask encounters and Saga as Grand Pope.
+    return key=="2D_BOSS_Taureau-Seiya" || key=="3D_BOSS_Gemini" ||
+           key=="4B_Midboss-Deathmask" || key=="4D_BOSS_Cancer" ||
+           key=="5D_BOSS_Lion" || key=="6D_BOSS_Vierge" ||
+           key=="8D_BOSS_Scorpion-Hyoga" || key=="10D_BOSS_Capricorne-Shiryu" ||
+           key=="11D_BOSS_Verseau-Hyoga" || key=="12D_BOSS_Poissons-Shun" ||
+           key=="13D_BOSS_Grand_PopeSeiya";
 }
 
 // The engine only renders five entries. Read adjacent labels in native order.
@@ -374,6 +399,7 @@ void loadModeLabels()
             void key=getfilestreamargument(file,1,"string");
             setlocalvar("mode_key_"+key,count+1);
             setlocalvar("mode_label"+count,key);
+            setlocalvar("mode_ready"+count,modeIsReady(key));
             count++;
         }
         filestreamnextline(file);
@@ -409,9 +435,14 @@ void loadModeLabels()
         clearscreen(item);
         void text=getlocalvar("mode_label"+i);
         drawstringtoscreen(item,0,2,0,text);
+        // Darken only the unselected label. Keep the gold cursor and glyph masks.
+        if(!getlocalvar("mode_ready"+i))drawboxtoscreen(item,0,0,432,16,rgbcolor(0,0,0),6);
         drawstringtoscreen(item,0,18,1,text);
         setlocalvar("mode_item"+i,item);
-        setlocalvar("mode_left"+i,(864-strwidth(text,0))/2);
+        int left=trunc((864-strwidth(text,0))/2);
+        int inset=modeRowStart(item,2,left);
+        if(inset>0)left+=inset;
+        setlocalvar("mode_left"+i,left);
     }
     setlocalvar("mode_count",count);
 }
@@ -424,7 +455,8 @@ int modeSelection(void screen)
     for(row=0;row<5;row++){
         int start=getlocalvar("mode_x"+row);
         if(start>=0){
-            for(x=start;x<start+12;x+=2){
+            // Include the stage number even after a multibyte prefix.
+            for(x=start;x<start+80;x+=2){
                 for(y=243+row*11;y<250+row*11;y+=2){
                     if(uiRootHighlight(screen,x,y,rm,gm,bm))return row;
                 }
@@ -455,7 +487,7 @@ int modePageIndex(int count)
 void drawModeRows(void screen, int layer)
 {
     int row;
-    int first=modeRowStart(screen,241);
+    int first=modeRowStart(screen,241,0);
     if(first<0){
         drawscreen(screen,-405,-129,layer);
         return;
@@ -465,7 +497,7 @@ void drawModeRows(void screen, int layer)
     void page="rows";
     for(row=0;row<5;row++){
         int start=first;
-        if(row>0)start=modeRowStart(screen,241+row*11);
+        if(row>0)start=modeRowStart(screen,241+row*11,0);
         setlocalvar("mode_x"+row,start);
         page=page+"_"+start;
     }
